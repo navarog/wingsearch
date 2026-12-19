@@ -4527,7 +4527,7 @@ with a sex in a field of its own,
 with a place that has a word for a sex,
 with a place that is no plain words or with none,
 with one reading,
-without the account's words on the males or with words there that speak of females too,
+without the account's words on the males or with words there that speak of females too or that do not say that those birds were dead,
 without the account's words on the drawing,
 with words on the sexes that do not speak of them,
 with a quote that does not say what it gives,
@@ -24591,7 +24591,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   so it is not quoted;
   the plate's own account in the same volume,
   read in the text of a scan,
-  says that the birds it tells of turned out to be males and that the drawing was taken from one of them;
+  says that the birds that died turned out to be males and that the drawing was taken from one of them;
   the kind for a sheet of a male and a female asks for the sheet's word for each or for a book that says that the plate figures both,
   and the kinds for a sex by the book's entry and by the plumage go with a record that says what its plate shows;
   the note has where the sign stands,
@@ -24624,6 +24624,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   with a place that is not a few plain words or that has a word for a sex,
   with one reading,
   without the account's words on the males or on the drawing,
+  with words on the males that do not say that those birds were dead,
   with a quote that does not say what it gives,
   and with words of any other page or of two texts.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_SEX_SIGN_NOT_QUOTED` in `plates.service.ts`).

@@ -5264,7 +5264,7 @@ const NOTE_SENTENCES = {
     'source-scan-licence': ['NOTE_SOURCE_SCAN_LICENCE', 'The page of this plate states the public domain and no licence. Its Source field links a scan of the volume at the Internet Archive, and the record of that scan states the licence {licence} for the scan and names {library} as the library the scan is from. The plate is made from the file of Wikimedia Commons alone, and its ground rests on what that file\'s own page gives.'],
     'second-line-not-read': ['NOTE_SECOND_LINE_NOT_READ', 'Under the picture the print letters “{line}”. The page of this plate names the one this credit names as its author, and the plate\'s own account in the same volume, read as a machine read its scan, names the one who took the drawing by the same surname. A second small line stands {where}. Two readings of the scan, made apart, did not read it for certain, so nothing of it is quoted, and the credit names nobody from it.'],
     'second-figure-not-named': ['NOTE_SECOND_FIGURE_NOT_NAMED', 'Beside the bird of this picture the sheet has a small second figure {where}, with no lettering beside it. Nothing that was read says what that figure is, and this record names no second species.'],
-    'sex-sign-not-quoted': ['NOTE_SEX_SIGN_NOT_QUOTED', 'A small sign stands {where}. Two readings of the scan, made apart, did not settle its form, so it is not quoted. The plate\'s own account in the same volume, read as a machine read its scan, says that the birds it tells of turned out to be males and that the drawing was taken from one of them. This record says nothing of a sex.'],
+    'sex-sign-not-quoted': ['NOTE_SEX_SIGN_NOT_QUOTED', 'A small sign stands {where}. Two readings of the scan, made apart, did not settle its form, so it is not quoted. The plate\'s own account in the same volume, read as a machine read its scan, says that the birds that died turned out to be males and that the drawing was taken from one of them. This record says nothing of a sex.'],
     'file-put-back': ['NOTE_FILE_PUT_BACK', 'The page of this plate lists {versions} versions of its file. By its own entry in the file history the current one is the first version again, with the first one\'s size. No sentence of the page says that the picture itself was changed.'],
     'lettering-not-quoted': ['NOTE_LETTERING_NOT_QUOTED', 'The scan that this plate is made from was read for lettering twice, apart, and each reading found none: the scan shows no line that names a maker. Nothing is quoted, and the credit therefore names nobody.'],
     'figure-by-page-note': ['NOTE_FIGURE_BY_PAGE_NOTE', 'The sheet shows birds of more than one kind, and the scan bears no caption that names any of them. Which figure is this card\'s bird is said by the page of this plate alone, in a note laid on the picture: the box of that note lies in the {figure} half of the sheet.'],
@@ -12738,7 +12738,7 @@ test('a note says that the sheet has a small second figure of which nothing that
 })
 // A small sign after the printed title whose form two readings do not settle (answered on 17 December 2026), for a file
 // of Wikimedia Commons. Both readings find the sign and neither settles its form, so it is not quoted. The plate's own
-// account, read in the text of a scan, says that the birds it tells of turned out to be males and that the drawing was
+// account, read in the text of a scan, says that the birds that died turned out to be males and that the drawing was
 // taken from one of them. The note says no sex: the record says none beside it, and its sentence never says that the
 // bird of the picture is a male. Shown on a file of the pack, with a made-up account, and on the made-up leaf.
 const SEX_SIGN_WHERE = 'after the comma of the title under the picture'
@@ -12794,8 +12794,10 @@ test('a note says that a sign after the printed title is not quoted, since two r
         ['a place that is no plain words', given => { given.where = 'After the comma (see the title)' }, say('"where", where the sign stands, in at most twelve plain words in small letters')],
         ['no place', given => { delete given.where }, say('"where", where the sign stands')],
         ['one reading', given => { given.readings.pop() }, say('"readings", what each of two readers made of the sign, in plain words: two readings')],
-        ['without the account\'s words on the males', given => { given.quotes.shift() }, say('the account\'s words that the birds it tells of turned out to be males \\("gives": "males"\\), which hold that word and no word for a female')],
-        ['words on the males that speak of females too', given => { given.quotes[0].words = 'three of these turned out to be males and two females.' }, say('the account\'s words that the birds it tells of turned out to be males')],
+        ['without the account\'s words on the males', given => { given.quotes.shift() }, say('the account\'s words that the birds that died turned out to be males \\("gives": "males"\\), which hold that word, a word that says that those birds were dead \\("died", "dead" or "dissection"\\) and no word for a female')],
+        ['words on the males that speak of females too', given => { given.quotes[0].words = 'three of these turned out to be males and two females.' }, say('the account\'s words that the birds that died turned out to be males')],
+        ['words on the males that do not say that those birds were dead', given => { given.quotes[0].words = 'singularly enough, all these turned out to be males.' },
+            say('the account\'s words that the birds that died turned out to be males \\("gives": "males"\\), which hold that word, a word that says that those birds were dead')],
         ['without the account\'s words on the drawing', given => { given.quotes.splice(1, 1) }, say('the account\'s words that the drawing was taken from one of those birds \\("gives": "drawn"\\), which speak of the drawing')],
         ['words on the sexes that do not speak of them', given => { given.quotes[2].words = 'the birds are very nearly alike' }, say('the account\'s words that the sexes are alike \\("gives": "alike"\\) speak of the sexes')],
         ['a quote that does not say what it gives', given => { delete given.quotes[0].gives }, say('each quote says what it gives \\("gives": \'males\', \'drawn\' or \'alike\'\\), and each once')],
@@ -12822,7 +12824,7 @@ test('a note says that a sign after the printed title is not quoted, since two r
     const [, sentence] = NOTE_SENTENCES[KIND]
     assert.deepEqual(sentence.match(/\{\w+\}/g), ['{where}'])
     assert.match(sentence, /^A small sign stands \{where\}\. Two readings of the scan, made apart, did not settle its form, so it is not quoted\./)
-    assert.match(sentence, /says that the birds it tells of turned out to be males and that the drawing was taken from one of them\. This record says nothing of a sex\.$/)
+    assert.match(sentence, /says that the birds that died turned out to be males and that the drawing was taken from one of them\. This record says nothing of a sex\.$/)
     assert.doesNotMatch(sentence, /[♂♀]|is a male|shows the male|the male\b|female/)
 })
 // A file whose page lists more than one version, where the entry of the current version says in words that it is the

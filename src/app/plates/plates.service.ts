@@ -1398,7 +1398,7 @@ export const NOTE_SECOND_FIGURE_NOT_NAMED = phrase('Beside the bird of this pict
  * drawing, and that the record says nothing of a sex. It never says that the bird is a male.
  */
 // eslint-disable-next-line max-len
-export const NOTE_SEX_SIGN_NOT_QUOTED = phrase('A small sign stands {where}. Two readings of the scan, made apart, did not settle its form, so it is not quoted. The plate\'s own account in the same volume, read as a machine read its scan, says that the birds it tells of turned out to be males and that the drawing was taken from one of them. This record says nothing of a sex.')
+export const NOTE_SEX_SIGN_NOT_QUOTED = phrase('A small sign stands {where}. Two readings of the scan, made apart, did not settle its form, so it is not quoted. The plate\'s own account in the same volume, read as a machine read its scan, says that the birds that died turned out to be males and that the drawing was taken from one of them. This record says nothing of a sex.')
 
 /**
  * A file whose page lists more than one version, where the entry of the current version says in

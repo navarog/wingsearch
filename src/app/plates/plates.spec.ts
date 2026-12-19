@@ -2680,7 +2680,7 @@ describe('historical plates', () => {
         const sign: PlateNote = { kind: 'sex-sign-not-quoted', where: 'after the comma of the title under the picture' }
         const told = 'A small sign stands after the comma of the title under the picture. Two readings of the scan, made apart, did '
           + 'not settle its form, so it is not quoted. The plate\'s own account in the same volume, read as a machine read its scan, '
-          + 'says that the birds it tells of turned out to be males and that the drawing was taken from one of them. This record '
+          + 'says that the birds that died turned out to be males and that the drawing was taken from one of them. This record '
           + 'says nothing of a sex.'
 
         it('says where the sign stands, that it is not quoted, what the account says, and that the record says no sex', () => {

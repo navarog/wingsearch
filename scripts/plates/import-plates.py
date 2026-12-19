@@ -2648,7 +2648,7 @@ SECOND_LINE_NOT_READ = 'second-line-not-read'
 SECOND_FIGURE_NOT_NAMED = 'second-figure-not-named'
 # A small sign after the printed title whose form two readings do not settle (answered on 17 December 2026), for a
 # file of Wikimedia Commons. Both readings find the sign and neither settles its form, so it is not quoted; the
-# plate's own account, read in the text of a scan, says that the birds it tells of turned out to be males and that
+# plate's own account, read in the text of a scan, says that the birds that died turned out to be males and that
 # the drawing was taken from one of them. SEX_NOT_TOLD is for a sheet that letters a male and a female or whose
 # book says that it figures both, SEX_BY_BOOK_ENTRY and SEX_FROM_PLUMAGE go with a record that says what its plate
 # shows. This kind says no sex: the record says none, and the sentence never says that the bird is a male.
@@ -10777,9 +10777,12 @@ def second_figure_problems(record, note, kinds):
 # The two signs in which a print says a sex. A note on a sign that two readings do not settle (SEX_SIGN_NOT_QUOTED)
 # quotes neither, and stands on a record that quotes neither as read on the plate.
 A_SEX_SIGN = re.compile('[♂♀]')
-# What a quote of that note says it gives: that the birds the account tells of turned out to be males, that the
+# What a quote of that note says it gives: that the birds that died turned out to be males, that the
 # drawing was taken from one of them, and, where the note quotes it, that the sexes are alike.
 SIGN_ACCOUNT_GIVES = ('males', 'drawn', 'alike')
+# The sentence says that the birds that died turned out to be males: the words quoted for that hold a word that says
+# that those birds were dead, as an account says it of birds that it had opened.
+BIRDS_WERE_DEAD = re.compile(r'\b(?:died|dead|dissect\w*)\b', re.I)
 
 
 def sex_sign_problems(record, note, kinds):
@@ -10789,8 +10792,8 @@ def sex_sign_problems(record, note, kinds):
     "where" says in plain words where the sign stands. "readings" is what each of two readers made of the sign, in
     plain words, without the sign itself. The words quoted ("quotes") are of ONE text of a scan at the Internet
     Archive ("in": its address), the plate's own account, and of no other page; each says what it gives ("gives"):
-    that the birds the account tells of turned out to be males ("males"), that the drawing was taken from one of
-    them ("drawn"), and, where the note quotes it, that the sexes are alike ("alike").
+    that the birds that died turned out to be males ("males", words that hold a word for their being dead: "died",
+    "dead", "dissection"), that the drawing was taken from one of them ("drawn"), and, where the note quotes it, that the sexes are alike ("alike").
 
     What each refusal reads. The sign quoted: the note's "readings", every entry under "read" that is marked as
     read on the plate, "printedName" and "nameOfAnother", and what the record's other notes hold beside their
@@ -10852,9 +10855,11 @@ def sex_sign_problems(record, note, kinds):
                      f'or {SIGN_ACCOUNT_GIVES[-1]!r}), and each once')
     else:
         given = {quote['gives']: quote['words'] for quote in quotes}
-        if not ('males' in given and MALE_SAID.search(given['males']) and not FEMALE_SAID.search(given['males'])):
-            found.append(f'"notes" ({kind}): the account\'s words that the birds it tells of turned out to be males ("gives": "males"), '
-                         f'which hold that word and no word for a female')
+        if not ('males' in given and MALE_SAID.search(given['males']) and BIRDS_WERE_DEAD.search(given['males'])
+                and not FEMALE_SAID.search(given['males'])):
+            found.append(f'"notes" ({kind}): the account\'s words that the birds that died turned out to be males ("gives": "males"), '
+                         f'which hold that word, a word that says that those birds were dead ("died", "dead" or "dissection") and no word '
+                         f'for a female')
         if not ('drawn' in given and SPEAKS_OF_THE_DRAWING.search(given['drawn'])):
             found.append(f'"notes" ({kind}): the account\'s words that the drawing was taken from one of those birds ("gives": "drawn"), '
                          f'which speak of the drawing (a drawing, a figure, a plate, a picture)')
