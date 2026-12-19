@@ -51,12 +51,14 @@ const CONDOR = {
   ground: 'Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago',
   scan: 'https://commons.wikimedia.org/wiki/File:The_birds_of_America_(Pl._1)_BHL40383022.jpg',
 }
-// A plate was found for the Sarus Crane and is held back (scripts/plates/decisions.json), to be looked at again:
+// A plate was found for the Ultramarine Grosbeak and is held back (scripts/plates/decisions.json), to be looked at again:
 // its record and its picture stay out of the pack until a look has settled what its line names. It keeps its silhouette.
+// The example is a bird whose scientific name finds one card in the search, which is how these tests find a bird: the
+// Sarus Crane's, whose plate is held back too, finds the site's three cranes of its genus.
 // (The Willow Tit's plate was this example while it was held back; it is in the pack since 16 December 2026. The
 // Emu's first plate was the example after it, until the card got another print on 18 December 2026, and then the
 // first plate of Major Mitchell's Cockatoo, until that card got another print on 19 December 2026.)
-const HELD_BACK = { id: 427, scientific: 'Antigone antigone', names: { en: 'Sarus Crane', de: 'Saruskranich' } }
+const HELD_BACK = { id: 697, scientific: 'Cyanoloxia brissonii', names: { en: 'Ultramarine Grosbeak', de: 'Ultramarinkardinal' } }
 const BOOBY = { id: 263, scientific: 'Papasula abbotti', names: { en: 'Abbott\'s Booby', de: 'Abbott-Tölpel' } }
 // The library of this scan asks to be named with the scan's shelf mark.
 const TOUCAN = { id: 692, scan: 'Scan: Typ 805L.34, Houghton Library, Harvard University, via Wikimedia Commons' }
