@@ -2285,6 +2285,49 @@ an egg out of the card,
 an egg too few and an egg that takes no room.
 A build whose card gives an egg 18% of the row in the place of 30% fails every test of it but the last, on both screens.
 
+[power-glow.spec.ts](power-glow.spec.ts) holds the glow under a symbol in the text of a coloured power.
+A card prints such a symbol on a soft glow, and the site draws it as two pictures, the symbol and under it a picture of the glow alone, or for the card and the predator as one picture of both.
+It takes its cards from the build's card data by rule (the first card of a colour whose text has such a symbol, by its number) and reads which symbols have a glow from the pipe that writes them.
+It names four birds, one of each colour, for one number alone: how much lighter a letter may be over a glow.
+It opens a card's tile by a search for the bird's name in the address,
+with no press,
+and the card's page by a press on the tile,
+and waits for the row's pictures and three frames before it reads a row,
+because the text is fitted anew when a picture arrives.
+What the glow paints is read from two pictures of the row and the room around it, one as it is and one with a clear picture in each glow's place.
+The bird's own picture is painted right above the row, and a card of the list asks for it only when the card comes near the window, so the test waits for that picture before the first of the two.
+The glow is not hidden for the second picture: with a glow hidden the browser puts the row together another way and paints other things of the page anew, a few pixels another shade.
+A letter over a glow is held to its own darkness in the list alone: a card of a page draws its words in an ink that lets the band show through, so a letter over a glow is a little lighter there.
+**And it is held on the four named cards alone (`LETTERS_HELD`), whichever card is the first of its colour.**
+The darkest pixel of a thin or a small letter is its soft edge, which is part letter and part band, so how much lighter it is over a glow goes by the card's own words and by their size.
+On the four cards it is 1.3 of 255 at the most at 1280x800 and nothing at 390x844, under the test's 2.
+On another card of the list the same measure read 2.4 at 1280x800 with nothing wrong (the California Scrub-Jay),
+and that card as the first pink one turned the test red while the hold went by the first card of a colour.
+Where another card comes first of its colour, the test reads that card for everything else and opens the named card in the list for its letters.
+A named card is found by its name and not by its number, which is its place in the card data.
+A named card that the card data no longer has,
+or that has no power of its colour with a symbol on a glow any more,
+fails the test with what to do:
+the hold is given another card,
+with the number measured on it.
+**Where the words are painted is read from pictures as well, because layout does not show it.**
+A browser rounds where it draws a run of text by the box the run lies in,
+so the same words in the same boxes can be painted a pixel higher or lower when something beside them becomes a box of its own.
+The test takes a picture of the row as it is.
+Then it puts every part of the row's text into the page anew, with each symbol as a plain picture in the box the symbol has on its glow, and takes a second picture.
+A part that is put in anew is laid out from nothing: a browser keeps what it once decided of a part it has laid out, whatever is taken out of that part afterwards.
+A word counts as painted elsewhere when its ink, row by row of its box, fits the other picture better a pixel or more up or down than where it is.
+That look leaves the row without its glows, so it comes after everything that reads them.
+The reading of a row also names anything in the text that is a box of its own (an inline block, flex or grid) and a glow that takes room in its line.
+The tests of every card of a colour open the list of that colour by its address (`?power=brown`) and scroll it to its end.
+The brown one, and the test of the glow that reaches furthest past its row, which reads the same list, are the longest of the file.
+A build whose row does not cut what reaches out of it fails by what the row's style says:
+a glow's frame reaches a few pixels past a row at the most,
+and what shows of a glow ends before its frame does.
+Its last test lets the service worker register, as [offline-pictures.spec.ts](offline-pictures.spec.ts) does, in a `describe` of its own.
+A build whose glow has the symbol's own size, does not lighten or lies over the letters fails it on both screens, and so does one that draws a white power's seed light.
+So does a build whose symbol stands in a box of its own on its glow.
+
 [swift-marker.spec.ts](swift-marker.spec.ts) holds the Swift Start marker of a bird's card to its card's lower left corner.
 The marker is the small picture that a card whose data has `Swift Start` draws there.
 It is taken out of the flow, and it is laid out against the card's own box (`.content-wrapper` in the card's stylesheet), so it stands in the card's corner wherever a card is drawn.
