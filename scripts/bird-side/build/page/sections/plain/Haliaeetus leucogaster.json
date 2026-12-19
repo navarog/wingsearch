@@ -1,0 +1,29 @@
+{
+ "about": "The record of plain sentences of this bird’s page. A line of the page’s own wording that holds, word for word, a sentence of five, six or seven words of another bird’s article is named by the pointer of the line in the page’s spec; “of” names each such sentence by its article, its place and its count of words, never by its words. A second reader was given the line and its ground and was asked whether it is a plain statement of fact in common words that says only what its ground says; “key_sha256” holds the reading to the very words read and the ground they rest on (tools/sections_plain.py says how it is made), and a key is read once. Written by tools/sections_plain.py. Under “passages”: a passage of a book that the page’s data file holds as the book’s own words and that holds, word for word, such a sentence is named by its id in the data file and by the numbers of the first and the last word of the stretch (“words”, counted from 1 in the passage as the page shows it); “of” as for a line. A second reader was given the passage whole, with its credit and with the stretch marked, and was asked whether the marked words are a plain statement of fact in common words; “key_sha256” holds the reading to the passage’s very words and to the stretch’s place, and a key is read once. The passage itself is never worded again, cut or dropped.",
+ "bird": "Haliaeetus leucogaster",
+ "lines": [],
+ "passages": [
+  {
+   "passage": "sexes",
+   "words": [
+    1,
+    6
+   ],
+   "of": [
+    {
+     "article": "White-tipped_sicklebill",
+     "place": "Description/p1/s3",
+     "words": 6
+    }
+   ],
+   "readings": [
+    {
+     "round": "29002",
+     "verdict": "true",
+     "note": "The marked words, the sexes are […], are a plain, common statement of fact with no image, comparison or chosen word of their own.",
+     "key_sha256": "030729eafaeb9108dbc2b45c0b4ef98180200475200989a17cc51463a1f2c3d3"
+    }
+   ]
+  }
+ ]
+}

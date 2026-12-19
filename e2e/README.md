@@ -381,7 +381,10 @@ Without a views address and with one (which is told nothing of it),
 on both screens:
 the screens by a press (the list, two birds' pages and the first again, the rules question page while the site has it, and Birdle, which has no name of a screen);
 the screens by an address,
-thirteen loads in two tests:
+thirteen loads in two tests,
+or one fewer for each of the two,
+a bird and a hummingbird without the part,
+that the data has no card of:
 a card of each kind with the part about the bird and without,
 the address of the rules question page with a question and without,
 which is that page's screen while the site has the page and the list's otherwise,
@@ -1661,6 +1664,7 @@ which stands inside a part that says English,
 and the addresses must be the ones of the English site.
 In every other language of the site, as the build has it, each text of the block must be the language's where its file has it and English, saying so, where it has not.
 That is a test a language, made from `i18n/languages.json` when the tests are listed, so that a language more is a test more and no test gets longer.
+The page those tests read is a hummingbird's where the build has a hummingbird without the part, and that of the first card without the part where it has none.
 The link that proposes a page must be the keyboard's stop before the first link of the fan art,
 and Tab must go on from it to that link,
 and Tab must go from the last control of the part to the line's link;
@@ -3233,6 +3237,7 @@ a plate whose painted scene was left out,
 a plate with a second species,
 hummingbirds,
 a bird whose map stands alone under its plate,
+where the build has such a bird,
 and five spread over the cards that have both.
 The gap is measured from the lower edge of the credit's last drawn line to the top of what follows the plate, and from 860px from the lower of the two columns' ends, the fan art's and the plate's.
 The ordinary distance is the same measure with no room held, which the test takes by setting the room to nothing on the open page and reading again.
@@ -3260,6 +3265,7 @@ With files that never answer the first page must be held for its limit and the n
 The next card opened from a page must have its credit when it is shown.
 A file that cannot be fetched must give the plate's place up before the page is shown.
 The credit of every plate that has a map alone under it must be no taller than the room of a late page, thirty cards a test, because no other test opens those pages for it.
+While every card with a plate has the part about the bird, no page has a map alone under its plate, and no test of such a page is made.
 And a page that ends with its plate must hold the room of the plate's column from 860px and none below it.
 [credit-room.ts](credit-room.ts) is what a test reads the room of a late credit with:
 it marks the open page as one that was shown before its credit came,
@@ -3309,7 +3315,11 @@ on a phone it has one column before and after,
 and at both sizes every other part of the sheet stays where it was and the card and the text beside it stay as wide as they were.
 That move is in sight, and the test pins it as what the page does today: the place cannot be kept for a credit that never comes.
 Its page is looked up and not named, because more birds get the part about the bird with every batch: the first card of the card data that has a plate and no such part.
-When no such card is left the test fails and says so.
+When no such card is left it is the first card that has a plate,
+shown as a card without the part is shown:
+the test answers the request for the site's script without that card's entry of the list of the cards that have the part (`withoutItsPart()` of made-up-sightings.ts),
+and holds the script to having been answered so.
+When no card has a plate the test fails and says so.
 Nothing may move when the credit arrives late.
 At 390,
 900,
@@ -6231,6 +6241,18 @@ of four maps there (Lewin's Honeyeater to Lincoln's Sparrow),
 has 4.7 times what its floor asks.
 The tests follow the index, so a bird that gets the part moves the birds after it from test to test.
 **A test that falls under a floor with no pixel wrong has small maps that came to stand together, and says nothing against a map.**
+Such a test takes the maps that follow its own in the index into its measure,
+one at a time and three at the most (`MORE_MAPS_AT_MOST`),
+until the floors are met for all of them together;
+no floor is lowered,
+and a test that is still under one with three maps more fails.
+With 742 maps,
+on 18 December 2026,
+the Ivory Gull's,
+the Osprey's,
+the Fiery-Throated Hummingbird's,
+the Bearded Reedling's and Abbott's Booby's maps came to stand in one test at the desktop's size,
+with 88,991 pixels compared away from the edges where five maps ask for more than 100,000.
 Of the orders the 568 birds could stand in, about one in ten has such a test at the desktop's size, and one in a thousand at the phone's, where a map has five times the pixels and a test four maps.
 More maps a test make that rarer and every such test longer: with seven a test it is one order in a hundred, and with eight three in a thousand.
 Fewer make it commoner: with four a test at the desktop's size it is one order in three.
@@ -6474,6 +6496,7 @@ and a picture of the fan art that comes late pushes the map down,
 as it pushes down whatever stands under the part.
 In `display-and-plate.spec.ts` the page that ends with its plate (`ENDS_WITH_ITS_PLATE`) is the page of a card with a plate, without the part and without a map.
 Where no card is such a card, the test takes the first card with a plate and without the part (`WITH_ITS_MAP_ALONE`) and answers its page with a list of sightings that names no bird.
+Where every card with a plate has the part, it takes the first card with a plate (`SHOWN_WITHOUT_ITS_PART`), shows its page as the page of a card without the part is shown and answers it such a list.
 In `bird-page-forms.spec.ts` the page of a bird without the part goes on after its fan art and its plate with the map where the bird has one (`hasMap()`),
 and the test of what the block asks for leaves the part's style sheet and the lands to such a bird's map.
 In `map-two-views.spec.ts` the page that a page of made-up maps is held against is opened without sightings, and the test of a bird the list does not name takes such birds from the lists.
@@ -7224,6 +7247,14 @@ With 744 birds,
 on the same day,
 it is about a hundred-and-sixty-third longer again,
 nearly all of that tests of `bird-side.spec.ts`:
+no times were laid on its cut,
+and no run of the workflow has timed it.
+With 746 birds,
+on the same day,
+it is about a twenty-seven-hundred-and-nineteenth longer again:
+twelve tests more of `bird-side.spec.ts`,
+and four fewer each of `credits-gap.spec.ts` and of `sightings-maps.spec.ts`,
+which were tests of a bird whose page ended with its map of recorded sightings alone;
 no times were laid on its cut,
 and no run of the workflow has timed it.
 The job's limit is for a stuck run and is set well above all of that; the comment above the job has the numbers and says when to add shards.

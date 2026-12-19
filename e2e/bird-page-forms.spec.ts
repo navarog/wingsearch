@@ -47,6 +47,10 @@ const noPlate = (row: Row) => bird(row) && !hasPart(row) && !(row.id in PLATES)
 const NO_PLATE = first(row => noPlate(row) && nameOf(row).includes('\'')) ?? first(noPlate)
 const OTHER_LETTER = first(row => bird(row) && !hasPart(row) && /[^\x20-\x7e]/.test(nameOf(row)) && row.id in PLATES)
 const HUMMINGBIRD = first(row => row.CardType === 'Hummingbird' && !hasPart(row))
+// The page whose words are read in every other language of the site is a hummingbird's where the build has
+// a hummingbird without the part, and that of the first card without the part where it has none: what
+// those tests hold of the block's words and of its link is so of either.
+const IN_EVERY_LANGUAGE = HUMMINGBIRD ?? first(row => !hasPart(row))
 const none = (what: string) => `the build has no ${what}`
 
 const FORMS = 'https://github.com/navarog/wingsearch/issues/new'
@@ -385,12 +389,12 @@ for (const code of OTHER_LANGUAGES) {
   test(`in another language of the site, as the build has it, each word is the language's where its file has it, and English, saying so, where it has not (${code})`, async ({
     page, context, baseURL,
   }) => {
-    test.skip(!HUMMINGBIRD, none('hummingbird without the part'))
+    test.skip(!IN_EVERY_LANGUAGE, none('card without the part'))
     const other: Record<string, { Translated: string | null }> = data(`i18n/${code}.json`).other
     await returning(context, baseURL, { language: code })
-    await page.goto(`card/${HUMMINGBIRD.id}`)
+    await page.goto(`card/${IN_EVERY_LANGUAGE.id}`)
     await expect(page.locator('html')).toHaveAttribute('lang', code)
-    await drawsCard(page, HUMMINGBIRD.id)
+    await drawsCard(page, IN_EVERY_LANGUAGE.id)
     await expect(page.locator('.card-page.arriving')).toHaveCount(0)
     // Each text in the language's words where its file has them, and in English, saying so, where it has not.
     for (const [selector, text] of [['h2', 'The bird'], ['.propose-none', NONE], ['a', PROPOSE], ['.propose-note', NOTE]]) {
@@ -398,7 +402,7 @@ for (const code of OTHER_LANGUAGES) {
       await expect(block(page).locator(selector), text).toHaveText(translated || text)
       await expect.poll(() => says(block(page).locator(selector)), text).toBe(translated ? '' : 'en ltr')
     }
-    await expect(block(page).getByRole('link')).toHaveAttribute('href', proposes(HUMMINGBIRD))
+    await expect(block(page).getByRole('link')).toHaveAttribute('href', proposes(IN_EVERY_LANGUAGE))
     const at = await places(page)
     expect(at.page[0], 'the page is no wider than its window').toBeLessThanOrEqual(at.page[1])
   })
@@ -494,10 +498,12 @@ async function withoutScripts(browser: Browser, baseURL: string) {
 test('a browser that runs no script is told the same by the address of a card without the part, and nothing by any other', async ({
   browser, baseURL,
 }) => {
-  test.skip(!NO_PLATE || !HUMMINGBIRD || !WITH_PART, none('card of each kind'))
+  // The cards without the part that the build has of two kinds: a bird whose page has no plate, and a hummingbird.
+  const without = [NO_PLATE, HUMMINGBIRD].filter(Boolean)
+  test.skip(!without.length || !WITH_PART, none('card of each kind'))
   const { context, plain, summary } = await withoutScripts(browser, baseURL)
 
-  for (const card of [NO_PLATE, HUMMINGBIRD]) {
+  for (const card of without) {
     expect((await plain.goto(`card/${card.id}`)).status()).toBe(200)
     const text = (await summary.innerText()).replace(/\s+/g, ' ')
     // The sentence, the link and the line under it, before the fan art.

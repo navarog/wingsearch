@@ -19,7 +19,9 @@
   {
    "part": "lead",
    "title": "The shy stork",
-   "with": ["habitat"],
+   "with": [
+    "habitat"
+   ],
    "tiles": [
     {
      "line": {
@@ -643,13 +645,6 @@
     "wp:Distribution_and_habitat/p3/s2"
    ],
    "why": "Habitat was written, read true in round 601, and then left out for length: the lead already has the marshy woods from the book, and Food has the fresh water"
-  },
-  {
-   "say": "The sexes are alike in plumage, the 1899 book says; a young bird’s upper feathers are dull metallic-brown with dirty-white edges, and its bill and legs are olive-green, later orange-red.",
-   "on": [
-    "size4"
-   ],
-   "why": "the page ran long, for the map takes a large share of it; the grown bird’s look is shown"
   },
   {
    "say": "In May 1814 a bird with a slight shot-wound was caught on West Sedgemoor in Somersetshire; it lived more than twelve months in the possession of Montagu, and the 1899 book has it in the British Museum.",

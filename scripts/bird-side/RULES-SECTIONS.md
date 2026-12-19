@@ -91,11 +91,32 @@ A line that rests on a row of a data set is kept in the same columns, and no col
   A line is let through, and with it what the build itself made of the line under the same item (the line
   as the record of the readings keeps it, a reader's note of that item, the rows and the elements a run
   makes of it), where the last reading of its present words is "true"; a line that was changed after it was
-  read is a finding again. A place that cannot be tied to such a line stays a finding, and so does a line
-  that rests on a sentence under a footnote to the Cornell Lab, whatever a reading says. Each place let
-  through is printed and counted. No line is worded so as to meet this rule. (T;
+  read is a finding again. A place that cannot be tied to such a line stays a finding, but for a place of a
+  book's own passage (the next point). The rule on quoted
+  words (its two kinds: words that an article itself sets as a quotation from the Cornell Lab, shown in a
+  box or a figure; a sound written out in letters under a footnote to the Lab) stands whole beside this rule
+  and is held on every hand-over by its own two readings; no reading of this record stands for it. Each place
+  let through is printed and counted. No line is worded so as to meet this rule. (T;
   `build/tools/sections_plain.py` holds the one function that the checker's test and
   `build/tools/sections_handover.py` both ask.)
+- **The same sentence inside a book's own passage** (answered on 16 Dec 2026). A sentence of five, six or
+  seven words of ANOTHER bird's article that stands inside a passage which a page holds as a book's own words
+  is no finding where a second reader has read the passage and the record says so, one reader's word a
+  passage. The passage is an entry of the page's data file of the kind `quotation` that is proved against its
+  book and was read a second time against the scan, whether a part of the page shows it or not. The reader is
+  given the passage whole, with two marks around the words, and the credit that a page prints under it, and
+  says whether the marked words are a plain statement of fact in common words. The record is the page's file
+  of `build/page/sections/plain/`, under "passages": the passage's id, the place of the words in the passage
+  as the page shows it, the SHA-256 of the passage's present words and that place, the article and the
+  sentence's place and count of words (never its words, and no word of the passage), and the readings. A
+  place of the passage is let through, and with it what the build made of the passage or keeps of it under
+  the page's name and the passage's id, where the last reading of its present words is "true"; a passage
+  that was changed after it was read is a finding again, and so is the same passage on another page, which
+  has no reading of its own. A line of the page's own wording never follows a passage: a statement or a
+  candidate that rests on the passage and holds the words is a finding until it is read as a line. The
+  passage itself is never worded again, cut or dropped, and none is chosen or left out so as to meet this
+  rule; a passage that was not read "true" stays a finding. Each place let through is printed and counted.
+  (T; the same one function of `build/tools/sections_plain.py`.)
 - A **Wikidata statement without a reference** is never shown. (G)
 - A Wikidata statement **whose own reference is a work this site links and never copies** is not shown
   either (the Cornell Lab's sites, and the printed forerunner of one of them) (S6). (G)

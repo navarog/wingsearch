@@ -1,0 +1,804 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill curves downward so strongly that it sweeps through a quarter of a circle. No other feature of the bird stands out as much.",
+   "key_sha256": "ac1d0a8694ad3fb0f866c25c390f2d5cc916c74e60fa0eff0962cc244ecaa8bb",
+   "note": "\"most prominent feature […]\" carries both sentences of the line.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill has two colours: yellow on the mandible and black on the maxilla.",
+   "key_sha256": "67e548ef055a51f33e7d7a7fb18a2635dec62d0b443a4f639d76548d283714e5",
+   "note": "\"the maxilla is […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The curve is an adaptation: it goes with the way flowers are shaped, above all those of the plant genera Heliconia and Centropogon.",
+   "key_sha256": "26e133368e19648e8d0ce9c322a2d83c51af4cc9b7b846dc01a628d7571d47d9",
+   "note": "\"an adaption to […]\". \"Above all\" keeps \"especially\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 11.5–13.5 cm",
+   "key_sha256": "63fbfdb9508346eac3d7cb9cd9e838b10fa9ff3684e4a4207f0c83a3f619a1f8",
+   "note": "\"about 11.5 to […] ... long\". The number, unit, span and hedge all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: about 8.6–14.5 g",
+   "key_sha256": "9344a3aed7f8e165a3176af6d236fa7a1db2254781cdbe8a4d1e16d5eb5f0c02",
+   "note": "\"weighs about 8.6 […]\". The number, unit, span and hedge all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is green on its upper side. Its chest and throat are blackish. What is left of its underside has white and green stripes.",
+   "key_sha256": "5d88ea4fdb5a0fc3b29dac4d534fe889f8b250b02d63dd160e1db6ac53533179",
+   "note": "\"Adults' upperparts are […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of the tail is green. Its outermost pair of feathers is duskier, and these two end in white tips.",
+   "key_sha256": "3716b1131da62b7d10b280969f7edb88b004933ab3f07fcd4991092d8ddc48bc",
+   "note": "\"The tail is […]\".",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males and females have the same plumage. Young birds look scaly.",
+   "key_sha256": "d3177b751cd92479e6a12ad71cae2cb31fa447643aeb34b81d1097611897a7d9",
+   "note": "\"The sexes are […]\" and \"Juveniles appear scaly\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in mountain forest that is evergreen, down in the understory.",
+   "key_sha256": "68696fbe6693508647a4d1962b476af2dc12d5303a2db2639e2a5407426f329e",
+   "note": "\"inhabits the understory […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "elev-wcol",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Colombia’s west, top height: 1,400 m",
+   "key_sha256": "dad91036897797463433052ec2117eeaa291baef90b103a9f1a2fcffcc25074d",
+   "note": "\"In western Colombia […]\". The top of the span, 1,400 m, is said of western Colombia.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "elev-mag",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Magdalena River valley: 1,600–2,100 m",
+   "key_sha256": "e329e37566f81ac0e1744e0bcbe916335101579d3aff4f2a3e7af86c6cea569b",
+   "note": "The ground says \"in the Magdalena […]\". The number, unit and span all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the Pacific side of Costa Rica it lives 1,000 to 1,200 m up. On the side of the Caribbean it lives lower, 300 to 700 m up.",
+   "key_sha256": "55fd58279e95bfbd0fb9924cf11c98a1836486975dbf55671a6c375391d3f955",
+   "note": "The ground gives \"300 and 700 m ... on the Caribbean […] ... on the Pacific side\" for Costa Rica, and the line matches both.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Peru it lives from 750 m to 2,000 m up.",
+   "key_sha256": "ecdbd5666024627f36e3ab86984aa512b655e290bd6c58bebec3986ee0058f62",
+   "note": "The ground says \"In Peru, it […]\", which the line matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nectar is its main food.",
+   "key_sha256": "53172999bd2b9f4063cb2765986ba7a0d09bf010bad4bf0830d2d3b366ec79e4",
+   "note": "\"primarily feeds on nectar\" is fairly put as \"main food\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a rule it clings to a flower while feeding from it.",
+   "key_sha256": "21a1b2df324024d70a337a743fcee44c4f5689a2bd41d7dd229c74aa880d54a4",
+   "note": "\"typically clings to […]\" is kept as \"As a rule\", so the hedge holds.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sicklebills also eat insects, which they glean from trunks and branches.",
+   "key_sha256": "7847b8556f452d951fd97595719d91bc0ad33dd3b8f94698cf56871c9c376b16",
+   "note": "The ground says \"gleaning them from […]\". The line leaves out spiderwebs, which is an allowed omission, and adds nothing.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "e3328b0c93d3dd195f3ff2f21573a0d5f35a8fab82987e26495152c1affc3a6d",
+   "note": "The ground says \"The clutch size […]\", which the line matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds the nest. It is a cup, and it hangs under a Heliconia leaf or under a larger leaf.",
+   "key_sha256": "fe9842cde896fd52bd8253db41be8bb498f553ffb073e8118d2ba99a0f321c81",
+   "note": "The ground says \"The female builds […]\". The line leaves out the human structures, which is an allowed omission.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Spider web, plant fibres, fungal rhizomes, hair and rootlets all go into the woven nest.",
+   "key_sha256": "d11e323a2c6b6f6d55547525058c5c26b10accead01d8084fbed88e6c1c832a5",
+   "note": "The ground says the nest is […]\". The line lists all five materials.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A clutch has two eggs.",
+   "key_sha256": "f0691b00bbf2d5236cea18cd32e277dd2b9fd10bd949e8ea88c0fb573893be4f",
+   "note": "The ground says \"The clutch size […]\", which the line matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it breeds differs from one part of its range to another. It seems that it often breeds twice in a year.",
+   "key_sha256": "7579cece80543cfdafaa8391d0b130f2c8fa7b75a606f7654db281a2199f08ef",
+   "note": "The grounds say \"breeding seasons vary […]\". The line keeps both hedges: \"seems\" and \"often\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males display to females in leks. In the display a male flies a path shaped like a U.",
+   "key_sha256": "3d136c9d0592492cd71b4e7981527c70f13b4056aab95cd999d0f78087741cee",
+   "note": "The grounds say \"display for females […]\", and the line says no more than that.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The males are polygynous, which means that a male mates with more than one female.",
+   "key_sha256": "049b40b8b90e92d6114527c63039fc6b2a4fca8475d3778b30ec770c0d67c420",
+   "note": "The grounds say \"they are polygynous\". The line adds only a plain gloss of the word, not a new claim about the bird.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People call it a “trap-line” feeder: no area is defended, and the bird goes round a circuit of plants in flower.",
+   "key_sha256": "5f08cae9b763c9c424ed08fe1f66a3d1698a61f7f231dd5b86d0ffbb597c2ca7",
+   "note": "The grounds say \"a 'trap-line […]\". \"People call it\" fairly renders the quoted term.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is a complicated string of squeaks, thin and whiny. After them come some “tseep” notes, high and strident.",
+   "key_sha256": "584fd2933b1e651e68e18525c463f3494a9493730b571b08245bebcc9a7a7e0b",
+   "note": "The line follows the quote \"a complex series […]\" faithfully.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The song seems to differ somewhat from place to place.",
+   "key_sha256": "fc79a062db9e1ebadfdbc83380970bd2555cd4da91ffeeb7908b18be69d2ff7d",
+   "note": "The grounds say \"some geographic variation […]\", and the hedge is kept. But the grounds do not show whether \"it\" is the song or the call, so it is unclear that they carry \"song\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One account of its call: piercing “tsitting” notes that are sharp, thin and high.",
+   "key_sha256": "606fd306faf8e6996a7e04f1b5a5b1ab2b9929f253de7fc34fab69ec26891275",
+   "note": "The line keeps \"One description of […]\" and the quote \"high, thin, sharp […]\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Colombia, Ecuador, Peru and Venezuela are filled whole, though the sentences on the subspecies name parts of them only: the west and the east of Colombia and of Ecuador, the north of Peru, and Mérida in the west of Venezuela.",
+   "key_sha256": "ff39a70e636acd4ae2afb13072eaee4ea4ded54ddf22a4cd72bed5a7486775d7",
+   "note": "The legend fills Colombia, Ecuador, Peru and Venezuela whole. The subspecies sentences name only \"western Colombia\", \"eastern Colombia\", western and eastern Ecuador, \"northern Peru\" and \"Mérida of western Venezuela\", so the line describes the page truly.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Six countries have this bird: Costa Rica and Panama, then Colombia, Venezuela, Ecuador and Peru.",
+   "key_sha256": "4da80d6b3aa69368126da8d5196dbf407d5826278aff550474742fefd25c41d9",
+   "note": "The grounds say \"found in Colombia […]\": six countries, all named in the line.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From Mérida, in the west of Venezuela, at least one record is known.",
+   "key_sha256": "fa88cbfe4c65d4e874d79e253b09a1cf9dc4a33134425d0a1a88e4528bf936e4",
+   "note": "The grounds say \"there is also […]\", and the line keeps \"at least one record\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The northernmost of its subspecies, salvini, lives in Costa Rica, in Panama and in the west of Colombia.",
+   "key_sha256": "82492b0aba8e25f75303a4262e056e1c87e6ed4c6bff6205f174ff10f49c1c98",
+   "note": "Grounds: \"The northernmost subspecies ... E. a. salvini […].\" The line matches this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The subspecies heterurus lives from the Cauca Department of Colombia southward through the west of Ecuador.",
+   "key_sha256": "258b00c1499ea50d1d354065e73a0a81bb5a1798e822ba6d5e80fb5089ace174",
+   "note": "Grounds: \"found from Colombia's […]\". Leaving out the single Mérida record in Venezuela is an omission, not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nominate subspecies, aquila, lives from the east of Colombia southward through the east of Ecuador, and on into the north of Peru.",
+   "key_sha256": "9a5c4c24d1b0d78519e8440cc9304c43938870cd1340551aaf915091165e204d",
+   "note": "Grounds: \"found from eastern […].\" The line matches this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody has put a number on its population, and whether that number is going up or down is not known.",
+   "key_sha256": "851d8582485c3e0f34cd67a90d4abc58016e579252177d0cd28abd222f514d97",
+   "note": "Grounds: \"its population has […].\" The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in forest and needs flowers for their nectar. So it could come under threat where forest is broken up into pieces.",
+   "key_sha256": "bd30f52ccb4200f53ab4c55ce587ecdbc9b711f3631c24e4845cbc517da299cb",
+   "note": "Grounds: \"a forest-dwelling […].\" The hedge \"could\" is kept.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes the nest hangs from something people built, such as a bridge or the ceiling of a building.",
+   "key_sha256": "32cfe36bb82004fbba62925db07a86024a1c93a410d5f79f91c814a3eb8148d6",
+   "note": "Grounds: \"sometimes from human […].\" The line keeps the \"sometimes\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sicklebills pick insects out of spiderwebs.",
+   "key_sha256": "078bad46a15702fa95defdd2f763e6a01fed4dabf8e7969c218885adec541e0c",
+   "note": "Grounds: \"feed on insects […].\" The line gives only one of the named sources of insects, which is an omission and not a fault.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name is Eutoxeres aquila. It is a hummingbird, and its family is the Trochilidae.",
+   "key_sha256": "d88c5f5505848d24f1bcd0870c4e75ccce8298a73bd7bd637e00a7855fbb59c8",
+   "note": "Grounds: \"The white-tipped […].\" The line matches this.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "E. condamini, the buff-tailed sicklebill, belongs to the same genus as this bird: Eutoxeres.",
+   "key_sha256": "1bb4a879b88f11ba740c6a19edaac7c7bba1c35d246278a808448d93b1106beb",
+   "note": "Grounds: \"shares the genus […]).\" The line matches this.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three subspecies are named: heterurus, salvini and aquila. The last one is the nominate.",
+   "key_sha256": "ced0c28e34c37aa72ae8906971247720e7cf45620319d42fd7d680e76b689880",
+   "note": "Grounds: \"three subspecies, the […].\" Listing them in another order does not change what is said.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “White-tipped sicklebill”, the revision of 30 October 2026: no sentence, list, table or caption gives one. Wikidata, item Q358469, as it stood on 14 November 2026: no wingspan.",
+   "key_sha256": "09314e01c3b08128efada5a0e051c8fb2b158c5be751626be26d28a5f58fd112",
+   "note": "No sentence, list, box row or caption of the article gives a wingspan; the article has only length (11.5 to 13.5 cm) and weight. Wikidata's statements include no P2050 (wingspan)."
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both rows are heights above the sea in Colombia. In the west the bird lives from sea level upwards; in the valley it is found higher.",
+   "key_sha256": "f8ba34a70c37dcdd1aa06725cd22aac807aa8d18bd7bd253012d14879a9d54b4",
+   "note": "The sentence reads \"In western Colombia […]\". Both rows are Colombian heights, and the valley's span lies above the western one.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The map is filled only for one sentence of Wikipedia’s, the one behind the first line below. It names six countries, and each is filled whole. The lines on the subspecies name less land: the west and the east of Colombia and of Ecuador, and the north of Peru. Of Venezuela another sentence says only that at least one record is known, from Mérida in the west; the whole country is filled all the same.",
+   "key_sha256": "480a5c4e4de0e8fcab46cbc86616db0ba1db724162209988f9b2f75e6f03d91b",
+   "note": "The lead sentence names six countries and the Mérida record is rendered correctly. But the list of what the subspecies lines name leaves out Costa Rica and Panama, which salvini's sentence names whole (\"found in Costa […]\"), so \"name less land\" reads as narrower than the grounds.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Costa Rica” is filled and listed under “Lives”, for these words of Wikipedia’s: “Costa Rica”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d58fae06d4bbf720b434861d39cd09a687c16768d40fbaffa1e6914139316dc6",
+   "note": "The sentence \"It is found […]\" names Costa Rica without a hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Panama” is filled and listed under “Lives”, for these words of Wikipedia’s: “Panama”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0cd0884a4487d9fbbddd4dbed066dd473b68f2d78bf8f69e6bd92fc672b80cd3",
+   "note": "The sentence \"It is found in ... Panama ...\" names Panama as a place where the bird is found, without a hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7bba85aa2b3abee03005ac1f74e5458304df2e49a3eebe038f3476ff2bf3c4db",
+   "note": "The sentence \"It is found […] ...\" names Colombia as a place where the bird is found, without a hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ecuador” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ecuador”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "481c870332d7433649eb42a3094ed19d3f6da0d249c678a92572490d02513586",
+   "note": "The sentence \"It is found in ... Ecuador ...\" names Ecuador as a place where the bird is found, without a hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f612e921709ce9c5af4a0209e49adbaf021abb57b12782ba3d5405bde94f8ae5",
+   "note": "The sentence \"It is found in ... Peru ...\" names Peru as a place where the bird is found, without a hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Venezuela” is filled and listed under “Lives”, for these words of Wikipedia’s: “Venezuela”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1a12c77b3ce05571b95d23e7e47208b63037cd3d114d19a9d7ea96201de7b45a",
+   "note": "The sentence \"It is found in ... and Venezuela\" names Venezuela plainly as a place where the bird is found. The narrower Mérida record stands in another sentence, not this one.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "326a9b1ad68ab5cf1f8f57e37968c5a590e696e931da34a5e795d6e8ad258c1a",
+   "note": "The sentence says \"assessed ... as being of […]\" and gives no other Red List status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The quarter-circle bill",
+   "key_sha256": "3833cfd4474e2f8f6126680eddc9d0002ee527e83080e5444951aafb51b28b41",
+   "note": "The grounds say its 'most prominent feature […]', so the title claims nothing more than they carry.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1a4dd337f39f1c46be926990838f354ce883a519642ce2da7d0656e2cc21461e",
+   "note": "Under the title stand the length (about 11.5 to […]), the weight (about 8.6 to […]) and the plumage of adults, sexes and juveniles. 'Size and look' covers these and adds nothing.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "17744f5126b5d2cbbe800229c19fc2d6dce6155ecec267c7a69cb2fd550223eb",
+   "note": "The figure under it is Wikidata's 'litter size: 2' (Q358469), with a named source, so 'Wikidata has:' names the right source.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "The game card prints 'nest: none', and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its name and its kin",
+   "key_sha256": "39f7a253fa2026298022414303bd5f670aa9ea2374631a9243734cd482141563",
+   "note": "Under it stand the scientific name and family, the genus shared with E. condamini, and the three subspecies. 'Its name and its kin' fits these and claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The song seems to differ somewhat from place to place.",
+   "key_sha256": "2fcddd803495d78b23ab4997efd7bcb27f611985ec3ebcd16d80f6d6ad0ae6a1",
+   "note": "\"There appears to […]\" carries \"seems to differ somewhat from place to place\"; the hedge is kept.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled only for one sentence of Wikipedia’s, the one behind the first line below. It names six countries, and each is filled whole. The lines on the subspecies name Costa Rica and Panama as they are, but of three countries only parts: the west, the east and the Cauca Department of Colombia, the west and the east of Ecuador, and the north of Peru. Of Venezuela another sentence says only that at least one record is known, from Mérida in the west; the whole country is filled all the same.",
+   "key_sha256": "50bb2d0ea14ec37f5dc2f71c7506de579824295187417b04b3fef8950e7ba3d4",
+   "note": "The map's Lives list matches the six countries of \"It is found […].\" The subspecies sentences name parts (western/eastern Colombia and Cauca Department, western/eastern Ecuador, northern Peru) and Costa Rica and Panama whole, and they give only \"at least one […]\", as the note says.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "30001",
+   "verdict": "true",
+   "line": "Its song is a complicated string of squeaks, thin and whiny. After them come some notes, high and strident.",
+   "key_sha256": "c13285fe474bf59820428453cce319498048a2b5893d4925354ee0da1ed1e9f1",
+   "note": "The ground says \"a complex series […]\". The line keeps every part of this in plainer words and only leaves out \"tseep\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eutoxeres aquila",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "30001",
+   "verdict": "true",
+   "line": "One account of its call: piercing notes that are sharp, thin and high.",
+   "key_sha256": "e966cba0fc3841dd96f83bdd75b8b6d52d303fcbacb9f765b55eb52caa535aec",
+   "note": "The ground says \"One description of […]'\". The line keeps the hedge (\"One account\") and all the descriptors, leaving out only \"tsitting\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s3"
+   ]
+  }
+ ]
+}
