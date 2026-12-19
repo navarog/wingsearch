@@ -774,6 +774,27 @@ with the test pointed at such a bird,
 a count made in every text of the page was one too many in the flavour text on a device with Latin fonts alone,
 and right on a device with a font for the letter.
 **A test that counts a family's glyphs in a text is run once in such a browser before it is merged.**
+**A mark under the row of a card's power.**
+The row of a bird card's power makes a stacking order of its own, for the glow under its symbols, so it is painted after the texts around it.
+A mark of the flavour text's first line that reaches up into the row's box was painted under the band of a coloured power: a Thai tone mark over a vowel sign lost its top.
+In a language whose family's record says `line` the flavour text is painted after the row,
+and two tests of each such language hold it:
+in the list,
+on the first ten cards of the first page that have a coloured power,
+and on the own pages of six birds:
+the first three of the card data that have a coloured power and a flavour text in the script,
+and the first three of them whose card prints a native name under its name,
+the kind of card on which the marks of a Hindi flavour text reached the row on a phone.
+The look sees ink by four pictures of the row's box: the flavour text painted black and then white, with the row not painted and with the row as the page has it.
+In a pixel, white less black is how much of the pixel is the text's ink as the page paints it, whatever lies under it, and nothing where something is painted over it.
+A pixel has ink where that is more than 32 of 255 without the row, and the row covers it where it has that much less ink with the row.
+No card may have a covered pixel.
+A third test makes the fault in the page, with the flavour text put back among the texts that are painted before the row, and the look has to name covered ink in a language of the record.
+The look does not see ink that the row covers by less than an eighth of a pixel,
+a text of the card that is no flavour text,
+a card with a white power,
+whose row has no band,
+or a card that the tests do not open.
 
 [marks-over-letters.spec.ts](marks-over-letters.spec.ts) is about where the mark of a letter is drawn.
 A reader of the Kea's page saw "Maōri" where the text says "Māori".

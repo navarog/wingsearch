@@ -7293,6 +7293,10 @@ in a language whose family's record says `line` a line of every such power text 
 in such a language no mark of a field's label in the open filters is cut by the label's box,
 and no mark of any bird's name of the language in the bar of a card's page,
 by the ink of the text and not by its box;
+in such a language the row of a coloured power covers no ink of the flavour text under it,
+in the list and on a card's own page,
+by four pictures of the row's box,
+and that look is held to naming covered ink once the flavour text is painted before the row;
 and the lists of families of a Ukrainian tile end as they did),
 `e2e/marks-over-letters.spec.ts` checks that a letter with a mark has the mark over itself and not over the letter after it (every such letter of the build's data files,
 in every text family the build serves in several files,
@@ -17645,6 +17649,28 @@ Hindi has Noto Sans Devanagari, from `@fontsource-variable/noto-sans-devanagari`
   In Hindi the top of a vowel sign over a label of the filters was cut, 2 px of it, and so was a vowel sign under a letter of a name in the bar.
   In Hindi each box cuts 0.3em further out as well.
   The rule names its languages, and a language whose family is not cut is looked at for it in the change that brings it.
+- **In Thai and in Hindi the flavour text of a bird's card is painted after the row of the card's power** (`.footer-flavor` in `bird-card.component.scss`).
+  The row of a power makes a stacking order of its own, for the glow under its symbols (see "The glow under a symbol in a power's text"), so it is painted after the texts around it.
+  A mark of the flavour text's first line that reaches up into the row's box was then painted under the band of a coloured power.
+  In Thai a tone mark over a vowel sign lost its top:
+  in the list on 391 of the 707 bird cards in a wide window,
+  1 px deep,
+  and on 408 on a phone,
+  and on a card's own page on 459 of the 707,
+  2 px deep in a wide window and 1.33 px on a phone,
+  by the page's pixels (19 December 2026, in the tests' browser).
+  In Hindi nothing was covered in the list or on a card's own page in a wide window.
+  On a phone a row of device pixels at the top of a vowel sign, a third of a pixel, was covered on the own pages of a few cards, and on which of them went by where the page stood.
+  The measure paints a card's texts black and then white, with the row not painted and with the row as it is: white less black is, in each pixel, how much of it is ink as the page paints it.
+  In the two languages the flavour text's box is a positioned box.
+  Such a box is painted with the boxes that make a stacking order, in the document's order, and the footer follows the row, so the text is painted over the band.
+  No size and no place changes.
+  Nothing is laid out against that box: it holds the text alone, and the Swift Start marker's box is still the card's.
+  The rule names its languages, as the rule of the two tight boxes does: in every other language the flavour text is painted as it was.
+  A row covers ink only where it has a band, and a white power has none.
+  `e2e/script-fonts.spec.ts` holds the rule in every language whose family's record says `line`,
+  on the cards it opens:
+  a language that joins the record with such a family and whose marks the row covers there is red until the rule names it.
 
 ### What the service worker keeps for a visit without a connection
 

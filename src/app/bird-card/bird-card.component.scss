@@ -390,6 +390,20 @@ $row-side: 5;
     font-size: var(--flavor-font-size);
     line-height: calc(var(--flavor-font-size) + 1px);
 
+    // A script whose marks stand over its letters further than a Latin letter reaches: a mark of
+    // the flavour text's first line reaches up into the box of the power's row above it. That row
+    // makes a stacking order of its own (`.power-row`, above), so it is painted after the texts
+    // around it, and the band of a coloured power lay over the top of such a mark: a Thai tone
+    // mark over a vowel sign lost its top, and a Hindi vowel sign a third of a pixel on a phone.
+    // In such a language the flavour text is painted after the row: a positioned box is painted
+    // with the boxes that make a stacking order, in the document's order, and the footer follows
+    // the row. No size and no place changes, and nothing is laid out against this box: it holds
+    // the text alone, and the Swift Start marker's box is the card's.
+    &:lang(th),
+    &:lang(hi) {
+        position: relative;
+    }
+
     .text {
         text-align: start;
     }

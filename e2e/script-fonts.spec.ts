@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { Page } from '@playwright/test'
+import { Locator, Page } from '@playwright/test'
+import { PNG } from 'pngjs'
 import { RULES_PAGE } from '../src/app/store/rules-page'
 import { test, expect, tiles, openFilters, languageButton, languageName, languagePanel, SiteGuard, firstPage } from './fixtures'
 import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
@@ -1073,6 +1074,149 @@ test.describe('a mark that reaches out of a tight box', () => {
       }
       expect(script.names.length, 'the names tried').toBeGreaterThan(50)
       expect(cut, 'the names of which a mark is cut in the bar').toEqual([])
+    })
+  }
+})
+
+test.describe('a mark under the row of a card\'s power', () => {
+  // The row of a bird card's power makes a stacking order of its own, for the glow under its
+  // symbols, so it is painted after the texts around it. A mark of the flavour text's first line
+  // that reaches up into the row's box was painted under the band of a coloured power: a Thai tone
+  // mark over a vowel sign lost its top. In a language whose family's record says `line` the
+  // flavour text is painted after the row (`.footer-flavor` in bird-card.component.scss).
+  //
+  // HOW THE LOOK SEES INK. The flavour text is painted black and then white, with nothing else
+  // changed. In a pixel, white less black is how much of the pixel is the text's ink as the page
+  // paints it, whatever lies under it, and nothing where something is painted over it. That is
+  // done with the row not painted (`visibility: hidden`, which keeps the row's box) and with the
+  // row as the page has it. A pixel of the row's box has ink where the ink without the row is more
+  // than 32 of 255, and the row covers it where it has that much less ink with the row.
+  //
+  // WHAT IT CANNOT SEE: ink that the row covers by less than an eighth of a pixel; a text of the
+  // card that is no flavour text; a card with a white power, whose row has no band; a card that is
+  // not among the ones it opens.
+  const BANDS = ['brown', 'pink', 'teal', 'yellow']
+  const INK = 32
+  const LOOK = `
+    html.flavour-black app-bird-card .footer-flavor .text { color: #000 !important; -webkit-text-fill-color: #000 !important; }
+    html.flavour-white app-bird-card .footer-flavor .text { color: #fff !important; -webkit-text-fill-color: #fff !important; }
+    html.no-row app-bird-card .power-row { visibility: hidden !important; }
+    html.painted-before app-bird-card .footer-flavor { position: static !important; }`
+  const MASTER = data('master.json') as { id: number, Color: string | null, 'Native name'?: string | null }[]
+  const twoFrames = (page: Page) => page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
+
+  /** The device pixels of a card's power row that hold ink of the flavour text, and those of them that the row covers. */
+  async function underTheRow(page: Page, card: Locator) {
+    await page.evaluate(look => {
+      if (document.getElementById('under-the-row')) return
+      const style = document.createElement('style')
+      style.id = 'under-the-row'
+      style.textContent = look
+      document.head.append(style)
+    }, LOOK)
+    const row = card.locator('.power-row')
+    await row.evaluate(el => el.scrollIntoView({ block: 'center' }))
+    await expect.poll(() => card.evaluate(el => [...el.querySelectorAll('img')].every(img => img.complete))).toBe(true)
+    await twoFrames(page)
+    const box = await row.boundingBox()
+    // Every pixel that the row's box touches: its last row of device pixels is where a mark first reaches it.
+    const [left, top] = [Math.floor(box.x), Math.floor(box.y)]
+    const clip = { x: left, y: top, width: Math.ceil(box.x + box.width) - left, height: Math.ceil(box.y + box.height) - top }
+    const { width, height } = page.viewportSize()
+    expect(clip.y >= 0 && clip.y + clip.height <= height && clip.x >= 0 && clip.x + clip.width <= width, 'the row is whole in the window').toBe(true)
+    const picture = async (...classes: string[]) => {
+      await page.evaluate(classes => {
+        document.documentElement.classList.remove('no-row', 'flavour-black', 'flavour-white')
+        document.documentElement.classList.add(...classes)
+      }, classes)
+      await twoFrames(page)
+      return PNG.sync.read(await page.screenshot({ clip, animations: 'disabled', caret: 'hide' }))
+    }
+    // The first picture is taken again at the end: where the two differ, something arrived meanwhile.
+    let pictures: PNG[] = []
+    await expect(async () => {
+      pictures = []
+      for (const classes of [['no-row', 'flavour-black'], ['no-row', 'flavour-white'], ['flavour-black'], ['flavour-white'], ['no-row', 'flavour-black']]) {
+        pictures.push(await picture(...classes))
+      }
+      expect(pictures[0].data.equals(pictures[4].data), 'the card is still while it is looked at').toBe(true)
+    }).toPass({ timeout: 15_000 })
+    await page.evaluate(() => document.documentElement.classList.remove('no-row', 'flavour-black', 'flavour-white'))
+    const [freeBlack, freeWhite, shownBlack, shownWhite] = pictures
+    const ink = (black: PNG, white: PNG, at: number) =>
+      Math.max(white.data[at] - black.data[at], white.data[at + 1] - black.data[at + 1], white.data[at + 2] - black.data[at + 2])
+    let [has, covered] = [0, 0]
+    for (let at = 0; at < freeBlack.data.length; at += 4) {
+      const [free, shown] = [ink(freeBlack, freeWhite, at), ink(shownBlack, shownWhite, at)]
+      if (free > INK) has++
+      if (free - shown > INK) covered++
+    }
+    return { name: (await card.locator('.title').textContent()).trim(), ink: has, covered }
+  }
+
+  /** The cards of the list's first page that have a coloured power, the first ten of them. */
+  const colouredInTheList = async (page: Page) => (await page.locator('.card-grid app-bird-card')
+    .filter({ has: page.locator(BANDS.map(band => `.power-row.${band}`).join(', ')) }).all()).slice(0, 10)
+
+  async function openList(page: Page, code: string) {
+    await page.goto(`./?lang=${code}`)
+    await expect(page.locator('html')).toHaveAttribute('lang', code)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
+    await settled(page)
+  }
+
+  test('the look names the ink that a power\'s row covers where the flavour text is painted before the row', async ({ page }) => {
+    // The fault itself, made in the page: the flavour text put back among the texts that are painted
+    // before the row. The look has to find covered ink in a language whose marks reach into the row.
+    const found = [] as string[]
+    for (const script of SCRIPTS.filter(script => script.face.line)) {
+      await openList(page, script.code)
+      await page.evaluate(() => document.documentElement.classList.add('painted-before'))
+      for (const card of await colouredInTheList(page)) {
+        const seen = await underTheRow(page, card)
+        if (seen.covered) found.push(`${script.english}: "${seen.name}", ${seen.covered} of ${seen.ink} pixels`)
+      }
+      if (found.length) break
+    }
+    expect(found.length, 'cards whose flavour text loses ink under the row once it is painted before the row').toBeGreaterThan(0)
+  })
+
+  for (const script of SCRIPTS.filter(script => script.face.line)) {
+    const { code, english } = script
+    const file = data('i18n', `${code}.json`) as { birds: Entries }
+    // The first three birds of the card data that have a coloured power and a flavour text in the
+    // script, and the first three of them whose card prints a native name under its name: on a
+    // phone the marks of a Hindi flavour text reached the row on cards of that kind alone.
+    const coloured = MASTER.filter(card => BANDS.includes((card.Color ?? '').toLowerCase())
+      && script.ofScript(String(file.birds[card.id]?.['Flavor text'] ?? '')) >= 5)
+    const pages = [...coloured.slice(0, 3), ...coloured.filter(card => card['Native name']).slice(0, 3)]
+
+    test(`in ${english} the row of a coloured power covers no ink of the flavour text under it, in the list`, async ({ page }) => {
+      await openList(page, code)
+      const cards = await colouredInTheList(page)
+      expect(cards.length, 'cards of the first page with a coloured power').toBeGreaterThan(3)
+      const covered = [] as string[]
+      for (const card of cards) {
+        const seen = await underTheRow(page, card)
+        if (seen.covered) covered.push(`"${seen.name}": ${seen.covered} of the ${seen.ink} pixels with ink in the row's box`)
+      }
+      expect(covered, 'the cards whose power row covers ink of the flavour text').toEqual([])
+    })
+
+    test(`in ${english} the row of a coloured power covers no ink of the flavour text under it, on a card's own page`, async ({ page }) => {
+      expect(new Set(pages.map(card => card.id)).size, 'birds with a coloured power and a flavour text in the script').toBe(6)
+      const covered = [] as string[]
+      for (const { id } of pages) {
+        await page.goto(`card/${id}?lang=${code}`)
+        await expect(page.locator('html')).toHaveAttribute('lang', code)
+        const card = page.locator('.card-page .card-content > app-bird-card')
+        await expect(card.locator('.footer-flavor .text')).toHaveText(String(file.birds[id]['Flavor text']).trim())
+        await expect(page.locator('.card-page.arriving')).toHaveCount(0)
+        await settled(page)
+        const seen = await underTheRow(page, card)
+        if (seen.covered) covered.push(`card ${id}, "${seen.name}": ${seen.covered} of the ${seen.ink} pixels with ink in the row's box`)
+      }
+      expect(covered, 'the pages whose power row covers ink of the flavour text').toEqual([])
     })
   }
 })
