@@ -4573,12 +4573,19 @@ and no message of it holds the name of the account.
 It holds the words for a changed picture to being the same in the import and in `check-fetched.py`.
 It runs the import on the kind for a credit that names nobody because nothing of the scan could be quoted,
 on the made-up plate that stands on its year and its place,
-whose credit is made to name nobody and whose record quotes no lettering:
+whose credit is made to name nobody and whose record quotes no lettering,
+the bird's name neither,
+so that the leaf carries the note of a leaf that letters no name:
 which passes with the kind alone in its credit,
+also with a reading that says that more than one thing was not found,
 and is refused without the note,
 in the words the import had for a credit that says "artist not named",
 with a note of another kind in its place and with the note twice,
 beside lettering quoted as read on the plate,
+for the artist,
+for the bird's name,
+for the title or for the year,
+beside somebody whom the plate prints beside its maker,
 on a credit that names somebody,
 on the ground of the artist and on the ground of the two years,
 on a record that keeps a year of death for a maker,
@@ -4589,10 +4596,14 @@ in square brackets,
 as a capital inside it,
 as a letter that stands alone or as a figure,
 with a reading that speaks of the print or of the plate,
+with a reading that says that a line of lettering stands on the scan,
+with a reading that found no lettering but a small line or a signature,
+with two readings that do not say what was found,
 with a place of a line,
 with a sentence or a quote typed into it,
 with a form the kind does not have or with none,
-and beside a note that says that a line stands.
+beside a note that says that a line stands,
+and beside a note that says that the scan bears lettering of another sort.
 It runs the import on the one more form of the kind for an author who is not credited,
 on the same made-up plate with both notes:
 which passes with the credit told that the note speaks of no small line,
@@ -4609,7 +4620,10 @@ a record that quotes its plate's lettering passes,
 one that quotes none is refused,
 with ONE note of the kind it passes,
 and with the note twice,
-with a note of another kind or on the artist ground it is refused.
+with a note of another kind or on the artist ground it is refused,
+and so is a record with the note that quotes lettering as read on the plate,
+for the artist,
+for the bird's name or for the year.
 It runs the import on the kind for which figure of a sheet is the card's bird by a note that the page lays on the picture,
 on a file of the pack that is made a sheet of two birds whose record quotes the page's two laid-on notes:
 which passes with the half in its credit,
@@ -24685,6 +24699,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the one form that a plate has is `scan-letters-nobody`,
   for a scan that letters nobody:
   a reading of it speaks of the scan and not of the print,
+  says that its reader found no lettering and names nothing lettered that the reader found (`found_no_lettering()` in the import),
   and the form has no place of a line;
   a form for a scan whose one small line was not read for certain is not built,
   because no plate of the pack has such a record;
@@ -24695,7 +24710,12 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   that nothing is quoted and that the credit therefore names nobody.
   It names no person, says of no line what it is, and does not say that the print itself bears no lettering.
   **What each refusal reads**:
-  lettering quoted as read on the plate is looked for in every entry of `read.artist` that is marked `"on": "plate"`;
+  lettering quoted as read on the plate is looked for in every entry under `read` that is marked `"on": "plate"`,
+  whatever it is quoted for,
+  the artist,
+  the bird's name,
+  the work or the date,
+  because the sentence says that each reading found none and that nothing is quoted;
   a credit that names somebody under `artist`;
   a ground that rests on who made the plate or on a year of death under `ground`,
   and a year of death that a record keeps for a maker its ground counts under `evidence.last`,
@@ -24704,15 +24724,34 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `pageSays.people`,
   the life dates that a page links to the one its author field names,
   is read by no ground and is not read there;
-  a note that says that a line stands is looked for among the record's other notes (`SAY_A_LINE_STANDS` in the import).
+  somebody whom the plate prints beside its maker is looked for under `evidence.others`;
+  a note that says that a line stands is looked for among the record's other notes (`SAY_A_LINE_STANDS` in the import),
+  and so is a note that says that the scan bears lettering of another sort (`SAY_LETTERING_STANDS`:
+  what is left of a printed title,
+  a legend of an adult bird and a young one,
+  a sign after the printed title;
+  and the sheet's own words for a male and a female).
   The import also refuses the note with fewer than two readings,
   with a reading that gives a letter (a quotation mark or a square bracket, a capital that does not begin the reading, a letter that stands alone, a figure),
   with a reading that speaks of the print,
   the plate,
   the sheet or the original or that has no word "scan",
+  with a reading that does not hold the words "no lettering",
+  with a reading in which a word for something lettered,
+  a line,
+  a caption,
+  a signature or a number among them (`SOMETHING_LETTERED`),
+  does not stand directly after "no",
+  "nor",
+  "neither" or "without",
   with a place of a line,
   with a form the kind does not have,
   and with a quote or a sentence typed into it.
+  The import knows a word for something lettered by its list alone, and a word that the list does not have is for whoever writes the record.
+  **A leaf of a book carries the note only beside the note of a leaf that letters no name** (`name-tie-unlettered`):
+  every other leaf quotes its bird's name as read on the plate,
+  and the two do not stand together.
+  The test's own rule holds the same: with the note a record quotes nothing as read on the plate (`saysNoneAndQuotesSome()` in `test/plates.test.mjs`).
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_LETTERING_NOT_QUOTED` in `plates.service.ts`).
   No plate came in with the kind itself.
   The Tomtit's plate (card 543) carries the note since 19 December 2026, which came into the pack with it.

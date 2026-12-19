@@ -5984,19 +5984,36 @@ what each of the two readers looked at and found, in plain words. A reading give
 has no quotation mark and no square bracket, no capital but at its beginning, no letter that
 stands alone and no figure. In this form a reading speaks of the scan and not of the print: it
 has the word "scan" and no word for the print, the plate, the sheet or the original, because
-nothing that was read says what the print bears beyond its scan. The form has no place of a
-line (`where`), and the note quotes no page and holds no sentence.
+nothing that was read says what the print bears beyond its scan. And a reading says that its
+reader found no lettering: it holds the words "no lettering", and every other word for
+something lettered in it (a line, a caption, a title, a signature, initials, a name, a number,
+a date, a mark and the like: the import's `SOMETHING_LETTERED`) stands directly after "no",
+"nor", "neither" or "without" as well, with at most "a", "an" or "any" between. So "no
+lettering, no caption and no signature stand on this scan" is such a reading, and "no lettering
+stands on this scan but a small line at its foot" is none: the credit's sentence says that each
+reading found none. The list is of words, and a word for lettering that it does not have is for
+whoever writes the record. The form has no place of a line (`where`), and the note quotes no
+page and holds no sentence.
 
-What each refusal reads: lettering quoted as read on the plate is looked for in every entry of
-`read.artist` that is marked `"on": "plate"`, and beside such an entry the note is refused,
-because the credit then stands by that lettering; a credit that names somebody is read under
-`artist`; a ground that rests on who made the plate or on a year of death is read under
-`ground` (`artist`, `died-by-1955`), and a year of death that a record keeps for a maker its
-ground counts under `evidence.last`, `evidence.died`, `evidence.painter` and `read.died`
+What each refusal reads: lettering quoted as read on the plate is looked for in every entry
+under `read` that is marked `"on": "plate"`, whatever it is quoted for (the artist, the bird's
+name, the work, the date), and beside such an entry the note is refused, because the sentence
+says that each reading found none and that nothing is quoted; a credit that names somebody is
+read under `artist`; a ground that rests on who made the plate or on a year of death is read
+under `ground` (`artist`, `died-by-1955`), and a year of death that a record keeps for a maker
+its ground counts under `evidence.last`, `evidence.died`, `evidence.painter` and `read.died`
 (`pageSays.people`, the life dates that a page links to the one its author field names, is read
-by no ground and is not read here); and a note that says that a line stands is looked for
-among the record's other notes (`SAY_A_LINE_STANDS` in the import: the kinds for a maker's line
-or a signature that was not read, was cut off or names somebody the credit does not).
+by no ground and is not read here); somebody whom the plate prints beside its maker is read
+under `evidence.others`; and a note that says that a line stands is looked for among the
+record's other notes (`SAY_A_LINE_STANDS` in the import: the kinds for a maker's line or a
+signature that was not read, was cut off or names somebody the credit does not), and so is a
+note that says that the scan bears lettering of another sort (`SAY_LETTERING_STANDS`: what is
+left of a printed title, a legend of an adult bird and a young one, a sign after the printed
+title; and the sheet's own words for a male and a female). A leaf of a
+book quotes its bird's name as read on the plate unless it carries the note of a leaf that
+letters no name (`name-tie-unlettered`), so a leaf carries this note only beside that one.
+`test/plates.test.mjs` holds the first of these a second time: with the note a record quotes
+nothing as read on the plate (`saysNoneAndQuotesSome()`).
 
 The credit is given the kind alone, and its sentence says that the scan was read for lettering
 twice, apart, that each reading found none and that the scan shows no line that names a maker,

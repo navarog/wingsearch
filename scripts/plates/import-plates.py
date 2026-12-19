@@ -10977,11 +10977,30 @@ OF_THE_PRINT = re.compile(r'\b(?:prints?|plates?|sheets?|originals?)\b', re.I)
 # A letter or a figure that a reading gives beside the marks of GIVES_LETTERS: a capital that does not begin the
 # reading, a letter that stands alone (other than "a"), or a figure.
 A_LETTER_GIVEN = re.compile(r"(?<!^)[A-Z]|(?<![\w'’])[b-z](?![\w'’])|\d")
+# What a reading of that form says: that the reader found no lettering. It holds the words "no lettering", and every
+# other word for something lettered (SOMETHING_LETTERED) stands in it directly after "no", "nor", "neither" or
+# "without" as well, with at most "a", "an" or "any" between (NONE_OF_IT): a reading that says that a line, a caption
+# or a signature stands on the scan found lettering, and the kind's sentence says that each reading found none. The
+# list is of words; a word for lettering that it does not know is for whoever writes the record.
+FOUND_NO_LETTERING = re.compile(r'\bno lettering\b', re.I)
+SOMETHING_LETTERED = re.compile(r'\b(?:lettering|lettered|letters?|lines?|words?|captions?|titles?|legends?|signatures?|signed|initials?|monograms?|'
+                                r'names?|numbers?|numerals?|writing|written|inscriptions?|imprints?|texts?|marks?|stamps?|labels?|dates?|years?)\b', re.I)
+NONE_OF_IT = re.compile(r'\b(?:no|nor|neither|without)\s+(?:(?:a|an|any)\s+)?$', re.I)
+
+
+def found_no_lettering(reading):
+    """Whether a reading says that its reader found no lettering, and names nothing lettered that it found."""
+    return bool(FOUND_NO_LETTERING.search(reading)) and all(NONE_OF_IT.search(reading[:match.start()])
+                                                            for match in SOMETHING_LETTERED.finditer(reading))
 # The kinds of note that say that the print or the scan bears lettering on a maker: none stands beside a note that
 # says that two readings of the scan found no lettering.
 SAY_A_LINE_STANDS = (MAKER_UNSURE, MAKER_LINE_UNREAD, MAKER_LINE_CUT_OFF, MAKER_LETTERED_NOT_NAMED, DRAWER_NOT_LETTERED, FIRM_LETTERED_ALONE,
                      STONE_BY_A_FIRM, SIGNATURE_IN_DOUBT, MAKER_LINES_IN_DOUBT, INITIALS_NOT_READ, SECOND_LINE_NOT_READ, MAKER_INITIAL_UNSURE,
                      MAKER_BY_PAGE_LINES_UNREAD)
+# The kinds of note that say that the scan bears lettering of another sort: what is left of a printed title, a legend
+# that names an adult bird and a young one, a sign after the printed title; and, in its form without "by", the sheet's
+# own words for a male and a female (SEX_NOT_TOLD). None stands beside a note that says that two readings found none.
+SAY_LETTERING_STANDS = (PRINTED_NAME_CUT_OFF, AGES_NOT_TOLD, SEX_SIGN_NOT_QUOTED)
 
 
 def lettering_note(record):
@@ -11000,16 +11019,20 @@ def lettering_not_quoted_problems(record, note, kinds):
 
     "form" is one of LETTERING_FORMS. In the form LETTERS_NOBODY two readings of the scan, made apart, found no
     lettering on it. "readings" is what each of the two readers looked at and found, in plain words: a reading speaks
-    of the scan (OF_THE_SCAN) and not of the print (OF_THE_PRINT), and gives no letter (none of the marks of
-    GIVES_LETTERS, and nothing of A_LETTER_GIVEN). The form has no place of a line ("where"): the scan shows none.
-    The note quotes no page and holds no sentence.
+    of the scan (OF_THE_SCAN) and not of the print (OF_THE_PRINT), gives no letter (none of the marks of
+    GIVES_LETTERS, and nothing of A_LETTER_GIVEN), and says that the reader found no lettering and names nothing
+    lettered that the reader found (found_no_lettering()). The form has no place of a line ("where"): the scan shows
+    none. The note quotes no page and holds no sentence.
 
-    What each refusal reads. Lettering quoted as read on the plate: every entry of "read.artist" that is marked
-    "on": "plate". A credit that names somebody: "artist". A ground that rests on who made the plate or on a year of
-    death: "ground" (GROUNDS_ON_THE_MAKERS), and a year of death that a record keeps for a maker its ground counts:
-    "evidence.last", "evidence.died", "evidence.painter" and "read.died". ("pageSays.people" keeps the life dates
-    that the page links to the one its author field names, whoever that is: no ground reads it, and it is not read
-    here.) A note that says that a line stands: the record's other notes (SAY_A_LINE_STANDS).
+    What each refusal reads. Lettering quoted as read on the plate: every entry under "read" that is marked
+    "on": "plate", whatever it is quoted for (the artist, the name, the work, the date or anything else): the kind's
+    sentence says that each reading found none and that nothing is quoted. A credit that names somebody: "artist". A
+    ground that rests on who made the plate or on a year of death: "ground" (GROUNDS_ON_THE_MAKERS), and a year of
+    death that a record keeps for a maker its ground counts: "evidence.last", "evidence.died", "evidence.painter" and
+    "read.died". ("pageSays.people" keeps the life dates that the page links to the one its author field names,
+    whoever that is: no ground reads it, and it is not read here.) Somebody whom the plate prints beside its maker:
+    "evidence.others". A note that says that a line stands, or that the scan bears lettering of another sort: the
+    record's other notes (SAY_A_LINE_STANDS; SAY_LETTERING_STANDS, and SEX_NOT_TOLD in its form without "by").
 
     The credit is given the kind alone. Its sentence says that the scan was read for lettering twice, apart, that
     each reading found none and that the scan shows no line that names a maker, that nothing is quoted and that the
@@ -11035,6 +11058,15 @@ def lettering_not_quoted_problems(record, note, kinds):
     if any(isinstance(entry, dict) and entry.get('on') == 'plate' and text(entry.get('words')) for entry in read.get('artist') or []):
         found.append(f'"notes" ({kind}): the record quotes lettering as read on the plate ("read.artist", "on": "plate"): then the '
                      f'credit stands by that lettering, and a note that says that two readings found none says what is not so')
+    elsewhere = sorted(name for name, entries in read.items() if name != 'artist' and isinstance(entries, list)
+                       and any(isinstance(entry, dict) and entry.get('on') == 'plate' and text(entry.get('words')) for entry in entries))
+    if elsewhere:
+        found.append(f'"notes" ({kind}): the record quotes lettering as read on the plate ("read.{elsewhere[0]}", "on": "plate"): the '
+                     f'note says that two readings of the scan found no lettering and that nothing is quoted, and a record that '
+                     f'quotes lettering of any kind says otherwise')
+    if evidence.get('others'):
+        found.append(f'"notes" ({kind}): the record names somebody whom the plate prints beside its maker ("evidence.others"): the note '
+                     f'says that the scan shows no line that names a maker')
     readings = note.get('readings')
     if not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
         found.append(f'"notes" ({kind}): "readings", what each of two readers of the scan looked at and found, in plain words: two readings')
@@ -11049,6 +11081,11 @@ def lettering_not_quoted_problems(record, note, kinds):
             found.append(f'"notes" ({kind}): {beyond[0]!r} does not speak of the scan alone (it has no word "scan", or it speaks of the '
                          f'print, the plate, the sheet or the original): two readings of the scan found no lettering on the scan, and '
                          f'nothing that was read says that the print itself letters nobody')
+        elif form == LETTERS_NOBODY and not all(found_no_lettering(reading) for reading in readings):
+            other = next(reading for reading in readings if not found_no_lettering(reading))
+            found.append(f'"notes" ({kind}): {other!r} does not say that its reader found no lettering (the words "no lettering", and '
+                         f'no word for something lettered that does not stand after "no", "nor", "neither" or "without"): the credit '
+                         f'says that each reading found none, and a reading that found a line is no reading of this form')
     if form == LETTERS_NOBODY and 'where' in note:
         found.append(f'"notes" ({kind}): "where" is the place of a line, and the form "{LETTERS_NOBODY}" has none: the scan shows no '
                      f'line that could stand anywhere')
@@ -11056,6 +11093,11 @@ def lettering_not_quoted_problems(record, note, kinds):
     if beside:
         found.append(f'"notes" ({kind}): the record also has the note "{beside[0]}", which says that the print bears lettering on its '
                      f'maker: this note says that two readings of the scan found none, and the two do not stand together')
+    others = [other for other in SAY_LETTERING_STANDS if other in kinds] + [
+        SEX_NOT_TOLD for other in record.get('notes') or [] if isinstance(other, dict) and other.get('kind') == SEX_NOT_TOLD and 'by' not in other]
+    if others:
+        found.append(f'"notes" ({kind}): the record also has the note "{others[0]}", which says that the scan bears lettering: this '
+                     f'note says that two readings of the scan found none, and the two do not stand together')
     if set(note) - {'kind', 'form', 'readings', 'where'}:
         found.append(f'"notes" ({kind}): the kind, "form" and "readings", and nothing else: the note quotes no page, and no sentence '
                      f'of it says that the print, and not the scan, letters nobody')

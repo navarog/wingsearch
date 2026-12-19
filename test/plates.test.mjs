@@ -2167,8 +2167,12 @@ const dateFault = (id, plate) => {
 const YEAR_NOT_KNOWN_RECORD = { date: 'year not known', notes: [{ kind: 'year-not-known', read: ["the page's Date field"] }], read: {} }
 // What that test asks of a credit that names nobody: a ground that is not the artist's, and the plate's lettering quoted
 // as read on the plate. One more case (answered on 17 December 2026), in the import's own terms: the credit passes
-// without quoted lettering where the record carries ONE note "lettering-not-quoted", and only then.
-const namesNobodyRightly = plate => plate.ground !== 'artist'
+// without quoted lettering where the record carries ONE note "lettering-not-quoted", and only then. A record with
+// that note quotes nothing as read on the plate, under any entry of "read": the note says that two readings of the
+// scan found no lettering and that nothing is quoted (saysNoneAndQuotesSome()).
+const saysNoneAndQuotesSome = plate => notesOf(plate).some(note => note.kind === 'lettering-not-quoted')
+    && Object.values(plate.read).flat().some(entry => entry?.on === 'plate' && entry.words)
+const namesNobodyRightly = plate => plate.ground !== 'artist' && !saysNoneAndQuotesSome(plate)
     && (plate.read.artist.some(entry => entry.on === 'plate' && entry.words) || notesOf(plate).filter(note => note.kind === 'lettering-not-quoted').length === 1)
 
 test('what a credit shows is in the words its record quotes', () => {
@@ -12978,15 +12982,24 @@ test('a note says that two readings of the scan found no lettering, so that noth
     const named = { kind: AUTHOR, author: 'Ben Example', called: 'lithographer and printer', readings: ['no lettering stands on this scan', 'no lettering stands on this scan'],
         quotes: [{ field: 'creator', words: 'Example, Ben, 1874-1927' }, { field: 'description', words: 'lithographer and printer' }] }
     // The made-up plate with a credit that names nobody: it quotes no lettering as read on the plate, and counts nobody's year of death.
+    // Nothing of its scan is quoted, the bird's name neither: the leaf says in a note of its own that it letters no name.
+    const BOOK_TEXT = `${MADE_UP_FACTS_RECORD.source.page.replace('/details/', '/stream/')}/${MADE_UP_FACTS_RECORD.source.page.split('/').pop()}_djvu.txt`
+    const noName = { kind: 'name-tie-unlettered', name: 'Ardea minor', readings: ['no caption, no title and no number stand on this scan', 'no lettering stands on this scan'],
+        quotes: [{ in: BOOK_TEXT, words: 'List of plates. 12. Ardea minor' }, { in: MADE_UP_SPECIES_PAGE, words: 'Ardea minor Wilson, 1814' }] }
+    const NO_NAME = noteCredit(noName, MADE_UP_FACTS_RECORD)
     const nobody = plate => {
+        delete plate.read.name
+        plate.notes = [structuredClone(noName)]
         plate.artist = 'artist not named'
         plate.read.artist = [{ field: 'creator', words: 'Example, Ben, 1874-1927' }]
         delete plate.evidence.painter
         delete plate.read.died
     }
     const asThePackHasIt = () => {}
-    const withIt = (change = asThePackHasIt) => plate => { nobody(plate); plate.notes = [structuredClone(none)]; change(plate.notes[0], plate) }
-    const withBoth = (change = asThePackHasIt) => plate => { nobody(plate); plate.notes = [structuredClone(none), structuredClone(named)]; change(plate.notes[1], plate) }
+    const withIt = (change = asThePackHasIt) => plate => { nobody(plate); plate.notes.unshift(structuredClone(none)); change(plate.notes[0], plate) }
+    const withBoth = (change = asThePackHasIt) => plate => { nobody(plate); plate.notes.unshift(structuredClone(none), structuredClone(named)); change(plate.notes[1], plate) }
+    // The same plate with its lettering quoted, as the pack had such a record before this kind: the name and one line read on the plate.
+    const lettering = plate => { nobody(plate); plate.read.name = structuredClone(MADE_UP_FACTS_RECORD.read.name); plate.read.artist.push({ on: 'plate', words: 'American Bittern' }); plate.notes = [] }
     const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
     const sayOfTheAuthor = message => new RegExp(`"notes" \\(${AUTHOR}\\): ${message}`)
     // The import's rule for a credit that names nobody, in the words it had before this kind.
@@ -13000,18 +13013,30 @@ test('a note says that two readings of the scan found no lettering, so that noth
         const taken = await tried(withIt())
         assert.equal(taken.code, 0, taken.stderr)
         assert.equal(taken.written.credits[MADE_UP_ID].artist, 'artist not named')
-        assert.deepEqual(taken.written.credits[MADE_UP_ID].notes, [{ kind: KIND }])
+        assert.deepEqual(taken.written.credits[MADE_UP_ID].notes, [{ kind: KIND }, NO_NAME])
+        // A reading may say that more than one thing was not found.
+        const more = await tried(withIt(note => { note.readings[1] = 'no lettering, no caption and no signature stand on this scan' }))
+        assert.equal(more.code, 0, more.stderr)
         assert.deepEqual(noteCredit(none, MADE_UP_FACTS_RECORD), taken.written.credits[MADE_UP_ID].notes[0])
         // And the rule can fail.
         await refused([
             // The one more case holds with ONE note of the kind, and only then: without it the import says what it said before.
             ['the record without the note', plate => { nobody(plate) }, RULE],
-            ['the record with a note of another kind in its place', plate => { nobody(plate); plate.notes = [structuredClone(named)] }, RULE],
+            ['the record with a note of another kind in its place', plate => { nobody(plate); plate.notes.unshift(structuredClone(named)) }, RULE],
             ['the note twice', withIt((note, plate) => { plate.notes.push(structuredClone(none)) }), RULE],
             ['the note twice, by the rule for one note of a kind', withIt((note, plate) => { plate.notes.push(structuredClone(none)) }), /"notes": one note of a kind/],
             // Beside lettering quoted as read on the plate the base's own rule holds, and the note says what is not so.
             ['the note beside lettering quoted as read on the plate', withIt((note, plate) => { plate.read.artist.push({ on: 'plate', words: 'American Bittern' }) }),
                 say('the record quotes lettering as read on the plate \\("read\\.artist", "on": "plate"\\): then the credit stands by that lettering, and a note that says that two readings found none says what is not so')],
+            // And so does lettering that is quoted for anything else: the note says that each reading found none and that nothing is quoted.
+            ['the note beside a name quoted as read on the plate', withIt((note, plate) => { plate.read.name = [{ on: 'plate', words: 'American Bittern' }] }),
+                say('the record quotes lettering as read on the plate \\("read\\.name", "on": "plate"\\): the note says that two readings of the scan found no lettering and that nothing is quoted, and a record that quotes lettering of any kind says otherwise')],
+            ['the note beside a title quoted as read on the plate', withIt((note, plate) => { plate.read.work.push({ on: 'plate', words: 'A made-up book of marsh birds' }) }),
+                say('the record quotes lettering as read on the plate \\("read\\.work", "on": "plate"\\)')],
+            ['the note beside a year quoted as read on the plate', withIt((note, plate) => { plate.read.date.push({ on: 'plate', words: '1918' }) }),
+                say('the record quotes lettering as read on the plate \\("read\\.date", "on": "plate"\\)')],
+            ['the note beside somebody whom the plate prints beside its maker', withIt((note, plate) => { plate.evidence.others = [{ who: 'Sample & Co.', what: 'printed the plate', died: 'year not read' }] }),
+                say('the record names somebody whom the plate prints beside its maker \\("evidence\\.others"\\): the note says that the scan shows no line that names a maker')],
             // The note is for a credit that names nobody, on a ground that rests on no maker and on no year of death.
             ['the note on a credit that names somebody', withIt((note, plate) => { plate.artist = 'Ben Example' }),
                 say('the credit names Ben Example: the note is for a credit that says "artist not named", and says why that credit quotes no lettering')],
@@ -13039,6 +13064,16 @@ test('a note says that two readings of the scan found no lettering, so that noth
                     + 'two readings of the scan found no lettering on the scan, and nothing that was read says that the print itself letters nobody')],
             ['a reading that speaks of the scan and of the plate', withIt(note => { note.readings[1] = 'no lettering stands on this scan, so the plate has none' }),
                 say('\'no lettering stands on this scan, so the plate has none\' does not speak of the scan alone')],
+            // Each reading says that its reader found no lettering, and names nothing lettered that the reader found.
+            ['a reading that says that a line of lettering stands on the scan', withIt(note => { note.readings[1] = 'a line of lettering stands at the foot of this scan' }),
+                say('\'a line of lettering stands at the foot of this scan\' does not say that its reader found no lettering \\(the words "no lettering", and no word for something lettered '
+                    + 'that does not stand after "no", "nor", "neither" or "without"\\): the credit says that each reading found none, and a reading that found a line is no reading of this form')],
+            ['a reading that found no lettering but a small line', withIt(note => { note.readings[0] = 'no lettering stands on this scan but a small line at its foot' }),
+                say('\'no lettering stands on this scan but a small line at its foot\' does not say that its reader found no lettering')],
+            ['a reading that found a signature and nothing else', withIt(note => { note.readings[1] = 'no lettering beside a signature stands on this scan' }),
+                say('\'no lettering beside a signature stands on this scan\' does not say that its reader found no lettering')],
+            ['two readings that do not say what was found', withIt(note => { note.readings = ['the whole of this scan was looked at', 'this scan was looked at closely'] }),
+                say('\'the whole of this scan was looked at\' does not say that its reader found no lettering')],
             ['the form with a place of a line', withIt(note => { note.where = 'under the picture at the lower right' }),
                 say('"where" is the place of a line, and the form "scan-letters-nobody" has none: the scan shows no line that could stand anywhere')],
             ['a sentence that says that the print letters nobody, typed into the note', withIt(note => { note.sentence = 'The print letters nobody.' }),
@@ -13051,11 +13086,20 @@ test('a note says that two readings of the scan found no lettering, so that noth
                 say('the record also has the note "maker-line-cut-off", which says that the print bears lettering on its maker: this note says that two readings of the scan found none, and the two do not stand together')],
             ['the note beside the note for a signature that two readings do not give alike', withIt((note, plate) => { plate.notes.push({ kind: 'signature-in-doubt' }) }),
                 say('the record also has the note "signature-in-doubt", which says that the print bears lettering on its maker')],
+            // Neither does a note that says that the scan bears lettering of another sort.
+            ['the note beside the note for a printed name that the scan cuts off', withIt((note, plate) => { plate.notes.push({ kind: 'printed-name-cut-off' }) }),
+                say('the record also has the note "printed-name-cut-off", which says that the scan bears lettering: this note says that two readings of the scan found none, and the two do not stand together')],
+            ['the note beside the note for a legend of an adult bird and a young one', withIt((note, plate) => { plate.notes.push({ kind: 'ages-not-told' }) }),
+                say('the record also has the note "ages-not-told", which says that the scan bears lettering')],
+            ['the note beside the note for a sign after the printed title', withIt((note, plate) => { plate.notes.push({ kind: 'sex-sign-not-quoted' }) }),
+                say('the record also has the note "sex-sign-not-quoted", which says that the scan bears lettering')],
+            ['the note beside the sheet\'s own words for a male and a female', withIt((note, plate) => { plate.notes.push({ kind: 'sex-not-told', readings: ['Male 1. Female 2.', 'Male, 1. Female, 2.'] }) }),
+                say('the record also has the note "sex-not-told", which says that the scan bears lettering')],
         ])
         // The one more form of the kind for an author who is not credited: no "where" and no "line", and the credit is told so.
         const both = await tried(withBoth())
         assert.equal(both.code, 0, both.stderr)
-        assert.deepEqual(both.written.credits[MADE_UP_ID].notes, [{ kind: KIND }, { kind: AUTHOR, author: 'Ben Example', called: 'lithographer and printer', noLettering: true }])
+        assert.deepEqual(both.written.credits[MADE_UP_ID].notes, [{ kind: KIND }, { kind: AUTHOR, author: 'Ben Example', called: 'lithographer and printer', noLettering: true }, NO_NAME])
         assert.deepEqual(noteCredit(named, MADE_UP_FACTS_RECORD), both.written.credits[MADE_UP_ID].notes[1])
         await refused([
             ['the form with the place of a line', withBoth(note => { note.where = 'under the picture at the lower right' }),
@@ -13067,15 +13111,14 @@ test('a note says that two readings of the scan found no lettering, so that noth
             ['the form with a reading in capitals', withBoth(note => { note.readings[1] = 'No lettering stands on this scan' }), sayOfTheAuthor('\'No lettering stands on this scan\' has a capital letter')],
             ['the form with one reading', withBoth(note => { note.readings.pop() }), sayOfTheAuthor('"readings", what each of two readers made of the print\'s small line, in plain words: two readings')],
             // Without the note on the scan's lettering the kind's first form holds, in the words it had.
-            ['the entry without the note on the scan\'s lettering: where its line stands', plate => { nobody(plate); plate.read.artist.push({ on: 'plate', words: 'American Bittern' }); plate.notes = [structuredClone(named)] },
+            ['the entry without the note on the scan\'s lettering: where its line stands', plate => { lettering(plate); plate.notes = [structuredClone(named)] },
                 sayOfTheAuthor('"where", where on the print its small line stands, in plain words')],
-            ['the entry without the note on the scan\'s lettering: what its line is taken for', plate => { nobody(plate); plate.read.artist.push({ on: 'plate', words: 'American Bittern' }); plate.notes = [structuredClone(named)] },
+            ['the entry without the note on the scan\'s lettering: what its line is taken for', plate => { lettering(plate); plate.notes = [structuredClone(named)] },
                 sayOfTheAuthor('"line", what both readings take the print\'s small line for, one of: printer\'s line')],
         ])
         // The kind's first form is taken as it was, and its credit has no word of the form.
         const first = await tried(plate => {
-            nobody(plate)
-            plate.read.artist.push({ on: 'plate', words: 'American Bittern' })
+            lettering(plate)
             plate.notes = [{ ...structuredClone(named), where: 'under the picture at the lower right', line: 'printer\'s line',
                 readings: ['the printer\'s line is too small on the scan to settle its letters', 'a printer\'s line, as it seems, of which no letter is sure'] }]
         })
@@ -13093,6 +13136,10 @@ test('a note says that two readings of the scan found no lettering, so that noth
     assert.equal(namesNobodyRightly({ ...silent, notes: [named] }), false, 'a record with a note of another kind')
     assert.equal(namesNobodyRightly({ ...silent, ground: 'artist', notes: [none] }), false, 'a record on the artist ground')
     assert.equal(namesNobodyRightly({ ...lettered, ground: 'artist' }), false, 'a lettered record on the artist ground')
+    // With the note nothing is quoted as read on the plate, whatever it is quoted for.
+    assert.equal(namesNobodyRightly({ ...lettered, notes: [none] }), false, 'a record with the note that quotes its plate\'s lettering')
+    assert.equal(namesNobodyRightly({ ...silent, read: { ...silent.read, name: [{ on: 'plate', words: 'American Bittern' }] }, notes: [none] }), false, 'a record with the note that quotes a name as read on the plate')
+    assert.equal(namesNobodyRightly({ ...silent, read: { ...silent.read, date: [{ on: 'plate', words: '1918' }] }, notes: [none] }), false, 'a record with the note that quotes a year as read on the plate')
     // The site says the kind in one sentence without a place: what was looked for and by how many readings, what was
     // found, that nothing is quoted and that the credit therefore names nobody. It speaks of the scan and not of the print.
     const [, sentence] = NOTE_SENTENCES[KIND]
