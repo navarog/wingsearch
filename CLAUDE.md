@@ -2230,6 +2230,9 @@ CONTRIBUTING.md and the forms to linking each other;
 CONTRIBUTING.md to giving no share and no count of the birds that have the part,
 and to saying that some birds have it,
 that some have none or that every bird has it only while the data says so;
+every Markdown file of the repository but the files of the pages' own build to saying that the part stands on the pages of some birds only while a bird of the card data has none,
+with the guide of the fonts named as the one file that says so still,
+and its reading tried on sentences of its own;
 the guides to naming only files the repository has where they speak of the forms;
 and this guide to saying which kind of source the forms take that the pages' rules do not know.
 `test/plate-boxes.test.mjs` holds the two files a card's page frames its plate with to the pictures (see "The page frames the bird" under "The historical plates"):
