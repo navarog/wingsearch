@@ -11005,7 +11005,7 @@ and tries that look on planted faults.
   because its credits could not be had,
   moves nothing above it or beside it:
   only the fan art has the container's whole width then.
-  The room of the plate's credit is held in that column, 799px on a bird's page and 282px on a hummingbird's, on a page that ends with its plate.
+  The room of the plate's credit is held in that column, 1144px on a bird's page and 282px on a hummingbird's, on a page that ends with its plate.
   A page that goes on under its plate,
   with the part about the bird or with the bird's map alone,
   holds that room,
@@ -11401,30 +11401,45 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     That is the page of a card with a plate that has neither the part nor a map of sightings, and a page whose part has not come yet.
     From 860px such a page gives the room up when the part comes under a credit the page was shown with: the plate's box then ends that much sooner, and nothing that was drawn is at another place.
     `e2e/credits-gap.spec.ts` measures the gap, the wait and the late credit, and `e2e/credit-room.ts` reads the room of a late credit for the tests that hold a credit to it.
-    The room is the height of the longest credit in any language, where a plate is narrowest: 799px on a bird's page and 282px on a hummingbird's page, whose credit has no sentence about a beak.
+    The room is the height of the longest credit in any language, where a plate is narrowest: 1144px on a bird's page and 282px on a hummingbird's page, whose credit has no sentence about a beak.
     The column is 320px wide at every width from 860px.
     Until the plate stood in the page's second container it was a column of the sheet,
     270px wide in a window of 1200 to 1423px and 320px in a wider one,
     and the heights below that name a narrow column were measured in that one:
     no plate is drawn 270px wide beside other parts now.
-    The longest of a bird's page is the credit of the Eastern Meadowlark's plate (card 584),
-    742.1px in the column,
+    The longest of a bird's page is the credit of the Grey Teal's plate (card 293),
+    1030.7px in the column,
     in Bulgarian,
     German,
     Japanese,
     Lithuanian,
     Polish,
     Brazilian Portuguese and Ukrainian,
-    measured in a window 860px wide and in one 1424px wide (18 Dec 2026).
+    measured in a window 860px wide and in one 1424px wide (19 Dec 2026).
     Below 860px it is taller where the plate is narrowest:
-    798.6px on a phone 320px wide,
+    1143.8px on a phone 320px wide,
     where the plate is 288px wide,
     in sixteen languages,
     German,
     Japanese and Polish among them,
-    666.7px on a phone 390px wide and 572.5px in a window 859px wide,
+    955.3px on a phone 390px wide,
+    in Ukrainian,
+    and 823.4px in a window 859px wide,
     where the plate is 400px wide.
-    A page holds one room at every width, so the room is that credit's height on the narrowest phone, and in the column it is 57px more than the longest credit takes there.
+    A page holds one room at every width, so the room is that credit's height on the narrowest phone, and in the column it is 113px more than the longest credit takes there.
+    The Grey Teal's plate is a file of Wikimedia Commons on the ground of the two years,
+    whose line says both years,
+    it was edited after the cut,
+    and after its ground the credit has seven notes,
+    six of them of several sentences:
+    how a list ties the name the plate letters,
+    what the plate's own account says of that name,
+    which licence the record of the scan that its page links states,
+    that a second small line under the picture was not read for certain,
+    that a small second figure of the sheet is named by nothing,
+    that a sign after the printed title is not quoted,
+    and that its page lists more than one version of its file.
+    Until that plate came the longest was the credit of the Eastern Meadowlark's plate (card 584), 742.1px in the column and 798.6px on a phone 320px wide (18 Dec 2026), and the room was 799px.
     The Meadowlark's plate is a leaf of a book on the ground of the two years,
     whose line says both years,
     it was edited after the cut,
@@ -11434,14 +11449,14 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     that two readings give its signature only in pieces,
     what the record of its book says its statement of rights rests on,
     and that the record of the book names the book's author beside the painter.
-    The credit of the Rufescent Tiger-Heron's plate (card 669) was measured with it and is the second longest,
+    The credit of the Rufescent Tiger-Heron's plate (card 669) was measured with the Meadowlark's and was the second longest then,
     687.5px in the column,
     in Japanese,
     and 762.9px on a phone 320px wide,
     in Polish and Ukrainian:
     it says which name the plate prints and that the source states no rights,
     and has three notes after them.
-    Until those two plates came the longest was the credit of the Australasian Pipit's plate (card 264),
+    Until the Meadowlark's and the Tiger-Heron's plates came the longest was the credit of the Australasian Pipit's plate (card 264),
     649.8px in the column and 706.4px on a phone 320px wide (15 Dec 2026, and the same when it was measured again on 18 Dec 2026),
     and the room was 707px.
     The Pipit's plate is a leaf of a book whose sheet shows two kinds of bird,
@@ -11536,11 +11551,11 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     Before the plates from books the room of a bird's page was 244 and 223px,
     and it was 264px while their credit said in a shorter sentence that the source states no rights;
     a hummingbird's was 142 and 123px before the plates under a licence.
-    A usual credit is 505 to 540px shorter (on every eighth plate of the pack,
+    A usual credit is some 960 to 975px shorter (on every eighth plate of the pack,
     in English and German,
     the middle one left 78px in the narrow column and 96px in the wide one,
     when the plates from books came and the room was 264px,
-    which is 521 and 539px of today's),
+    which is 958 and 976px of today's),
     and that much paper stays empty under it where the room is held;
     under a hummingbird's credit without the licence's line it is 59px more than before those plates.
     `e2e/plates.spec.ts` holds the longest credits in every language to those numbers and measures that nothing moves; a translation that makes a credit taller fails there, and the number is then raised.
