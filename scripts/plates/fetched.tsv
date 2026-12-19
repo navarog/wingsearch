@@ -1491,3 +1491,4 @@ card_id	what	address	log_time_utc	bytes	sha256
 -	book	https://archive.org/metadata/birdsoflaplata02huds	2026-12-12T02:28:26Z	58978	e6df9467cde8c3808705833162e855726605359eac3f34ef70ec5b07cbdb85ad
 -	book	https://ia600707.us.archive.org/28/items/birdsoflaplata02huds/birdsoflaplata02huds_hocr_searchtext.txt.gz	2026-12-12T02:28:37Z	136397	9c129fe51246295f2997929cc7ca894f32e26790344d7c7c50d0e83e0d9e6f75
 -	species	https://species.wikimedia.org/wiki/Amazonetta_brasiliensis	2026-12-12T10:23:54Z	84598	4ac55ba6c29b0aadd8f6c758e38b893b01c6676bb41dc9c6d5ab4d3355c36009
+-	book	https://archive.org/metadata/cassellsbookofbi02breh	2026-12-17T23:55:18Z	70967	0aea4afede82c87a7b40c1ae05392b04c7fb00d4b37cb66f254a6d4cf52816b5
