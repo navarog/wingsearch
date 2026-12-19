@@ -260,6 +260,7 @@ export type PlateNote =
   | { kind: 'lettering-not-quoted' }
   | { kind: 'figure-by-page-note', figure: string }
   | { kind: 'sex-and-age-not-said' }
+  | { kind: 'name-tie-species-file', lettered: string, filed: string, says: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -1443,6 +1444,18 @@ export const NOTE_FIGURE_BY_PAGE_NOTE = phrase('The sheet shows birds of more th
 export const NOTE_SEX_AND_AGE_NOT_SAID = phrase('Nothing lettered on the scan and nothing that was read on the page of this plate says the sex or the age of the bird drawn.')
 
 /**
+ * A name tied by the page's one category of a bird and by the site's own species file (answered
+ * on 17 December 2026): the plate letters another name than its card's, its page gives this
+ * card's scientific name nowhere and files the plate under one category of a bird, of the
+ * species that the site's own species file takes for this card. `lettered` is the title and the
+ * name the plate letters, `filed` the species the page files the plate under, and `says` what
+ * the species file says of this card's scientific name, in its own words. The sentence says
+ * what speaks against the tie, and never that the lettered name is this card's bird.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_SPECIES_FILE = phrase('The plate letters this bird {lettered}. The page of this plate files it under {filed}, which the site\'s own species file takes for this card\'s bird. Against that tie: this card\'s scientific name stands nowhere on that page; of that name the species file says “{says}”; and one category alone ties the lettered name to that species, a category of a wiki that volunteers write.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1671,6 +1684,8 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     case 'lettering-not-quoted': return { text: NOTE_LETTERING_NOT_QUOTED }
     case 'figure-by-page-note': return { text: NOTE_FIGURE_BY_PAGE_NOTE, place: '{figure}', fill: note.figure }
     case 'sex-and-age-not-said': return { text: NOTE_SEX_AND_AGE_NOT_SAID }
+    // eslint-disable-next-line max-len
+    case 'name-tie-species-file': return { text: NOTE_NAME_TIE_SPECIES_FILE, place: '{lettered}', fill: note.lettered, second: { place: '{filed}', fill: note.filed }, third: { place: '{says}', fill: note.says } }
     default: return null
   }
 }

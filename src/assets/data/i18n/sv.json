@@ -17404,6 +17404,9 @@
     },
     "Nothing lettered on the scan and nothing that was read on the page of this plate says the sex or the age of the bird drawn.": {
       "Translated": null
+    },
+    "The plate letters this bird {lettered}. The page of this plate files it under {filed}, which the site's own species file takes for this card's bird. Against that tie: this card's scientific name stands nowhere on that page; of that name the species file says \u201c{says}\u201d; and one category alone ties the lettered name to that species, a category of a wiki that volunteers write.": {
+      "Translated": null
     }
   },
   "parameters": {

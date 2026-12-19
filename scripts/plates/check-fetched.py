@@ -998,6 +998,25 @@ def main():
                                     f'the note says that the card\'s scientific name stands nowhere in the volume, and a volume '
                                     f'that has it ties the plate by its own words ({address})')
 
+    # A note on a name tied by the page's one category of a bird and by the site's own species file
+    # ("name-tie-species-file", answered on 17 December 2026) says that the card's scientific name stands nowhere on
+    # the page of the plate. So the fetched page does not hold that name.
+    nowhere_on_pages = 0
+    for key, record in records.items():
+        for note in record.get('notes') or []:
+            if not isinstance(note, dict) or note.get('kind') != 'name-tie-species-file':
+                continue
+            address = ((record.get('fetched') or {}).get('page') or {}).get('address')
+            scientific = squash(str(record.get('scientific', ''))).lower()
+            if by_address.get(address) is None or not scientific:
+                continue    # the missing file is named above
+            times = squash(page_words(by_address[address].read_bytes())).lower().count(scientific)
+            nowhere_on_pages += 1
+            if times:
+                problems.append(f'{key} notes (name-tie-species-file): the fetched page has {record.get("scientific")!r} {times} times: '
+                                f'the note says that the card\'s scientific name stands nowhere on the page of the plate, and a page '
+                                f'that has it ties the plate by its own words ({address})')
+
     words_of, fields_of, checked = {}, {}, 0
     for who, address, words, field in quotes(records, decisions):
         if address not in by_address:
@@ -1293,7 +1312,8 @@ def main():
           + (f' {in_the_author_field} passages that notes quote from the author field of a file\'s page stand in that field.' if in_the_author_field else '')
           + (f' {in_the_account} lines that notes quote from the list of names of an account of a book stand in that account.' if in_the_account else '')
           + (f' {one_entry} texts that notes quote for the sex of a specimen figured hold the lettered name once.' if one_entry else '')
-          + (f' {nowhere} texts of a volume that notes quote for a plate tied by its card\'s English name hold the card\'s scientific name nowhere.' if nowhere else ''))
+          + (f' {nowhere} texts of a volume that notes quote for a plate tied by its card\'s English name hold the card\'s scientific name nowhere.' if nowhere else '')
+          + (f' {nowhere_on_pages} pages of plates whose name the site\'s own species file ties hold the card\'s scientific name nowhere.' if nowhere_on_pages else ''))
 
 
 if __name__ == '__main__':

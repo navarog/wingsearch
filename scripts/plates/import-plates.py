@@ -2690,7 +2690,18 @@ FIGURE_BY_PAGE_NOTE = 'figure-by-page-note'
 # ("read.name"). Its sentence says that nothing lettered on the scan and nothing that was read on the page says the
 # sex or the age of the bird drawn; it says no sex and no age.
 SEX_AND_AGE_NOT_SAID = 'sex-and-age-not-said'
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE, SEX_BY_BOOK_ENTRY, RECORD_RIGHTS_FIELDS, AUTHOR_NO_MAKER, ENGLISH_NAME_TIES, COLOURIST_NOT_TOLD, NAME_TIE_ACCOUNT, SOURCE_SCAN_LICENCE, SECOND_LINE_NOT_READ, SECOND_FIGURE_NOT_NAMED, SEX_SIGN_NOT_QUOTED, FILE_PUT_BACK, LETTERING_NOT_QUOTED, FIGURE_BY_PAGE_NOTE, SEX_AND_AGE_NOT_SAID)
+# A name tied by the page's one category of a bird and by the site's own species file (answered on 17 December 2026),
+# for a file of Wikimedia Commons. The plate letters another name than the card's; its page gives the card's
+# scientific name nowhere and files the plate under one category of a bird, of a species that the site's own species
+# file, under the key of the card's scientific name, takes for the card. NAME_TIE_CATEGORY, the nearest kind, asks
+# that the category hold the card's scientific name. The note has the lettered name and the title, each as two
+# readers read it, quotes the page's description and that one category, and holds the three values of the card's
+# line of the species file, which the import reads from the tree itself and holds the note to, letter for letter.
+# Its sentence says which name the plate letters, under which name its page files it, that the species file takes
+# that species for the card's bird, and what speaks against the tie; it never says that the lettered name is the
+# card's bird.
+NAME_TIE_SPECIES_FILE = 'name-tie-species-file'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE, SEX_BY_BOOK_ENTRY, RECORD_RIGHTS_FIELDS, AUTHOR_NO_MAKER, ENGLISH_NAME_TIES, COLOURIST_NOT_TOLD, NAME_TIE_ACCOUNT, SOURCE_SCAN_LICENCE, SECOND_LINE_NOT_READ, SECOND_FIGURE_NOT_NAMED, SEX_SIGN_NOT_QUOTED, FILE_PUT_BACK, LETTERING_NOT_QUOTED, FIGURE_BY_PAGE_NOTE, SEX_AND_AGE_NOT_SAID, NAME_TIE_SPECIES_FILE)
 # The kinds of note on a year: a record has the first alone, and the last three stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN, YEAR_PLATE_OR_VOLUME)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -11231,6 +11242,151 @@ def sex_and_age_not_said_problems(record, note, kinds):
         found.append(f'"notes" ({kind}): the kind, "readings" and "quotes", and nothing else: no field and no sentence says a sex or '
                      f'an age for the bird drawn')
     return found
+
+
+# The site's own species file: the hand decisions on which species a card's bird is, keyed by the card's scientific
+# name, each with the card's English name ("card"), a code of the species ("code") and why ("reason"). It is a file of
+# the repository and no fetched page: the line of a card is read from the tree itself (species_line()).
+SPECIES_FILE = REPO / 'scripts/species/overrides.json'
+SPECIES_VALUES = ('card', 'code', 'reason')
+# The words in which a reason of that file says which species it takes for the card: after "so", the species' English
+# name and, in round brackets, its scientific name ("so Northern Yellow Warbler (Setophaga aestiva)").
+TAKEN_FOR_THE_CARD = re.compile(r'\bso ([A-Z][^().;]*?) \(([A-Z][a-z]+ [a-z]+)\)')
+
+
+def species_line(scientific):
+    """The line that the site's own species file has under the key of a card's scientific name, or None."""
+    try:
+        lines = json.loads(SPECIES_FILE.read_text(encoding='utf8'))
+    except (OSError, ValueError):
+        return None
+    line = lines.get(scientific) if isinstance(lines, dict) else None
+    return line if isinstance(line, dict) else None
+
+
+def species_taken(line):
+    """The scientific name of the species that a line of the species file takes for its card: the one name that its
+    reason gives in the words of TAKEN_FOR_THE_CARD. None where the reason has no such words, or has them for more
+    than one name: which species the file takes is then said in words that no script reads."""
+    names = sorted({scientific for _, scientific in TAKEN_FOR_THE_CARD.findall(text(line.get('reason')))})
+    return names[0] if len(names) == 1 else None
+
+
+def species_says(line, scientific):
+    """What a line of the species file says of its card's scientific name: the sentences of its reason that hold that
+    name as a whole name, word for word."""
+    return ' '.join(sentence for sentence in re.split(r'(?<=[.!?])\s+', text(line.get('reason'))) if holds_name(sentence, scientific))
+
+
+def name_tie_species_file_problems(record, note, kinds):
+    """A note on a name tied by the page's one category of a bird and by the site's own species file
+    (NAME_TIE_SPECIES_FILE, answered on 17 December 2026), for a file of Wikimedia Commons.
+
+    "name" is the name the plate letters and "title" the title it letters beside it, each as two readers read it
+    ("readings", "titleReadings") and as the record quotes it as read on the plate ("read.name", "on": "plate").
+    "quotes" are two, of the file's own page: its description and its one category of a bird. "species" holds the
+    three values of the card's line of the species file (SPECIES_VALUES), letter for letter as the tree's file has
+    them under the key of the card's scientific name. The tie holds where the quoted category holds, as a whole name,
+    the scientific name of the species that the line takes for the card (species_taken()), and only then.
+
+    What each refusal reads. That the page gives the card's scientific name is looked for where a record keeps what
+    its page says of the bird's name: in every entry of "read.name" that is of the page (a "field", and neither "on"
+    nor "in"), a category among them, and in the note's own quotes. The line of the species file is read from the
+    tree, under the record's "scientific", and its card is held to the record's "bird". A sentence that says that
+    the lettered name is the card's bird is looked for in every field of the note beyond its form, and in "species"
+    beyond its three values.
+
+    The credit is given the title and the name as one ("lettered"), the species under which the page files the plate
+    ("filed") and what the line says of the card's scientific name ("says"): the import reads the last two from the
+    line. The sentence says what speaks against the tie and never that the lettered name is the card's bird."""
+    kind, found = note['kind'], []
+    name, scientific, bird = text(note.get('name')), text(record.get('scientific')), text(record.get('bird'))
+    read_name = [entry for entry in (record.get('read') or {}).get('name') or [] if isinstance(entry, dict)]
+    on_the_plate = [text(entry.get('words')) for entry in read_name if entry.get('on') == 'plate']
+    if (record.get('source') or {}).get('name') != COMMONS:
+        found.append(f'"notes" ({kind}): the note is for a file of {COMMONS}, whose own page files the one plate under a category '
+                     f'of a bird; a plate from a book is tied by its book or by a list of names')
+    if not name:
+        found.append(f'"notes" ({kind}): "name", the name the plate letters for its bird, which the credit gives')
+    elif lettered(name) in (lettered(scientific), lettered(bird)):
+        found.append(f'"notes" ({kind}): {name!r} is a name of the card itself, and a note on how a name is tied is for another name '
+                     f'than the card\'s: leave the note out')
+    readings = note.get('readings')
+    if not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
+        found.append(f'"notes" ({kind}): "readings", the plate\'s lettering of the name as each of two readers read it: two readings')
+    elif name and not all(lettered(name) in lettered(reading) for reading in readings):
+        found.append(f'"notes" ({kind}): the two readings of the plate\'s lettering do not both hold {name!r}: the credit gives '
+                     f'the name as both readers read it')
+    elif name and not any(lettered(name) in lettered(words) for words in on_the_plate):
+        found.append(f'"notes" ({kind}): "read.name" quotes no lettering of the plate ("on": "plate") that holds {name!r}: the name '
+                     f'the credit gives is a name the record quotes as read on the plate')
+    # the title the plate letters beside the name, as the kind for a tie by a category of the page holds one
+    found += lettered_title_problems(kind, record, note, name, on_the_plate)
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    quotes = [] if unquoted else note_quotes(note)
+    of_the_page = [text(entry.get('words')) for entry in read_name if text(entry.get('field')) and 'in' not in entry and 'on' not in entry]
+    categories = [quote for quote in quotes if text(quote.get('field')) == CATEGORY_FIELD]
+    line, species = species_line(scientific) if scientific else None, note.get('species')
+    if unquoted or not scientific:
+        pass
+    elif not all(text(quote.get('field')) and 'in' not in quote for quote in quotes):
+        found.append(f'"notes" ({kind}): the words quoted are of the file\'s own page, each with its field ("field"), and of no other '
+                     f'page: the category that ties the plate is a category of the page of this very file')
+    elif any(holds_name(words, scientific) for words in of_the_page + [quote['words'] for quote in quotes]):
+        found.append(f'"notes" ({kind}): the page of the plate gives the card\'s scientific name, {scientific} ("read.name" or the '
+                     f'note\'s own quotes hold it): then the page itself ties the plate ("{NAME_TIE_PAGE}", "{NAME_TIE_CATEGORY}"), and '
+                     f'this note is for a page that gives that name nowhere')
+    elif len(categories) != 1 or len(quotes) != 2 or not any(DESCRIPTION_FIELD.search(text(quote['field'])) for quote in quotes):
+        found.append(f'"notes" ({kind}): the note quotes the page\'s description ("field": "Description") and its one category of a bird '
+                     f'("field": "{CATEGORY_FIELD}"), and nothing else of the page')
+    elif line is None:
+        found.append(f'"notes" ({kind}): the site\'s own species file has no line under the key of the card\'s scientific name, '
+                     f'{scientific}: the note is for a card whose bird that file names')
+    elif not isinstance(species, dict) or set(species) != set(SPECIES_VALUES) or any(species[value] != line.get(value) for value in SPECIES_VALUES):
+        differ = [value for value in SPECIES_VALUES if not isinstance(species, dict) or species.get(value) != line.get(value)]
+        found.append(f'"notes" ({kind}): "species", the three values of the card\'s line of the site\'s own species file '
+                     f'({", ".join(f"{value!r}" for value in SPECIES_VALUES)}) and nothing else, each letter for letter as the tree\'s '
+                     f'file has it under {scientific!r}' + (f': not the line\'s: {", ".join(differ)}' if differ else ''))
+    elif text(line.get('card')) != bird:
+        found.append(f'"notes" ({kind}): the line of the species file under {scientific!r} is of the card {text(line.get("card"))!r}, '
+                     f'and the record\'s bird is {bird!r}')
+    elif species_taken(line) is None:
+        found.append(f'"notes" ({kind}): the reason of the card\'s line of the species file does not say in the words "so <a species\' '
+                     f'English name> (<its scientific name>)" which one species it takes for the card: the note is for a line that '
+                     f'names that species so')
+    elif not holds_name(categories[0]['words'], species_taken(line)):
+        found.append(f'"notes" ({kind}): the page\'s category, {categories[0]["words"]!r}, names another species than the card\'s line '
+                     f'of the species file, which takes {species_taken(line)}: the tie holds where the page files the plate under the '
+                     f'species that the file takes for the card, and only then')
+    elif not species_says(line, scientific):
+        found.append(f'"notes" ({kind}): no sentence of the reason of the card\'s line of the species file holds the card\'s scientific '
+                     f'name, {scientific}: the credit\'s sentence gives what the species file says of that name')
+    if 'printedName' in record or 'nameOfAnother' in record:
+        found.append(f'"notes" ({kind}): the credit says one thing of the plate\'s name: this note, which says what ties the name, or '
+                     f'"{"printedName" if "printedName" in record else "nameOfAnother"}", and not both')
+    beside = [other for other in NAME_TIES + (NAME_TIE_OLDER,) + NAME_TIES_BY_ANOTHER_PAGE
+              + (RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, NAME_TIE_BOOK_LIST, NAME_TIE_INFERRED,
+                 NAME_TIE_OTHER_FILE_CATEGORY, NAME_TIE_CATALOGUE, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, NAME_TIE_FIGURE_NUMBER,
+                 ENGLISH_NAME_TIES) if other in kinds]
+    if beside:
+        found.append(f'"notes" ({kind}): one note on how the plate\'s name is tied: beside "{beside[0]}" this note is left out')
+    if ANOTHER_BIRD in kinds:
+        found.append(f'"notes" ({kind}): a plate whose own page says that it shows another bird than the card\'s ("{ANOTHER_BIRD}") is '
+                     f'tied to the card by no name')
+    if set(note) - {'kind', 'name', 'readings', 'title', 'titleReadings', 'quotes', 'species'}:
+        found.append(f'"notes" ({kind}): the kind, "name", "readings", "title", "titleReadings", "quotes" and "species", and nothing '
+                     f'else: no sentence that says that the lettered name is the card\'s bird is typed into a note')
+    return found
+
+
+def species_file_credit(record, note):
+    """What the credit gets of a NAME_TIE_SPECIES_FILE note: the title and the name the plate letters, as one; the
+    species under which the page files the plate, which is the one the card's line of the species file takes; and what
+    that line says of the card's scientific name."""
+    line = species_line(text(record.get('scientific'))) or {}
+    return {'lettered': f'{text(note.get("title"))}, {text(note.get("name"))}', 'filed': species_taken(line),
+            'says': species_says(line, text(record.get('scientific')))}
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -11669,6 +11825,9 @@ def notes_problems(record):
         elif kind == SEX_AND_AGE_NOT_SAID:
             # Two readings of the scan and the page's words on the bird, as the record quotes them: no word for a sex or an age.
             found += sex_and_age_not_said_problems(record, note, kinds)
+        elif kind == NAME_TIE_SPECIES_FILE:
+            # The lettered name and title, the page's description and its one category of a bird, and the card's line of the site's own species file.
+            found += name_tie_species_file_problems(record, note, kinds)
         elif kind == YEAR_PLATE_OR_VOLUME:
             # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
             found += year_plate_or_volume_problems(record, note, kinds)
@@ -11882,6 +12041,8 @@ def notes_credit(record):
               **({'where': note['where'].strip()} if note['kind'] == SECOND_LINE_NOT_READ and text(note.get('where')) else {}),
               # how many versions the file history lists, where the current one is by its own entry the first again
               **({'versions': str(len(note['entries']))} if note['kind'] == FILE_PUT_BACK else {}),
+              # the title and the name the plate letters, the species under which its page files it and what the site's own species file says of the card's scientific name
+              **(species_file_credit(record, note) if note['kind'] == NAME_TIE_SPECIES_FILE else {}),
               # the other bird that the older name was also used for, where the note of a name tied in two steps has one
               **({'another': note['another'].strip()} if note['kind'] == NAME_TIE_OLDER and text(note.get('another')) else {}),
               # whose line of the print could not be read, beside a line that was read: the credit says so, and names no page
@@ -12357,6 +12518,7 @@ def scenes_brought_in(decisions):
 
 
 def main():
+    global SPECIES_FILE
     parser = argparse.ArgumentParser(description=__doc__.split('\n\n')[0])
     parser.add_argument('--check', action='store_true', help='write nothing; fail if plates.json would change')
     parser.add_argument('--list', action='store_true', help='print the credits and write nothing')
@@ -12366,7 +12528,11 @@ def main():
     parser.add_argument('--pictures', type=Path,
                         help='a folder that holds <id>.webp, and large/<id>.webp for a larger picture; what is not there is looked for in the pack')
     parser.add_argument('--out', type=Path, help='write plates.json and the pictures under this folder, not into src/assets')
+    parser.add_argument('--species', type=Path, default=SPECIES_FILE,
+                        help='the species file, of which the line of a card is read for a note that says that this file ties '
+                             'the name its plate letters (default: the file of the repository)')
     args = parser.parse_args()
+    SPECIES_FILE = args.species
 
     everything = json.loads(args.records.read_text())['plates']
     decisions = json.loads(args.decisions.read_text())

@@ -94,6 +94,7 @@ import {
   NOTE_LETTERING_NOT_QUOTED, NOTE_AUTHOR_NOT_CREDITED_NO_LETTERING,
   NOTE_FIGURE_BY_PAGE_NOTE,
   NOTE_SEX_AND_AGE_NOT_SAID,
+  NOTE_NAME_TIE_SPECIES_FILE,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2821,6 +2822,35 @@ describe('historical plates', () => {
           expect(groundFacts(noted(unsaid), words => words === NOTE_SEX_AND_AGE_NOT_SAID ? german : words)).toEqual([german])
         })
       })
+      // A name tied by the page's one category of a bird and by the site's own species file (answered on
+      // 17 December 2026).
+      describe('a name tied by the page\'s one category of a bird and by the site\'s own species file', () => {
+        const says = 'eBird split Example Bird; Avis vetus is now the resident Other Bird.'
+        const filed: PlateNote = { kind: 'name-tie-species-file', lettered: 'Example Bird, Avis exemplaris', filed: 'Avis nova', says }
+        const told = 'The plate letters this bird Example Bird, Avis exemplaris. The page of this plate files it under Avis nova, '
+          + 'which the site\'s own species file takes for this card\'s bird. Against that tie: this card\'s scientific name stands '
+          + `nowhere on that page; of that name the species file says “${says}”; and one category alone ties the lettered name `
+          + 'to that species, a category of a wiki that volunteers write.'
+
+        it('says which name the plate letters, under which name its page files it, and what speaks against the tie', () => {
+          expect(groundFacts(noted(filed), english)).toEqual([told])
+          expect(NOTE_NAME_TIE_SPECIES_FILE.match(/\{\w+\}/g)).toEqual(['{lettered}', '{filed}', '{says}'])
+        })
+
+        it('does not say that the lettered name is this card\'s bird, or that a printed text says so', () => {
+          expect(NOTE_NAME_TIE_SPECIES_FILE).not.toMatch(/is this card's bird|in print|printed text/)
+          expect(NOTE_NAME_TIE_SPECIES_FILE).toMatch(/Against that tie: .*nowhere on that page; .*one category alone/)
+        })
+
+        it('puts the three where a language has them, and is English where a place is lost', () => {
+          const german = 'Die Tafel nennt {lettered}; die Seite führt sie unter {filed}; die Artendatei sagt: „{says}“.'
+          expect(groundFacts(noted(filed), words => words === NOTE_NAME_TIE_SPECIES_FILE ? german : words))
+            .toEqual([`Die Tafel nennt Example Bird, Avis exemplaris; die Seite führt sie unter Avis nova; die Artendatei sagt: „${says}“.`
+            ])
+          const lost = 'Die Tafel nennt {lettered}; die Seite führt sie unter {filed}.'
+          expect(groundFacts(noted(filed), words => words === NOTE_NAME_TIE_SPECIES_FILE ? lost : words)).toEqual([told])
+        })
+      })
       // The kind for a printed name that the scan cuts off (answered on 17 December 2026).
       describe('a printed name that the scan cuts off', () => {
         const cutOff: PlateNote = { kind: 'printed-name-cut-off', heading: 'Threskiornis strictipennis, White Ibis',
@@ -3569,7 +3599,7 @@ describe('historical plates', () => {
           'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone',
           'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told', 'name-tie-account',
           'source-scan-licence', 'second-line-not-read', 'second-figure-not-named', 'sex-sign-not-quoted', 'file-put-back',
-          'lettering-not-quoted', 'figure-by-page-note', 'sex-and-age-not-said']
+          'lettering-not-quoted', 'figure-by-page-note', 'sex-and-age-not-said', 'name-tie-species-file']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

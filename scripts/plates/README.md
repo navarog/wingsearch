@@ -1173,7 +1173,9 @@ scripts/plates/import-plates.py --list     # print every credit with what its gr
 ```
 
 It reads `records.json`, the `held` and `scenes` lists of `decisions.json`, the pictures and the
-card data, and nothing else. It makes no network request and needs no page of any source at hand; it is plain
+card data, and nothing else but one line of the site's own species file, `scripts/species/overrides.json`: the line
+of the card of a record whose note says that this file ties the name its plate letters (`name-tie-species-file`).
+It makes no network request and needs no page of any source at hand; it is plain
 Python with no package to install. It writes `src/assets/data/plates.json` (the credits the site
 shows) and runs `scripts/images/index-extra-assets.sh`, so `extra-assets.json` lists the pack like
 the other packs.
@@ -3419,6 +3421,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `lettering-not-quoted` | its credit names nobody and its record quotes no lettering as read on the plate, because two readings of the scan, made apart, found no lettering on it; its ground rests on no maker | its form (`form`: `scan-letters-nobody`) and what each of two readers of the scan looked at and found, in plain words and with no letter (`readings`); it quotes no page | "The scan that this plate is made from was read for lettering twice, apart, and each reading found none: the scan shows no line that names a maker. Nothing is quoted, and the credit therefore names nobody." |
 | `figure-by-page-note` | a file of Wikimedia Commons whose sheet shows birds of more than one kind and whose scan bears no caption that names any of them; its page has no word for where a figure stands and says which figure is which only in notes laid on the picture, each with its box in numbers | the half of the picture in which the box of the card's note lies wholly (`figure`), which the import reckons from the quoted numbers; what each of two readers found lettered on the scan, with no letter (`readings`); `quotes` of the page's field `Annotations`: the laid-on note that names the card's bird, as the record quotes it under `read.name`, and one that names another bird of the sheet, as the record quotes it under `read.also` | "The sheet shows birds of more than one kind, and the scan bears no caption that names any of them. Which figure is this card's bird is said by the page of this plate alone, in a note laid on the picture: the box of that note lies in the … half of the sheet.", with the half |
 | `sex-and-age-not-said` | a file of Wikimedia Commons of which nothing lettered on the scan and nothing that was read on its page says the sex or the age of the bird drawn | what each of two readers found lettered on the scan, in plain words and with no letter (`readings`); `quotes` of the plate's own page, each with its field and none a category: the page's words that name the card's bird, as the record quotes them under `read.name` | "Nothing lettered on the scan and nothing that was read on the page of this plate says the sex or the age of the bird drawn." |
+| `name-tie-species-file` | a file of Wikimedia Commons whose plate letters another name than its card's and whose page gives the card's scientific name nowhere: the page files the plate under one category of a bird, of the species that the site's own species file (`scripts/species/overrides.json`) takes for the card | the lettered name and the title, each as the plate spells it (`name`, `title`), with two readings of each (`readings`, `titleReadings`), each held by both readings and quoted by the record as read on the plate; two `quotes` of the file's own page, its `Description` and its one `category` of a bird; the three values of the card's line of the species file (`species`: `card`, `code`, `reason`), letter for letter as the tree's file has them under the key of the card's scientific name. The import reads that line from the tree itself: the quoted category holds, as a whole name, the scientific name of the species that the line takes for the card, which is the one name its reason gives in the words "so <a species' English name> (<its scientific name>)" | the title and the name the plate letters, as one (`lettered`), the species under which the page files the plate (`filed`) and what the species file says of the card's scientific name, in its own words (`says`): "The plate letters this bird {lettered}. The page of this plate files it under {filed}, which the site's own species file takes for this card's bird. Against that tie: this card's scientific name stands nowhere on that page; of that name the species file says “{says}”; and one category alone ties the lettered name to that species, a category of a wiki that volunteers write." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -6089,6 +6092,65 @@ The credit is given the kind alone, and its sentence says that nothing lettered 
 nothing that was read on the page says the sex or the age of the bird drawn. It says no sex and
 no age. No plate came in with the kind itself. The Tomtit's plate (card 543) carries the note
 since 19 December 2026, which came into the pack with it.
+### A name tied by the page's one category of a bird and by the site's own species file
+
+**`name-tie-species-file`** (answered on 17 December 2026: the card's bird is the one the site's
+own species file names, and a note says under which name the page files the plate) is for a file
+of Wikimedia Commons whose plate letters another name than its card's and whose page gives the
+card's scientific name nowhere. The page files the plate under one category of a bird, of a
+species that the site's own species file, `scripts/species/overrides.json`, takes for the card
+under the key of the card's scientific name. `name-tie-category`, the nearest kind, asks that the
+category hold the card's scientific name, and here it holds another one.
+
+```json
+"read": { "name": [{ "on": "plate", "words": "<the title, as lettered>" }, { "on": "plate", "words": "<THE NAME, as lettered>" }] },
+"notes": [{ "kind": "name-tie-species-file", "name": "<the lettered name>", "readings": ["<the first reading>", "<the second>"],
+            "title": "<the lettered title>", "titleReadings": ["<the first reading>", "<the second>"],
+            "quotes": [{ "field": "Description", "words": "<the page's description>" },
+                       { "field": "category", "words": "<the page's one category of a bird>" }],
+            "species": { "card": "<the line's card>", "code": "<the line's code>", "reason": "<the line's reason, whole>" } }]
+```
+
+**The species file is a file of the repository and no fetched page.** The import reads the card's
+line from the tree itself (`species_line()`), under the key of the record's scientific name, and
+holds the note's three values (`species`) to that line, letter for letter: a line that is changed
+later refuses the record until the note has followed. The species that the line takes for the
+card is read in one place of its reason, the words "so <a species' English name> (<its
+scientific name>)" (`TAKEN_FOR_THE_CARD`, `species_taken()`): a reason without such words, or
+with such words for more than one name, gives none, and the note is refused. The plates' test
+holds that reading to the species' match record, `scripts/species/ebird-match.json`: for every
+line that says so, the name is the species that record has for the line's code. **The tie holds
+where the quoted category holds that scientific name as a whole name, and only then.** The test
+of a plate found by the bird's name has ONE more way by the same rule: a record with ONE note of
+this kind passes where its quoted category, a quote of the file's own page, holds the scientific
+name that the species file's line gives for the card.
+
+**What each refusal reads.** That the page gives the card's scientific name is looked for where
+a record keeps what its page says of the bird's name: in every entry of `read.name` that is of
+the page (a `field`, and neither `on` nor `in`), a category among them, and in the note's own
+quotes; then the head's kinds hold (`name-tie-page`, `name-tie-category`). The line of the
+species file is read from the tree, and its `card` is held to the record's bird. A sentence that
+says that the lettered name is the card's bird is looked for in every field of the note beyond
+its form and in `species` beyond its three values. The import also refuses the note on a leaf of
+a book, with a category that is not quoted from the file's own page, with anything quoted but the
+description and one category, with readings that do not both hold the name or the title, with a
+name or a title that the record does not quote as read on the plate, where the line's reason has
+no sentence that holds the card's scientific name, beside another note on how a name is tied,
+beside `printedName`, `nameOfAnother` or `another-bird`, and twice in a record.
+`check-fetched.py` reads the fetched page of the plate and refuses the note where the page holds
+the card's scientific name: the sentence says that it stands nowhere on it. That the page has no
+second category of a bird is for whoever writes the record: no script tells a category of a bird
+from a category of a work.
+
+The credit is given the title and the name as one (`lettered`), the species under which the page
+files the plate (`filed`) and the sentences of the line's reason that hold the card's scientific
+name (`says`), the last two read from the line by the import. Its sentence says which name the
+plate letters, under which name its page files it, that the site's own species file takes that
+species for this card's bird, and what speaks against the tie: that this card's scientific name
+stands nowhere on that page, what the species file says of that name, and that one category alone
+ties the lettered name to that species, a category of a wiki that volunteers write. It never says
+that the lettered name is this card's bird, and not that a printed text says so. No plate came in
+with the kind itself.
 ### A plate tied by the card's English name, whose own volume gives the bird another scientific name
 
 **`english-name-ties`** (answered on 17 December 2026) is for a leaf of a book, or of a volume
