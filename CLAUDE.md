@@ -4373,6 +4373,37 @@ with the card's bird in a field of its own,
 twice in a record,
 and on the made-up leaf of a book.
 It holds the text that such a note quotes to being a row of a book in the fetch table: without the row the note quotes a page the table lacks, and a row of another sort is refused.
+It runs the import on the kind for what the record of the scan that a file's page links says of a licence,
+on a file of the pack whose page states the public domain and no licence,
+with a made-up item:
+which passes with the library and the licence by its name and version in its credit,
+with the ground the record has without the note and with no licence of the plate's own in the credit,
+also where the library stands in the record's field for its sponsor,
+and is refused without the record's own words on the licence,
+with words that are no address of a licence,
+with the address of a licence without its version,
+with the licence quoted twice,
+with another field of the record,
+with a field that holds an address of electronic mail,
+with a library that the record does not name,
+without a library,
+with the records of two items,
+with the text of a scan in the record's place,
+with words of the record without their field,
+without words of the page on the public domain,
+without words of the page that link the scan,
+with nothing quoted,
+on a record whose ground is a licence,
+on a record with a ground and a licence,
+on a record that claims no ground,
+on a page that states a licence,
+with a licence in the words the record quotes for its licence or for the rights,
+on a page that does not state the public domain,
+with a sentence that has a judgement on the licence's reach,
+with who holds a right in a field of its own,
+twice in a record,
+and on the made-up leaf of a book.
+It holds the record that such a note quotes to being a row of a book in the fetch table.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -23639,6 +23670,56 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and with a sentence typed into it.
   The import reads no fetch table: `test/plates.test.mjs` holds the text that such a note quotes to being a row of a book in the table (`BOOK_ROW_KINDS`).
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_ACCOUNT` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  `source-scan-licence`:
+  what the record of the scan that a file's page links says of a licence,
+  beside the plate's own ground;
+  the page of a file of Wikimedia Commons states the public domain and no licence,
+  and the record stands on a ground of its own;
+  the page links a scan of the volume at the Internet Archive,
+  and the record of that item states a licence for the scan and names the library the scan is from;
+  the plate is made from the file of Wikimedia Commons alone;
+  the place for what the record of a book says of rights beside its statement and the kind `record-rights-fields` are for the record of a leaf's own book,
+  and `dedication-beside-ground` is for words of the plate's own page,
+  so neither takes the record of an item that the page links;
+  the note has the library,
+  word for word as a quoted field `contributor` or `sponsor` of the item's record has it,
+  and quotes of two places:
+  of the plate's own page,
+  each with its field,
+  words that state the public domain and words that hold the item's name,
+  which are the page's link to the scan;
+  and of the record of ONE item at the Internet Archive,
+  each with its field,
+  its `licenseurl`,
+  which is the address of one Creative Commons licence with its version,
+  and its field for the library;
+  the credit is given the library and the licence by its name and version,
+  which the import reads from the quoted address,
+  and its sentence says what the page states,
+  that the record of the linked scan states that licence for the scan,
+  which library that record names,
+  that the plate is made from the file of Wikimedia Commons alone,
+  and that its ground rests on what that file's own page gives.
+  It says no more: not who holds a right, not that the licence binds the plate or that it does not, and not that the statement of the page is right.
+  **The note gives the record no ground and takes none away.**
+  The import refuses the note on a leaf of a book,
+  on a record that has a licence (`licence`),
+  on a record that claims no ground,
+  where the words of `pageSays.licence`,
+  of `read.licence` or of `read.rights` state a licence,
+  where `pageSays.licence` does not state the public domain,
+  without the record's own words on the licence,
+  with words there that are no address of one Creative Commons licence with its version,
+  with the licence quoted twice,
+  with another field of the item's record,
+  with a quote that holds the sign of an address,
+  with a library that no quoted field of the record names,
+  with the records of two items or a page of another sort,
+  without the page's words on the public domain or without its words that link the scan,
+  and with a judgement on the licence's reach typed into it.
+  `test/plates.test.mjs` holds the record that such a note quotes to being a row of a book in the fetch table.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_SOURCE_SCAN_LICENCE` in `plates.service.ts`).
   No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,

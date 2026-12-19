@@ -15615,6 +15615,9 @@
     },
     "The plate's own account in the same volume is headed {name}, the name the plate letters. It says that the bird is the species that was described under this card's scientific name, lists that name among its names, and holds the lettered name to be wider than this card's bird. The account was read in the text of a scan of the volume as a machine read it; the printed page itself was not read.": {
       "Translated": null
+    },
+    "The page of this plate states the public domain and no licence. Its Source field links a scan of the volume at the Internet Archive, and the record of that scan states the licence {licence} for the scan and names {library} as the library the scan is from. The plate is made from the file of Wikimedia Commons alone, and its ground rests on what that file's own page gives.": {
+      "Translated": null
     }
   },
   "parameters": {

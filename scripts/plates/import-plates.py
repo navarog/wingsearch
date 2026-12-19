@@ -2613,7 +2613,16 @@ COLOURIST_NOT_TOLD = 'colourist-not-told'
 # plate's own book (NAME_TIE_BOOK and the kinds beside it) are for a leaf of a book and stand in the place of every
 # other tie: this kind stands beside the tie by the list and is none of NAME_TIES.
 NAME_TIE_ACCOUNT = 'name-tie-account'
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE, SEX_BY_BOOK_ENTRY, RECORD_RIGHTS_FIELDS, AUTHOR_NO_MAKER, ENGLISH_NAME_TIES, COLOURIST_NOT_TOLD, NAME_TIE_ACCOUNT)
+# What the record of the scan that a file's page links says of a licence, beside the plate's own ground (answered on
+# 17 December 2026), for a file of Wikimedia Commons. The page of the file states the public domain and no licence. It
+# links a scan of the volume at the Internet Archive, and the record of that item states a licence for the scan and
+# names the library the scan is from. The plate is made from the file of Wikimedia Commons alone, and its ground
+# rests on what the file's own page gives. The place for what the record of a book says of rights beside its
+# statement ("pageSays.alsoOnRights") and the kind RECORD_RIGHTS_FIELDS are for the record of a leaf's own book, and
+# DEDICATION_BESIDE_GROUND is for words of the plate's own page: this kind quotes the record of an item that the
+# page links. It gives the record no ground and takes none away.
+SOURCE_SCAN_LICENCE = 'source-scan-licence'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE, SEX_BY_BOOK_ENTRY, RECORD_RIGHTS_FIELDS, AUTHOR_NO_MAKER, ENGLISH_NAME_TIES, COLOURIST_NOT_TOLD, NAME_TIE_ACCOUNT, SOURCE_SCAN_LICENCE)
 # The kinds of note on a year: a record has the first alone, and the last three stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN, YEAR_PLATE_OR_VOLUME)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -10338,6 +10347,110 @@ def account_tie_problems(record, note, kinds):
         found.append(f'"notes" ({kind}): the kind, "name", "readings" and "quotes", and nothing else: no sentence that says that the '
                      f'lettered name is this card\'s bird alone is typed into a note')
     return found
+
+
+# The record of an item at the Internet Archive, its field for the address of a licence, and its fields for the library
+# a scan is from (SOURCE_SCAN_LICENCE).
+ARCHIVE_ITEM_RECORD = re.compile(r'https://archive\.org/metadata/([\w.-]+)')
+LICENCE_FIELD = 'licenseurl'
+LIBRARY_FIELDS = ('contributor', 'sponsor')
+
+
+def linked_scan_licence(note):
+    """The licence that the record of the linked scan states, as the credit names it: the one Creative Commons licence,
+    with its version, whose address the quoted field "licenseurl" of that record is; '' where the quotes give none."""
+    stated = licences_in(' | '.join(quote['words'] for quote in note_quotes(note)
+                                    if text(quote.get('in')) and quote.get('field') == LICENCE_FIELD))
+    return title(stated[0]) if len(stated) == 1 and stated[0][1] else ''
+
+
+def source_scan_licence_problems(record, note, kinds):
+    """A note on what the record of the scan that a file's page links says of a licence, beside the plate's own ground
+    (SOURCE_SCAN_LICENCE, answered on 17 December 2026), for a file of Wikimedia Commons.
+
+    The page of the file states the public domain and no licence, and the record stands on a ground of its own. The
+    page links a scan of the volume at the Internet Archive, and the record of that item states a licence for the
+    scan and names the library the scan is from. "library" is that library, word for word as a quoted field
+    "contributor" or "sponsor" of the item's record has it. The words quoted ("quotes") are of two places and of no
+    other. Of the plate's own page, each with its field ("field"): words that state the public domain, and words that
+    hold the item's name, which are the page's link to the scan. And of the record of ONE item at the Internet
+    Archive ("in": https://archive.org/metadata/ and the item's name, each with its field): its field "licenseurl",
+    which is the address of one Creative Commons licence with its version, and its field for the library; no other
+    field of it, and no words that hold the sign of an address.
+
+    What each refusal reads. A licence of the plate's own: "licence", and the words of "pageSays.licence", of
+    "read.licence" and of "read.rights". A ground: "ground". The record of the linked scan: the note's own quotes.
+
+    The credit is given the licence that the item's record states, by its name and version (linked_scan_licence()),
+    and the library. Its sentence says what the page states, what the record of the linked scan states and of what,
+    which library that record names, and on what the plate's ground rests. It does not say who holds a right, that
+    the licence binds the plate or that it does not, or that the statement of the page is right, and no such
+    judgement is typed into the note. The note gives the record no ground and takes none away."""
+    kind, found = note['kind'], []
+    library = text(note.get('library'))
+    says = record.get('pageSays') or {}
+    statement = text(says.get('licence'))
+    if (record.get('source') or {}).get('name') != COMMONS:
+        found.append(f'"notes" ({kind}): the note is for a file of {COMMONS}, whose page links a scan of the volume at the {ARCHIVE}; '
+                     f'what the record of a leaf\'s own book says of rights stands under "pageSays.licence" and "pageSays.alsoOnRights"')
+    own_licences = licences_in(' | '.join([statement] + quoted(record, 'licence') + quoted(record, 'rights')))
+    if record.get('licence') is not None:
+        found.append(f'"notes" ({kind}): the record has a licence ("licence"): the note is for a plate whose own page states the public '
+                     f'domain and no licence, and whose ground does not rest on a licence')
+    elif not text(record.get('ground')):
+        found.append(f'"notes" ({kind}): the record claims no ground ("ground"): the note says that the plate\'s ground rests on what its '
+                     f'own page gives, and a record without a ground stands on a licence')
+    elif own_licences:
+        found.append(f'"notes" ({kind}): the plate\'s own page states a licence ({", ".join(map(title, own_licences))}, under '
+                     f'"pageSays.licence", "read.licence" or "read.rights"): the note is for a page that states the public domain and '
+                     f'no licence')
+    elif not PUBLIC_DOMAIN.search(statement):
+        found.append(f'"pageSays.licence": {statement!r} does not state the public domain: the note says that the page of the file '
+                     f'states the public domain and no licence')
+    if not library:
+        found.append(f'"notes" ({kind}): "library", the library that the record of the linked scan names as where the scan is from, '
+                     f'which the credit gives')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    quotes = [] if unquoted else note_quotes(note)
+    own = [quote for quote in quotes if text(quote.get('field')) and 'in' not in quote]
+    of_the_item = [quote for quote in quotes if 'in' in quote]
+    items = sorted({text(quote.get('in')) for quote in of_the_item})
+    if unquoted:
+        pass
+    elif any(chr(64) in quote['words'] for quote in quotes):    # chr(64): the sign of an address, which is not written here either
+        found.append(f'"notes" ({kind}): a quote holds the sign of an address: a field that holds an address or the account of a '
+                     f'person is never quoted')
+    elif len(items) != 1 or not ARCHIVE_ITEM_RECORD.fullmatch(items[0]) or not all(text(quote.get('field')) for quote in of_the_item):
+        found.append(f'"notes" ({kind}): beside the words of the plate\'s own page, the words quoted are fields of the record of ONE '
+                     f'item at the {ARCHIVE} ("in": https://archive.org/metadata/ and the item\'s name, each with its field), and of '
+                     f'no other page: the record of the scan that the page links')
+    else:
+        item = ARCHIVE_ITEM_RECORD.fullmatch(items[0]).group(1)
+        licences = [quote for quote in of_the_item if quote['field'] == LICENCE_FIELD]
+        if len(licences) != 1 or not linked_scan_licence(note):
+            found.append(f'"notes" ({kind}): the note has the record\'s own words on the licence: the field "{LICENCE_FIELD}" of the '
+                         f'record of the linked scan, quoted once and word for word, which is the address of one Creative Commons '
+                         f'licence with its version')
+        elif any(quote['field'] not in (LICENCE_FIELD,) + LIBRARY_FIELDS for quote in of_the_item):
+            stray = next(quote['field'] for quote in of_the_item if quote['field'] not in (LICENCE_FIELD,) + LIBRARY_FIELDS)
+            found.append(f'"notes" ({kind}): the field {stray!r} of the record of the linked scan is quoted: the note quotes its '
+                         f'"{LICENCE_FIELD}" and its {" or ".join(chr(34) + name + chr(34) for name in LIBRARY_FIELDS)}, and no other field')
+        elif library and not any(quote['field'] in LIBRARY_FIELDS and text(quote['words']) == library for quote in of_the_item):
+            found.append(f'"notes" ({kind}): "library" is {note["library"]!r}, and no quoted field '
+                         f'{" or ".join(chr(34) + name + chr(34) for name in LIBRARY_FIELDS)} of the record of the linked scan is that '
+                         f'name, word for word: the credit names the library that the record names')
+        elif not any(PUBLIC_DOMAIN_BESIDE_A_LICENCE.search(quote['words']) for quote in own):
+            found.append(f'"notes" ({kind}): no words quoted from the plate\'s own page ("field") state the public domain: the sentence '
+                         f'says what the page states')
+        elif not any(item in quote['words'] for quote in own):
+            found.append(f'"notes" ({kind}): no words quoted from the plate\'s own page ("field") hold {item!r}, the name of the item '
+                         f'whose record is quoted: the note quotes the page\'s words that link the scan')
+    if set(note) - {'kind', 'library', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "library" and "quotes", and nothing else: no judgement on the licence\'s reach is '
+                     f'typed into a note: not who holds a right, not that the licence binds the plate or that it does not, and not '
+                     f'that the statement of the page is right')
+    return found
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -10752,6 +10865,9 @@ def notes_problems(record):
         elif kind == NAME_TIE_ACCOUNT:
             # The lettered name, its two readings, and the account's heading, line of names and words, quoted from ONE text of a scan.
             found += account_tie_problems(record, note, kinds)
+        elif kind == SOURCE_SCAN_LICENCE:
+            # The page's words on the public domain and its link to the scan, and the linked item's fields on the licence and on the library.
+            found += source_scan_licence_problems(record, note, kinds)
         elif kind == YEAR_PLATE_OR_VOLUME:
             # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
             found += year_plate_or_volume_problems(record, note, kinds)
@@ -10927,7 +11043,8 @@ def notes_credit(record):
              FIRM_LETTERED_ALONE: 'firm',
              SEX_BY_BOOK_ENTRY: 'name',
              ENGLISH_NAME_TIES: 'name',
-             NAME_TIE_ACCOUNT: 'name'}
+             NAME_TIE_ACCOUNT: 'name',
+             SOURCE_SCAN_LICENCE: 'library'}
     # A note that is without the one thing its kind may give (the role of a maker whom the print does not letter, where
     # the page does not say what that one did) gives the credit its kind alone, and the site has a wording for that.
     notes = [{'kind': note['kind'], **({given[note['kind']]: note[given[note['kind']]].strip()} if note['kind'] in given and given[note['kind']] in note else {}),
@@ -10954,6 +11071,8 @@ def notes_credit(record):
               **({'as': note['as']} if note['kind'] == SIGNATURE_IN_DOUBT else {}),
               # the scientific name that the plate's own volume gives the bird of the lettered name
               **({'latin': note['latin'].strip()} if note['kind'] == ENGLISH_NAME_TIES and text(note.get('latin')) else {}),
+              # the licence that the record of the scan a file's page links states, by its name and version, read from the quoted address
+              **({'licence': linked_scan_licence(note)} if note['kind'] == SOURCE_SCAN_LICENCE else {}),
               # the other bird that the older name was also used for, where the note of a name tied in two steps has one
               **({'another': note['another'].strip()} if note['kind'] == NAME_TIE_OLDER and text(note.get('another')) else {}),
               # whose line of the print could not be read, beside a line that was read: the credit says so, and names no page

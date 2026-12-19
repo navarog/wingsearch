@@ -3400,6 +3400,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `english-name-ties` | a leaf of a book, or of a volume of a journal, whose print letters the card's English name, where the text of its own volume gives the bird of that name another scientific name, a race's name, and has the card's scientific name nowhere | `name`, the lettered name, which is the card's English name; `latin`, the volume's scientific name for the bird, of three words; `readings`, the print's lettering twice, alike; `quotes`: words of ONE text of the scan of the plate's own volume, each as the record quotes it under `read.name`, which hold the English name beside `latin` and call the bird one of two races of one species, and the words of the page of Wikispecies for the card's scientific name that give the English name | "The print letters this bird …, which is this card's English name, and that name is what ties the plate to its card. The text of the plate's own volume gives the bird of that name another scientific name than this card's, …, and calls it one of two races of one species. This card's scientific name stands nowhere in that volume, as a machine read its scan, and no page that was read says that the volume's name is this card's bird." |
 | `colourist-not-told` | a leaf of a book whose own text says that its plates were printed as lithographs and names two who coloured them, without saying which of the two coloured this plate, where neither is lettered on it | `readings`, what each of two readers found lettered on the scan beside the picture, in plain words, with no name; `quotes`: words of a text of the scan of the plate's own book that say that the plates were printed as lithographs, and words of it that say that they were coloured and by whom, which name two and speak of no one plate | "The book says that its plates were printed as lithographs and coloured by one of two colourists, and does not say which of the two coloured this plate. Neither is lettered on it." |
 | `name-tie-account` | a file of Wikimedia Commons whose record ties the lettered name by the list of Wikispecies (`name-tie-list`), where the plate's own account in the same volume, read in the text of a scan as a machine read it, is headed with that name, says that the bird is the species that was described under the card's scientific name and lists that name, and takes the lettered name wider than the card's bird; the note stands beside the tie by the list, not in its place | the lettered name (`name`), which is the name of the note for the tie by the list, and the plate's lettering of it as each of two readers read it, alike; `quotes` of ONE text of a scan at the Internet Archive, four of which say what they give (`gives`): the heading of the account, whose words begin with the lettered name (`heading`), a line of its list of names that holds the card's scientific name (`names`), words of it that hold the card's scientific name and the lettered name (`says`), and words in which it takes the two names for one bird, with the last word of each (`wider`); the text is a row of a book in the fetch table | "The plate's own account in the same volume is headed …, the name the plate letters. It says that the bird is the species that was described under this card's scientific name, lists that name among its names, and holds the lettered name to be wider than this card's bird. The account was read in the text of a scan of the volume as a machine read it; the printed page itself was not read." |
+| `source-scan-licence` | a file of Wikimedia Commons whose page states the public domain and no licence, and links a scan of the volume at the Internet Archive whose record states a licence for the scan and names the library the scan is from; the plate stands on a ground of its own | the library (`library`), word for word as a quoted field `contributor` or `sponsor` of the item's record has it; `quotes` of the plate's own page, each with its field: words that state the public domain, and words that hold the item's name (the page's link to the scan); and of the record of ONE item at the Internet Archive, each with its field: its `licenseurl`, the address of one Creative Commons licence with its version, and its field for the library, and no other field of it; the record of the item is a row of a book in the fetch table | "The page of this plate states the public domain and no licence. Its Source field links a scan of the volume at the Internet Archive, and the record of that scan states the licence … for the scan and names … as the library the scan is from. The plate is made from the file of Wikimedia Commons alone, and its ground rests on what that file's own page gives." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -5704,6 +5705,47 @@ described under this card's scientific name and lists that name among its names,
 the lettered name to be wider than this card's bird, and that the account was read in the text
 of a scan as a machine read it and not on the printed page. It stands after the sentence of the
 tie by the list. No plate came in with the kind itself.
+### What the record of the scan that a file's page links says of a licence
+
+**`source-scan-licence`** (answered on 17 December 2026) is for a file of Wikimedia Commons
+whose page states the public domain and no licence, and whose record stands on a ground of its
+own. The page links a scan of the volume at the Internet Archive, and the record of that item
+states a licence for the scan and names the library the scan is from. The plate is made from
+the file of Wikimedia Commons alone. The place for what the record of a book says of rights
+beside its statement (`pageSays.alsoOnRights`) and the kind `record-rights-fields` are for the
+record of a leaf's own book, and `dedication-beside-ground` is for words of the plate's own
+page: this kind quotes the record of an item that the page links.
+
+```json
+"notes": [{ "kind": "source-scan-licence", "library": "<the library, as the item's record names it>",
+            "quotes": [{ "field": "Permission", "words": "<the page's words that state the public domain>" },
+                       { "field": "file history", "words": "<words of the page that hold the item's name: its link to the scan>" },
+                       { "in": "https://archive.org/metadata/<item>", "field": "licenseurl", "words": "<the address of the licence, word for word>" },
+                       { "in": "https://archive.org/metadata/<item>", "field": "contributor", "words": "<the library>" }] }]
+```
+
+The quotes are of two places and of no other. Of the plate's own page, each with its field:
+words that state the public domain, and words that hold the item's name. And of the record of
+ONE item at the Internet Archive, each with its field: its `licenseurl`, once, which is the
+address of one Creative Commons licence with its version, and its `contributor` or `sponsor`,
+which is the library word for word; no other field of that record is quoted, and no quote
+holds the sign of an address, because a field that holds an address or the account of a person
+is never quoted. What each refusal reads: a licence of the plate's own is looked for under
+`licence` and in the words of `pageSays.licence`, `read.licence` and `read.rights`, and a
+record with one is refused, as is a record that claims no ground and a page whose statement
+does not state the public domain. The import refuses the note on a leaf of a book and with
+anything typed into it: no judgement on the licence's reach is typed into a note.
+
+The credit is given the library and the licence by its name and version, which the import
+reads from the quoted address (`linked_scan_licence()`). Its sentence says what the page
+states, that the record of the linked scan states that licence for the scan, which library
+that record names, that the plate is made from the file of Wikimedia Commons alone, and that
+its ground rests on what that file's own page gives. It does not say who holds a right, that
+the licence binds the plate or that it does not, or that the statement of the page is right.
+**The note gives the record no ground and takes none away**: the record's ground is held by
+its own rules, as without the note. The import reads no fetch table: `test/plates.test.mjs`
+holds the item's record to being a row of a book in the table, and `check-fetched.py` holds
+each quoted field to the fetched record. No plate came in with the kind itself.
 ### A plate tied by the card's English name, whose own volume gives the bird another scientific name
 
 **`english-name-ties`** (answered on 17 December 2026) is for a leaf of a book, or of a volume

@@ -250,6 +250,7 @@ export type PlateNote =
   | { kind: 'english-name-ties', name: string, latin: string }
   | { kind: 'colourist-not-told' }
   | { kind: 'name-tie-account', name: string }
+  | { kind: 'source-scan-licence', licence: string, library: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -1351,6 +1352,16 @@ export const NOTE_COLOURIST_NOT_TOLD = phrase('The book says that its plates wer
 export const NOTE_NAME_TIE_ACCOUNT = phrase('The plate\'s own account in the same volume is headed {name}, the name the plate letters. It says that the bird is the species that was described under this card\'s scientific name, lists that name among its names, and holds the lettered name to be wider than this card\'s bird. The account was read in the text of a scan of the volume as a machine read it; the printed page itself was not read.')
 
 /**
+ * What the record of the scan that a file's page links says of a licence, beside the plate's own
+ * ground (answered on 17 December 2026): the page of the file states the public domain and no
+ * licence, and the record of the scan it links, at the Internet Archive, states a licence for the
+ * scan and names the library the scan is from. The sentence says no more: not who holds a right,
+ * and neither that the licence binds the plate nor that it does not.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_SOURCE_SCAN_LICENCE = phrase('The page of this plate states the public domain and no licence. Its Source field links a scan of the volume at the Internet Archive, and the record of that scan states the licence {licence} for the scan and names {library} as the library the scan is from. The plate is made from the file of Wikimedia Commons alone, and its ground rests on what that file\'s own page gives.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1565,6 +1576,8 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     case 'english-name-ties': return { text: NOTE_ENGLISH_NAME_TIES, place: '{name}', fill: note.name, second: { place: '{latin}', fill: note.latin } }
     case 'colourist-not-told': return { text: NOTE_COLOURIST_NOT_TOLD }
     case 'name-tie-account': return { text: NOTE_NAME_TIE_ACCOUNT, place: '{name}', fill: note.name }
+    // eslint-disable-next-line max-len
+    case 'source-scan-licence': return { text: NOTE_SOURCE_SCAN_LICENCE, place: '{licence}', fill: note.licence, second: { place: '{library}', fill: note.library } }
     default: return null
   }
 }

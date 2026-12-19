@@ -86,6 +86,7 @@ import {
   NOTE_RACE_NOT_TOLD_LETTERED,
   NOTE_COLOURIST_NOT_TOLD,
   NOTE_NAME_TIE_ACCOUNT,
+  NOTE_SOURCE_SCAN_LICENCE,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2586,6 +2587,34 @@ describe('historical plates', () => {
           expect(groundFacts(noted(byTheAccount), words => words === NOTE_NAME_TIE_ACCOUNT ? lost : words)).toEqual([told])
         })
       })
+      // What the record of the scan that a file's page links says of a licence, beside the plate's own ground (answered
+      // on 17 December 2026).
+      describe('what the record of the scan that a file\'s page links says of a licence', () => {
+        const ofTheScan: PlateNote = { kind: 'source-scan-licence', licence: 'CC BY-NC 3.0',
+          library: 'Natural History Museum Library, London' }
+        const told = 'The page of this plate states the public domain and no licence. Its Source field links a scan of the volume at '
+          + 'the Internet Archive, and the record of that scan states the licence CC BY-NC 3.0 for the scan and names Natural History '
+          + 'Museum Library, London as the library the scan is from. The plate is made from the file of Wikimedia Commons alone, and '
+          + 'its ground rests on what that file\'s own page gives.'
+
+        it('says what the page states, what the record of the linked scan states and of what, and on what the ground rests', () => {
+          expect(groundFacts(noted(ofTheScan), english)).toEqual([told])
+          expect(NOTE_SOURCE_SCAN_LICENCE.match(/\{\w+\}/g)).toEqual(['{licence}', '{library}'])
+        })
+
+        it('has no judgement on the reach of the scan\'s licence', () => {
+          expect(NOTE_SOURCE_SCAN_LICENCE).not
+            .toMatch(/binds?|applies to the plate|does not apply|holds? (?:the|a) (?:copy)?right|may be used/)
+        })
+
+        it('puts the licence and the library where a language has their places, and is English where a place is lost', () => {
+          const german = 'Der Datensatz des verlinkten Scans nennt {library} und die Lizenz {licence}.'
+          expect(groundFacts(noted(ofTheScan), words => words === NOTE_SOURCE_SCAN_LICENCE ? german : words))
+            .toEqual(['Der Datensatz des verlinkten Scans nennt Natural History Museum Library, London und die Lizenz CC BY-NC 3.0.'])
+          const lost = 'Der Datensatz des verlinkten Scans nennt die Lizenz {licence}.'
+          expect(groundFacts(noted(ofTheScan), words => words === NOTE_SOURCE_SCAN_LICENCE ? lost : words)).toEqual([told])
+        })
+      })
       // The kind for a printed name that the scan cuts off (answered on 17 December 2026).
       describe('a printed name that the scan cuts off', () => {
         const cutOff: PlateNote = { kind: 'printed-name-cut-off', heading: 'Threskiornis strictipennis, White Ibis',
@@ -3332,7 +3361,8 @@ describe('historical plates', () => {
           'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off',
           'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use',
           'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone',
-          'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told', 'name-tie-account']
+          'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told', 'name-tie-account',
+          'source-scan-licence']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)
