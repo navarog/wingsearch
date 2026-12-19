@@ -261,6 +261,7 @@ export type PlateNote =
   | { kind: 'figure-by-page-note', figure: string }
   | { kind: 'sex-and-age-not-said' }
   | { kind: 'name-tie-species-file', lettered: string, filed: string, says: string }
+  | { kind: 'english-name-lettered', name: string, latin: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -1456,6 +1457,18 @@ export const NOTE_SEX_AND_AGE_NOT_SAID = phrase('Nothing lettered on the scan an
 export const NOTE_NAME_TIE_SPECIES_FILE = phrase('The plate letters this bird {lettered}. The page of this plate files it under {filed}, which the site\'s own species file takes for this card\'s bird. Against that tie: this card\'s scientific name stands nowhere on that page; of that name the species file says “{says}”; and one category alone ties the lettered name to that species, a category of a wiki that volunteers write.')
 
 /**
+ * A print that letters this card's own English name, on a page that names no bird (answered on
+ * 19 December 2026): `name` is the English name as the plate letters it and `latin` the other
+ * Latin name the plate letters beside it, of which one word was read with a doubt. The English
+ * name is what ties the plate to this card: the page of the plate gives it no name of a bird,
+ * and no page that was read gives this card's scientific name for the plate. The sentence says
+ * so, and never that the other Latin name is this card's bird, which bird it means or how old
+ * it is. Such a credit has no `printedName`: this sentence gives the other Latin name.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_ENGLISH_NAME_LETTERED = phrase('The plate letters this card\'s English name, {name}, and that name is what ties the plate to this card. Beside it the plate letters another Latin name, {latin}, of which one word was read with a doubt. The page of this plate gives it no name of a bird, and no page that was read gives this card\'s scientific name for the plate.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1686,6 +1699,8 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     case 'sex-and-age-not-said': return { text: NOTE_SEX_AND_AGE_NOT_SAID }
     // eslint-disable-next-line max-len
     case 'name-tie-species-file': return { text: NOTE_NAME_TIE_SPECIES_FILE, place: '{lettered}', fill: note.lettered, second: { place: '{filed}', fill: note.filed }, third: { place: '{says}', fill: note.says } }
+    // eslint-disable-next-line max-len
+    case 'english-name-lettered': return { text: NOTE_ENGLISH_NAME_LETTERED, place: '{name}', fill: note.name, second: { place: '{latin}', fill: note.latin } }
     default: return null
   }
 }

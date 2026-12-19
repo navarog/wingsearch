@@ -2701,7 +2701,20 @@ SEX_AND_AGE_NOT_SAID = 'sex-and-age-not-said'
 # that species for the card's bird, and what speaks against the tie; it never says that the lettered name is the
 # card's bird.
 NAME_TIE_SPECIES_FILE = 'name-tie-species-file'
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE, SEX_BY_BOOK_ENTRY, RECORD_RIGHTS_FIELDS, AUTHOR_NO_MAKER, ENGLISH_NAME_TIES, COLOURIST_NOT_TOLD, NAME_TIE_ACCOUNT, SOURCE_SCAN_LICENCE, SECOND_LINE_NOT_READ, SECOND_FIGURE_NOT_NAMED, SEX_SIGN_NOT_QUOTED, FILE_PUT_BACK, LETTERING_NOT_QUOTED, FIGURE_BY_PAGE_NOTE, SEX_AND_AGE_NOT_SAID, NAME_TIE_SPECIES_FILE)
+# A print that letters the card's own English name, on a page that names no bird (answered on 19 December 2026), for
+# a file of Wikimedia Commons. The plate letters the card's English name, alike and for certain in two readings, and
+# beside it another Latin name of which the readings give one word with a doubt; the page of the file names no bird,
+# in no field and in no category, and no page that was read gives the card's scientific name for the plate.
+# ENGLISH_NAME_TIES, the nearest kind, is for a leaf of a book whose own volume gives the bird of the lettered name a
+# race's name of three words and calls it one of two races of one species. The note has the English name and the
+# other Latin name, each as two readers read it and as the record quotes it as read on the plate, and the one word
+# of the Latin name that was read with a doubt; it quotes no page. Its sentence says that the English name is what
+# ties the plate to its card, which other Latin name the plate letters and that a word of it was read with a doubt,
+# that the page gives the plate no name of a bird and that no page that was read gives the card's scientific name
+# for the plate; it never says that the other Latin name is the card's bird, which bird it means or how old it is.
+# The credit of such a record leaves "printedName" out: the note's own sentence gives the other Latin name.
+ENGLISH_NAME_LETTERED = 'english-name-lettered'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE, SEX_BY_BOOK_ENTRY, RECORD_RIGHTS_FIELDS, AUTHOR_NO_MAKER, ENGLISH_NAME_TIES, COLOURIST_NOT_TOLD, NAME_TIE_ACCOUNT, SOURCE_SCAN_LICENCE, SECOND_LINE_NOT_READ, SECOND_FIGURE_NOT_NAMED, SEX_SIGN_NOT_QUOTED, FILE_PUT_BACK, LETTERING_NOT_QUOTED, FIGURE_BY_PAGE_NOTE, SEX_AND_AGE_NOT_SAID, NAME_TIE_SPECIES_FILE, ENGLISH_NAME_LETTERED)
 # The kinds of note on a year: a record has the first alone, and the last three stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN, YEAR_PLATE_OR_VOLUME)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -11387,6 +11400,126 @@ def species_file_credit(record, note):
     line = species_line(text(record.get('scientific'))) or {}
     return {'lettered': f'{text(note.get("title"))}, {text(note.get("name"))}', 'filed': species_taken(line),
             'says': species_says(line, text(record.get('scientific')))}
+def english_name_lettered(record):
+    """The record's note for a print that letters the card's own English name on a page that names no bird
+    (ENGLISH_NAME_LETTERED), or None."""
+    notes = record.get('notes')
+    return next((note for note in notes if isinstance(note, dict) and note.get('kind') == ENGLISH_NAME_LETTERED), None) if isinstance(notes, list) else None
+
+
+def printed_name_credit(record):
+    """What the credit gets of the name the record gives as the one the plate prints ("printedName"). Under a plate
+    that its lettered English name ties (ENGLISH_NAME_LETTERED) it gets none: the site's sentence for a printed name,
+    "The plate names this bird ...", says that the printed name is a name of the card's bird, which no page that was
+    read says of such a plate; the note's own sentence gives the other Latin name that the plate letters."""
+    return None if english_name_lettered(record) else record.get('printedName')
+
+
+def english_name_lettered_problems(record, note, kinds):
+    """A print that letters the card's own English name, on a page that names no bird (ENGLISH_NAME_LETTERED, answered
+    on 19 December 2026), for a file of Wikimedia Commons.
+
+    "name" is the card's English name as the plate letters it: letter for letter the card's name, the case of its
+    letters aside, and the whole of one line that the record quotes as read on the plate ("read.name", "on": "plate").
+    "readings" are that lettering as each of two readers read it, alike and for certain: each is "name" itself, with
+    no mark of a doubt. "latin" is the other Latin name that the plate letters beside it, the whole of one line that
+    the record quotes as read on the plate, and no name of the card; "latinReadings" are that line as each of the two
+    readers read it, alike; and "doubted" is the one word of it that the readings give with a doubt. The note quotes
+    no page: no page that was read gives the plate a name.
+
+    What each refusal reads. That the page of the plate names a bird is looked for where a record keeps what its page
+    says of the bird's name: in every entry of "read.name" that is of the file's own page (neither "on" nor "in"), a
+    category among them. A quote of a fetched page that gives the card's scientific name is looked for in every entry
+    of "read.name" that names a page ("in"), but for the page Wikispecies has for the card's scientific name: that
+    page is the species' own, it gives the name whatever plate is asked of, and of the plate it says nothing. A
+    sentence that says that the other Latin name is the card's bird, or how old that name is, is looked for in every
+    field of the note beyond its form. The name the record gives as the one the plate prints ("printedName") is held
+    to "latin", and the credit of such a record leaves it out (printed_name_credit()).
+
+    The credit is given the lettered English name and the other Latin name. Its sentence says that the plate letters
+    this card's English name and that this name is what ties the plate to its card, which other Latin name the plate
+    letters beside it and that a word of that name was read with a doubt, that the page of the plate gives it no name
+    of a bird, and that no page that was read gives this card's scientific name for the plate. It never says that the
+    other Latin name is the card's bird, which bird it means or how old it is. That the fetched page of the plate
+    holds neither name of the card is held by the check of the fetched files, which reads it."""
+    kind, found = note['kind'], []
+    name, latin, doubted = text(note.get('name')), text(note.get('latin')), text(note.get('doubted'))
+    scientific, bird = text(record.get('scientific')), text(record.get('bird'))
+    read_name = [entry for entry in (record.get('read') or {}).get('name') or [] if isinstance(entry, dict)]
+    on_the_plate = [text(entry.get('words')) for entry in read_name if entry.get('on') == 'plate']
+    if from_a_book(record):
+        found.append(f'"notes" ({kind}): the note is for a file of {COMMONS} whose own page names no bird; a leaf of a book that letters '
+                     f'the card\'s English name is tied by the text of its own volume ("{ENGLISH_NAME_TIES}", "{NAME_TIE_BOOK}")')
+    # The page names no bird at all, in no field and in no category.
+    of_the_page = [entry for entry in read_name if 'on' not in entry and 'in' not in entry]
+    if of_the_page:
+        found.append(f'"notes" ({kind}): the page of the plate names a bird: "read.name" quotes its own page '
+                     f'({text(of_the_page[0].get("field")) or "no field"}: {text(of_the_page[0].get("words"))!r}): then the page\'s own words '
+                     f'tie the plate, or one other page does ("{NAME_TIE_PAGE}", "{NAME_TIE_CATEGORY}", "{NAME_TIE_PAGE_NAME}"), and this '
+                     f'note is for a page that names no bird at all, in no field and in no category')
+    page = WIKISPECIES + scientific.replace(' ', '_')
+    gives = [entry for entry in read_name if text(entry.get('in')) and text(entry.get('in')) != page
+             and scientific and plain(scientific) in plain(text(entry.get('words')))]
+    if gives:
+        found.append(f'"notes" ({kind}): a fetched page gives the card\'s scientific name, {scientific} ("read.name", "in": '
+                     f'{text(gives[0].get("in"))}): then that page ties the plate by a scientific name, and this note is for a plate that '
+                     f'no page that was read gives the card\'s scientific name for')
+    # The English name: the card's own, letter for letter, in two readings that give it alike and for certain.
+    readings = note.get('readings')
+    if not name:
+        found.append(f'"notes" ({kind}): "name", the card\'s English name as the plate letters it, which the credit gives')
+    elif name.casefold() != bird.casefold():
+        found.append(f'"notes" ({kind}): "name" is {note["name"]!r}, which is not the card\'s English name, {bird!r}, letter for letter, '
+                     f'the case of its letters aside: an English name that differs in a letter ties no plate to this card')
+    elif not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
+        found.append(f'"notes" ({kind}): "readings", the plate\'s lettering of the English name as each of two readers read it: two readings')
+    elif any(DOUBT_MARK.search(text(reading)) for reading in readings):
+        found.append(f'"notes" ({kind}): a reading of the English name has a mark of a doubt ({readings[0]!r} and {readings[1]!r}): the '
+                     f'note is for a name that both readings give for certain; a name that only one reading gives for certain ties no '
+                     f'plate to its card')
+    elif any(text(reading) != name for reading in readings):
+        found.append(f'"notes" ({kind}): the two readings do not both give {name!r} ({readings[0]!r} and {readings[1]!r}): the note is for '
+                     f'an English name that two readers read alike, letter for letter')
+    elif name not in on_the_plate:
+        longer = [words for words in on_the_plate if name.casefold() in words.casefold()]
+        found.append(f'"notes" ({kind}): the lettering quoted as read on the plate holds {name!r} only as a part of a longer lettered name '
+                     f'({longer[0]!r}): a longer name is another name, and it is not the card\'s English name' if longer else
+                     f'"notes" ({kind}): "read.name" quotes no line of the plate ("on": "plate") that is {name!r}: the name the credit '
+                     f'gives is a line the record quotes as read on the plate')
+    # The other Latin name beside it: quoted as read on the plate, no name of the card, one word of it read with a doubt.
+    others = note.get('latinReadings')
+    if not latin:
+        found.append(f'"notes" ({kind}): "latin", the other Latin name that the plate letters beside the English name, which the credit gives')
+    elif latin not in on_the_plate:
+        found.append(f'"notes" ({kind}): "read.name" quotes no line of the plate ("on": "plate") that is {latin!r}: the other Latin name '
+                     f'the credit gives is a line the record quotes as read on the plate')
+    elif scientific and holds_name(latin, scientific):
+        found.append(f'"notes" ({kind}): "latin" ({latin!r}) holds the card\'s scientific name, {scientific}: a plate that letters it is '
+                     f'tied by its own lettering, and the note is left out')
+    elif not (isinstance(others, list) and len(others) == 2 and all(text(reading) == latin for reading in others)):
+        found.append(f'"notes" ({kind}): "latinReadings", the line with the other Latin name as each of two readers read it: two readings, '
+                     f'each {latin!r}')
+    elif not doubted or doubted not in latin.split():
+        found.append(f'"notes" ({kind}): "doubted", the one word of {latin!r} that the readings give with a doubt: the sentence says that '
+                     f'a word of that name was read with a doubt')
+    if 'nameOfAnother' in record or ('printedName' in record and latin
+                                     and plain(text(record.get('printedName'))) not in (plain(latin), plain(re.sub(r'\s*\([^()]*\)\s*$', '', latin)))):
+        found.append(f'"notes" ({kind}): the record gives another name as the one the plate prints '
+                     f'("{"nameOfAnother" if "nameOfAnother" in record else "printedName"}"): beside this note it is the other Latin name, '
+                     f'{latin!r}, with or without what stands in brackets after it, or it is left out')
+    beside = [other for other in NAMES_TIED_TO_THE_BIRD + (RACE_NOT_TOLD, NAME_WORD_UNSURE, NAME_TIE_PIECES, NAME_TIE_CATALOGUE_PLATE,
+                                                           PRINTED_NAME_CUT_OFF, NAME_TIE_FIGURE_NUMBER, ENGLISH_NAME_TIES,
+                                                           NAME_TIE_SPECIES_FILE) if other in kinds]
+    if beside:
+        found.append(f'"notes" ({kind}): one note on how the plate\'s name is tied: beside "{beside[0]}" this note is left out')
+    if ANOTHER_BIRD in kinds:
+        found.append(f'"notes" ({kind}): a plate whose own page says that it shows another bird than the card\'s ("{ANOTHER_BIRD}") is '
+                     f'tied to the card by no name')
+    if set(note) - {'kind', 'name', 'readings', 'latin', 'latinReadings', 'doubted'}:
+        found.append(f'"notes" ({kind}): the kind, "name", "readings", "latin", "latinReadings" and "doubted", and nothing else: no page '
+                     f'is quoted, and no sentence that says that the other Latin name is the card\'s bird, which bird it means or how old '
+                     f'it is, is typed into a note')
+    return found
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -11828,6 +11961,9 @@ def notes_problems(record):
         elif kind == NAME_TIE_SPECIES_FILE:
             # The lettered name and title, the page's description and its one category of a bird, and the card's line of the site's own species file.
             found += name_tie_species_file_problems(record, note, kinds)
+        elif kind == ENGLISH_NAME_LETTERED:
+            # The card's English name and the other Latin name as the plate letters them, on a page that names no bird.
+            found += english_name_lettered_problems(record, note, kinds)
         elif kind == YEAR_PLATE_OR_VOLUME:
             # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
             found += year_plate_or_volume_problems(record, note, kinds)
@@ -12043,6 +12179,8 @@ def notes_credit(record):
               **({'versions': str(len(note['entries']))} if note['kind'] == FILE_PUT_BACK else {}),
               # the title and the name the plate letters, the species under which its page files it and what the site's own species file says of the card's scientific name
               **(species_file_credit(record, note) if note['kind'] == NAME_TIE_SPECIES_FILE else {}),
+              # the card's English name as the plate letters it, and the other Latin name that the plate letters beside it
+              **({'name': text(note.get('name')), 'latin': text(note.get('latin'))} if note['kind'] == ENGLISH_NAME_LETTERED else {}),
               # the other bird that the older name was also used for, where the note of a name tied in two steps has one
               **({'another': note['another'].strip()} if note['kind'] == NAME_TIE_OLDER and text(note.get('another')) else {}),
               # whose line of the print could not be read, beside a line that was read: the credit says so, and names no page
@@ -12365,7 +12503,8 @@ def credit(record):
         # A name the plate's book gives the bird that was first given to another bird: the credit says so.
         'nameOfAnother': record.get('nameOfAnother'),
         # The name the plate itself prints for its bird, where that is an older name or a race's: the credit says it.
-        'printedName': record.get('printedName'),
+        # Not under a plate that its lettered English name ties (answered on 19 December 2026): printed_name_credit().
+        'printedName': printed_name_credit(record),
         # What the plate shows of its bird where the sheet letters no word for it: the credit has a sentence for it.
         'shows': shows_credit(record),
         # What is not known of the plate, or is so of it and has to be said: the credit has a sentence for each kind.
@@ -12504,7 +12643,7 @@ def summary(record):
         rests = f"{ground}: latest year {evidence['latest']}{place}{painter}{rights}"
     if record.get('nameOfAnother'):
         rests += f"; the name {record['nameOfAnother']} was first given to another bird"
-    if record.get('printedName'):
+    if printed_name_credit(record):
         rests += f"; the plate names the bird {record['printedName']}"
     if record.get('edit'):
         rests += ' | edited: ' + ', '.join(edited_words(record['edit']['ops']))

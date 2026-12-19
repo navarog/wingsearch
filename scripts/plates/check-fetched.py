@@ -1017,6 +1017,26 @@ def main():
                                 f'the note says that the card\'s scientific name stands nowhere on the page of the plate, and a page '
                                 f'that has it ties the plate by its own words ({address})')
 
+    # A note on a print that letters the card's own English name, on a page that names no bird
+    # ("english-name-lettered", answered on 19 December 2026), says that the page of the plate gives it no name of a
+    # bird. So the fetched page of the plate holds neither name of the card, the scientific or the English one.
+    named_by_no_page = 0
+    for key, record in records.items():
+        for note in record.get('notes') or []:
+            if not isinstance(note, dict) or note.get('kind') != 'english-name-lettered':
+                continue
+            address = ((record.get('fetched') or {}).get('page') or {}).get('address')
+            if by_address.get(address) is None:
+                continue    # the missing file is named above
+            words = squash(page_words(by_address[address].read_bytes())).lower()
+            named_by_no_page += 1
+            for name in (str(record.get('scientific', '')), str(record.get('bird', ''))):
+                times = words.count(squash(name).lower()) if squash(name) else 0
+                if times:
+                    problems.append(f'{key} notes (english-name-lettered): the fetched page has {name!r} {times} times: the note says '
+                                    f'that the page of the plate gives it no name of a bird, and a page that has a name of the card '
+                                    f'ties the plate by its own words ({address})')
+
     words_of, fields_of, checked = {}, {}, 0
     for who, address, words, field in quotes(records, decisions):
         if address not in by_address:
@@ -1313,7 +1333,8 @@ def main():
           + (f' {in_the_account} lines that notes quote from the list of names of an account of a book stand in that account.' if in_the_account else '')
           + (f' {one_entry} texts that notes quote for the sex of a specimen figured hold the lettered name once.' if one_entry else '')
           + (f' {nowhere} texts of a volume that notes quote for a plate tied by its card\'s English name hold the card\'s scientific name nowhere.' if nowhere else '')
-          + (f' {nowhere_on_pages} pages of plates whose name the site\'s own species file ties hold the card\'s scientific name nowhere.' if nowhere_on_pages else ''))
+          + (f' {nowhere_on_pages} pages of plates whose name the site\'s own species file ties hold the card\'s scientific name nowhere.' if nowhere_on_pages else '')
+          + (f' {named_by_no_page} pages of plates that the English name they letter ties hold neither name of the card.' if named_by_no_page else ''))
 
 
 if __name__ == '__main__':

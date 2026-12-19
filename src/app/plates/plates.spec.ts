@@ -95,6 +95,7 @@ import {
   NOTE_FIGURE_BY_PAGE_NOTE,
   NOTE_SEX_AND_AGE_NOT_SAID,
   NOTE_NAME_TIE_SPECIES_FILE,
+  NOTE_ENGLISH_NAME_LETTERED,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2851,6 +2852,37 @@ describe('historical plates', () => {
           expect(groundFacts(noted(filed), words => words === NOTE_NAME_TIE_SPECIES_FILE ? lost : words)).toEqual([told])
         })
       })
+      // A print that letters this card's own English name, on a page that names no bird (answered on
+      // 19 December 2026).
+      describe('a print that letters the card\'s own English name, on a page that names no bird', () => {
+        const lettered: PlateNote = { kind: 'english-name-lettered', name: 'EXAMPLE BIRD', latin: 'Avis exemplaris (Gm.)' }
+        const told = 'The plate letters this card\'s English name, EXAMPLE BIRD, and that name is what ties the plate to this card. '
+          + 'Beside it the plate letters another Latin name, Avis exemplaris (Gm.), of which one word was read with a doubt. '
+          + 'The page of this plate gives it no name of a bird, and no page that was read gives this card\'s scientific name for the plate.'
+
+        it('says that the English name is the tie, which other Latin name the plate letters, and that no page names the bird', () => {
+          expect(groundFacts(noted(lettered), english)).toEqual([told])
+          expect(NOTE_ENGLISH_NAME_LETTERED.match(/\{\w+\}/g)).toEqual(['{name}', '{latin}'])
+        })
+
+        it('does not say that the other Latin name is this card\'s bird, which bird it means or how old it is', () => {
+          expect(NOTE_ENGLISH_NAME_LETTERED).not.toMatch(/is this card's bird|names this bird|older|earlier|former|synonym|Wikispecies/)
+          expect(NOTE_ENGLISH_NAME_LETTERED)
+            .toMatch(/that name is what ties the plate to this card\. .*one word was read with a doubt\. .*no name of a bird/)
+        })
+
+        it('stands without the sentence for a printed name, which such a credit does not have', () => {
+          expect(groundFacts(noted(lettered), english).join(' ')).not.toContain('The plate names this bird')
+        })
+
+        it('puts the two where a language has them, and is English where a place is lost', () => {
+          const german = 'Die Tafel trägt den englischen Namen {name}; daneben {latin}, ein Wort davon unsicher gelesen.'
+          expect(groundFacts(noted(lettered), words => words === NOTE_ENGLISH_NAME_LETTERED ? german : words))
+            .toEqual(['Die Tafel trägt den englischen Namen EXAMPLE BIRD; daneben Avis exemplaris (Gm.), ein Wort davon unsicher gelesen.'])
+          const lost = 'Die Tafel trägt den englischen Namen {name}.'
+          expect(groundFacts(noted(lettered), words => words === NOTE_ENGLISH_NAME_LETTERED ? lost : words)).toEqual([told])
+        })
+      })
       // The kind for a printed name that the scan cuts off (answered on 17 December 2026).
       describe('a printed name that the scan cuts off', () => {
         const cutOff: PlateNote = { kind: 'printed-name-cut-off', heading: 'Threskiornis strictipennis, White Ibis',
@@ -3599,7 +3631,7 @@ describe('historical plates', () => {
           'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone',
           'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told', 'name-tie-account',
           'source-scan-licence', 'second-line-not-read', 'second-figure-not-named', 'sex-sign-not-quoted', 'file-put-back',
-          'lettering-not-quoted', 'figure-by-page-note', 'sex-and-age-not-said', 'name-tie-species-file']
+          'lettering-not-quoted', 'figure-by-page-note', 'sex-and-age-not-said', 'name-tie-species-file', 'english-name-lettered']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)
