@@ -667,6 +667,22 @@ which the test brings about with a list of languages of its own ([made-up-langua
 must ask for no script's font either:
 its button is drawn by the font of the names,
 and so are the characters of its sentence that the names have.
+**The sentence is asked about stretch by stretch, and its whole count is not asked** (`drawnInStretches`).
+The test cuts the sentence where the characters that the font of the names holds end and begin,
+and each stretch that the font holds has to be drawn by that font and by nothing else,
+a glyph a character where the family is cut.
+The browser's account of a text is a count of glyphs a font, and it counts a box as a glyph.
+A character that no font of the page or of the device has is drawn as the box of the first font the browser tried for the character's run of the text,
+and it tries a face of the site for a run as soon as the face's range holds one character of the run.
+The test's own Japanese sentence has kana and a kanji that the font of the names lacks, and it ends in a full stop that the font holds since two sentences of the list brought it.
+So on a device without a font for kana the three kana before the full stop are the box of the font of the names,
+and the font's count for the whole sentence is 7 where a device with such a font counts 4.
+The cut is made in the sentence's own text and taken back:
+its one text node is cut at the stretches' borders and each part put into a plain `span`,
+which changes nothing of what is drawn,
+because a browser shapes the text of neighbouring plain spans as one run;
+the test holds that by the stretches' glyphs adding up to the sentence's own,
+font by font.
 The picker's own button names another language on a page of another language at one time only: while the file of the language that was asked for is on its way.
 One test holds the Japanese file back,
 so that the page is English and the button says 日本語,
@@ -723,6 +739,41 @@ The other half was tried there with a stand-in:
 two static files of the family under a fontconfig file of the run's own (`FONTCONFIG_FILE=<file> npx playwright test e2e/script-fonts.spec.ts`),
 with which every test passes and no page asks for the script's file.
 With such a copy of one weight a text at weight 700 is no heavier than at 400, so the test of the weights compares a text at 700 with a text at 400 only where the site's file draws both.
+**Nor does a test rest on the device having a font for a script.**
+The machines the tests were written on have fonts of their own for kana,
+Han characters,
+Thai and Devanagari,
+and the workflow's machine draws a kana or a kanji that no font of the site holds as a box.
+A device of that kind is made with a fontconfig file of the run's own that names one folder of Latin fonts and nothing else,
+a `<dir>`,
+a `<cachedir>` and no `<include>` of the machine's configuration:
+`FONTCONFIG_FILE=<file> fc-list :lang=ja` then lists nothing,
+and so it is for `ko`,
+`zh-cn`,
+`zh-tw`,
+`th` and `hi`.
+With `FONTCONFIG_FILE=<file> npx playwright test e2e/script-fonts.spec.ts` every test of the file passes there as well.
+**What the browser's account cannot tell on such a device is a box from a glyph.**
+A box is counted under the first font the browser tried,
+which is a face of the site where the list of families names a face without a `unicode-range`,
+as the lists of the title faces do,
+or where the run holds a character of a face's range.
+So the two tests that count a family's glyphs beside a character that can be a box count where the count is the same on both kinds of device.
+The line that offers a language counts by stretches (above).
+The test of a letter that a language's line names as left to the device counts the family's glyphs in the page's heading and in the name the card prints,
+and in no other text that holds the letter:
+it counts in a text whose list of families has a face without a `unicode-range` before the script's family,
+which it reads from the stylesheets,
+and fails where fewer than two texts of the page are such.
+There the box of the letter is the title face's, and the family's glyphs are the rest of the name on every device.
+In a text set in a text face the first font the browser tries for the letter is the script's family itself,
+whose range holds the letter,
+so on a device without a font for the letter the box would be counted as the family's.
+The flavour text of some birds holds such a letter as the bird's name does:
+with the test pointed at such a bird,
+a count made in every text of the page was one too many in the flavour text on a device with Latin fonts alone,
+and right on a device with a font for the letter.
+**A test that counts a family's glyphs in a text is run once in such a browser before it is handed over.**
 
 [marks-over-letters.spec.ts](marks-over-letters.spec.ts) is about where the mark of a letter is drawn.
 A reader of the Kea's page saw "Maōri" where the text says "Māori".

@@ -7178,6 +7178,9 @@ on the list and on a card's page;
 the open picker,
 and a line that offers such a language on an English page,
 add the font of the languages' names and no script's font;
+the sentence of such a line is asked about stretch by stretch,
+and each stretch that the font of the names holds is drawn by that font alone,
+on a device that has a font for the characters beside it and on one that has none;
 the picker's button that names such a language on a page that is still English,
 its language's file held back,
 is drawn by the font of the names and asks for no script's font;
@@ -17262,6 +17265,27 @@ Hindi has Noto Sans Devanagari, from `@fontsource-variable/noto-sans-devanagari`
   and a visitor whose worker has never seen a Japanese page with a connection gets the device's font,
   as before.
   The font of the names is left to the visit in the same way.
+- **To the browser's account a box is a glyph, and a test counts a font's glyphs only where a box beside them changes nothing.**
+  The browser tests ask the browser which fonts drew a text, and the answer is a count of glyphs a font.
+  A character that no font of the page or of the device has is drawn as a box, and the box is that of the first font the browser tried for the character's run of the text.
+  It tries a face of the site for a run as soon as the face's range holds one character of the run, and a face without a range for every run.
+  So a font's count for a whole text is the number of its own characters only on a device that has a font for every other character of the text.
+  The machines the tests are written on have fonts of their own for kana and Han characters, and the workflow's machine draws a kana or a kanji that no font of the site holds as a box.
+  The line that offers Japanese showed it.
+  The test's own sentence has kana that the font of the names lacks, before a full stop that the font holds since two sentences of the list brought it.
+  On a device with a font for kana the font of the names drew 4 glyphs of that sentence, and on one without it drew 7: its own box for the three kana before the full stop.
+  Nothing a visitor sees was wrong:
+  every sentence of the list is drawn whole by the font of the names on both kinds of device,
+  and no sentence of the list holds a character of its script that the font lacks.
+  The test asks about the sentence stretch by stretch now (`drawnInStretches` in `e2e/script-fonts.spec.ts`), and a stretch that the font holds is the font's on every device.
+  The test of a letter that a language's line names counts the family's glyphs in the page's heading and in the name the card prints,
+  where the box of the letter is a title face's,
+  and in no text set in a text face,
+  where the box would be the family's own.
+  **What the account cannot tell on a device without a font for a script is a box inside a stretch that a font holds**,
+  for a character that the font's rule has lost:
+  `test/fonts.test.mjs` holds the rule's range to the file's characters on every machine.
+  **A test that counts a family's glyphs in a text is run once in a browser that has Latin fonts alone before it is handed over**: `e2e/README.md` says how such a browser is made.
 - **What a Japanese page looks like with it** was looked at in the tests' browser alone:
   a name and a heading are bold where the device's font drew them at its one weight,
   and the texts are Noto Sans JP's letters.

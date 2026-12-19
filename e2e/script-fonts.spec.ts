@@ -34,6 +34,12 @@ import { fromOwnServer } from './own-server'
 // with its own copy and asks for no file (`local()` stands first in the rule), and each test asks
 // the browser whether this one does. Which font drew a text is the browser's own account of what it
 // painted (DevTools' "Rendered Fonts").
+//
+// Nor does a test rest on the device having a font for a script. The browser's account counts a
+// box as a glyph of the font the box is taken from, which can be a font of the site. So a font's
+// glyphs are counted only where the count is the same with a box beside them: stretch by stretch
+// in the line that offers a language (drawnInStretches), and in a text with a title face before
+// the script's family in the test of a letter that a language's line names.
 
 interface Face { family: string, languages: string[], file: string, range: string, cut: boolean, typed?: string, line?: string }
 const RECORD = JSON.parse(readFileSync(join('scripts', 'fonts', 'script-faces.json'), 'utf8')) as {
@@ -64,6 +70,11 @@ const familyOf = (rule: string) => rule.split(/[;{]/).map(part => part.split(':'
 const JOST_FILES = [...readFileSync(join('src', '_fonts.scss'), 'utf8').matchAll(/@font-face\s*\{[^}]*\}/g)]
   .filter(([rule]) => familyOf(rule) === 'Jost')
   .flatMap(([rule]) => [...rule.matchAll(/url\(['"]?[^'")]*?([^/'")]+\.woff2)['"]?\)/g)].map(found => found[1]))
+// The families of the site that have a face without a `unicode-range`: a browser tries such a
+// face for every run of a text set in a list that names it, whatever the run's characters are.
+const WHOLE_FACES = new Set(['styles.scss', '_fonts.scss']
+  .flatMap(sheet => [...readFileSync(join('src', sheet), 'utf8').replace(/^\s*\/\/.*$/gm, '').matchAll(/@font-face\s*\{[^}]*\}/g)])
+  .filter(([rule]) => !/unicode-range/.test(rule)).map(([rule]) => familyOf(rule)))
 
 /** 'U+3000-30FF, U+FF00-FFEF' as pairs of code points, both ends included. */
 const pairsOf = (range: string) => range.split(',').map(part => part.trim().replace(/^U\+/i, '').split('-').map(end => parseInt(end, 16)))
@@ -207,6 +218,8 @@ interface Piece {
   text: string
   /** The first family of the element's list of families. */
   first: string
+  /** The element's list of families, in its order. */
+  stack: string[]
   weight: string
   style: string
   /** The fonts the browser drew that text with: a file of the site (`own`) or a font of the device. */
@@ -232,10 +245,12 @@ async function drawn(page: Page, scope: string): Promise<Piece[]> {
         if (!range.getClientRects().length || !el.checkVisibility({ visibilityProperty: true })) continue
         seen.add(el)
         el.setAttribute('data-script-fonts', String(found.length))
+        const stack = style.fontFamily.split(',').map(family => family.trim().replace(/^["']|["']$/g, ''))
         found.push({
           what: `${describe(el.parentElement)} > ${describe(el)}`,
           text: [...el.childNodes].filter(child => child.nodeType === Node.TEXT_NODE).map(child => child.textContent).join(''),
-          first: style.fontFamily.split(',')[0].trim().replace(/^["']|["']$/g, ''),
+          first: stack[0],
+          stack,
           weight: style.fontWeight,
           style: style.fontStyle,
         })
@@ -268,6 +283,69 @@ async function fontsOf(page: Page, selector: string): Promise<Piece['fonts']> {
   const { fonts } = await cdp.send('CSS.getPlatformFontsForNode', { nodeId })
   await cdp.detach()
   return fonts.map(font => ({ family: font.familyName, own: font.isCustomFont, glyphs: font.glyphCount }))
+}
+
+/** One stretch of an element's text: its characters, whether `held` is true of them, and the fonts that drew it. */
+interface Stretch { text: string, held: boolean, fonts: Piece['fonts'] }
+
+/**
+ * The fonts the browser says drew an element's text, stretch by stretch: the text is cut wherever
+ * `held` turns from true to false or back, and the browser is asked about each stretch by itself.
+ *
+ * The browser's account of an element counts each font's glyphs and does not say which characters
+ * they stand for, and it counts a box as a glyph. A character that no font of the page or of the
+ * device has is drawn as a box, and the box is the one of the first font the browser tried for the
+ * character's run of the text; it tries a font of the site for a run as soon as the font's range
+ * holds one character of the run. So a font's count for a whole element is the number of its own
+ * characters only on a device that has a font for every other character. On a device that has none
+ * the boxes of its neighbours are counted with them: a full stop that the font of the names holds
+ * makes that font the first one tried for the kana before it. Asked stretch by stretch, a stretch
+ * that a font holds whole is that font's on every device, a glyph a character.
+ *
+ * The element holds its text as one text node. The node is cut at the stretches' borders and each
+ * part is put into a plain `span` of its own, which the browser is asked about; then the spans are
+ * taken out and the parts joined again, so the element is left as it was found. A browser shapes
+ * the text of neighbouring plain spans as one run, so nothing is drawn another way for the cut:
+ * the caller holds that by the stretches' glyphs adding up to the element's own.
+ */
+async function drawnInStretches(page: Page, selector: string, held: (character: string) => boolean): Promise<Stretch[]> {
+  const text = await page.locator(selector).evaluate(el => {
+    if (el.childNodes.length !== 1 || el.firstChild.nodeType !== Node.TEXT_NODE) throw new Error('an element whose text is one text node')
+    return el.firstChild.textContent
+  })
+  const stretches: Stretch[] = []
+  for (const character of text) {
+    const is = held(character)
+    if (stretches.at(-1)?.held === is) stretches.at(-1).text += character
+    else stretches.push({ text: character, held: is, fonts: [] })
+  }
+  await page.locator(selector).evaluate((el, lengths) => {
+    const parts = [el.firstChild as Text]
+    for (const length of lengths.slice(0, -1)) parts.push(parts.at(-1).splitText(length))
+    for (const [at, part] of parts.entries()) {
+      const span = document.createElement('span')
+      span.setAttribute('data-script-fonts-stretch', String(at))
+      part.replaceWith(span)
+      span.append(part)
+    }
+  }, stretches.map(stretch => stretch.text.length))
+  await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
+  for (const [at, stretch] of stretches.entries()) stretch.fonts = await fontsOf(page, `${selector} > [data-script-fonts-stretch="${at}"]`)
+  await page.locator(selector).evaluate(el => {
+    for (const span of el.querySelectorAll(':scope > [data-script-fonts-stretch]')) span.replaceWith(...span.childNodes)
+    el.normalize()
+  })
+  return stretches
+}
+
+/** The glyphs of each font in some accounts of the browser's, added up font by font. */
+function fontByFont(fonts: Piece['fonts']) {
+  const sums: Record<string, number> = {}
+  for (const font of fonts) {
+    const name = `${font.family}${font.own ? '' : ', of the device'}`
+    sums[name] = (sums[name] ?? 0) + font.glyphs
+  }
+  return sums
 }
 
 const told = (piece: Piece) => `${piece.what} "${piece.text.trim().replace(/\s+/g, ' ').slice(0, 40)}" (${piece.first}): `
@@ -526,14 +604,28 @@ test.describe('loading', () => {
       expect(fontFiles(guard)).toContain(NAMES.file)
       // The language's name on the button is drawn by the font of the names. So are the characters
       // of the sentence that the font holds, which is every character of the script where the
-      // sentence is the list's own; those of a sentence that the list does not have are the device's.
+      // sentence is the list's own; those of a sentence that the list does not have are the device's,
+      // or boxes on a device that has no font for them.
       const way = await drawn(page, 'app-first-visit .first-visit .way')
       expect(way.map(piece => piece.fonts)).toEqual([[{ family: NAMES.family, own: true, glyphs: glyphsOf(face, script.ofScript(name)) }]])
       const sentence = await drawn(page, 'app-first-visit .first-visit p')
-      const held = [...script.offer].filter(character => script.inScript(character) && IN_THE_NAMES.has(character)).length
+      const inTheNames = (character: string) => script.inScript(character) && IN_THE_NAMES.has(character)
+      const held = [...script.offer].filter(inTheNames).length
       expect(held, 'the characters of the sentence that the font of the names holds').toBeGreaterThan(0)
       expect(sentence[0].fonts.filter(font => font.family === face.family), 'the script\'s family').toEqual([])
-      expect(sentence[0].fonts.find(font => font.family === NAMES.family)).toEqual({ family: NAMES.family, own: true, glyphs: glyphsOf(face, held) })
+      // The sentence is asked about stretch by stretch, and not whole: the browser draws a character
+      // that no font has as a box of the first font it tried, which for the neighbours of a held
+      // character is the font of the names, and it counts such a box as a glyph of that font. So
+      // the font's count for the whole sentence is the held characters only on a device that has a
+      // font for the others. A stretch that the font holds is the font's on every device.
+      const stretches = await drawnInStretches(page, 'app-first-visit .first-visit p', inTheNames)
+      expect(stretches.map(stretch => stretch.text).join(''), 'the stretches are the sentence').toBe(script.offer)
+      expect(fontByFont(stretches.flatMap(stretch => stretch.fonts)), 'cut into stretches, the sentence is drawn as it is whole')
+        .toEqual(fontByFont(sentence[0].fonts))
+      for (const stretch of stretches.filter(stretch => stretch.held)) {
+        expect(stretch.fonts, `"${stretch.text}", which the font of the names holds`)
+          .toEqual([{ family: NAMES.family, own: true, glyphs: glyphsOf(face, [...stretch.text].length) }])
+      }
       if (held === script.ofScript(script.offer))
         expect(leftToTheDevice(sentence, script), 'the list\'s own sentence, whose every character of the script the font holds').toEqual([])
     })
@@ -583,6 +675,15 @@ test.describe('drawing', () => {
     // family's file draws every other character of the script in the name and not that letter,
     // and nothing else of the name is the device's. Which font of the device draws the letter, or
     // that none does, is the device's own and is not held.
+    // The family's glyphs are counted where the count is the same on every device. A device that
+    // has no font for the letter draws a box in its place, the box is the one of the first font
+    // the browser tried for the letter's run of the text, and the browser counts it as a glyph of
+    // that font. In the page's heading and in the name the card prints that font is a title face,
+    // which stands before the script's family in their lists and has a face without a range, so
+    // the family's glyphs there are the rest of the name on every device. In a text set in a text
+    // face the first font tried is the script's family itself, whose range holds the letter, and
+    // the box would be counted as the family's: such a text, a flavour text that holds the letter
+    // as the bird's name does, is not counted.
     if (script.named.size) test(`in ${english} a letter that the language's line names is left to the device: its script's file draws the rest of a name and not the letter`, async ({ page }) => {
       expect(script.namedCard, `a bird of ${english} whose name holds one of ${[...script.named].join(' ')}`).toBeTruthy()
       await page.goto(`card/${script.namedCard.id}?lang=${code}`)
@@ -596,7 +697,12 @@ test.describe('drawing', () => {
       expect(leftToTheDevice(pieces, script)).toEqual([])
       // A device that has the family itself draws with its own copy, which may hold the letter.
       if (!device.texts && !device.names) {
-        for (const piece of pieces) {
+        const counted = pieces.filter(piece => {
+          const family = piece.stack.findIndex(one => one === face.family || one === `${face.family} Bold`)
+          return family > 0 && piece.stack.slice(0, family).some(one => WHOLE_FACES.has(one))
+        })
+        expect(counted.length, 'the heading and the name its card prints, each with a title face before the script\'s family').toBeGreaterThan(1)
+        for (const piece of counted) {
           const named = [...piece.text].filter(character => script.named.has(character)).length
           const byFamily = piece.fonts.filter(font => font.family === face.family).reduce((sum, font) => sum + font.glyphs, 0)
           expect(byFamily, `the glyphs of ${face.family} in ${told(piece)}`).toBe(script.ofScript(piece.text) - named)
