@@ -1,0 +1,580 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "31001",
+   "verdict": "true",
+   "line": "This wren sets its ball-shaped nest in thorny trees or bushes, above all in bull’s-horn acacias.",
+   "key_sha256": "ba101b32e6df62ace0110744fd543d462a3280fbfd7a27f14c6b16a806306043",
+   "note": "'spherical nest' and 'in thorny trees […]' carry 'ball-shaped nest' and 'above all in bull's-horn acacias'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "whichbird",
+   "kind": "say",
+   "round": "31001",
+   "verdict": "true",
+   "line": "The game card prints the name Rufous-Naped Wren. A proposal of 2009 was to split the bird of that name into three species, and the International Ornithological Committee took it up. This page tells of the rufous-backed wren, once counted within that bird; its scientific name is Campylorhynchus capistratus. Its range runs from the south-west of Mexico to the north-west of Costa Rica and takes in El Salvador.",
+   "key_sha256": "d05050aebbd74629447e07805271c2762bf640ae6dca98270df86c33484f046d",
+   "note": "The card prints 'Rufous-Naped Wren'. The grounds carry the 2009 proposal to […] into three, its formal recognition by the IOC, and the former treatment as six of […]. They also give the range 'from southwestern Mexico […]', and El Salvador is named as a place where it occurs.",
+   "rests_on": [
+    "card:common",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "nest-height",
+   "kind": "fig",
+   "round": "31001",
+   "verdict": "true",
+   "line": "Nest above the ground: 1.5–8 m",
+   "key_sha256": "13e47d80a01bfac6a6712fe5c9309219166cdac64876f275c093c85e7294226a",
+   "note": "'positioned 1.5 to […] ... above ground' matches the figure, its unit and its name.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "wasps",
+   "kind": "say",
+   "round": "31001",
+   "verdict": "true",
+   "line": "Now and then it nests close to wasps’ nests that are in use. The evidence suggests that this gives it a good deal of protection from predators.",
+   "key_sha256": "aa424fa1ced12f1ece0e9ca309a7d38fd556e85aa783929ce5f7162b5662b13a",
+   "note": "'occasionally nests near […]', with 'evidence suggests provides […]'; the hedges are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "len",
+   "kind": "fig",
+   "round": "31001",
+   "verdict": "true",
+   "line": "How long: 17 cm",
+   "key_sha256": "a17ee07b08215c5aba428b17db0b6ff3fb1ff8bbfa5ad05a0c71428f489afa3b",
+   "note": "'measure 17 cm […]' matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "31001",
+   "verdict": "true",
+   "line": "How heavy: 29–42 g",
+   "key_sha256": "c5fa2c87ff5c89bac1629fd22ffb089d2a3ca4ade59efcfb886dc32bed9a18d5",
+   "note": "'weighs between 29 […]' matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "look1",
+   "kind": "say",
+   "round": "31001",
+   "verdict": "true",
+   "line": "A grown bird usually has a black cap and a black stripe through the eye, with a white stripe above the eye between them. The back of its neck is rufous.",
+   "key_sha256": "41a8a63f74048b7ea9c7e786e81097e93a46ac7baf281c67c042697f5cf41273",
+   "note": "'adults generally possess […]'. 'Usually' keeps the hedge of 'generally'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "31001",
+   "verdict": "doubt",
+   "line": "Above it is cinnamon to chestnut, streaked in white and black, most plainly on the rump.",
+   "key_sha256": "ca787ec61db4f7c2c1ac71a72b576cd082ea94606bf4a8a9d8c6129bb8636410",
+   "note": "'cinnamon to chestnut […]' is carried. But the source's hedge ('generally', 'slight variation exists […]') is lost in this line, which on its own states it plainly.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "look2",
+   "kind": "say",
+   "round": "31001",
+   "verdict": "true",
+   "line": "The tail and the wings carry bars of black and greyish white. Below, the bird is plain white.",
+   "key_sha256": "a8d7b252f31766a480ef0efde25559b189000aadeef3a606b0160183dd0910f2",
+   "note": "'wings and tail […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "31001",
+   "verdict": "true",
+   "line": "Young birds are duller above and buff below.",
+   "key_sha256": "4d886b31632fab2a8e0631a3fe868e3f4ca8338dfcced9a7ca5f759984cdead4",
+   "note": "'Juveniles are distinguished […]'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "31001",
+   "verdict": "true",
+   "line": "It lives on savanna and in scrub, in second growth, in open woodland and in dry forest.",
+   "key_sha256": "068868f2d70c684313ce04302acca773c8674be44513cff2ba74a4a75087e094",
+   "note": "The grounds say 'dry forest or […]'. The line leaves out 'mainly on the […]', which is an omission and not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "31001",
+   "verdict": "true",
+   "line": "It is a bird of lowlands and foothills. In Costa Rica it lives from the level of the sea up to 800 metres; in El Salvador it goes up to 1,400 metres.",
+   "key_sha256": "ea6310a603830ba7cb28de58611474690d09ad8f203afe02b5dea0d12671e98a",
+   "note": "The grounds say 'lowlands and foothills […] … in El Salvador'. The figures, places and limits all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "food1",
+   "kind": "say",
+   "round": "31001",
+   "verdict": "true",
+   "line": "It busily searches low plants for food, in pairs or in family groups. Mostly it is after insects and other invertebrates.",
+   "key_sha256": "d21c6cd8487280682f7ef52decb673e7f475141286024d142caede4a94a7e622",
+   "note": "'Forages actively in […]' is rendered faithfully. 'Primarily for insects […]' keeps its hedge as 'Mostly'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "31001",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "4b4bc080f792eebf5f9fed8b1e68e954ecaf9517307fecf5b9624ffed2009f4c",
+   "note": "The grounds say 'a clutch of […]'. The span and the name of the figure match.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "31001",
+   "verdict": "true",
+   "line": "Weeks on the eggs: about 2 weeks",
+   "key_sha256": "0813651755440edc32e21242710fafd9beee3d8543df5b6dcd1398a584eff9db",
+   "note": "'For approximately two […]' becomes 'about 2 weeks'. The hedge is kept, and the time is the incubation.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "31001",
+   "verdict": "true",
+   "line": "Only the female sits on the eggs. They are greenish or white, with black or brown spots.",
+   "key_sha256": "f5c6690c92c5f0debca7e0aa39e53df7da8f18f9f27b8134f8513b83f9119a46",
+   "note": "'Incubation is performed […]' carries 'Only the female sits'. 'White or greenish […]' matches the colours.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "31001",
+   "verdict": "true",
+   "line": "The nest is a ball with the way in at its side, lined with the down of seeds.",
+   "key_sha256": "83951ca5352654b9c476caaa6c98303051454700c93d28b57c2da3d9099d3fc6",
+   "note": "'A spherical nest […]' matches the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "31001",
+   "verdict": "true",
+   "line": "When the breeding season is over, family groups go on sleeping together. They use nests kept just for sleeping, built much like the breeding nests.",
+   "key_sha256": "058fb94fa34017ad652e99bb9e0efa29c624a825f94d137598208c2b6650a383",
+   "note": "'Outside the breeding […]' is faithfully paraphrased.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "31001",
+   "verdict": "true",
+   "line": "In all its subspecies the song keeps the same basic build: phrases of tuneful, pure sounds, with several shifts of pitch.",
+   "key_sha256": "303819b916363bd262aab4a0171f764b3756024edd6141054c3f0e41d2cbaef4",
+   "note": "'Across its subspecies … maintains a core […]' is faithfully paraphrased.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "31001",
+   "verdict": "true",
+   "line": "Its calls differ a good deal within single subspecies.",
+   "key_sha256": "2b42e9d9d61dff4eb185e5f6b0c65bd4cf6fe162334fd44adb4ccf59b8ea2b81",
+   "note": "'Displays significant call […]' is carried by 'differ a good deal within single subspecies'.",
+   "rests_on": [
+    "wp:Vocalization/p1/s4"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "which",
+   "kind": "say",
+   "round": "31001",
+   "verdict": "true",
+   "line": "Mexico is filled whole, though the sentence that names it gives the bird only its south-west. Costa Rica is filled whole too; one of the two sentences that name it gives only its north-west.",
+   "key_sha256": "f449ce1eeea6586568812c1de36017d50a641fa8cd7e9f53114604907ec24f7b",
+   "note": "The lead sentence names only \"southwestern Mexico\" and \"northwestern Costa Rica\". The elevation sentence names Costa Rica as a land, and the legend shows Mexico and Costa Rica filled whole, so the line describes the map and its sources correctly.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "31001",
+   "verdict": "true",
+   "line": "It stays all year and breeds where it lives: from the south-west of Mexico to the north-west of Costa Rica.",
+   "key_sha256": "8c035bf00c435b1fb162370350c4e89f64381f6e1e3d3ab42ce397f6ddb7f133",
+   "note": "\"a resident breeding […]\" carries both staying all year and breeding across that stretch.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "31001",
+   "verdict": "true",
+   "line": "Mostly it lives on the side of the central ranges of mountains that looks to the Pacific.",
+   "key_sha256": "0a7890c9499e169831477f5708c2a1e7321fff40ef74a76f10e86c74dfd57b51",
+   "note": "\"mainly on the […]\": the hedge \"mainly\" is kept as \"Mostly\"; the habitat types are only left out.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "con1",
+   "kind": "say",
+   "round": "31001",
+   "verdict": "true",
+   "line": "Its numbers are suspected to be steady. No sign has been found that they are falling, or that any big danger faces the bird.",
+   "key_sha256": "de94003c94b701e5ead874feaf559d8b8efbdfffa8a5ccfa54a87ea10c8536cf",
+   "note": "\"is suspected to […]\": the hedge \"suspected\" is kept and the rest is plainer wording.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "31001",
+   "verdict": "true",
+   "line": "It has got well used to people, and now and then it eats scraps from their tables.",
+   "key_sha256": "99312520245bbcde2481209b4710ddc5fcc323af536459e6d82036794bbde9b1",
+   "note": "\"adapted well to […]\": \"now and then\" keeps \"occasionally\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "31001",
+   "verdict": "true",
+   "line": "It often beats its prey about with its bill before it swallows it.",
+   "key_sha256": "924104be30da5a062bd3d731ddb5f23ed12e05b45e5406984ceda82dda4172a4",
+   "note": "\"frequently thrash it […]\": \"often\" keeps \"frequently\".",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "31001",
+   "verdict": "true",
+   "line": "It is a songbird. Its family is called Troglodytidae.",
+   "key_sha256": "725e9b242791040a10ba3487aebc8ae652fe0c89fc4bade05f1c09c815804732",
+   "note": "\"a species of […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "31001",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Rufous-backed wren”, the revision of 17 August 2026: no sentence gives one. Wikidata, item Q12255626, revision 2534032133: no wingspan.",
+   "key_sha256": "03f591d90077a8b773b397e059912bcc712b08b92418af7ed2575f86cc985857",
+   "note": "The article gives only length (17 cm) and weight (29 to 42 g), with no wingspan in its sentences, lists, captions or box. The Wikidata revision has no P2050, and the revision date of 17 August 2026 matches."
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "31001",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "a374328dfbef17bbca2264bd332ee4dd0e7d09c4816cc1a9726ab65359fa9438",
+   "note": "The picture under \"insects\" is a scarab beetle, and the food sentence names \"insects and other invertebrates\"; the line claims only that a beetle stands for the word.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "31001",
+   "verdict": "true",
+   "line": "The map is filled from sentences of Wikipedia’s alone. One of them tells the range by its two ends, the south-west of Mexico and the north-west of Costa Rica; both lands are filled, each whole. El Salvador is filled for another sentence, which has the bird there. The first line below gives the whole stretch from end to end, but the map fills only the three lands that these sentences name.",
+   "key_sha256": "257467afe02e66b0e80a81e0e048438adb2d7b6a0d276fd19e9786808fd182fc",
+   "note": "The lead sentence gives the two ends \"southwestern Mexico to […]\", and the elevation sentence has the bird \"as high as […] in El Salvador\". The map fills only Mexico, El Salvador and Costa Rica, and the line says it shows less than the stretch, as T9 allows.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "31001",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "e7f36ea0b371fe953a74f40bceadc0a7b1e5524925753a5a1f9af37b284b6202",
+   "note": "\"distributed from southwestern Mexico\" names a part of Mexico as the end of a resident range. Under T11 an end that joins the other fills is filled, and under T10 a named part fills the land whole, so a fill under \"Lives\" is right.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "31001",
+   "verdict": "true",
+   "line": "On the map the area “El Salvador” is filled and listed under “Lives”, for these words of Wikipedia’s: “El Salvador”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4cf44e7e95f51c0387e36c413ed5313e8fa492ed645eccd0af9119723a486619",
+   "note": "\"occurs ... as high as […]\" names El Salvador as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "31001",
+   "verdict": "true",
+   "line": "On the map the area “Costa Rica” is filled and listed under “Lives”, for these words of Wikipedia’s: “Costa Rica”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "96c84a55249a1c549c53a596e340fd7757a5b60bc9388378c893e01f5e76061d",
+   "note": "\"occurs in lowlands […] ... in Costa Rica\" names Costa Rica as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "31001",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c5a56a9d918f5aa0e99f86db14530242396686034f4ae2b974785b5ec9d9631c",
+   "note": "The sentence says only \"assessed ... as being of […]\". It gives no other Red List status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "31001",
+   "verdict": "true",
+   "line": "A nest among thorns",
+   "key_sha256": "7805f36742619ad558d4ee9eddd5847056a79139933d9551ed1c4cf8d13bdb99",
+   "note": "\"constructs a spherical nest\" and \"in thorny trees […]\" carry the title \"A nest among thorns\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2",
+    "card:common",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "31001",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "daf68c7819751ce8229cc85a318622ccc262836c6d14794f9b0b5c8f1f751380",
+   "note": "What stands under the title is length, weight and plumage (\"17 cm\", \"29 to 42 g\", crown, nape, upper parts), so \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "31001",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\", which is what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "31001",
+   "verdict": "true",
+   "line": "Its family",
+   "key_sha256": "4cd1aa3eb590cd4e6ac17f545787a3f2b67c5ecbb16952f0a57edb0498640c31",
+   "note": "\"a species of […]\" is what stands under the title \"Its family\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "31002",
+   "verdict": "true",
+   "line": "Above, a grown bird is usually cinnamon to chestnut, streaked in white and black, most plainly on the rump. The subspecies differ a little.",
+   "key_sha256": "05161a83fcae7f32c96d687b4986a9f0fa95725133cd127f8eb3511325c19db2",
+   "note": "\"adults generally possess ... cinnamon to chestnut […]\" and \"slight variation exists […]\" carry the line. \"Usually\" keeps the hedge \"generally\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "31002",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3312df1932881803b980221418544fdbe64ff5a452cfd9f79310da4f63ec8152",
+   "note": "Below the title are the length (17 cm), the weight (29–42 g) and lines on the plumage of adults and juveniles. \"Size and look\" claims nothing more than these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "which",
+   "kind": "say",
+   "round": "31003",
+   "verdict": "true",
+   "line": "Costa Rica is filled whole, though one of the two sentences that name it gives the bird only its north-west. Mexico is named as well, by its south-west, as one end of the range. It is not drawn: on the map it would stand apart from the two filled lands, because Guatemala lies between and is not filled.",
+   "key_sha256": "9c51b93a3262abc02f41bae4ee7ea4f328372944df1100fecaff733714cc68c7",
+   "note": "Costa Rica is named whole in \"in Costa Rica\" and only by its part in \"to northwestern Costa Rica\", so the whole fill follows T5. \"From southwestern Mexico\" is an end of the range, which T12 fills only where it joins other fills; Mexico would stand apart from El Salvador and Costa Rica, and Guatemala is not in the legend.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus rufinucha",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "31003",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s, which has the bird in El Salvador and in Costa Rica; both lands are filled whole. The range goes on further north than the two filled lands. The first line below tells it from end to end, and its northern end lies in the south-west of Mexico. Mexico is left plain all the same: the sentence behind that line names only its south-west, as an end of the range, and on the map Mexico would stand apart from the two filled lands. Guatemala lies between it and El Salvador, and neither that sentence nor the one the map is filled from names Guatemala. Neither names the lands between El Salvador and Costa Rica, which are plain too.",
+   "key_sha256": "fe824a92d4f83917b69651bb7c9f1e0ffe7985575bca2546c9a51e6b5357cce0",
+   "note": "The legend and the map fill only El Salvador and Costa Rica, both whole, from the elevation sentence. The range sentence's \"from southwestern Mexico\" is an end that would stand apart, so it is left plain under T12. Neither sentence names Guatemala or the lands between El Salvador and Costa Rica.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s2"
+   ]
+  }
+ ]
+}

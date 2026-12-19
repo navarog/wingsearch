@@ -1,8 +1,8 @@
 {
- "about": "The list of ties: for each of the 44 birds whose Wikidata item is odd, and for the 3 birds held by a name that were answered on 13 December 2026, what its page takes from where. Made by tools/ties.py make from the two files named under “from”; never typed. tools/ties.py says what each field is.",
+ "about": "The list of ties: for each of the 44 birds whose Wikidata item is odd, and for the 3 birds held by a name that were answered on 13 December 2026, and for the one bird held by a name that was answered on 17 December 2026, what its page takes from where. Made by tools/ties.py make from the two files named under “from”; never typed. tools/ties.py says what each field is.",
  "from": {
-  "lists/THE-44.tsv": "f8e8b4bebdff93dd9a7d21f659690d9568db537561e9b3ad2a1f786404d9295c",
-  "lists/THE-44-ANSWERS.md": "2e77273d47a1f30075a0b2164508889d104154846e139f1be42f928e19cfe8a2"
+  "lists/THE-44.tsv": "ec9bfd2c055907f1f1c44f9c52bb4b7f95f397a926dafc7bc6a6c0cd669176d0",
+  "lists/THE-44-ANSWERS.md": "80dd97be65f5767c33c511df6014f02d88ffd4a6e746913743b536aea1a8f108"
  },
  "birds": {
   "Ichthyaetus audouinii": {
@@ -2640,6 +2640,55 @@
      ],
      "rank": "species",
      "english_link": "American yellow warbler",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [
+    "status-name",
+    "article-name",
+    "site-link"
+   ],
+   "by": "the note’s change to the lines of kind UNTIED: no longer held back, the site’s own species link is tie enough"
+  },
+  "Campylorhynchus rufinucha": {
+   "card": "672",
+   "name": "Rufous-Naped Wren",
+   "kind": "UNTIED",
+   "card_item": "Q63911",
+   "other_item": "Q12255626",
+   "through_item": "",
+   "status_item": "Q12255626",
+   "status_statement": "Q12255626$6993CCC7-1717-4BD1-8134-B09C61C48188",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Campylorhynchus capistratus",
+   "article_item": "Q12255626",
+   "article": "Rufous-backed wren",
+   "article_held_under_the_name": "Campylorhynchus capistratus",
+   "article_link_is": "an article",
+   "tie": "the site’s own species link",
+   "tie_statements": [],
+   "items": {
+    "Q63911": {
+     "is": "the card’s own item",
+     "revision": 2569163417,
+     "taxon_names": [
+      "Campylorhynchus rufinucha"
+     ],
+     "rank": "species",
+     "english_link": "Veracruz wren",
+     "english_link_is": "an article"
+    },
+    "Q12255626": {
+     "is": "the other item",
+     "revision": 2534032133,
+     "taxon_names": [
+      "Campylorhynchus capistratus"
+     ],
+     "rank": "species",
+     "english_link": "Rufous-backed wren",
      "english_link_is": "an article"
     }
    },
