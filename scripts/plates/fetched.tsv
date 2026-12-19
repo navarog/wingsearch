@@ -1483,3 +1483,5 @@ card_id	what	address	log_time_utc	bytes	sha256
 -	book	https://archive.org/metadata/proceedingsofgen82busi	2026-12-12T10:45:37Z	179567	527fd61e25738c31984351ee30907468018875ea8d6bb800ba861d1c4bbf410b
 543	page	https://commons.wikimedia.org/wiki/File:Petroica_macrocephala_%26_Petroica_australis_Hullmandel.jpg	2026-12-11T23:42:20Z	99568	afd666db921961bcf53112c0837e6b02434c94b773d17e33c16194b494995573
 543	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Petroica_macrocephala_%26_Petroica_australis_Hullmandel.jpg/1920px-Petroica_macrocephala_%26_Petroica_australis_Hullmandel.jpg	2026-12-11T12:01:21Z	553353	9bad132bfc1b9c3d79a99db505c16d156c5b41dab97628f9e61b5a4e22bace2a
+707	page	https://commons.wikimedia.org/wiki/File:35_Children's_Warbler.jpg	2026-12-11T23:39:02Z	102424	27c2512558aa3a776e36a10af49c1a5974df49f3708e47b16ba19bd745c4f516
+707	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/35_Children%27s_Warbler.jpg/3840px-35_Children%27s_Warbler.jpg	2026-12-09T16:49:56Z	2342271	75aeabb9ddf7d1e3ca38bb2d942b1d636702f07aead97f2da611f413a3b0e393
