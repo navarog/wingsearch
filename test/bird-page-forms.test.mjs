@@ -435,7 +435,7 @@ test('CONTRIBUTING.md links each form, and each form links its section there', (
 // The guide gives no share and no count of the birds that have the part. Pages come in batches:
 // "Most birds have no such part yet" was true when it was written, with 193 of the 747 birds and
 // hummingbirds having the part, and untrue one batch later, with 392, and no text had changed. What the section does say of the birds, that some have the
-// part and that some have none, is held to the data.
+// part, that some have none or that every bird has it, is held to the data.
 test('CONTRIBUTING.md gives no share and no count of the birds that have a page, and says what it says of them only while that is so', () => {
   const guide = read('CONTRIBUTING.md')
   const start = guide.indexOf('\n## Bird pages\n')
@@ -449,6 +449,7 @@ test('CONTRIBUTING.md gives no share and no count of the birds that have a page,
   const withIt = birds.length - without
   if (/\bsome birds\b/i.test(lead)) assert.ok(withIt > 0, 'CONTRIBUTING.md says that some birds have the part "The bird", and none has')
   if (/\bno such part\b|\bhave none\b/i.test(lead)) assert.ok(without > 0, 'CONTRIBUTING.md says that birds have no part "The bird" yet, and every bird has one')
+  if (/\bevery (?:bird|card)\b/i.test(lead)) assert.equal(without, 0, 'CONTRIBUTING.md says that every bird has the part "The bird", and a bird of the card data has none')
 })
 
 // Where a guide speaks of the two forms, every file it names is a file of the repository. The

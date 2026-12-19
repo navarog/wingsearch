@@ -1,6 +1,6 @@
 # scripts/bird-side: the part about the bird at the end of a card's page
 
-Some birds' pages end with a part called "The bird": the bird itself, in ten sections in one order
+A bird's page ends with a part called "The bird": the bird itself, in ten sections in one order
 (among them its size and look, its habitat, its food, its nesting, its range on a map, its conservation
 status and its names) and then the sources, after everything the card says. This folder holds those pages as they were made, the record of where
 every word of them comes from, and the one tool that brings them into the repository.

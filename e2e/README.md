@@ -278,6 +278,9 @@ the second stands inside the part's element,
 where a link that leaves the site is counted as a source,
 and it is counted by its own element and not as a source;
 a source of the part that is pressed after it is told as one.
+The way to propose the part is pressed where the data has a bird without the part:
+the site's own data has none while every card has its page,
+and the test then presses the other link alone and says at its end that the first was not tried.
 One presses the two buttons of the pair in the bar of a bird's page,
 "Card" and "Bird",
 each after a load of its own,
@@ -1380,6 +1383,7 @@ whose tile of the beak says "Neither" in a word that is not drawn,
 a hummingbird and a bonus card,
 each opened by its address and from the list,
 where "Back" must lead to the list as it was.
+The two tests of a bird with neither run where a build has such a bird, and are not run, saying so, where it has none: the site's own data has none while every card has its page.
 Neither button of the pair is marked when a page opens.
 A press on one,
 by a pointer or a finger,
@@ -1627,6 +1631,7 @@ so each test takes the first bird of its kind by the files of the build,
 and is not run,
 saying which kind,
 where the build has none.
+The tests of the block run where a build has a card without the part: the site's own data has none while every card has its page.
 A bird without the part whose page has no plate,
 with an apostrophe in its name where the build has such a bird,
 one whose name has a letter outside the plain Latin ones and whose page has a plate,
@@ -6066,7 +6071,7 @@ That is `npm run build:ai-pack` with the base path these tests serve under.
 There the last entry must read "AI-made (Stable Diffusion)", its dialog must say so and link to the scripts, and the cards must show the pack's pictures.
 Without `E2E_AI_PACK` the same build fails every test of the file, as a public build that had the pack would.
 
-[bird-side.spec.ts](bird-side.spec.ts) is about "The bird", the part in sections that some birds' pages end with (see [scripts/bird-side](../scripts/bird-side/README.md)).
+[bird-side.spec.ts](bird-side.spec.ts) is about "The bird", the part in sections that a bird's page ends with (see [scripts/bird-side](../scripts/bird-side/README.md)).
 A part is a page that was made, read and passed where its sources are, and comes into the repository with its record.
 The spec takes its birds from the list the site ships, so a bird that is added is tested without a line there.
 **What is held on every bird is held in a test a bird**, named after the bird: a batch of pages adds tests, and no test grows with the number of pages.
@@ -6327,6 +6332,7 @@ For paper every picture and the lands must be asked for when the browser says th
 and in `print` media the page must be let go of its scroller,
 so that a printer has all of it.
 And a bird without the part must have no element of it and ask for nothing of it.
+That test runs where a build has a card without the part, and is not run, saying so, where it has none: the site's own data has none while every card has its page.
 Run this file by itself in a tree: a second run of Playwright in the same folder empties `test-results` under the first, which then fails on a trace it cannot find.
 A bird can have a map of recorded sightings too, in one frame with its range map, and such a page opens with the sightings.
 The tests of this file are about the part as it was passed,
@@ -6463,7 +6469,8 @@ and at the list no request for anything of the sightings.
 Those birds are the file's own where the list does not name them,
 and,
 because it names them all today,
-the first card with the part "The bird" that the list does not name and the first without the part.
+the first card with the part "The bird" that the list does not name and the first without the part,
+where there is such a card.
 The file takes its `test` from `fixtures.ts`, so an uncaught error, a console error, a failed request or a request to another host fails a test of it like any other.
 
 **The tests of other files that spoke of a page as it was without a map say what is so with one.**
@@ -6537,6 +6544,7 @@ the first with neither,
 every card whose records are filed under a name that the table of names joins for one region alone,
 and every card that has a map while its own name waits for a person's yes in that table (its map is drawn from another name of its bird).
 A kind the lists have no bird of has no test, and the last test notes which kinds there are and which birds.
+A build that has a bird with a map and no part has that kind's tests: the site's own data has no such bird while every card has its page.
 For a bird with both maps it first opens the page without sightings (the list answered by an empty one, for that load) and then the build's own:
 the frame must stand in the Range section right after the heading,
 with the sightings on and the range map nowhere;
@@ -7256,9 +7264,17 @@ no times were laid on its cut,
 and no run of the workflow has timed it.
 With 746 birds,
 on the same day,
-it is about a twenty-seven-hundred-and-nineteenth longer again:
+it is about a twenty-seven-hundred-and-twenty-seventh longer again:
 twelve tests more of `bird-side.spec.ts`,
 and four fewer each of `credits-gap.spec.ts` and of `sightings-maps.spec.ts`,
+which were tests of a bird whose page ended with its map of recorded sightings alone;
+no times were laid on its cut,
+and no run of the workflow has timed it.
+With 747 birds,
+on 19 Dec 2026,
+it is two tests shorter than on `master` at `17448d9e0`:
+two tests more of `bird-side.spec.ts`,
+and four fewer of `sightings-maps.spec.ts`,
 which were tests of a bird whose page ended with its map of recorded sightings alone;
 no times were laid on its cut,
 and no run of the workflow has timed it.

@@ -2222,10 +2222,14 @@ each link to a tab of its own,
 with nothing handed to Analytics;
 the page's template to the block's place and to handing the line to the frame of the part;
 every string of the two places to being a row of every language file;
-the pages written at build time to the app's link and words for every card without the part and to nothing for any other;
+the pages written at build time to the app's link and words for every card without the part and to nothing for any other,
+in a test that skips itself at its end,
+and says why,
+where no bird of the card data is without the part;
 CONTRIBUTING.md and the forms to linking each other;
 CONTRIBUTING.md to giving no share and no count of the birds that have the part,
-and to saying that some birds have it and some have none only while the data says so;
+and to saying that some birds have it,
+that some have none or that every bird has it only while the data says so;
 the guides to naming only files the repository has where they speak of the forms;
 and this guide to saying which kind of source the forms take that the pages' rules do not know.
 `test/plate-boxes.test.mjs` holds the two files a card's page frames its plate with to the pictures (see "The page frames the bird" under "The historical plates"):
@@ -5408,6 +5412,7 @@ where the page of a bird without one has no such column.
 by one look that names what is not so,
 on a bird with the part about the bird and a plate,
 a bird with neither,
+where the build has such a bird,
 a bird of a promo pack,
 a bird whose beak faces neither way,
 a hummingbird and a bonus card,
@@ -5504,7 +5509,8 @@ the drawing with its credit,
 no wider than it is drawn with the stylesheet held back too,
 and asked for once by the served page and the app's part together.
 `e2e/bird-page-forms.spec.ts` holds the two places of a bird's page that lead to an issue form (see "A bird's page proposed by players"),
-on birds it finds by the files of the build:
+on birds it finds by the files of the build,
+each kind where the build has such a bird:
 a bird without the part "The bird" whose page has no plate,
 with an apostrophe in its name where the build has such a bird,
 one whose name has a letter outside the plain Latin ones and whose page has a plate,
@@ -5666,7 +5672,8 @@ a handler or a link that runs one,
 which is refused whole;
 which fonts the part alone asks for;
 that a bird without the part and without a map of sightings asks for nothing of it,
-on a site whose list of sightings names no bird where every bird without the part has such a map;
+on a site whose list of sightings names no bird where every bird without the part has such a map,
+in a test that skips itself where no card of the build is without the part;
 that with the historical plates chosen nothing under a page's plate moves when the plate's credit arrives after the page has shown itself without it,
 on every bird that has the part and a plate,
 read from the two files the build ships;
@@ -5745,6 +5752,7 @@ on birds it chooses by rule from the build's own lists,
 so that another download changes the birds and no line of it:
 the first and the last bird with both maps and with the sightings alone,
 the first with the range map alone and the first with neither,
+each kind where the build's lists have such a bird,
 every card whose name is joined for a region,
 and every card whose own name waits while its map is drawn from another name of its bird.
 A bird with both maps opens with its sightings in one frame in the Range section;
@@ -7142,6 +7150,7 @@ after a load of its own (the card a question names, the card that heads a ruling
 which is skipped while the site has no such page;
 the two links of a bird's page that lead to a form,
 the way to propose the part about the bird and the way to correct it,
+the first where the data has a bird without the part,
 which each say the forms' one name and which of the two forms it was,
 with a source of the part pressed after the second,
 which is told;
@@ -7602,9 +7611,15 @@ With 744 birds it is about a hundred-and-sixty-third longer again (18 Dec 2026),
 nearly all of that tests of `e2e/bird-side.spec.ts`:
 no times were laid on its cut,
 and no run of the workflow has timed it.
-With 746 birds it is about a twenty-seven-hundred-and-nineteenth longer again (18 Dec 2026):
+With 746 birds it is about a twenty-seven-hundred-and-twenty-seventh longer again (18 Dec 2026):
 twelve tests more of `e2e/bird-side.spec.ts`,
 and four fewer each of `e2e/credits-gap.spec.ts` and of `e2e/sightings-maps.spec.ts`,
+which were tests of a bird whose page ended with its map of recorded sightings alone;
+no times were laid on its cut,
+and no run of the workflow has timed it.
+With 747 birds it is two tests shorter than on `master` at `17448d9e0` (19 Dec 2026):
+two tests more of `e2e/bird-side.spec.ts`,
+and four fewer of `e2e/sightings-maps.spec.ts`,
 which were tests of a bird whose page ended with its map of recorded sightings alone;
 no times were laid on its cut,
 and no run of the workflow has timed it.
@@ -7701,6 +7716,7 @@ With 738 birds one machine took 14 minutes over the file, run whole with no part
 With 741 birds one machine took 14 minutes over the file, run whole with no part set, on 18 Dec 2026, and no run of the workflow has timed the job with 741.
 With 744 birds one machine took 14 minutes over the file, run whole with no part set, on 18 Dec 2026, and no run of the workflow has timed the job with 744.
 With 746 birds one machine took 14 minutes over the file, run whole with no part set, on 18 Dec 2026, and no run of the workflow has timed the job with 746.
+With 747 birds one machine took 14 minutes over the file, run whole with no part set, on 19 Dec 2026, and no run of the workflow has timed the job with 747.
 **A push to master runs no browser test.**
 The job of the shards has `if: github.event_name != 'push'`,
 so a push skips it,
@@ -7937,6 +7953,7 @@ the page of every bird and hummingbird without the part "The bird" has the sente
 the link with that card's address and the line under it once,
 before its fan art,
 and no other page of the build names either form (the test prints how many pages say the sentence).
+The first of its two tests skips itself, and says why, where no card of the build is without the part.
 `PAGES_DIR=.preview/wingsearch npm run test:pages` checks a preview build instead.
 Note `npm run preview` serves with http-server, which answers an unknown path under `/wingsearch/` with an empty 404 instead of `wingsearch/404.html`; Pages serves the project's `404.html`.
 
@@ -10909,7 +10926,7 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
   `app-propose-page` (the way to propose one; see "A bird's page proposed by players"),
   `app-fan-art` (the one part every page has; see "The Fan art part of a bird's page"),
   the plate,
-  and for some birds `app-bird-side` at the end (the next two sections).
+  and for a bird that has the part or a map of its recorded sightings `app-bird-side` at the end (the next two sections).
   The card stands beside the rest from 860px, in a column of `clamp(260px, 38%, 400px)`, and above it in a narrower window.
   Up to 760px the related rulings are a fold and the bonus cards a row that scrolls (`PHONE` in the component).
   A hummingbird card has no numbers, power or appendix entry, so its bonus cards stand beside the card instead.
@@ -11583,8 +11600,8 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
 
 ### The bird side of a bird's page
 
-Some birds' pages end with "The bird",
-and some hummingbirds' pages too (`src/assets/data/bird-side/index.json` says which):
+Every bird's page ends with "The bird",
+and every hummingbird's page too (`src/assets/data/bird-side/index.json` says which cards have the part):
 the bird itself,
 after everything the card says,
 in ten sections in one order (a lead, size and look, habitat, food, nesting, behaviour, range with a map, conservation, fun facts, its names) and then the sources.
@@ -11596,7 +11613,8 @@ as a Range titled "Where it lives" tells the habitat,
 and then shows no line.
 Every statement has what it rests on behind a small "i".
 Every other card's page is as it was and asks for nothing of the part.
-A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section): 726 of the birds that have the part have one.
+A bird or a hummingbird card that the list does not name is such a card: the card data has none now, and a card that is added to it has no part until its page is taken in.
+A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section): 727 of the birds that have the part have one.
 The first layout of this part, for three birds and from old books alone, is gone: the same three birds have the part in sections now.
 The pages come in batches, and nothing here is written for a number of them: a test that goes over the birds reads the index, so a batch adds tests and no line.
 
@@ -11817,8 +11835,8 @@ The pages come in batches, and nothing here is written for a number of them: a t
   `src/assets/data/bird-side/index.json` (scientific name to file name) is imported, so `BirdSideService.sideOf()` answers `null` at once for every other bird and no request is made.
   That list is the one thing of the part that every visitor downloads,
   and it grows with the pages:
-  at 746 birds it is 32.7 kB,
-  and the first load is 0.1 kB more than it was at 744 birds (0.03 kB gzipped),
+  at 747 birds it is 32.8 kB,
+  and the first load is 0.05 kB more than it was at 746 birds (0.01 kB gzipped),
   some 40 bytes a bird.
   Keyed by scientific name, like the species links, because ids are positional.
   A bird's own file (16 to 133 kB, 3 to 21 kB gzipped) is fetched when its page opens,
@@ -12048,7 +12066,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   read to the end,
   258 to 334 kB,
   of which the lands are 243 kB and a book's picture up to 70 kB.
-  For all 746 birds of 18 December 2026,
+  For all 747 birds of 19 December 2026,
   by the sizes of the files gzipped as Pages serves them:
   opened and not scrolled,
   9 to 26 kB;
@@ -12058,7 +12076,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   and 9 and 15 kB on the two pages that have no map and no picture.
   A second visit inside the browser's ten minutes asks the server for nothing, and after them every file is answered with a 304.
   The next bird of the same visit costs its own file.
-  A page without the part asks for no file of it, and for the same files with 746 birds as with 744: what it pays is the list in the bundle (above).
+  A page without the part asks for no file of it, and for the same files with 747 birds as with 746: what it pays is the list in the bundle (above).
   The bundle had become 26 kB smaller (4 kB gzipped) when the first layout went.
 - **Nothing of the part is fetched ahead of time.**
   No page of the build names one of its files,
@@ -12365,13 +12383,13 @@ On the English site nothing is different: the part's files are the same byte for
 
 A bird's page can show where the bird has been reported since 2000: hexagons on the base the range maps use, darker for more records, drawn from the downloads of one request for GBIF's counts.
 **727 of the 747 bird and hummingbird cards have such a map**, from the downloads of 9 and 10 December 2026: three files of counts, which one run of the tool over every card read as one.
-726 of them are birds that have the part "The bird":
-the page of 724 has the frame in the Range section,
+727 of them are birds that have the part "The bird":
+the page of 725 has the frame in the Range section,
 with the sightings first and the range map one press away,
 and two,
 whose Range draws no map,
 end their part with the map alone.
-The other 1 has no part, and its page ends with the map alone.
+None of them is without the part: the page of a card that has a map and no part ends with the map alone.
 20 cards have no map: 18 fall back by the rule, with too few hexagons or too few records in them, and 2 are a race of a species.
 All 20 have the part: 18 show their range map alone, as before, and two show no map.
 The maps were 724 until 12 December 2026, when three own names that had waited were settled and joined (below).
@@ -12612,7 +12630,7 @@ Each look was made by a language model from the run's pictures and tables; no pe
   when the first card's page opens,
   and for a bird's file when its page opens.
   With every one of the 747 cards on it the list is 32.6 kB (11.3 kB gzipped).
-  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 746 birds is 11.5 kB gzipped.
+  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 747 birds is 11.5 kB gzipped.
   With the 727 birds it names it is 31.9 kB (11.2 kB gzipped), and that request is the one thing the page of a card without a map asks for that it did not ask for before there were maps.
   A list or a file that cannot be had leaves the page as it is without the map, and the next page asks again.
 - **One frame, two views** (`MapFrame` in `map-frame.ts`).
@@ -17730,7 +17748,7 @@ Two things keep the pictures now, the same two as for the fonts:
   the card pages and the card data:
   a visitor keeps the birds their own visits have shown.
   The files of the bird side (`assets/bird-side/`, `assets/data/bird-side/`):
-  some birds have them,
+  a card that has the part has them,
   the worker keeps them as a data group of their own,
   and a visitor keeps those of the pages they have read.
   The files of the maps of recorded sightings (`assets/data/bird-sightings/`): a data group of their own as well, with room for every bird's file and the list.
@@ -24664,7 +24682,7 @@ The two `*:ai-pack` scripts do not run it.
 its check and the faults it plants are plain Python with no dependency and make no request,
 and CI runs both,
 in a job of their own (`bird-pages`; on a machine of one's own they are part of `npm run test:data`),
-to hold a part of some birds' pages to its record (see "The bird side of a bird's page");
+to hold the part about the bird of the cards' pages to its record (see "The bird side of a bird's page");
 the browser tests run its measure of a map's pixels on pictures they take;
 only the way in (`take-in.py`),
 the checks that need the pinned sources (`with-sources.py`) and `add-labels.py`,
