@@ -3402,6 +3402,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `name-tie-account` | a file of Wikimedia Commons whose record ties the lettered name by the list of Wikispecies (`name-tie-list`), where the plate's own account in the same volume, read in the text of a scan as a machine read it, is headed with that name, says that the bird is the species that was described under the card's scientific name and lists that name, and takes the lettered name wider than the card's bird; the note stands beside the tie by the list, not in its place | the lettered name (`name`), which is the name of the note for the tie by the list, and the plate's lettering of it as each of two readers read it, alike; `quotes` of ONE text of a scan at the Internet Archive, four of which say what they give (`gives`): the heading of the account, whose words begin with the lettered name (`heading`), a line of its list of names that holds the card's scientific name (`names`), words of it that hold the card's scientific name and the lettered name (`says`), and words in which it takes the two names for one bird, with the last word of each (`wider`); the text is a row of a book in the fetch table | "The plate's own account in the same volume is headed …, the name the plate letters. It says that the bird is the species that was described under this card's scientific name, lists that name among its names, and holds the lettered name to be wider than this card's bird. The account was read in the text of a scan of the volume as a machine read it; the printed page itself was not read." |
 | `source-scan-licence` | a file of Wikimedia Commons whose page states the public domain and no licence, and links a scan of the volume at the Internet Archive whose record states a licence for the scan and names the library the scan is from; the plate stands on a ground of its own | the library (`library`), word for word as a quoted field `contributor` or `sponsor` of the item's record has it; `quotes` of the plate's own page, each with its field: words that state the public domain, and words that hold the item's name (the page's link to the scan); and of the record of ONE item at the Internet Archive, each with its field: its `licenseurl`, the address of one Creative Commons licence with its version, and its field for the library, and no other field of it; the record of the item is a row of a book in the fetch table | "The page of this plate states the public domain and no licence. Its Source field links a scan of the volume at the Internet Archive, and the record of that scan states the licence … for the scan and names … as the library the scan is from. The plate is made from the file of Wikimedia Commons alone, and its ground rests on what that file's own page gives." |
 | `second-line-not-read` | a file of Wikimedia Commons whose print letters its maker in a line that both readings hold, whom the page names as its author and whom the plate's own account in the same volume names by the same surname, and under whose picture a second small line stands that neither reading gives for certain | the maker's line (`line`), as both of two readings hold it and as the record quotes it as read on the plate; where the second line stands, in plain words (`where`); what each of two readers made of it, in plain words (`made`): no square bracket, no figure, no word that begins with a capital after the first and no letter that stands alone; `quotes` of the author field of the plate's own page, which name every maker the record names, and of ONE text of a scan at the Internet Archive, the plate's own account, which hold the last word of the credit's name | "Under the picture the print letters “…”. The page of this plate names the one this credit names as its author, and the plate's own account in the same volume, read as a machine read its scan, names the one who took the drawing by the same surname. A second small line stands …. Two readings of the scan, made apart, did not read it for certain, so nothing of it is quoted, and the credit names nobody from it." |
+| `second-figure-not-named` | a file of Wikimedia Commons whose sheet has, beside the card's bird, a small second figure in the painted scene with no lettering beside it, of which nothing that was read says what it is; the plate's own account in its volume speaks of one drawing | where the figure stands, in plain words (`where`); what each of two readers found of it, in plain words (`readings`): no word that begins with a capital inside a sentence, no word for a sex or an age, and never "the same bird"; `quotes` of ONE text of a scan at the Internet Archive, the plate's own account, one of which speaks of the drawing | "Beside the bird of this picture the sheet has a small second figure …, with no lettering beside it. Nothing that was read says what that figure is, and this record names no second species." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -5790,6 +5791,35 @@ account names the one who took the drawing by the same surname, that a second sm
 stands there, that two readings did not read it for certain, that nothing of it is quoted and
 that the credit names nobody from it. It never says as a fact whose line the second one is.
 No plate came in with the kind itself.
+### A small second figure that nothing names
+
+**`second-figure-not-named`** (answered on 17 December 2026) is for a file of Wikimedia Commons
+whose sheet has, beside the card's bird, a small second figure in the painted scene with no
+lettering beside it. Both readings of the sheet find it; the plate's own account in the same
+volume, read in the text of a scan, speaks of one drawing and has no word of a second figure;
+so nothing that was read says what the figure is. `other-kind-left-out` is for a second bird
+under a title of its own, `which-figure` and `one-figure-of-several` are for a sheet whose
+record names another kind or whose figures are numbered, and a bird under `also` asks for
+words of a fetched page that state it.
+
+```json
+"notes": [{ "kind": "second-figure-not-named", "where": "<where the second figure stands, in plain words>",
+            "readings": ["<what the first reader found of it, in plain words>", "<what the second reader found>"],
+            "quotes": [{ "in": "<the address of the text of a scan of the volume>", "words": "<the account's words on the drawing>" }] }]
+```
+
+What each refusal reads: a second bird that the sheet letters or the record names is looked
+for under `also` and `read.also` and among the record's notes (`other-kind-left-out`,
+`which-figure`, `one-figure-of-several`), and a record with one is refused; a species, a sex
+or an age for the second figure is looked for in the note's `readings` and `where` (a word
+that begins with a capital inside a sentence, a word for a sex or an age, "the same bird") and
+in every field of the note beyond its form. The quoted words are of ONE text of a scan, and
+one of them speaks of the drawing. The import refuses the note on a leaf of a book.
+
+The credit is given where the figure stands, and its sentence says that the sheet has a small
+second figure there with no lettering beside it, that nothing that was read says what it is,
+and that the record names no second species. It never says what the figure is, and never
+that it is the same bird. No plate came in with the kind itself.
 ### A plate tied by the card's English name, whose own volume gives the bird another scientific name
 
 **`english-name-ties`** (answered on 17 December 2026) is for a leaf of a book, or of a volume

@@ -2632,7 +2632,14 @@ SOURCE_SCAN_LICENCE = 'source-scan-licence'
 # and for a ground that does not count the makers. This kind gives no letter of the second line, names nobody from
 # it, and never says whose line it is.
 SECOND_LINE_NOT_READ = 'second-line-not-read'
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE, SEX_BY_BOOK_ENTRY, RECORD_RIGHTS_FIELDS, AUTHOR_NO_MAKER, ENGLISH_NAME_TIES, COLOURIST_NOT_TOLD, NAME_TIE_ACCOUNT, SOURCE_SCAN_LICENCE, SECOND_LINE_NOT_READ)
+# A small second figure in the painted scene, with no lettering beside it, of which nothing that was read says what
+# it is (answered on 17 December 2026), for a file of Wikimedia Commons. Both readings of the sheet find the figure;
+# the plate's own account, read in the text of a scan, speaks of one drawing and has no word of a second figure.
+# OTHER_KIND_LEFT_OUT is for a second bird under a title of its own, WHICH_FIGURE and ONE_FIGURE_OF_SEVERAL for a
+# sheet whose record names another kind or whose figures are numbered, and a bird under "also" asks for words of a
+# fetched page that state it. This kind names nothing: no species, no sex, no age, and never the same bird.
+SECOND_FIGURE_NOT_NAMED = 'second-figure-not-named'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE, SEX_BY_BOOK_ENTRY, RECORD_RIGHTS_FIELDS, AUTHOR_NO_MAKER, ENGLISH_NAME_TIES, COLOURIST_NOT_TOLD, NAME_TIE_ACCOUNT, SOURCE_SCAN_LICENCE, SECOND_LINE_NOT_READ, SECOND_FIGURE_NOT_NAMED)
 # The kinds of note on a year: a record has the first alone, and the last three stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN, YEAR_PLATE_OR_VOLUME)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -10581,6 +10588,77 @@ def second_line_problems(record, note, kinds):
         found.append(f'"notes" ({kind}): the kind, "line", "readings", "where", "made" and "quotes", and nothing else: no sentence '
                      f'that says whose line the second one is, and no letter of it, is typed into a note')
     return found
+
+
+# What a reader's plain words on a second figure that nothing names may not hold (SECOND_FIGURE_NOT_NAMED): a word that
+# begins with a capital and does not begin a sentence, a word for a sex or an age, or words that call the figure the
+# same bird.
+NAMES_A_FIGURE = re.compile(r'(?<![.!?;:(] )(?<= )[A-Z]|\b(?:fe)?males?\b|[♂♀]|\b(?:adults?|young|juveniles?|immature|nestlings?|chicks?)\b'
+                            r'|\bsame (?:bird|species|kind)\b')
+# What the plate's own account says of the drawing, in a quoted sentence: a word for the picture.
+SPEAKS_OF_THE_DRAWING = re.compile(r'\b(?:drawing|figure|plate|picture)\b', re.I)
+
+
+def second_figure_problems(record, note, kinds):
+    """A note on a small second figure in the painted scene, with no lettering beside it, of which nothing that was
+    read says what it is (SECOND_FIGURE_NOT_NAMED, answered on 17 December 2026), for a file of Wikimedia Commons.
+
+    "where" says in plain words where the second figure stands. "readings" is what each of two readers found of it,
+    in plain words: a reading names nothing, so it has no word that begins with a capital but at the beginning of a
+    sentence, no word for a sex or an age, and does not call the figure the same bird. The words quoted ("quotes")
+    are of ONE text of a scan at the Internet Archive ("in": its address), the plate's own account, and of no other
+    page; one of them speaks of the drawing.
+
+    What each refusal reads. A second bird that the sheet letters or the record names: "also", "read.also", and the
+    notes for a sheet of more than one kind (OTHER_KIND_LEFT_OUT, WHICH_FIGURE, ONE_FIGURE_OF_SEVERAL). A species, a
+    sex or an age for the second figure: the note's "readings" and "where", and every field of the note beyond its
+    form.
+
+    The credit is given where the figure stands. Its sentence says that the sheet has a second figure with no
+    lettering beside it, that nothing that was read says what it is, and that the record names no second species.
+    It never says what the figure is, and never that it is the same bird."""
+    kind, found = note['kind'], []
+    where = text(note.get('where'))
+    if (record.get('source') or {}).get('name') != COMMONS:
+        found.append(f'"notes" ({kind}): the note is for a file of {COMMONS}, whose own account in its volume is quoted from the text '
+                     f'of a scan; the second bird of a leaf of a book is told by the notes for a sheet of more than one kind')
+    if record.get('also') or (record.get('read') or {}).get('also'):
+        found.append(f'"notes" ({kind}): the record names another bird on the sheet ("also", "read.also"): the note is for a second '
+                     f'figure that nothing names, and a sheet that letters its second figure is told by "{OTHER_KIND_LEFT_OUT}"')
+    beside = [other for other in (OTHER_KIND_LEFT_OUT, WHICH_FIGURE, ONE_FIGURE_OF_SEVERAL) if other in kinds]
+    if beside:
+        found.append(f'"notes" ({kind}): the record also has the note "{beside[0]}", which is for a sheet whose figures are lettered or '
+                     f'numbered: this note is for a second figure with no lettering beside it, and the two do not stand together')
+    if not PART_OF_A_BIRD.fullmatch(where):
+        found.append(f'"notes" ({kind}): "where", where the second figure stands, in at most twelve plain words in small letters '
+                     f'("in the background at the right"), which the credit gives')
+    elif NAMES_A_FIGURE.search(where):
+        found.append(f'"notes" ({kind}): "where" names a sex or an age or calls the figure the same bird: it says where the figure '
+                     f'stands, and nothing that was read says what the figure is')
+    readings = note.get('readings')
+    if not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
+        found.append(f'"notes" ({kind}): "readings", what each of two readers found of the second figure, in plain words: two readings')
+    elif any(NAMES_A_FIGURE.search(text(reading)) for reading in readings):
+        found.append(f'"notes" ({kind}): a reading names a species, a sex or an age for the second figure, or calls it the same bird '
+                     f'(a word that begins with a capital inside a sentence, a word for a sex or an age, "the same bird"): nothing '
+                     f'that was read says what the figure is, and a reading says in plain words where it stands and that no '
+                     f'lettering stands beside it')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    quotes = [] if unquoted else note_quotes(note)
+    if unquoted:
+        pass
+    elif (not all('field' not in quote and SCAN_TEXT.fullmatch(text(quote.get('in'))) for quote in quotes)
+          or len({text(quote.get('in')) for quote in quotes}) != 1):
+        found.append(f'"notes" ({kind}): the words quoted are of ONE text of a scan at the {ARCHIVE} ("in": its address), the plate\'s '
+                     f'own account, each without a field, and of no other page')
+    elif not any(SPEAKS_OF_THE_DRAWING.search(quote['words']) for quote in quotes):
+        found.append(f'"notes" ({kind}): no quoted words of the plate\'s own account speak of the drawing (a drawing, a figure, a plate, '
+                     f'a picture): the note quotes what the account says of the drawing')
+    if set(note) - {'kind', 'where', 'readings', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "where", "readings" and "quotes", and nothing else: no sentence and no field names a '
+                     f'species, a sex or an age for the second figure, or calls it the same bird')
+    return found
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -11001,6 +11079,9 @@ def notes_problems(record):
         elif kind == SECOND_LINE_NOT_READ:
             # The maker's line as both readings hold it, where the second line stands, what each reader made of it, and the page's and the account's words.
             found += second_line_problems(record, note, kinds)
+        elif kind == SECOND_FIGURE_NOT_NAMED:
+            # Where the second figure stands, what each of two readers found of it, and the account's words on the drawing.
+            found += second_figure_problems(record, note, kinds)
         elif kind == YEAR_PLATE_OR_VOLUME:
             # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
             found += year_plate_or_volume_problems(record, note, kinds)
@@ -11178,7 +11259,8 @@ def notes_credit(record):
              ENGLISH_NAME_TIES: 'name',
              NAME_TIE_ACCOUNT: 'name',
              SOURCE_SCAN_LICENCE: 'library',
-             SECOND_LINE_NOT_READ: 'line'}
+             SECOND_LINE_NOT_READ: 'line',
+             SECOND_FIGURE_NOT_NAMED: 'where'}
     # A note that is without the one thing its kind may give (the role of a maker whom the print does not letter, where
     # the page does not say what that one did) gives the credit its kind alone, and the site has a wording for that.
     notes = [{'kind': note['kind'], **({given[note['kind']]: note[given[note['kind']]].strip()} if note['kind'] in given and given[note['kind']] in note else {}),

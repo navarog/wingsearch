@@ -88,6 +88,7 @@ import {
   NOTE_NAME_TIE_ACCOUNT,
   NOTE_SOURCE_SCAN_LICENCE,
   NOTE_SECOND_LINE_NOT_READ,
+  NOTE_SECOND_FIGURE_NOT_NAMED,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2643,6 +2644,30 @@ describe('historical plates', () => {
           expect(groundFacts(noted(second), words => words === NOTE_SECOND_LINE_NOT_READ ? lost : words)).toEqual([told])
         })
       })
+      // A small second figure in the painted scene, with no lettering beside it, of which nothing that was read says what
+      // it is (answered on 17 December 2026).
+      describe('a small second figure of which nothing that was read says what it is', () => {
+        const secondFigure: PlateNote = { kind: 'second-figure-not-named', where: 'in the background at the right' }
+        const told = 'Beside the bird of this picture the sheet has a small second figure in the background at the right, with no '
+          + 'lettering beside it. Nothing that was read says what that figure is, and this record names no second species.'
+
+        it('says that the sheet has the figure, that nothing says what it is, and that the record names no second species', () => {
+          expect(groundFacts(noted(secondFigure), english)).toEqual([told])
+          expect(NOTE_SECOND_FIGURE_NOT_NAMED.match(/\{\w+\}/g)).toEqual(['{where}'])
+        })
+
+        it('names no species, no sex and no age for the figure, and never calls it the same bird', () => {
+          expect(NOTE_SECOND_FIGURE_NOT_NAMED).not.toMatch(/same bird|same species|\bmale\b|female|young|adult/)
+        })
+
+        it('puts the figure\'s place where a language has it, and is English where the place is lost', () => {
+          const german = 'Das Blatt hat {where} eine kleine zweite Figur ohne Beschriftung.'
+          expect(groundFacts(noted(secondFigure), words => words === NOTE_SECOND_FIGURE_NOT_NAMED ? german : words))
+            .toEqual(['Das Blatt hat in the background at the right eine kleine zweite Figur ohne Beschriftung.'])
+          const lost = 'Das Blatt hat eine kleine zweite Figur ohne Beschriftung.'
+          expect(groundFacts(noted(secondFigure), words => words === NOTE_SECOND_FIGURE_NOT_NAMED ? lost : words)).toEqual([told])
+        })
+      })
       // The kind for a printed name that the scan cuts off (answered on 17 December 2026).
       describe('a printed name that the scan cuts off', () => {
         const cutOff: PlateNote = { kind: 'printed-name-cut-off', heading: 'Threskiornis strictipennis, White Ibis',
@@ -3390,7 +3415,7 @@ describe('historical plates', () => {
           'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use',
           'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone',
           'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told', 'name-tie-account',
-          'source-scan-licence', 'second-line-not-read']
+          'source-scan-licence', 'second-line-not-read', 'second-figure-not-named']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

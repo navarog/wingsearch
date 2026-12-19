@@ -252,6 +252,7 @@ export type PlateNote =
   | { kind: 'name-tie-account', name: string }
   | { kind: 'source-scan-licence', licence: string, library: string }
   | { kind: 'second-line-not-read', line: string, where: string }
+  | { kind: 'second-figure-not-named', where: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -1373,6 +1374,15 @@ export const NOTE_SOURCE_SCAN_LICENCE = phrase('The page of this plate states th
 export const NOTE_SECOND_LINE_NOT_READ = phrase('Under the picture the print letters “{line}”. The page of this plate names the one this credit names as its author, and the plate\'s own account in the same volume, read as a machine read its scan, names the one who took the drawing by the same surname. A second small line stands {where}. Two readings of the scan, made apart, did not read it for certain, so nothing of it is quoted, and the credit names nobody from it.')
 
 /**
+ * A small second figure in the painted scene, with no lettering beside it, of which nothing that
+ * was read says what it is (answered on 17 December 2026). The sentence says that the sheet has
+ * the figure, that nothing that was read says what it is, and that the record names no second
+ * species. It never says what the figure is, and never that it is the same bird.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_SECOND_FIGURE_NOT_NAMED = phrase('Beside the bird of this picture the sheet has a small second figure {where}, with no lettering beside it. Nothing that was read says what that figure is, and this record names no second species.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1591,6 +1601,7 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     case 'source-scan-licence': return { text: NOTE_SOURCE_SCAN_LICENCE, place: '{licence}', fill: note.licence, second: { place: '{library}', fill: note.library } }
     // eslint-disable-next-line max-len
     case 'second-line-not-read': return { text: NOTE_SECOND_LINE_NOT_READ, place: '{line}', fill: note.line, second: { place: '{where}', fill: note.where } }
+    case 'second-figure-not-named': return { text: NOTE_SECOND_FIGURE_NOT_NAMED, place: '{where}', fill: note.where }
     default: return null
   }
 }

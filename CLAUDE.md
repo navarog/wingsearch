@@ -4436,6 +4436,25 @@ with whose line it is in a field of its own,
 beside the note for a maker's line of which nothing could be read,
 twice in a record,
 and on the made-up leaf of a book.
+It runs the import on the kind for a small second figure that nothing names,
+on a file of the pack whose record names no second bird,
+with a made-up account:
+which passes with where the figure stands in its credit and no second species,
+and is refused with a reading that names a species,
+a sex or an age for the second figure or that calls it the same bird,
+with a place that names a sex,
+with a sentence that calls it the same bird,
+with a species or a sex in a field of its own,
+on a record that names another bird on the sheet or quotes words for one,
+beside the note for a second bird under a title of its own,
+with a place that is no plain words or with none,
+with one reading,
+with words of the account that do not speak of the drawing,
+with words of the file's own page,
+with words of two texts,
+with nothing quoted,
+twice in a record,
+and on the made-up leaf of a book.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -23802,6 +23821,40 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   beside a note for a maker's line or a signature that was not read or not found,
   and with a sentence typed into it.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_SECOND_LINE_NOT_READ` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  `second-figure-not-named`:
+  a small second figure in the painted scene,
+  with no lettering beside it,
+  of which nothing that was read says what it is;
+  both readings of the sheet of a file of Wikimedia Commons find the figure,
+  and the plate's own account in the same volume,
+  read in the text of a scan,
+  speaks of one drawing and has no word of a second figure;
+  the kind for a bird of another kind under a title of its own and the kinds for a sheet of several figures are for figures that the sheet letters or numbers,
+  and a second bird in the credit's own line asks for words of a fetched page that state it;
+  the note has where the figure stands,
+  in plain words,
+  what each of two readers found of it,
+  in plain words,
+  and words of the account from ONE text of a scan,
+  one of which speaks of the drawing;
+  the credit is given where the figure stands,
+  and its sentence says that the sheet has a small second figure there with no lettering beside it,
+  that nothing that was read says what it is,
+  and that the record names no second species.
+  It never says what the figure is, and never that it is the same bird.
+  **What each refusal reads**:
+  a second bird that the sheet letters or the record names is looked for under `also` and `read.also` and among the record's notes for a sheet of more than one kind;
+  a species,
+  a sex or an age for the second figure is looked for in the note's readings and in its place (a word that begins with a capital inside a sentence,
+  a word for a sex or an age,
+  "the same bird") and in every field of the note beyond its form.
+  The import also refuses the note on a leaf of a book,
+  with a place that is not a few plain words,
+  with one reading,
+  with words of the account that do not speak of the drawing,
+  and with words of any other page or of two texts.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_SECOND_FIGURE_NOT_NAMED` in `plates.service.ts`).
   No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
