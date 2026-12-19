@@ -11,7 +11,7 @@ Only links and identifiers are used; no text, photos or sounds from these sites 
 
 ## The bird side of a card's page
 
-The sources of "The bird", the part that some birds' pages end with.
+The sources of "The bird", the part that a bird's page ends with.
 
 The pages' own sentences say in other words what the English [Wikipedia](https://en.wikipedia.org/) says, each with the article, its revision and the place of the sentence it rests on.
 Wikipedia's own words stand only in blocks marked "Wikipedia · CC BY-SA 4.0", under the [Creative Commons Attribution-ShareAlike 4.0](https://creativecommons.org/licenses/by-sa/4.0/) licence, with the link to the article.

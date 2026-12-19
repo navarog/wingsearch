@@ -1,0 +1,457 @@
+{
+ "bird": "Campylorhynchus rufinucha",
+ "slug": "rufous-naped-wren",
+ "name": "Rufous-Naped Wren",
+ "sources": {
+  "wikipedia": "Rufous-backed_wren",
+  "wikidata": "Q12255626"
+ },
+ "why": [
+  "The lead is the nest: the article is fullest on where the nest is put (thorny trees, acacias, wasps as neighbours) and gives a height for it, which stands as the page’s one bar.",
+  "The article is short, so the page is thin: look joins size, the sleeping nests go under Behaviour, and the heights of its hills are told in a line to keep Wikipedia’s own words few."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A nest among thorns",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This wren sets its ball-shaped nest in thorny trees or bushes, above all in bull’s-horn acacias.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "whichbird",
+      "say": "The game card prints the name Rufous-Naped Wren. A proposal of 2009 was to split the bird of that name into three species, and the International Ornithological Committee took it up. This page tells of the rufous-backed wren, once counted within that bird; its scientific name is Campylorhynchus capistratus. Its range runs from the south-west of Mexico to the north-west of Costa Rica and takes in El Salvador.",
+      "on": [
+       "card:common",
+       "wp:lead/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s2",
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Nest above the ground",
+        "stat": {
+         "id": "nest-height",
+         "fig": "1.5–8",
+         "unit": "m",
+         "as": "1.5 to 8 m",
+         "on": [
+          "wp:Breeding/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "wasps",
+      "say": "Now and then it nests close to wasps’ nests that are in use. The evidence suggests that this gives it a good deal of protection from predators.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "17",
+        "unit": "cm",
+        "as": "17 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "29–42",
+        "unit": "g",
+        "as": "29 to 42 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird usually has a black cap and a black stripe through the eye, with a white stripe above the eye between them. The back of its neck is rufous.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Above, a grown bird is usually cinnamon to chestnut, streaked in white and black, most plainly on the rump. The subspecies differ a little.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The tail and the wings carry bars of black and greyish white. Below, the bird is plain white.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Young birds are duller above and buff below.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives on savanna and in scrub, in second growth, in open woodland and in dry forest.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It is a bird of lowlands and foothills. In Costa Rica it lives from the level of the sea up to 800 metres; in El Salvador it goes up to 1,400 metres.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It busily searches low plants for food, in pairs or in family groups. Mostly it is after insects and other invertebrates.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "three to five white or greenish eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Weeks on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "2",
+        "unit": "weeks",
+        "as": "approximately two weeks",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Only the female sits on the eggs. They are greenish or white, with black or brown spots.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a ball with the way in at its side, lined with the down of seeds.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "When the breeding season is over, family groups go on sleeping together. They use nests kept just for sleeping, built much like the breeding nests.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "In all its subspecies the song keeps the same basic build: phrases of tuneful, pure sounds, with several shifts of pitch.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Its calls differ a good deal within single subspecies.",
+      "on": [
+       "wp:Vocalization/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "SLV",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "El Salvador"
+     }
+    },
+    {
+     "area": "CRI",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Costa Rica"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Costa Rica is filled whole, though one of the two sentences that name it gives the bird only its north-west. Mexico is named as well, by its south-west, as one end of the range. It is not drawn: on the map it would stand apart from the two filled lands, because Guatemala lies between and is not filled.",
+    "on": [
+     "wp:lead/p1/s2",
+     "wp:Distribution_and_habitat/p2/s1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It stays all year and breeds where it lives: from the south-west of Mexico to the north-west of Costa Rica.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Mostly it lives on the side of the central ranges of mountains that looks to the Pacific.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from one sentence of Wikipedia’s, which has the bird in El Salvador and in Costa Rica; both lands are filled whole. The range goes on further north than the two filled lands. The first line below tells it from end to end, and its northern end lies in the south-west of Mexico. Mexico is left plain all the same: the sentence behind that line names only its south-west, as an end of the range, and on the map Mexico would stand apart from the two filled lands. Guatemala lies between it and El Salvador, and neither that sentence nor the one the map is filled from names Guatemala. Neither names the lands between El Salvador and Costa Rica, which are plain too.",
+    "of": [
+     "mapw2",
+     "mapw3",
+     "rng1"
+    ]
+   }
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers are suspected to be steady. No sign has been found that they are falling, or that any big danger faces the bird.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It has got well used to people, and now and then it eats scraps from their tables.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It often beats its prey about with its bill before it swallows it.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "title": "Its family",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is a songbird. Its family is called Troglodytidae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In Costa Rica it lives up to 800 m and in El Salvador up to 1,400 m; the two could stand as bars.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "told in a line under Habitat: as figures the two would take nine of the 29 words of Wikipedia’s own that the page may show"
+  },
+  {
+   "say": "Recordings of its voice were made in Costa Rica and in Mexico.",
+   "on": [
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s3"
+   ],
+   "why": "captions of sound recordings; they tell where a recording was made and nothing of the bird’s ways"
+  },
+  {
+   "say": "Six subspecies of it are accepted.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p3/s1"
+   ],
+   "why": "a count that another sentence of the article puts in doubt for one subspecies; a child would not miss it"
+  },
+  {
+   "say": "Its numbers have not been counted.",
+   "on": [
+    "wp:Status/p1/s2"
+   ],
+   "why": "the sentence says this only of a span of time; without that limit the line would say more than its ground"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Rufous-backed wren”, the revision of 17 August 2026: no sentence gives one. Wikidata, item Q12255626, revision 2534032133: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The map has no book behind it: El Salvador and Costa Rica are filled for one sentence of the article, both under “Lives”.",
+  "Mexico is named only by its south-west and as one end of the range. It is left plain: on the map it touches no filled land, since Guatemala lies between it and El Salvador and no sentence names Guatemala, and an end of a range that would stand apart from the other fills is not filled.",
+  "Costa Rica rests on the sentence that names it without a part; the opening sentence gives the bird only its north-west. Both lines under the map say that the land is filled whole.",
+  "No sentence names the lands that lie between El Salvador and Costa Rica, so they stay plain. With Mexico plain as well, the map shows less than the range told in the first line of Range; the text under the map says that the range goes on to the north.",
+  "The opening sentence would carry “All year” or “Breeds” for its two ends, but no fill rests on it now; the sentence the two fills rest on says only that the bird is found there, so both stand under “Lives”.",
+  "The clutch: in the article the eggs’ colours stand between the numbers and the unit word, so the figure’s wording there holds the colours too; a line tells them again in other words.",
+  "The heights of 800 m and 1,400 m are told in a line, not as figures: as figures they would take the page past the count of Wikipedia’s own words that so short an article allows.",
+  "The status: the article names the same status as Wikidata and no year. The other sentence of that part is made of words quoted from another work; the page tells in its own words what it says of steady numbers and shows none of the quoted words.",
+  "That other sentence names no status and no year and is not listed among the sentences on a status; whether it should be is not sure.",
+  "The sentence on calls ends in a list whose items are missing from the text; only what it says before the list is used.",
+  "“Second growth” and “savanna” are the article’s own terms, kept because no plainer word was sure to mean the same.",
+  "The weight’s two numbers are joined in an unusual way in the article; the page shows them as a span.",
+  "“Several shifts of pitch” stands for the article’s word for more than one; the article gives no number."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

@@ -35,4 +35,10 @@ data: the card's name and the article that the site links are held by two items 
   is the one the title leads to, the page says under which title the article stands, and the status of the card's own
   item is kept. The page the title leads to is the article of the line's other item, and is taken only where it names
   that item as its own.
-- Card 672 has no line of the list.
+
+## One bird more, answered on 17 December 2026
+One bird that was held back by a name takes a line of the list, after the lines of the three birds above and made as they
+were, from the items' data: the card's name and the article that the site links are held by two items of Wikidata that no
+statement ties, and the status that the card's own item holds is another bird's.
+- **Card 672 (kind UNTIED) is taken as cards 22 and 707 are** (answered on 17 December 2026): 672 takes both from the
+  other item. The page says that the tie is the site's own species link.

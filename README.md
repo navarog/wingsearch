@@ -33,7 +33,7 @@ In the "Bird display" list at the foot of the filter panel a visitor can choose 
 
 ## The bird behind the card
 
-Some birds' pages end with a part called "The bird", and some hummingbirds' pages too: the bird itself in ten sections, from its size and look, its habitat, its food and its nesting to its range on a map, its conservation status and its names, and then the sources.
+Every bird's page ends with a part called "The bird", and every hummingbird's page too: the bird itself in ten sections, from its size and look, its habitat, its food and its nesting to its range on a map, its conservation status and its names, and then the sources.
 Every statement there has what it rests on behind the small "i" beside it.
 Where the bird's free sources say nothing for a section, the page says so in the section's place and links to the form for proposing it.
 The pages' own sentences were written with a language model and read against what they rest on a second time by one.

@@ -13,6 +13,9 @@
                                                                          the leg for a book's own passage (below), as items for
                                                                          a second reader; PLAIN_OF as for the lines
     python3 -I -B tools/sections_plain.py merge-passages <round> [<slug> …]    that round's answers into the record
+    python3 -I -B tools/sections_plain.py cut-notes                     the notes of the passages' readings that the record holds,
+                                                                         each cut as merge-passages cuts a note (below); a file
+                                                                         is written only where a note of it changes
 
 The rule (answered on 16 Dec 2026). Two measures hold every file against every pinned article: the checker's test
 of the record (page/test_sections.py, TheRecord) and the hand-over's check (tools/sections_handover.py). A sentence
@@ -122,7 +125,9 @@ words where one does not:
     generator asks before a page may rest on it);
   - the article is another bird's than the page's;
   - the passage as it stands today holds the sentence's words in a row, and EVERY stretch of it that is those words
-    has an entry of the record with a reading on the stretch's present key, and it is "true".
+    has an entry of the record with a reading on the stretch's present key, and it is "true". A stretch that has
+    two entries in the page's file is not let through, whatever the two say: only a file written by hand holds
+    two, and check names it.
 
 A place follows its passage where the build itself made it of the passage, and the tie is the page (the bird) and
 the passage's id, never the words alone:
@@ -156,7 +161,21 @@ What a reader of a passage is given: the passage whole as the page shows it, wit
 credit that a page prints under the passage as its ground; and the question of workshop/told-passage.txt as what
 the item is told. Never the article's sentence, never an article's name, and nothing that says an article has the
 words too ("of" and "key_sha256" lie in the item for the merge; workshop/read_round.py gives a reader an item's
-"id", "kind", "line", "grounds" and "told" and nothing else). The round: workshop/round_passage.sh.
+"id", "kind", "line", "grounds" and "told" and nothing else). The round: workshop/round_passage.sh. A passage one
+of whose parts is no object is not handed out: the hand-out names it with that reason, as it names every stretch
+it leaves, and hands the page's other passages out.
+
+The note of a passage's reading. merge-passages keeps a reader's note as the build's records keep one
+(tools/sections_readings.py, cut_for_any) and then cuts every row of five words or more that the note shares with
+the words of the marked stretch, to the row's first three words and the mark, as cut_short cuts a row: the
+question asks the reader for no more than four words in a row, and the stretch is what an article has too. A note
+without such a row is written byte for byte as it was; the key, the verdict and the round are what they were;
+the note of a line's reading is kept as it always was. cut-notes does the same to the notes that a record holds
+already, by the words of each entry's stretch in the passage as it stands today: it writes a file only where a
+note of it changes, changes nothing else of an entry, and prints the file, the passage's id, the stretch's place
+and the length of the row, never a word; an entry whose passage the data file does not hold today is left, and
+named. check names a note that still holds such a row in a line of its own ("NOTE …"): that line is no thing
+named, and the check ends as it would without it.
 
 Standard library only. No request. The measures' part reads files and nothing else; the hand-out and the merge
 build the pages named, as the build's own round does.
@@ -198,6 +217,7 @@ QUOTATION, PROVED = 'quotation', 'proved'            # the kind of an item of a 
 READ_TWICE = 'read against the picture a second time'        # what the generator asks of a passage's second reading (page/sections.py, READ_TWICE) …
 OPEN_ANSWER = 'NOT YET LOOKED AT'                             # … and what it refuses in it (page/sections.py, OPEN_ANSWER)
 MARKS = ('⟦', '⟧')                       # set around the stretch in the copy of the passage that a reader is given: no passage, page or article of the build holds one
+NOTE_ROW = overlap.RUN_LIMIT - 1         # the note of a passage's reading may hold this many words in a row of its stretch, and no more (the question asks for no more)
 ABOUT_PASSAGES = (' Under “passages”: a passage of a book that the page’s data file holds as the book’s own words and that holds, word for word, such a sentence '
                   'is named by its id in the data file and by the numbers of the first and the last word of the stretch (“words”, counted from 1 in the passage as '
                   'the page shows it); “of” as for a line. A second reader was given the passage whole, with its credit and with the stretch marked, and was asked '
@@ -563,7 +583,7 @@ class Build:
     def stretch_read_true(self, name, pid, sw):
         """(the entry, its reading) by which the places of a passage are let through for these words, or None: the
         passage as it stands today holds the words in a row, and every stretch of it that is these words has an entry of
-        the record whose reading on the stretch's present key is “true”."""
+        the record, and one alone, whose reading on the stretch's present key is “true”."""
         e = self.passage(name, pid)
         if e is None:
             return None
@@ -574,6 +594,8 @@ class Build:
             entry = next((x for x in self.passages_read(name) if x.get('passage') == pid and x.get('words') == [i + 1, i + n]), None)
             if entry is None or not isinstance(entry.get('words'), list) or not isinstance(entry.get('readings'), list):
                 return None
+            if sum(1 for x in self.passages_read(name) if x.get('passage') == pid and x.get('words') == [i + 1, i + n]) > 1:
+                return None                              # two entries for one stretch (a file written by hand, which check names): not let through, whatever the two say
             key, _ = self.stretch_key(name, pid, *entry['words'][:2])
             said = [r for r in entry['readings'] if isinstance(r, dict) and r.get('key_sha256') == key]
             if not said or said[-1].get('verdict') != 'true':
@@ -1243,7 +1265,12 @@ def hand_out_passages(rnd, slugs):
         name, own, todo, left = bird.name, bird.spec['sources']['wikipedia'], [], []
         doc = b.data(name)
         for e in doc.get('items', []) if isinstance(doc, dict) and isinstance(doc.get('items'), list) else []:
-            if not isinstance(e, dict) or e.get('kind') != QUOTATION or not isinstance(e.get('parts'), list) or any(not isinstance(p.get('text'), str) for p in e['parts']):
+            if not isinstance(e, dict) or e.get('kind') != QUOTATION or not isinstance(e.get('parts'), list):
+                continue
+            if any(not isinstance(p, dict) for p in e['parts']):         # held before a part is asked for its text
+                left.append('%s: not handed out: a part of the passage is no object' % e.get('id'))
+                continue
+            if any(not isinstance(p.get('text'), str) for p in e['parts']):
                 continue
             pid, text = e.get('id'), shown(e)
             for first, last, of in stretches_in(text, starts, own):
@@ -1274,6 +1301,35 @@ def hand_out_passages(rnd, slugs):
         said.append('%-24s %3d stretches of %d passages to read%s' % (bird.slug, len(todo), len({it['passage'] for it in todo}), ''.join('\n    ' + l for l in left)))
     print('== round %s: the passages of books that wait on the rule on a short sentence of another bird’s article' % rnd)
     print('\n'.join(said))
+
+
+def row_of_its_stretch(note, text, first, last):
+    """(the rows of five words of a stretch of a passage; how many words of the stretch a reader's note holds in a row
+    at the most: 0 where it holds no row of five). The stretch is the words `first` to `last` of the passage as the
+    page shows it, counted from 1; the words are cut as tools/overlap.py cuts them. Made from the two texts alone."""
+    w, n = overlap.words(text)[first - 1:last], overlap.RUN_LIMIT
+    rows = {tuple(w[i:i + n]) for i in range(len(w) - n + 1)}
+    nw = overlap.words(note)
+    held = [False] * len(nw)
+    for i in range(len(nw) - n + 1):
+        if tuple(nw[i:i + n]) in rows:
+            held[i:i + n] = [True] * n
+    longest = run = 0
+    for h in held:
+        run = run + 1 if h else 0
+        longest = max(longest, run)
+    return rows, longest
+
+
+def cut_at_its_stretch(note, text, first, last):
+    """(a reader's note on a stretch of a passage, with every row of five words or more that it shares with the words of
+    the stretch cut to the row's first three words and the mark, as tools/sections_readings.py cuts a row; the length
+    of the longest such row, 0 where the note holds none and is given back as it is)."""
+    rows, longest = row_of_its_stretch(note, text, first, last)
+    if not longest:
+        return note, 0
+    import sections_readings as R
+    return R.cut_short(note, rows), longest
 
 
 def merge_passages(rnd, slugs=None):
@@ -1314,6 +1370,10 @@ def merge_passages(rnd, slugs=None):
                 continue
             entry['of'] = sorted([o for o in entry['of'] if o not in it['of']] + it['of'], key=lambda o: (o['article'], o['place']))
             entry['readings'].append({'round': rnd, 'verdict': a['verdict'], 'note': R.cut_for_any(a.get('note', ''), R.rows_of(name)), 'key_sha256': key})
+            # the note is cut once more: at every row of more than NOTE_ROW words that it shares with the marked stretch
+            note, row = cut_at_its_stretch(entry['readings'][-1]['note'], shown(b.passage(name, it['passage'])), *it['words'])
+            if row > NOTE_ROW:
+                entry['readings'][-1]['note'] = note
         record[PASSAGES].sort(key=lambda e: (e['passage'], e['words']))
         record['about'] = ABOUT + ABOUT_PASSAGES
         write.append((path, record))
@@ -1326,9 +1386,10 @@ def merge_passages(rnd, slugs=None):
     print('round %s: the answers on the passages of %d pages taken into %s' % (rnd, len(write), '/'.join(FOLDER)))
 
 
-def check_passages(b, f, name, doc, own, wrong):
+def check_passages(b, f, name, doc, own, wrong, notes=None):
     """The entries of passages of one file of the record against the page's data file as it stands today: what is wrong goes
-    into `wrong`; gives back (how many entries, how many read “true” on the words of today)."""
+    into `wrong`; a note that holds more than NOTE_ROW words in a row of its stretch goes into `notes`, which is no list
+    of things wrong; gives back (how many entries, how many read “true” on the words of today)."""
     entries = true = 0
     for n, e in enumerate(doc[PASSAGES]):
         entries += 1
@@ -1382,6 +1443,11 @@ def check_passages(b, f, name, doc, own, wrong):
         if not 1 <= first <= last <= len(pw):
             wrong.append('%s: the stretch is not in the passage at its place: the passage has %d words today' % (at, len(pw)))
             continue
+        for m, r in enumerate(e['readings']):
+            held = row_of_its_stretch(r['note'], shown(passage), first, last)[1] if isinstance(r, dict) and isinstance(r.get('note'), str) else 0
+            if held > NOTE_ROW and notes is not None:
+                notes.append('NOTE      %s: /%s/%d/readings/%d (%s, words %d to %d): the reader’s note holds %d words in a row of the stretch, and a note holds %d at the most: '
+                             'cut-notes cuts it (the key, the verdict and the round stay)' % (f, PASSAGES, n, m, e['passage'], first, last, held, NOTE_ROW))
         now, _ = b.stretch_key(name, e['passage'], first, last)
         if now not in said:
             wrong.append('%s: UNREAD: the passage was changed after it was read (no reading has the key of today): hand it out again' % at)
@@ -1395,6 +1461,7 @@ def check():
     b = Build(os.path.dirname(HERE), os.environ.get('BIRD_SIDE_SOURCES'))
     wrong, files, entries, true = [], 0, 0, 0
     stretches = stretches_true = 0
+    notes = []                                                   # the notes of passages' readings that hold too long a row of their stretch: named, and no thing wrong
     for f in sorted(os.listdir(b.plain)) if os.path.isdir(b.plain) else []:
         if not f.endswith('.json'):
             wrong.append('%s: not a file of the record (one file a page, <scientific name>.json)' % f)
@@ -1417,7 +1484,7 @@ def check():
             continue
         own = b.spec(name)['sources']['wikipedia']
         if more:
-            n_, t_ = check_passages(b, f, name, doc, own, wrong)
+            n_, t_ = check_passages(b, f, name, doc, own, wrong, notes)
             stretches, stretches_true = stretches + n_, stretches_true + t_
         for n, e in enumerate(doc['lines']):
             entries += 1
@@ -1464,10 +1531,54 @@ def check():
                 true += e['readings'][keys.index(today)]['verdict'] == 'true'
     for w in wrong:
         print(w)
+    for line in notes:
+        print(line)
     if stretches:
         print('%d stretches of passages of books in the record; %d read “true” on the passage’s words of today' % (stretches, stretches_true))
     print('%d files of the record of plain sentences, %d lines; %d read “true” on the words of today; %d things named' % (files, entries, true, len(wrong)))
     return 1 if wrong else 0
+
+
+def cut_notes():
+    """The notes of the passages' readings of every file of the record, each cut at its stretch as merge_passages cuts a note.
+    A file is written only where a note of it changes, and nothing else of an entry is changed. What is printed: the file,
+    the place of the reading, the passage's id, the stretch's place and the length of the row; never a word."""
+    b = Build(os.path.dirname(HERE), os.environ.get('BIRD_SIDE_SOURCES'))
+    cut = written = read = 0
+    for f in sorted(os.listdir(b.plain)) if os.path.isdir(b.plain) else []:
+        if not f.endswith('.json'):
+            continue
+        path, name = os.path.join(b.plain, f), f[:-5]
+        try:
+            doc = read_json(path)
+        except ValueError:
+            print('%s: not read: not JSON' % f)
+            continue
+        read += 1
+        changed = 0
+        for n, e in enumerate(doc[PASSAGES] if isinstance(doc, dict) and isinstance(doc.get(PASSAGES), list) else []):
+            if not isinstance(e, dict) or not isinstance(e.get('passage'), str) or not isinstance(e.get('readings'), list) \
+                    or not (isinstance(e.get('words'), list) and len(e['words']) == 2 and all(isinstance(x, int) and not isinstance(x, bool) for x in e['words'])):
+                continue                                         # not the form of an entry: check names it
+            first, last = e['words']
+            at = '%s: /%s/%d (%s, words %d to %d)' % (f, PASSAGES, n, e['passage'], first, last)
+            passage = b.passage(name, e['passage'])
+            if passage is None or not 1 <= first <= last <= len(overlap.words(shown(passage))):
+                print('%s: not measured: the page’s data file does not hold the passage with this stretch today; the notes of the entry are left as they are' % at)
+                continue
+            for m, r in enumerate(e['readings']):
+                if not isinstance(r, dict) or not isinstance(r.get('note'), str):
+                    continue
+                note, longest = cut_at_its_stretch(r['note'], shown(passage), first, last)
+                if longest > NOTE_ROW:
+                    r['note'] = note
+                    changed += 1
+                    print('%s: /readings/%d: a row of %d words of the stretch, cut to its first three words and the mark' % (at, m, longest))
+        if changed:
+            write_json(path, doc)
+            cut, written = cut + changed, written + 1
+    print('%d notes cut in %d files; %d files of the record read' % (cut, written, read))
+    return 0
 
 
 def main(argv):
@@ -1485,6 +1596,8 @@ def main(argv):
     if len(argv) >= 2 and argv[0] == 'merge-passages':
         merge_passages(argv[1], argv[2:])
         return 0
+    if argv == ['cut-notes']:
+        return cut_notes()
     raise SystemExit(__doc__)
 
 

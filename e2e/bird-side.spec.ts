@@ -1655,13 +1655,15 @@ test('the part asks for no font but its signs’, and no text of it is drawn by 
 // element, and asks for the part's style sheet and the lands (e2e/sightings-maps.spec.ts holds that page). So the
 // card here is one that has neither: the first, by the card data, that is on neither list. Where every card without
 // the part has a map of its sightings, it is the first card without the part, opened for a visitor to a site whose
-// list of sightings names no bird (`withoutSightings()`): its page then has neither.
+// list of sightings names no bird (`withoutSightings()`): its page then has neither. Where no card of the build is
+// without the part, the test skips itself and says so.
 test('a bird without the part and without a map of its sightings has the page it always had, and asks for nothing of the part', async ({
   page, context, baseURL, guard,
 }) => {
   await visitor(context, baseURL)
   const withoutThePart = CARDS.filter(card => !BIRDS.some(bird => bird.id === card.id) && card.id > 2)
   const other = withoutThePart.find(card => !(card['Scientific name'] in SEEN)) ?? withoutThePart[0]
+  test.skip(!other, 'not tried: no card of this build is without the part "The bird"')
   expect(other, 'a card that has not the part').toBeDefined()
   if (other['Scientific name'] in SEEN) await withoutSightings(context)
   await page.goto(`card/${other.id}`)
