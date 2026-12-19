@@ -1481,3 +1481,5 @@ card_id	what	address	log_time_utc	bytes	sha256
 -	species	https://species.wikimedia.org/wiki/Anas_gracilis	2026-12-11T23:23:35Z	78244	061618184d7301c66fae88bac2f804c07bed02d2fed2721b3d3303c9799bef75
 -	book	https://ia600709.us.archive.org/12/items/proceedingsofgen82zool/proceedingsofgen82zool_hocr_searchtext.txt.gz	2026-12-17T05:39:45Z	775677	80cc8f3c3df8d736ccbae47e34fe51080ef453db3b67778d5fe9772bef28b37d
 -	book	https://archive.org/metadata/proceedingsofgen82busi	2026-12-12T10:45:37Z	179567	527fd61e25738c31984351ee30907468018875ea8d6bb800ba861d1c4bbf410b
+543	page	https://commons.wikimedia.org/wiki/File:Petroica_macrocephala_%26_Petroica_australis_Hullmandel.jpg	2026-12-11T23:42:20Z	99568	afd666db921961bcf53112c0837e6b02434c94b773d17e33c16194b494995573
+543	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Petroica_macrocephala_%26_Petroica_australis_Hullmandel.jpg/1920px-Petroica_macrocephala_%26_Petroica_australis_Hullmandel.jpg	2026-12-11T12:01:21Z	553353	9bad132bfc1b9c3d79a99db505c16d156c5b41dab97628f9e61b5a4e22bace2a
