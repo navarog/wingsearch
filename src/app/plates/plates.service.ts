@@ -259,6 +259,7 @@ export type PlateNote =
   | { kind: 'file-put-back', versions: string }
   | { kind: 'lettering-not-quoted' }
   | { kind: 'figure-by-page-note', figure: string }
+  | { kind: 'sex-and-age-not-said' }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -1435,6 +1436,13 @@ export const NOTE_AUTHOR_NOT_CREDITED_NO_LETTERING = phrase('The page of this pl
 export const NOTE_FIGURE_BY_PAGE_NOTE = phrase('The sheet shows birds of more than one kind, and the scan bears no caption that names any of them. Which figure is this card\'s bird is said by the page of this plate alone, in a note laid on the picture: the box of that note lies in the {figure} half of the sheet.')
 
 /**
+ * Neither the scan nor what was read on the page says the sex or the age of the bird drawn
+ * (answered on 17 December 2026). The sentence says so and says no sex and no age.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_SEX_AND_AGE_NOT_SAID = phrase('Nothing lettered on the scan and nothing that was read on the page of this plate says the sex or the age of the bird drawn.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1662,6 +1670,7 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     case 'file-put-back': return { text: NOTE_FILE_PUT_BACK, place: '{versions}', fill: note.versions }
     case 'lettering-not-quoted': return { text: NOTE_LETTERING_NOT_QUOTED }
     case 'figure-by-page-note': return { text: NOTE_FIGURE_BY_PAGE_NOTE, place: '{figure}', fill: note.figure }
+    case 'sex-and-age-not-said': return { text: NOTE_SEX_AND_AGE_NOT_SAID }
     default: return null
   }
 }

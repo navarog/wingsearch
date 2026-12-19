@@ -4579,6 +4579,25 @@ beside the note for which figure the print's lines give,
 with a sentence typed into it,
 twice in a record,
 and on the made-up leaf of a book.
+It runs the import on the kind for a plate of which nothing says the sex or the age of the bird drawn,
+on a file of the pack whose page gives the card's scientific name in a field:
+which passes with the kind alone in its credit and no word of what the plate shows,
+and is refused on a record that says what the plate shows or quotes words for it,
+with words of the page on the bird that say a sex or an age,
+with lettering of the plate that says a sex,
+with words on another bird of the sheet that say a sex,
+with a name that the plate prints with a word for a sex,
+beside the note for a sheet of a male and a female and beside the note for a young bird that was told by its plumage,
+with one reading,
+with a reading that gives a letter or has a word for a sex,
+with a quote that the record does not have,
+with a quote of a category,
+with words that do not name the card's bird,
+with nothing quoted,
+with a sex in a field of its own,
+with a sentence that says an age,
+twice in a record,
+and on the made-up leaf of a book.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -24199,6 +24218,44 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   with one reading or a reading that gives a letter,
   and with a sentence typed into it.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_FIGURE_BY_PAGE_NOTE` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 17 December 2026 says that nothing says the sex or the age of the bird drawn.**
+  `sex-and-age-not-said`:
+  nothing lettered on the scan of a file of Wikimedia Commons,
+  and nothing that was read on its page,
+  says the sex or the age of the bird drawn;
+  the kind for a sheet of a male and a female asks for the sheet's word for each or for a book that says that the plate figures both,
+  the kind for a legend of an adult and a young bird asks for that legend,
+  and the kinds for a sex or an age that was told by the plumage say one;
+  the note has what each of two readers found lettered on the scan,
+  in plain words and with no letter,
+  and quotes words of the plate's own page,
+  each with its field and none of them a category,
+  each as the record quotes it for the bird's name (`read.name`),
+  one of which holds a name of the card;
+  the credit is given the kind alone,
+  and its sentence says that nothing lettered on the scan and nothing that was read on the page of the plate says the sex or the age of the bird drawn.
+  It says no sex and no age.
+  **What each refusal reads**:
+  a word for a sex or an age (`sex_or_age_said()` in `import-plates.py`) is looked for where a record keeps what was read of its bird:
+  under `shows` and `read.shows`,
+  in every entry of `read.name` and of `read.also`,
+  whether it is of a page or read on the plate,
+  under `printedName` and `nameOfAnother`,
+  in the note's own readings,
+  and among the record's other notes on a sex or an age;
+  the words that a record quotes for its artist,
+  its work,
+  its date or its licence are not read,
+  because they say nothing of the bird.
+  The import also refuses the note on a leaf of a book,
+  with one reading,
+  with a reading that gives a letter,
+  with a quote that the record does not have under `read.name`,
+  with a quote of a category,
+  with quoted words that do not name the card's bird,
+  and with a field or a sentence typed into it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_SEX_AND_AGE_NOT_SAID` in `plates.service.ts`).
   No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,

@@ -255,7 +255,7 @@ const NOTE_KINDS = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex
     'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-book-list', 'maker-years-by-name', 'drawer-not-lettered', 'name-tie-inferred', 'initials-not-read', 'name-tie-other-file-category', 'year-with-file-time', 'file-data-software', 'name-tie-catalogue', 'year-in-a-span', 'maker-by-signature', 'dedication-beside-ground', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread',
     'year-plate-or-volume', 'one-figure-of-several',
     'author-not-credited', 'which-figure', 'maker-or-direction', 'other-kind-left-out',
-    'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use', 'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone', 'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told', 'name-tie-account', 'source-scan-licence', 'second-line-not-read', 'second-figure-not-named', 'sex-sign-not-quoted', 'file-put-back', 'lettering-not-quoted', 'figure-by-page-note']
+    'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use', 'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone', 'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told', 'name-tie-account', 'source-scan-licence', 'second-line-not-read', 'second-figure-not-named', 'sex-sign-not-quoted', 'file-put-back', 'lettering-not-quoted', 'figure-by-page-note', 'sex-and-age-not-said']
 const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-unsure': 'role', 'maker-line-unread': 'role',
     ...Object.fromEntries(NAME_TIES.map(kind => [kind, 'name'])), 'name-tie-older': 'older', 'maker-not-lettered': 'role',
     'year-of-the-work': 'of', 'two-years-on-page': 'other', 'name-tie-page-name': 'name', 'name-tie-other-file': 'name',
@@ -5056,6 +5056,7 @@ const NOTE_SENTENCES = {
     'file-put-back': ['NOTE_FILE_PUT_BACK', 'The page of this plate lists {versions} versions of its file. By its own entry in the file history the current one is the first version again, with the first one\'s size. No sentence of the page says that the picture itself was changed.'],
     'lettering-not-quoted': ['NOTE_LETTERING_NOT_QUOTED', 'The scan that this plate is made from was read for lettering twice, apart, and each reading found none: the scan shows no line that names a maker. Nothing is quoted, and the credit therefore names nobody.'],
     'figure-by-page-note': ['NOTE_FIGURE_BY_PAGE_NOTE', 'The sheet shows birds of more than one kind, and the scan bears no caption that names any of them. Which figure is this card\'s bird is said by the page of this plate alone, in a note laid on the picture: the box of that note lies in the {figure} half of the sheet.'],
+    'sex-and-age-not-said': ['NOTE_SEX_AND_AGE_NOT_SAID', 'Nothing lettered on the scan and nothing that was read on the page of this plate says the sex or the age of the bird drawn.'],
 }
 // The one kind whose sentence has a second wording: a name tied in two steps, where the note names another bird that
 // the older name was also used for. It has a second place, for that bird.
@@ -5412,7 +5413,7 @@ test('a note of a credit has one form for every kind: its kind and what the kind
         // Each kind in its form passes, and the credit has the note with the one thing its sentence gives.
         assert.deepEqual(NOTE_KINDS.filter(kind => !(kind in MADE_UP_NOTES)), ['name-tie-page', 'name-tie-category', 'name-tie-older', 'picture-of-a-painting', 'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-inferred',
             'name-tie-catalogue', 'maker-by-signature', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread', 'author-not-credited', 'which-figure',
-            'maker-or-direction', 'other-kind-left-out', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use', 'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone', 'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told', 'name-tie-account', 'source-scan-licence', 'second-line-not-read', 'second-figure-not-named', 'sex-sign-not-quoted', 'file-put-back', 'lettering-not-quoted', 'figure-by-page-note'],
+            'maker-or-direction', 'other-kind-left-out', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use', 'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone', 'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told', 'name-tie-account', 'source-scan-licence', 'second-line-not-read', 'second-figure-not-named', 'sex-sign-not-quoted', 'file-put-back', 'lettering-not-quoted', 'figure-by-page-note', 'sex-and-age-not-said'],
             'the kinds that are for a file of Wikimedia Commons, the picture of a painting, which is for a record without a work, a maker whom the credit does not name, '
             + 'which is for a plate on another ground than this one\'s, and the card of a race, which this card is not: the last three of those have a test of their own, '
             + 'and so have the name that a printed catalogue\'s list ties and the maker whom a drawing\'s signature names, which are for a file of Wikimedia Commons too, '
@@ -5449,7 +5450,8 @@ test('a note of a credit has one form for every kind: its kind and what the kind
             + ', and a sign after the printed title that is not quoted, for a file of Wikimedia Commons whose own account is quoted: it has a test of its own'
             + ', and a file whose first version was put back, for a file of Wikimedia Commons whose page lists its versions: it has a test of its own'
             + ', and a credit that names nobody because two readings of the scan found no lettering, which is the one more case of the rule for such a credit: it has a test of its own'
-            + ', and which figure of a sheet is the card\'s bird by a note that the page lays on the picture, for a file of Wikimedia Commons: it has a test of its own')
+            + ', and which figure of a sheet is the card\'s bird by a note that the page lays on the picture, for a file of Wikimedia Commons: it has a test of its own'
+            + ', and a plate of which neither the scan nor what was read on its page says the sex or the age of the bird drawn, for a file of Wikimedia Commons: it has a test of its own')
         assert.deepEqual(Object.keys(MADE_UP_NOTE_RECORD), Object.keys(MADE_UP_NOTES))
         for (const kind of Object.keys(MADE_UP_NOTES)) {
             const run = await tried(withNote(kind))
@@ -12986,6 +12988,85 @@ test('a note says that the page alone says which figure is the card\'s bird, in 
     assert.match(sentence, /^The sheet shows birds of more than one kind, and the scan bears no caption that names any of them\./)
     assert.match(sentence, /said by the page of this plate alone, in a note laid on the picture: the box of that note lies in the \{figure\} half of the sheet\.$/)
     assert.doesNotMatch(sentence, /for certain|is this card's bird\.|other bird is not/)
+})
+// Neither the scan nor what was read on the page says the sex or the age of the bird drawn (answered on 17 December
+// 2026), for a file of Wikimedia Commons. Nothing is lettered on the scan, and the page's words on the bird, as the
+// record quotes them, have no word for a sex or an age. The note has what each of two readers found lettered on the
+// scan and quotes the page's words that name the card's bird. It says no sex and no age. Shown on a file of the pack
+// and on the made-up leaf.
+test('a note says that neither the scan nor what was read on the page says the sex or the age of the bird drawn', needsPython, async () => {
+    const KIND = 'sex-and-age-not-said'
+    const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
+    const aSexOrAnAge = /\b(?:fe)?males?\b|\bhen\b|\bcock\b|\bmas\b|♂|♀|\bad(?:ult)?s?\b|\bold\b|\byoung\b|\bjuv|\bimm|\bjun|\balt/i
+    const id = Object.keys(plates).find(key => {
+        const plate = everything[key]
+        return plate.source.name === COMMONS && !plate.notes && !plate.shows && !plate.read.shows && !plate.licence && !plate.printedName && !plate.nameOfAnother
+            && (plate.read.name ?? []).some(entry => entry.field && entry.field !== 'category' && entry.words.includes(plate.scientific))
+            && ![...(plate.read.name ?? []), ...(plate.read.also ?? [])].some(entry => aSexOrAnAge.test(entry.words))
+    })
+    assert.ok(id, 'no file of the pack whose page gives the card\'s scientific name in a field and says no sex and no age, to try the kind on')
+    const ofThePage = everything[id].read.name.find(entry => entry.field && entry.field !== 'category' && entry.words.includes(everything[id].scientific))
+    const note = { kind: KIND, readings: ['no lettering stands on this scan', 'No lettering stands on this scan'], quotes: [{ field: ofThePage.field, words: ofThePage.words }] }
+    const asThePackHasIt = () => {}
+    const onAFile = (change = asThePackHasIt) => runImport(changed(id, plate => { asThePackHasIt(plate); plate.notes = [structuredClone(note)]; change(plate.notes[0], plate) }), { mode: [] })
+    // In its form it passes, and the credit has the kind alone and no word of what the plate shows.
+    const taken = await onAFile()
+    assert.equal(taken.code, 0, taken.stderr)
+    assert.deepEqual(taken.written.credits[id].notes, [{ kind: KIND }])
+    assert.deepEqual(noteCredit(note, everything[id]), taken.written.credits[id].notes[0])
+    assert.equal(taken.written.credits[id].shows, undefined)
+    const refused = async list => {
+        const runs = await Promise.all(list.map(([, change]) => onAFile(change)))
+        list.forEach(([what, , message], at) => {
+            assert.notEqual(runs[at].code, 0, `${what}: the import took it`)
+            assert.match(runs[at].stderr, message, what)
+        })
+    }
+    await refused([
+        // A word for a sex or an age, wherever the record keeps what was read of its bird.
+        ['a record that says what the plate shows', (given, plate) => { plate.shows = 'female' }, say('the record says what the plate shows \\("shows", "read\\.shows"\\): then something says the sex')],
+        ['a record that quotes words for what the plate shows', (given, plate) => { plate.read.shows = [{ field: 'Description', words: 'the female' }] }, say('the record says what the plate shows')],
+        ['words of the page on the bird that say a sex', (given, plate) => { plate.read.name.push({ field: 'Description', words: 'An adult male on a branch' }) },
+            say('what the record keeps of its bird has a word for a sex or an age \\(\'male\', under "read\\.name"\\): then the page or the plate says something of the sex or the age')],
+        ['words of the page on the bird that say an age', (given, plate) => { plate.read.name.push({ field: 'Description', words: 'A young bird on a branch' }) },
+            say('what the record keeps of its bird has a word for a sex or an age \\(\'young\', under "read\\.name"\\)')],
+        ['lettering of the plate that says a sex', (given, plate) => { plate.read.name.push({ on: 'plate', words: 'Exemplum vetus. Fem.' }) },
+            say('what the record keeps of its bird has a word for a sex or an age \\(\'fem\', under "read\\.name"\\)')],
+        ['words on another bird of the sheet that say a sex', (given, plate) => { plate.read.also = [{ field: 'Description', words: 'with a female of Exemplum alterum' }] },
+            say('what the record keeps of its bird has a word for a sex or an age \\(\'female\', under "read\\.also"\\)')],
+        ['a name that the plate prints with a word for a sex', (given, plate) => { plate.printedName = 'Exemplum vetus, male' },
+            say('what the record keeps of its bird has a word for a sex or an age \\(\'male\', under "printedName"\\)')],
+        ['beside the note for a sheet of a male and a female', (given, plate) => { plate.notes.push({ kind: 'sex-not-told' }) },
+            say('the record also has the note "sex-not-told", which says something of a sex or an age: this note says that nothing that was read does, and the two do not stand together')],
+        ['beside the note for a young bird that was told by its plumage', (given, plate) => { plate.notes.push({ kind: 'age-from-plumage' }) },
+            say('the record also has the note "age-from-plumage", which says something of a sex or an age')],
+        // Two readings of the scan, with no letter and no word for a sex or an age.
+        ['one reading', given => { given.readings.pop() }, say('"readings", what each of two readers found lettered on the scan, in plain words: two readings')],
+        ['a reading that gives a letter', given => { given.readings[0] = 'only the letters "juv" stand on this scan' }, say('a reading gives a letter')],
+        ['a reading with a word for a sex', given => { given.readings[1] = 'the word female stands under the bird on this scan' }, say('a reading has a word for a sex or an age \\(\'female\'\\)')],
+        // The page's words on the bird, as the record quotes them.
+        ['a quote that the record does not have', given => { given.quotes[0].words = `${everything[id].scientific}, a bird` },
+            say('a quote is no quote the record has of the plate\'s own page for the bird\'s name \\("read\\.name", with its field\\)')],
+        ['a quote of a category', (given, plate) => { given.quotes = [{ field: 'category', words: `${everything[id].scientific} (illustrations)` }]; plate.read.name.push(structuredClone(given.quotes[0])) },
+            say('the words quoted are of the plate\'s own page, each with its field \\("field"\\) and none of them a category')],
+        ['words that do not name the card\'s bird', (given, plate) => { given.quotes = [{ field: 'Description', words: 'A bird on a branch' }]; plate.read.name.push(structuredClone(given.quotes[0])) },
+            say('no quoted words name the card\'s bird')],
+        ['nothing quoted', given => { delete given.quotes }, say('"quotes", the words of a fetched page the note rests on')],
+        ['a sex in a field of its own', given => { given.shows = 'male' }, say('the kind, "readings" and "quotes", and nothing else: no field and no sentence says a sex or an age for the bird drawn')],
+        ['a sentence that says an age', given => { given.sentence = 'The bird is an adult.' }, say('the kind, "readings" and "quotes", and nothing else')],
+        ['the kind twice in a record', (given, plate) => { plate.notes.push(structuredClone(note)) }, /"notes": one note of a kind/],
+    ])
+    // What the book of a leaf says of the sexes is told by the head's kinds: this one is for a file of Wikimedia Commons.
+    await onTheMadeUpPlate(async ({ tried }) => {
+        const onALeaf = await tried(plate => { plate.notes = [structuredClone(note)] })
+        assert.notEqual(onALeaf.code, 0)
+        assert.match(onALeaf.stderr, say('the note is for a file of Wikimedia Commons, whose own page is quoted for what it says of the bird'))
+    })
+    // The site says the kind in one sentence without a place, which says no sex and no age.
+    const [, sentence] = NOTE_SENTENCES[KIND]
+    assert.equal(sentence.match(/\{\w+\}/g), null)
+    assert.equal(sentence, 'Nothing lettered on the scan and nothing that was read on the page of this plate says the sex or the age of the bird drawn.')
+    assert.doesNotMatch(sentence, /\bmale\b|female|adult|young|is a /)
 })
 // A printed name that the scan cuts off (answered on 17 December 2026). The scan of a leaf of a book ends above the
 // foot of the plate's title: what is left of its letters settles no word. The leaf of text beside the plate is headed

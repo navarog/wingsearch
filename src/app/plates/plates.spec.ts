@@ -93,6 +93,7 @@ import {
   NOTE_FILE_PUT_BACK,
   NOTE_LETTERING_NOT_QUOTED, NOTE_AUTHOR_NOT_CREDITED_NO_LETTERING,
   NOTE_FIGURE_BY_PAGE_NOTE,
+  NOTE_SEX_AND_AGE_NOT_SAID,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2799,6 +2800,27 @@ describe('historical plates', () => {
           expect(groundFacts(noted(laidOn), words => words === NOTE_FIGURE_BY_PAGE_NOTE ? lost : words)).toEqual([told])
         })
       })
+      // Neither the scan nor what was read on the page says the sex or the age of the bird drawn (answered on
+      // 17 December 2026).
+      describe('a plate of which nothing that was read says the sex or the age of the bird drawn', () => {
+        const unsaid: PlateNote = { kind: 'sex-and-age-not-said' }
+        const told = 'Nothing lettered on the scan and nothing that was read on the page of this plate says the sex or the age of the '
+          + 'bird drawn.'
+
+        it('says that nothing lettered on the scan and nothing read on the page says the sex or the age', () => {
+          expect(groundFacts(noted(unsaid), english)).toEqual([told])
+          expect(NOTE_SEX_AND_AGE_NOT_SAID.match(/\{\w+\}/g)).toBeNull()
+        })
+
+        it('says no sex and no age for the bird drawn', () => {
+          expect(NOTE_SEX_AND_AGE_NOT_SAID).not.toMatch(/\bmale\b|female|adult|young/)
+        })
+
+        it('is said in the words a language has for it', () => {
+          const german = 'Weder der Scan noch die Seite sagt Geschlecht oder Alter des gezeichneten Vogels.'
+          expect(groundFacts(noted(unsaid), words => words === NOTE_SEX_AND_AGE_NOT_SAID ? german : words)).toEqual([german])
+        })
+      })
       // The kind for a printed name that the scan cuts off (answered on 17 December 2026).
       describe('a printed name that the scan cuts off', () => {
         const cutOff: PlateNote = { kind: 'printed-name-cut-off', heading: 'Threskiornis strictipennis, White Ibis',
@@ -3547,7 +3569,7 @@ describe('historical plates', () => {
           'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone',
           'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told', 'name-tie-account',
           'source-scan-licence', 'second-line-not-read', 'second-figure-not-named', 'sex-sign-not-quoted', 'file-put-back',
-          'lettering-not-quoted', 'figure-by-page-note']
+          'lettering-not-quoted', 'figure-by-page-note', 'sex-and-age-not-said']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

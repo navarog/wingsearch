@@ -3414,6 +3414,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `file-put-back` | a file of Wikimedia Commons whose page lists three or more versions of its file, where the entry of the current version says in words that it is the first one again; the record quotes that entry's words under `pageSays.changed` | the versions that the file history lists, the newest first (`entries`), each with its time (`when`), its size (`size`) and the first words of its entry (`words`), and with nothing else: never the name of an account; `quotes`: one quote of the field `file history`, the current entry's words | "The page of this plate lists … versions of its file. By its own entry in the file history the current one is the first version again, with the first one's size. No sentence of the page says that the picture itself was changed." |
 | `lettering-not-quoted` | its credit names nobody and its record quotes no lettering as read on the plate, because two readings of the scan, made apart, found no lettering on it; its ground rests on no maker | its form (`form`: `scan-letters-nobody`) and what each of two readers of the scan looked at and found, in plain words and with no letter (`readings`); it quotes no page | "The scan that this plate is made from was read for lettering twice, apart, and each reading found none: the scan shows no line that names a maker. Nothing is quoted, and the credit therefore names nobody." |
 | `figure-by-page-note` | a file of Wikimedia Commons whose sheet shows birds of more than one kind and whose scan bears no caption that names any of them; its page has no word for where a figure stands and says which figure is which only in notes laid on the picture, each with its box in numbers | the half of the picture in which the box of the card's note lies wholly (`figure`), which the import reckons from the quoted numbers; what each of two readers found lettered on the scan, with no letter (`readings`); `quotes` of the page's field `Annotations`: the laid-on note that names the card's bird, as the record quotes it under `read.name`, and one that names another bird of the sheet, as the record quotes it under `read.also` | "The sheet shows birds of more than one kind, and the scan bears no caption that names any of them. Which figure is this card's bird is said by the page of this plate alone, in a note laid on the picture: the box of that note lies in the … half of the sheet.", with the half |
+| `sex-and-age-not-said` | a file of Wikimedia Commons of which nothing lettered on the scan and nothing that was read on its page says the sex or the age of the bird drawn | what each of two readers found lettered on the scan, in plain words and with no letter (`readings`); `quotes` of the plate's own page, each with its field and none a category: the page's words that name the card's bird, as the record quotes them under `read.name` | "Nothing lettered on the scan and nothing that was read on the page of this plate says the sex or the age of the bird drawn." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -6021,6 +6022,41 @@ The credit is given the half, and its sentence says that the sheet shows birds o
 one kind, that the scan bears no caption that names any of them, and that which figure is this
 card's bird is said by the page alone, in a note laid on the picture whose box lies in that
 half. It never says that the figure is the card's bird. No plate came in with the kind itself.
+### A plate of which nothing says the sex or the age of the bird drawn
+
+**`sex-and-age-not-said`** (answered on 17 December 2026) is for a file of Wikimedia Commons of
+which nothing lettered on the scan and nothing that was read on its page says the sex or the
+age of the bird drawn. `sex-not-told` is for a sheet that letters a male and a female, or whose
+own book says that it figures both; `ages-not-told` is for a legend that names an adult and a
+young bird; `sex-from-plumage` and `age-from-plumage` say a sex or an age that was read from
+the plumage. This kind says no sex and no age.
+
+```json
+"notes": [{ "kind": "sex-and-age-not-said",
+            "readings": ["<what the first reader found lettered on the scan, in plain words>", "<what the second found>"],
+            "quotes": [{ "field": "Description", "words": "<the page's words that name the card's bird>" }] }]
+```
+
+`readings` is what each of two readers found lettered on the scan, in plain words and with no
+letter. `quotes` are words of the plate's own page, each with its field and none of them a
+category: each is a quote the record has for the bird's name (`read.name`, with that field),
+and one of them holds a name of the card.
+
+What each refusal reads: a word for a sex or an age (`sex_or_age_said()` in the import: a
+print's or a page's word for a male or a female, a word for an age) is looked for where a
+record keeps what was read of its bird: under `shows` and `read.shows`, in every entry of
+`read.name` and of `read.also`, whether it is of a page or read on the plate, under
+`printedName` and `nameOfAnother`, in the note's own `readings`, and among the record's other
+notes on a sex or an age (`sex-not-told`, `sex-from-plumage`, `sex-by-book-entry`,
+`sex-sign-not-quoted`, `age-from-plumage`, `ages-not-told`). The words that a record quotes for
+its artist, its work, its date or its licence are not read: they say nothing of the bird. The
+import also refuses the note on a leaf of a book, with a quote that the record does not have
+under `read.name`, with a quote of a category, with quoted words that do not name the card's
+bird, and with anything else in it.
+
+The credit is given the kind alone, and its sentence says that nothing lettered on the scan and
+nothing that was read on the page says the sex or the age of the bird drawn. It says no sex and
+no age. No plate came in with the kind itself.
 ### A plate tied by the card's English name, whose own volume gives the bird another scientific name
 
 **`english-name-ties`** (answered on 17 December 2026) is for a leaf of a book, or of a volume

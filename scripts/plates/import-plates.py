@@ -2681,7 +2681,16 @@ LETTERING_NOT_QUOTED = 'lettering-not-quoted'
 # Its sentence says that the scan bears no caption that names a bird, that the page alone says which figure is the
 # card's bird, in a note laid on the picture, and in which half of the sheet that note's box lies.
 FIGURE_BY_PAGE_NOTE = 'figure-by-page-note'
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE, SEX_BY_BOOK_ENTRY, RECORD_RIGHTS_FIELDS, AUTHOR_NO_MAKER, ENGLISH_NAME_TIES, COLOURIST_NOT_TOLD, NAME_TIE_ACCOUNT, SOURCE_SCAN_LICENCE, SECOND_LINE_NOT_READ, SECOND_FIGURE_NOT_NAMED, SEX_SIGN_NOT_QUOTED, FILE_PUT_BACK, LETTERING_NOT_QUOTED, FIGURE_BY_PAGE_NOTE)
+# Neither the scan nor what was read on the page says the sex or the age of the bird drawn (answered on 17 December
+# 2026), for a file of Wikimedia Commons. SEX_NOT_TOLD is for a sheet that letters a male and a female, or whose own
+# book says that it figures both; AGES_NOT_TOLD is for a legend that names an adult and a young bird; SEX_FROM_PLUMAGE
+# and AGE_FROM_PLUMAGE say a sex or an age that was read from the plumage. Here nothing is lettered and the page's
+# words on the bird have no word for a sex or an age. The note has what each of two readers found lettered on the
+# scan ("readings"), with no letter, and quotes the page's words that name the card's bird, as the record quotes them
+# ("read.name"). Its sentence says that nothing lettered on the scan and nothing that was read on the page says the
+# sex or the age of the bird drawn; it says no sex and no age.
+SEX_AND_AGE_NOT_SAID = 'sex-and-age-not-said'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE, SEX_BY_BOOK_ENTRY, RECORD_RIGHTS_FIELDS, AUTHOR_NO_MAKER, ENGLISH_NAME_TIES, COLOURIST_NOT_TOLD, NAME_TIE_ACCOUNT, SOURCE_SCAN_LICENCE, SECOND_LINE_NOT_READ, SECOND_FIGURE_NOT_NAMED, SEX_SIGN_NOT_QUOTED, FILE_PUT_BACK, LETTERING_NOT_QUOTED, FIGURE_BY_PAGE_NOTE, SEX_AND_AGE_NOT_SAID)
 # The kinds of note on a year: a record has the first alone, and the last three stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN, YEAR_PLATE_OR_VOLUME)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -11121,6 +11130,85 @@ def figure_by_page_note_problems(record, note, kinds):
         found.append(f'"notes" ({kind}): the kind, "figure", "readings" and "quotes", and nothing else: no sentence says that the figure '
                      f'is the card\'s bird, and the page\'s other words stay on the page')
     return found
+
+
+def sex_or_age_said(words):
+    """A word by which words say a sex or an age, or None: a word for a male or a female as a print letters it or a
+    page says it (MALE_PRINTED, FEMALE_PRINTED, MALE_SAID, FEMALE_SAID), or a word for an age (age_words())."""
+    said = next((found.group(0) for found in (pattern.search(words.lower()) for pattern in (MALE_PRINTED, FEMALE_PRINTED, MALE_SAID, FEMALE_SAID))
+                 if found), None)
+    return said or next(iter(age_words(words)), None)
+
+
+def sex_and_age_not_said_problems(record, note, kinds):
+    """A note that neither the scan nor what was read on the page says the sex or the age of the bird drawn
+    (SEX_AND_AGE_NOT_SAID, answered on 17 December 2026), for a file of Wikimedia Commons.
+
+    "readings" is what each of two readers found lettered on the scan, in plain words and with no letter (the marks
+    of GIVES_LETTERS, and A_LETTER_GIVEN). "quotes" are words of the plate's own page, each with its field and none
+    of them a category: each is a quote the record has for the bird's name ("read.name", with that field), and one
+    of them holds a name of the card. So the note quotes what the page says of the bird, as the record quotes it.
+
+    What each refusal reads. A word for a sex or an age (sex_or_age_said()) is looked for where a record keeps what
+    was read of its bird: "shows" and "read.shows"; every entry of "read.name" and of "read.also", whether it is of
+    a page or read on the plate; "printedName" and "nameOfAnother"; the note's own "readings" and "quotes"; and the
+    record's other notes on a sex or an age (SEX_NOT_TOLD, SEX_FROM_PLUMAGE, SEX_BY_BOOK_ENTRY, SEX_SIGN_NOT_QUOTED,
+    AGE_FROM_PLUMAGE, AGES_NOT_TOLD). The words that a record quotes for its artist, its work, its date or its
+    licence are not read: they say nothing of the bird.
+
+    The credit is given the kind alone. Its sentence says that nothing lettered on the scan and nothing that was read
+    on the page says the sex or the age of the bird drawn. It says no sex and no age."""
+    kind, found = note['kind'], []
+    bird, scientific = text(record.get('bird')), text(record.get('scientific'))
+    read = record.get('read') if isinstance(record.get('read'), dict) else {}
+    if (record.get('source') or {}).get('name') != COMMONS:
+        found.append(f'"notes" ({kind}): the note is for a file of {COMMONS}, whose own page is quoted for what it says of the bird; '
+                     f'what the book of a leaf says of the sexes is told by "{SEX_NOT_TOLD}" and "{SEX_BY_BOOK_ENTRY}"')
+    if record.get('shows') or read.get('shows'):
+        found.append(f'"notes" ({kind}): the record says what the plate shows ("shows", "read.shows"): then something says the sex, '
+                     f'and a note that says that nothing does says what is not so')
+    kept = [(f'read.{name}', text(entry.get('words'))) for name in ('name', 'also') for entry in read.get(name) or [] if isinstance(entry, dict)]
+    kept += [(name, text(record.get(name))) for name in ('printedName', 'nameOfAnother') if text(record.get(name))]
+    said = [(where, sex_or_age_said(words)) for where, words in kept if sex_or_age_said(words)]
+    if said:
+        found.append(f'"notes" ({kind}): what the record keeps of its bird has a word for a sex or an age ({said[0][1]!r}, under '
+                     f'"{said[0][0]}"): then the page or the plate says something of the sex or the age, and the note says what is not so')
+    beside = [other for other in (SEX_NOT_TOLD, SEX_FROM_PLUMAGE, SEX_BY_BOOK_ENTRY, SEX_SIGN_NOT_QUOTED, AGE_FROM_PLUMAGE, AGES_NOT_TOLD)
+              if other in kinds]
+    if beside:
+        found.append(f'"notes" ({kind}): the record also has the note "{beside[0]}", which says something of a sex or an age: this note '
+                     f'says that nothing that was read does, and the two do not stand together')
+    readings = note.get('readings')
+    if not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
+        found.append(f'"notes" ({kind}): "readings", what each of two readers found lettered on the scan, in plain words: two readings')
+    elif any(GIVES_LETTERS.search(reading) or A_LETTER_GIVEN.search(reading.strip()) for reading in readings):
+        found.append(f'"notes" ({kind}): a reading gives a letter (a quotation mark or a square bracket, a capital that does not begin '
+                     f'the reading, a letter that stands alone, a figure): a reading says in plain words what the reader found '
+                     f'lettered on the scan, and lettering that was read is quoted by the record, not here')
+    elif any(sex_or_age_said(reading) for reading in readings):
+        found.append(f'"notes" ({kind}): a reading has a word for a sex or an age '
+                     f'({next(sex_or_age_said(reading) for reading in readings if sex_or_age_said(reading))!r}): the note says that '
+                     f'nothing lettered on the scan says the sex or the age, and a reading that found such a word says otherwise')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    quotes = [] if unquoted else note_quotes(note)
+    of_the_record = [(text(entry.get('field')), text(entry.get('words'))) for entry in read.get('name') or []
+                     if isinstance(entry, dict) and 'field' in entry]
+    if unquoted:
+        pass
+    elif any('in' in quote or not text(quote.get('field')) or text(quote.get('field')).lower() == 'category' for quote in quotes):
+        found.append(f'"notes" ({kind}): the words quoted are of the plate\'s own page, each with its field ("field") and none of them '
+                     f'a category, and of no other page: the note quotes what that page says of the bird')
+    elif any((text(quote.get('field')), text(quote['words'])) not in of_the_record for quote in quotes):
+        found.append(f'"notes" ({kind}): a quote is no quote the record has of the plate\'s own page for the bird\'s name ("read.name", '
+                     f'with its field): the note quotes what the page says of the bird as the record does')
+    elif not any((scientific and holds_name(quote['words'], scientific)) or (bird and holds_name(quote['words'], bird)) for quote in quotes):
+        found.append(f'"notes" ({kind}): no quoted words name the card\'s bird ({scientific or bird}): the note quotes the page\'s words '
+                     f'on this bird, which have no word for a sex or an age')
+    if set(note) - {'kind', 'readings', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "readings" and "quotes", and nothing else: no field and no sentence says a sex or '
+                     f'an age for the bird drawn')
+    return found
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -11556,6 +11644,9 @@ def notes_problems(record):
         elif kind == FIGURE_BY_PAGE_NOTE:
             # The page's notes laid on the picture, the half that the box of the card's note lies in, and two readings of the scan.
             found += figure_by_page_note_problems(record, note, kinds)
+        elif kind == SEX_AND_AGE_NOT_SAID:
+            # Two readings of the scan and the page's words on the bird, as the record quotes them: no word for a sex or an age.
+            found += sex_and_age_not_said_problems(record, note, kinds)
         elif kind == YEAR_PLATE_OR_VOLUME:
             # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
             found += year_plate_or_volume_problems(record, note, kinds)
