@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { BrowserContext, Locator, Page } from '@playwright/test'
 import { test, expect, expectPath, searchBox, tiles, COUNTER, PARTS_OF_A_PAGE, firstPage } from './fixtures'
+import { withoutItsPart } from './made-up-sightings'
 import { watchThePage } from './page-watch'
 import { TODAY } from './languages-today'
 
@@ -57,6 +58,13 @@ const ENDS_WITH_ITS_PLATE: Card | undefined = CARDS.find(card => CREDITS_OF[card
  * list of sightings names no bird. A test that takes this card answers its page with such a list.
  */
 const WITH_ITS_MAP_ALONE: Card | undefined = CARDS.find(card => CREDITS_OF[card.id] && !hasThePart(card))
+/**
+ * Where every card with a plate has the part about the bird, the first card that has a plate. A test that takes this
+ * card shows its page as the page of a card without the part is shown (`withoutItsPart` of made-up-sightings.ts takes
+ * the card's entry out of the list in the site's script) and answers it a list of sightings that names no bird: such
+ * a page ends with its plate too.
+ */
+const SHOWN_WITHOUT_ITS_PART: Card | undefined = CARDS.find(card => CREDITS_OF[card.id])
 /** The languages of the site beside English, as the repository lists them. */
 const LANGUAGES: string[] = JSON.parse(readFileSync(join(__dirname, '..', 'i18n', 'languages.json'), 'utf8'))
   .map((language: { code: string }) => language.code).filter((code: string) => code !== 'en')
@@ -351,13 +359,16 @@ for (const visitor of CARDS_OF) test(`when the credits cannot be fetched the pla
 // The page is one that ends with its plate (`ENDS_WITH_ITS_PLATE`): on a page that goes on with the
 // part about the bird, that part would move up when the plate's place goes. Where every card with a plate
 // goes on, it is the page of a card without the part (`WITH_ITS_MAP_ALONE`), answered a list of sightings
-// that names no bird: such a page ends with its plate too.
+// that names no bird: such a page ends with its plate too. Where every card with a plate has the part, it is
+// the page of the first card with a plate (`SHOWN_WITHOUT_ITS_PART`), shown as the page of a card without the
+// part is shown and answered such a list.
 for (const visitor of CARDS_OF) test(`when the credits fail once the page is shown, the plate's place is given up in sight, for a visitor who ${visitor.who}`,
   async ({ page, context, baseURL, guard, isMobile }) => {
-    const card = ENDS_WITH_ITS_PLATE ?? WITH_ITS_MAP_ALONE
-    expect(card, 'No card is left that has a plate and whose page does not go on with the part about the bird, '
-      + 'so no page ends with its plate any more, with a list of sightings that names no bird either. '
+    const card = ENDS_WITH_ITS_PLATE ?? WITH_ITS_MAP_ALONE ?? SHOWN_WITHOUT_ITS_PART
+    expect(card, 'No card is left that has a plate, so no page can be made to end with its plate. '
       + 'This test needs such a page: it has to be given another page, or to go.').toBeDefined()
+    // A card that has the part is shown as a card without it is: its entry is taken out of the list in the site's script.
+    const partless = await withoutItsPart(context, { scientific: card['Scientific name'], slug: PARTS[card['Scientific name']] ?? null })
     if (goesOn(card)) await page.route('**/assets/data/bird-sightings/index.json', route => route.fulfill({ json: { about: '', birds: {} } }))
     await returning(context, baseURL, visitor.kept)
     guard.mayFail.push(CREDITS)
@@ -386,6 +397,7 @@ for (const visitor of CARDS_OF) test(`when the credits fail once the page is sho
     await page.goto(`card/${card.id}`)
     // The page is shown, with the plate's place in it and no credit yet.
     await shown(page, card.id, false)
+    expect(partless.times(), 'the card’s entry is taken out of the site’s list of the cards that have the part').toBe(partless.needed)
     await expect(sheet(page).locator('h1')).toHaveText(card['Common name'])
     await expect(theBird(page), 'the page does not go on with the part about the bird or with a map of the bird’s sightings').toHaveCount(0)
     await expect(frameOf(page)).toHaveCount(1)

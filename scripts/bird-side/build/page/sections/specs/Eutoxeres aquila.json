@@ -1,0 +1,605 @@
+{
+ "bird": "Eutoxeres aquila",
+ "slug": "white-tipped-sicklebill",
+ "name": "White-Tipped Sicklebill",
+ "sources": {
+  "wikipedia": "White-tipped_sicklebill",
+  "wikidata": "Q358469"
+ },
+ "why": [
+  "The article’s account of the bird’s looks begins with the bill: nothing about it is more striking than a downward curve of a quarter circle, and the part on feeding ties that curve to the flowers the bird visits. So the lead is the bill; the length and the weight stand under Size and look.",
+  "The bird has no book and no picture: the page rests on a short article, the item’s status and clutch, and the card’s nest. The article allows 26 of Wikipedia’s own words; they go to the length, the weight, the clutch, two heights in Colombia on one ruler and the six countries the map fills. The other heights, the song and the call are said in lines."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The quarter-circle bill",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its bill curves downward so strongly that it sweeps through a quarter of a circle. No other feature of the bird stands out as much.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The bill has two colours: yellow on the mandible and black on the maxilla.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The curve is an adaptation: it goes with the way flowers are shaped, above all those of the plant genera Heliconia and Centropogon.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "11.5–13.5",
+        "unit": "cm",
+        "as": "about 11.5 to 13.5 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "8.6–14.5",
+        "unit": "g",
+        "as": "about 8.6 to 14.5 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is green on its upper side. Its chest and throat are blackish. What is left of its underside has white and green stripes.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Most of the tail is green. Its outermost pair of feathers is duskier, and these two end in white tips.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Males and females have the same plumage. Young birds look scaly.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in mountain forest that is evergreen, down in the understory.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Colombia’s west, top height",
+        "stat": {
+         "id": "elev-wcol",
+         "fig": "1,400",
+         "unit": "m",
+         "as": "1,400 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "Magdalena River valley",
+        "other": true,
+        "stat": {
+         "id": "elev-mag",
+         "fig": "1,600–2,100",
+         "unit": "m",
+         "as": "1,600 and 2,100 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s6"
+         ]
+        }
+       }
+      ],
+      "note": "Both rows are heights above the sea in Colombia. In the west the bird lives from sea level upwards; in the valley it is found higher."
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "On the Pacific side of Costa Rica it lives 1,000 to 1,200 m up. On the side of the Caribbean it lives lower, 300 to 700 m up.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "In Peru it lives from 750 m to 2,000 m up.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Nectar is its main food.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "As a rule it clings to a flower while feeding from it.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Sicklebills also eat insects, which they glean from trunks and branches.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two eggs",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "clutch-wd",
+         "wd": "P7725"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest. It is a cup, and it hangs under a Heliconia leaf or under a larger leaf.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "Spider web, plant fibres, fungal rhizomes, hair and rootlets all go into the woven nest.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A clutch has two eggs.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "When it breeds differs from one part of its range to another. It seems that it often breeds twice in a year.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Males display to females in leks. In the display a male flies a path shaped like a U.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "The males are polygynous, which means that a male mates with more than one female.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "People call it a “trap-line” feeder: no area is defended, and the bird goes round a circuit of plants in flower.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Its song is a complicated string of squeaks, thin and whiny. After them come some notes, high and strident.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "The song seems to differ somewhat from place to place.",
+      "on": [
+       "wp:Vocalization/p1/s1",
+       "wp:Vocalization/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "One account of its call: piercing notes that are sharp, thin and high.",
+      "on": [
+       "wp:Vocalization/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "CRI",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Costa Rica"
+     }
+    },
+    {
+     "area": "PAN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Panama"
+     }
+    },
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Colombia"
+     }
+    },
+    {
+     "area": "ECU",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Ecuador"
+     }
+    },
+    {
+     "area": "PER",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Peru"
+     }
+    },
+    {
+     "area": "VEN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Venezuela"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Colombia, Ecuador, Peru and Venezuela are filled whole, though the sentences on the subspecies name parts of them only: the west and the east of Colombia and of Ecuador, the north of Peru, and Mérida in the west of Venezuela.",
+    "on": [
+     "wp:lead/p1/s2",
+     "wp:Distribution_and_habitat/p1/s1",
+     "wp:Distribution_and_habitat/p1/s2",
+     "wp:Distribution_and_habitat/p1/s3"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled only for one sentence of Wikipedia’s, the one behind the first line below. It names six countries, and each is filled whole. The lines on the subspecies name Costa Rica and Panama as they are, but of three countries only parts: the west, the east and the Cauca Department of Colombia, the west and the east of Ecuador, and the north of Peru. Of Venezuela another sentence says only that at least one record is known, from Mérida in the west; the whole country is filled all the same.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Six countries have this bird: Costa Rica and Panama, then Colombia, Venezuela, Ecuador and Peru.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "From Mérida, in the west of Venezuela, at least one record is known.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The northernmost of its subspecies, salvini, lives in Costa Rica, in Panama and in the west of Colombia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The subspecies heterurus lives from the Cauca Department of Colombia southward through the west of Ecuador.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The nominate subspecies, aquila, lives from the east of Colombia southward through the east of Ecuador, and on into the north of Peru.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Nobody has put a number on its population, and whether that number is going up or down is not known.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It lives in forest and needs flowers for their nectar. So it could come under threat where forest is broken up into pieces.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Sometimes the nest hangs from something people built, such as a bridge or the ceiling of a building.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Sicklebills pick insects out of spiderwebs.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "title": "Its name and its kin",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name is Eutoxeres aquila. It is a hummingbird, and its family is the Trochilidae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "E. condamini, the buff-tailed sicklebill, belongs to the same genus as this bird: Eutoxeres.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Three subspecies are named: heterurus, salvini and aquila. The last one is the nominate.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The song as the article writes it out, in a marked block of Wikipedia’s words.",
+   "on": [
+    "wp:Vocalization/p1/s1"
+   ],
+   "why": "the written-out song is 13 words long, half of the 26 the page may show; the figures and the lands come first, and the song is told in a line"
+  },
+  {
+   "say": "The heights in Costa Rica and in Peru as rows of the ruler.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s7"
+   ],
+   "why": "three more spans as figures would be twelve more of Wikipedia’s words; they are said in lines, and the ruler keeps the two heights that one sentence sets side by side"
+  },
+  {
+   "say": "It has three subspecies, as a figure.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ],
+   "why": "the count is told in a line of Its name and its kin; a figure would spend two more of Wikipedia’s words"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “White-tipped sicklebill”, the revision of 30 October 2026: no sentence, list, table or caption gives one. Wikidata, item Q358469, as it stood on 14 November 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The name: the card and the article agree (White-Tipped Sicklebill).",
+  "Wikipedia’s own words: the article is short (31 sentences), so the page may show 26 of them. They go to the length and the weight (five words each, with their hedge), the clutch (two), the two heights of the ruler (two and four) and the six countries in the map’s legend (seven). The heights in Costa Rica and Peru, the song and the call are said in lines.",
+  "The ruler’s first row shows the top of a span: the sentence has the bird in Colombia’s west from the level of the sea up to that height, so the bar from nought is the span itself, and the note under the ruler says where it begins.",
+  "The map rests on one sentence, the second of the opening, which lists six countries as places of the bird with no hedge and no part word. Filled, each whole, as “lives”, clause “named”: Costa Rica, Panama, Colombia, Ecuador, Peru, Venezuela.",
+  "Parts the set does not have: the sentences on the three subspecies place the bird in the west and the east of Colombia and of Ecuador, in the Cauca Department, in the north of Peru and in Mérida. None of these is an area of the map’s set, and the opening names each country alone, so the countries are filled whole; the lines under the map say which parts the article names.",
+  "Venezuela: the opening lists it with the other five, plainly. The only other sentence on it speaks of one record at the least, in Mérida in the west. I was not sure whether that makes Venezuela a land named with a hedge. I filled it, since the sentence the fill rests on has no hedge, and the line under the map and the first line of Range both tell of the single record. It is not clear from that sentence whether the record belongs to the subspecies heterurus; the page does not say.",
+  "Ecuador is a land the set has twice: whole (ECU, with the Galapagos Islands) and as its main part (su-ECD). No sentence names a far part by itself, so the whole land is filled, as the guide says for a land of the Americas. The page says nothing of it.",
+  "The kind of every fill is “lives” and not “all year”: no sentence says whether the bird moves.",
+  "The Magdalena River and its valley, and the mountains, are no areas of the set and have no fill of their own; they lie inside Colombia, which is filled.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article says least concern too and names no year.",
+  "Wikidata’s other statements: the “litter size” of 2 has a reference of its own (a paper on clutch sizes) and stands beside the article’s clutch, with which it agrees. The 16 days on the eggs cite the Handbook of the Birds of the World, a work this site links and never copies, and are not shown; the article gives no such figure. The range map image is a file of someone else’s and has no source.",
+  "The card’s nest reads “none” (the hummingbirds’ cards carry no nest type), while the article describes a hanging cup nest. The page shows both, each as its source’s.",
+  "The two halves of the bill: the article gives their colours by the names maxilla and mandible and does not say which is the upper one; the page keeps the two names.",
+  "The sentence on insects speaks of sicklebills in the plural, which may mean both birds of the genus; the two lines that rest on it keep that plural. One of them is a fun fact, so the spiderwebs are told there and the trunks and branches under Food.",
+  "The leaf the nest hangs from: the article’s wording leaves open whether the larger leaves are larger than a Heliconia’s; the page keeps the wording open too. Whether the spider web binds the whole nest or only its plant fibres is open as well: the page lists the materials and does not say what binds what.",
+  "The threat: the article gives that sentence inside quotation marks, as someone’s assessment, and does not say whose. The page tells it in its own words, with the “could”.",
+  "Polygynous is explained in the line (a male with more than one mate); the article uses the word alone. The article writes “adaption”; the page says adaptation.",
+  "Insects are said in a line: a beetle under that word would be a stand-in the article does not name, and one more of Wikipedia’s words. Nectar has no picture in the build. So the page has no food pictures and no new pair."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

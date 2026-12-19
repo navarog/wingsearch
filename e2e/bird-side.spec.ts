@@ -1272,6 +1272,14 @@ const mapLines = (page: Page) => side(page).locator('svg.rangemap:not(.seenmap)'
 // its time out. Every bird of the index had its map on 12 Dec 2026, so the rule was tried on a made-up
 // entry: a bird's file with the note in its map's place, and its list taken away.
 const MAPS_A_TEST = { desktop: 5, phone: 4 }
+// A test whose own maps, together, are under one of the measure's floors and have no pixel wrong takes the maps that
+// follow its own in the index into its measure, one at a time and no more than this many, until the floors are met for
+// all of them together: small maps that came to stand together say nothing against a map, and nothing for one either,
+// because too little was compared. The floors are asked of every picture the measure was handed, and none is lowered.
+// (With 742 maps, on 18 Dec 2026, the Ivory Gull's, the Osprey's, the Fiery-Throated Hummingbird's, the Bearded
+// Reedling's and Abbott's Booby's maps came to stand in one test at the desktop's size: 88,991 pixels compared away
+// from the edges, where five maps ask for more than 100,000.)
+const MORE_MAPS_AT_MOST = 3
 const MAPS_TESTS = Object.entries(MAPS_A_TEST).flatMap(([screen, aTest]) => {
   const tests = Math.ceil(WITH_A_MAP.length / aTest)
   return Array.from({ length: tests }, (_, k) => ({
@@ -1284,17 +1292,18 @@ for (const { onPhone, birds } of MAPS_TESTS) {
   const title = `the map on the site draws the coast and no other line, and leaves no seam between two areas (${onPhone ? 'on a phone: ' : ''}${which})`
   test(title, async ({ page, context, baseURL, isMobile }) => {
     test.skip(!!isMobile !== onPhone, onPhone ? 'a phone’s test: four maps a test there' : 'a wide window’s test: five maps a test there')
-    // 40 s for the first page and for the measure to begin, and 20 s a map. On 7 and 8 Dec 2026 a test of five took
+    // 40 s for the first page and for the measure to begin, and 20 s a map, the maps that a test may take beside its
+    // own among them. On 7 and 8 Dec 2026 a test of five took
     // 9 to 20 s at the desktop's size and 13 to 23 s at the phone's, on a busy machine at four workers; in the
     // workflow the one test of all the maps took 0.8 to 1.3 times what it took on that machine, when twenty birds
     // had the part.
-    test.setTimeout(40_000 + birds.length * 20_000)
+    test.setTimeout(40_000 + (birds.length + MORE_MAPS_AT_MOST) * 20_000)
     await visitor(context, baseURL)
     const { coast, areas } = landsOf()
     const width = await tallWindow(page)
     const shots = mkdtempSync(join(tmpdir(), 'bird-side-maps-'))
-    for (const [n, { id, name, slug }] of birds.entries()) {
-      if (n) {
+    const picture = async ({ id, name, slug }: typeof birds[number], first: boolean) => {
+      if (!first) {
         await goOnTo(page, id)
         await expect(side(page).locator(`svg[id="map-${slug}"]`), `${name}: the part is this bird's`).toBeAttached()
         await expect(side(page).locator('#sources')).toBeAttached()
@@ -1311,16 +1320,29 @@ for (const { onPhone, birds } of MAPS_TESTS) {
 
       await mapPicture(page, shots, `${slug}.${width}`)
     }
+    for (const [n, bird] of birds.entries()) await picture(bird, !n)
 
     // No pixel of another colour than it must have, by the build's own measure.
-    const measured = measure(shots)
+    let measured = measure(shots)
+    // Under a floor with no pixel wrong: the maps that follow the test's own in the index (after the last, the first)
+    // are taken into the measure, one at a time, until the floors are met for all of them together.
+    const taken = [...birds]
+    const short = () => measured.sum.along_edges <= 300 * taken.length || measured.sum.within <= 20_000 * taken.length
+    while (short() && !measured.lines.some(line => line.wrong) && taken.length < birds.length + MORE_MAPS_AT_MOST) {
+      const next = WITH_A_MAP[(WITH_A_MAP.indexOf(taken.at(-1)) + 1) % WITH_A_MAP.length]
+      if (taken.includes(next)) break
+      await picture(next, false)
+      taken.push(next)
+      measured = measure(shots)
+    }
     rmSync(shots, { recursive: true, force: true })
+    const together = taken.length > birds.length ? `${which}, with ${taken.slice(birds.length).map(bird => bird.name).join(' and ')} after them,` : which
     expect(measured.lines.filter(line => line.wrong).map(line => line.words), 'maps with a pixel of another colour').toEqual([])
-    expect(measured.sum.pictures, `the pictures the measure read, of ${which}`).toBe(birds.length)
-    expect(measured.sum.along_edges, `pixels compared along the edges, in the maps of ${which} together`)
-      .toBeGreaterThan(300 * birds.length)
-    expect(measured.sum.within, `pixels compared away from the edges, in the maps of ${which} together`)
-      .toBeGreaterThan(20_000 * birds.length)
+    expect(measured.sum.pictures, `the pictures the measure read, of ${together}`).toBe(taken.length)
+    expect(measured.sum.along_edges, `pixels compared along the edges, in the maps of ${together} together`)
+      .toBeGreaterThan(300 * taken.length)
+    expect(measured.sum.within, `pixels compared away from the edges, in the maps of ${together} together`)
+      .toBeGreaterThan(20_000 * taken.length)
     expect(measured.passed, 'the measure passes').toBe(true)
   })
 }

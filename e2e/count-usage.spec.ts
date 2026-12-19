@@ -154,7 +154,9 @@ for (const [views, where] of [['', 'without a views address'], [VIEWS, 'with a v
     type Load = [string, string[], string]
     const of = (kind: Drawn['kind'], part: boolean) => cardsOf(kind).find(card => card.part === part)
     const ADDRESSES: [string, number, () => Load[]][] = [
-      ['the list, every kind of card, and a card\'s address with a view', 7, () => [
+      // A bird and a hummingbird without the part are among the kinds only while the data has such a card: more cards
+      // have the part with every batch of pages, and a kind that no card is left of has no address to open.
+      ['the list, every kind of card, and a card\'s address with a view', 5 + [of('bird', false), of('hummingbird', false)].filter(Boolean).length, () => [
         ['./', ['view-list'], 'the list'],
         ...[of('bird', true), of('bird', false), of('hummingbird', true), of('hummingbird', false), of('bonus', false)].filter(Boolean)
           .map((card): Load =>

@@ -1,0 +1,47 @@
+{
+ "bird": "Phylidonyris novaehollandiae",
+ "fills": [
+  {
+   "area": "AU-NSW",
+   "kind": "lives",
+   "words": "inhabiting the colonies of New South Wales, Van Diemen’s Land, and South Australia",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-TAS",
+   "kind": "lives",
+   "words": "inhabiting the colonies of New South Wales, Van Diemen’s Land, and South Australia",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-SA",
+   "kind": "lives",
+   "words": "inhabiting the colonies of New South Wales, Van Diemen’s Land, and South Australia",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-WA",
+   "kind": "breeds",
+   "words": "Western Australia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the south-eastern portions of Australia",
+   "why": "a part of the land told by a direction, which no area of the map’s set names",
+   "fact": "nd1"
+  },
+  {
+   "words": "At the Swan, and the other parts of the western coast, it certainly is never found",
+   "why": "the book says the bird is never found there",
+   "fact": "nd2"
+  },
+  {
+   "words": "all the islands in Bass’s Straits",
+   "why": "islands named only by the strait they lie in; no area of the map’s set has that name",
+   "fact": "nd3"
+  }
+ ]
+}
