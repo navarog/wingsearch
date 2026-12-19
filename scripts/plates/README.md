@@ -226,7 +226,10 @@ The record of such a plate is the same record, read from other files:
   `"on": "plate"`, so that what was read is on record, and the plate stands on a ground that
   asks for no artist. The import refuses the words without that entry, and beside the `artist`
   ground; `test/plates.test.mjs` shows both refusals, and the words taken, on changed copies of
-  records. Whether the quoted lettering names somebody is read by a person, as every quote
+  records. One more case (answered on 17 December 2026): a record whose scan gave nothing to
+  quote carries ONE note `lettering-not-quoted`, which says what two readings of the scan
+  found, and stands without that entry ("A credit that names nobody because nothing of the scan
+  could be quoted", below). Whether the quoted lettering names somebody is read by a person, as every quote
   marked `"on": "plate"` is: no script can tell, and a record that says `artist not named`
   beside a quoted "del." line would pass.
 - **The name the plate prints is what ties the plate to the card, and an old book prints old
@@ -3409,6 +3412,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `second-figure-not-named` | a file of Wikimedia Commons whose sheet has, beside the card's bird, a small second figure in the painted scene with no lettering beside it, of which nothing that was read says what it is; the plate's own account in its volume speaks of one drawing | where the figure stands, in plain words (`where`); what each of two readers found of it, in plain words (`readings`): no word that begins with a capital inside a sentence, no word for a sex or an age, and never "the same bird"; `quotes` of ONE text of a scan at the Internet Archive, the plate's own account, one of which speaks of the drawing | "Beside the bird of this picture the sheet has a small second figure …, with no lettering beside it. Nothing that was read says what that figure is, and this record names no second species." |
 | `sex-sign-not-quoted` | a file of Wikimedia Commons whose printed title ends in a small sign whose form two readings do not settle; the plate's own account in its volume says that the birds it tells of turned out to be males and that the drawing was taken from one of them | where the sign stands, in plain words (`where`); what each of two readers made of it, in plain words and without the sign itself (`readings`); `quotes` of ONE text of a scan at the Internet Archive, the plate's own account, each with what it gives (`gives`: `males`, `drawn`, and `alike` where the note has the account's words on the sexes) | "A small sign stands …. Two readings of the scan, made apart, did not settle its form, so it is not quoted. The plate's own account in the same volume, read as a machine read its scan, says that the birds it tells of turned out to be males and that the drawing was taken from one of them. This record says nothing of a sex." |
 | `file-put-back` | a file of Wikimedia Commons whose page lists three or more versions of its file, where the entry of the current version says in words that it is the first one again; the record quotes that entry's words under `pageSays.changed` | the versions that the file history lists, the newest first (`entries`), each with its time (`when`), its size (`size`) and the first words of its entry (`words`), and with nothing else: never the name of an account; `quotes`: one quote of the field `file history`, the current entry's words | "The page of this plate lists … versions of its file. By its own entry in the file history the current one is the first version again, with the first one's size. No sentence of the page says that the picture itself was changed." |
+| `lettering-not-quoted` | its credit names nobody and its record quotes no lettering as read on the plate, because two readings of the scan, made apart, found no lettering on it; its ground rests on no maker | its form (`form`: `scan-letters-nobody`) and what each of two readers of the scan looked at and found, in plain words and with no letter (`readings`); it quotes no page | "The scan that this plate is made from was read for lettering twice, apart, and each reading found none: the scan shows no line that names a maker. Nothing is quoted, and the credit therefore names nobody." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -4139,6 +4143,9 @@ made it, beside the four notes for a credit that names the one its page gives (`
 `maker-line-unread`, `maker-not-lettered`, `maker-lettered-not-named`), and with anything else
 in it. The firm that printed a plate is no artist of it and is not named in a credit; the note
 says what the page says of the one it names and no more. No plate came in with the kind itself.
+One more form, for a record whose scan letters nobody, has neither `where` nor `line` (answered
+on 17 December 2026: "A credit that names nobody because nothing of the scan could be quoted",
+below).
 
 **`which-figure`: which figure of a sheet is the card's bird, and what that rests on.**
 Answered on 15 December 2026. A sheet can show birds of more than one kind, and the picture then
@@ -5902,6 +5909,75 @@ lists, that the current one is by its own entry the first again, with the first 
 and that no sentence of the page says that the picture itself was changed. It names no
 account. No plate came in with the kind itself. The Grey Teal's plate (card 293) carries
 the note since 19 December 2026, which came into the pack with it.
+### A credit that names nobody because nothing of the scan could be quoted
+
+**`lettering-not-quoted`** (answered on 17 December 2026) is for a credit that says "artist not
+named" where the record has no lettering to quote. A credit may say those words only where the
+record quotes the lettering that was read on the plate, marked `"on": "plate"` ("A plate can
+name nobody", above). A scan on which two readings, made apart, found no lettering has nothing
+to quote, and the import refused its record. **The import's rule has one more case:** where a
+record carries ONE note of this kind, and only then, the credit stands without quoted
+lettering. `test/plates.test.mjs` has the same case where its test "what a credit shows is in
+the words its record quotes" holds the rule a second time (`namesNobodyRightly()`). Without the
+note, or with it twice, both refuse in the words they had.
+
+```json
+"artist": "artist not named",
+"ground": "old-publication",
+"read": { "artist": [{ "field": "Author", "words": "Carl Sample (1800–1860)" }] },
+"notes": [{ "kind": "lettering-not-quoted", "form": "scan-letters-nobody",
+            "readings": ["<what the first reader of the scan looked at and found, in plain words>",
+                         "<what the second reader found>"] }]
+```
+
+`form` is one of the import's `LETTERING_FORMS`. The one form that a plate has is
+`scan-letters-nobody`, for a scan that letters nobody. A form for a scan whose one small line
+was not read for certain is not built: no plate of the pack has such a record. `readings` is
+what each of the two readers looked at and found, in plain words. A reading gives no letter: it
+has no quotation mark and no square bracket, no capital but at its beginning, no letter that
+stands alone and no figure. In this form a reading speaks of the scan and not of the print: it
+has the word "scan" and no word for the print, the plate, the sheet or the original, because
+nothing that was read says what the print bears beyond its scan. The form has no place of a
+line (`where`), and the note quotes no page and holds no sentence.
+
+What each refusal reads: lettering quoted as read on the plate is looked for in every entry of
+`read.artist` that is marked `"on": "plate"`, and beside such an entry the note is refused,
+because the credit then stands by that lettering; a credit that names somebody is read under
+`artist`; a ground that rests on who made the plate or on a year of death is read under
+`ground` (`artist`, `died-by-1955`), and a year of death that a record keeps for a maker its
+ground counts under `evidence.last`, `evidence.died`, `evidence.painter` and `read.died`
+(`pageSays.people`, the life dates that a page links to the one its author field names, is read
+by no ground and is not read here); and a note that says that a line stands is looked for
+among the record's other notes (`SAY_A_LINE_STANDS` in the import: the kinds for a maker's line
+or a signature that was not read, was cut off or names somebody the credit does not).
+
+The credit is given the kind alone, and its sentence says that the scan was read for lettering
+twice, apart, that each reading found none and that the scan shows no line that names a maker,
+that nothing is quoted and that the credit therefore names nobody. It names no person, says of
+no line what it is, and does not say that the print itself bears no lettering.
+
+**One more form of `author-not-credited` came with it.** That kind asks where on the print a
+small line stands and what both readings take it for. A record whose scan letters nobody (it
+carries ONE note `lettering-not-quoted` in the form `scan-letters-nobody`) has no such line, so
+there the note has neither `where` nor `line`, and its `readings` are the two readings of that
+note, in small letters:
+
+```json
+"notes": [{ "kind": "lettering-not-quoted", "form": "scan-letters-nobody",
+            "readings": ["no lettering stands on this scan", "No lettering stands on this scan"] },
+          { "kind": "author-not-credited", "author": "Carl Sample", "called": "lithographer and printer",
+            "readings": ["no lettering stands on this scan", "no lettering stands on this scan"],
+            "quotes": [{ "field": "Author", "words": "Carl Sample (1800–1860)" },
+                       { "field": "Author", "words": "lithographer and printer" }] }]
+```
+
+The import refuses that form with `where` or `line`, and with readings that are not the two
+readings of the note on the scan's lettering. Without that note the kind's first form holds,
+in the words it had. The credit is told that the note speaks of no small line (`noLettering`),
+and the site says a second wording, the first without its sentence on a small line of the
+print: "The page of this plate names … as its author and describes that one as "…"; it does
+not say what that one did for this plate. Who drew the bird is not known." No plate came in
+with the kind itself.
 ### A plate tied by the card's English name, whose own volume gives the bird another scientific name
 
 **`english-name-ties`** (answered on 17 December 2026) is for a leaf of a book, or of a volume

@@ -150,7 +150,9 @@ export type FigureByNames = { kind: 'which-figure', figure: string, by: 'names',
  * has for a picture of the same leaf ties it to the card's bird, and nothing in print that was read.
  * `author-not-credited` (answered on 15 December 2026) is for a credit that names nobody: the
  * author field of the plate's own page names `author` and the page says that this one is
- * `called`, in the page's own words, and does not say what they did for this plate.
+ * `called`, in the page's own words, and does not say what they did for this plate. `noLettering`
+ * (answered on 17 December 2026) says that two readings of the scan found no lettering, so that
+ * the sentence, in a second wording, has no word of a small line of the print.
  * `which-figure` (answered on 15 December 2026) is for a sheet that shows birds of more than one
  * kind: `figure` is the figure the picture shows, in the record's word (upper, lower, left or
  * right), and `by` what that rests on, the order of the print's two lines or the words of the
@@ -222,7 +224,7 @@ export type PlateNote =
   | { kind: 'maker-by-page-lines-unread', did: string }
   | { kind: 'year-plate-or-volume' }
   | { kind: 'one-figure-of-several', figure: string, figures: string, legend?: string }
-  | { kind: 'author-not-credited', author: string, called: string }
+  | { kind: 'author-not-credited', author: string, called: string, noLettering?: boolean }
   | { kind: 'which-figure', figure: string, by: 'order' | 'page' }
   | { kind: 'maker-or-direction', maker: string, assistant?: true }
   | { kind: 'other-kind-left-out', title: string, other: string }
@@ -255,6 +257,7 @@ export type PlateNote =
   | { kind: 'second-figure-not-named', where: string }
   | { kind: 'sex-sign-not-quoted', where: string }
   | { kind: 'file-put-back', versions: string }
+  | { kind: 'lettering-not-quoted' }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -1403,6 +1406,24 @@ export const NOTE_SEX_SIGN_NOT_QUOTED = phrase('A small sign stands {where}. Two
 export const NOTE_FILE_PUT_BACK = phrase('The page of this plate lists {versions} versions of its file. By its own entry in the file history the current one is the first version again, with the first one\'s size. No sentence of the page says that the picture itself was changed.')
 
 /**
+ * A credit that names nobody because nothing of the scan could be quoted (answered on
+ * 17 December 2026): two readings of the scan, made apart, found no lettering on it. The
+ * sentence says so, that nothing is quoted and that the credit therefore names nobody. It
+ * speaks of the scan and never says that the print itself bears no lettering.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_LETTERING_NOT_QUOTED = phrase('The scan that this plate is made from was read for lettering twice, apart, and each reading found none: the scan shows no line that names a maker. Nothing is quoted, and the credit therefore names nobody.')
+
+/**
+ * The second wording of `author-not-credited` (answered on 17 December 2026), for a plate whose
+ * scan shows no lettering: it says whom the page names as its author and as what, that the page
+ * does not say what that one did for this plate, and that who drew the bird is not known. It
+ * has no word of a small line of the print: two readings of the scan found none.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_AUTHOR_NOT_CREDITED_NO_LETTERING = phrase('The page of this plate names {author} as its author and describes that one as "{called}"; it does not say what that one did for this plate. Who drew the bird is not known.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1454,6 +1475,10 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     return { text: NOTE_MAKER_LINE_UNREAD_BESIDE, place: '{craft}', fill: note.craft }
   if (note.kind === 'maker-unsure' && note.fitsNone)
     return { text: NOTE_MAKER_UNSURE_FITS_NONE, place: '{role}', fill: note.role }
+  if (note.kind === 'author-not-credited' && note.noLettering) {
+    // eslint-disable-next-line max-len
+    return { text: NOTE_AUTHOR_NOT_CREDITED_NO_LETTERING, place: '{author}', fill: note.author, second: { place: '{called}', fill: note.called } }
+  }
   if (note.kind === 'maker-not-lettered' && note.role === undefined)
     return { text: NOTE_MAKER_NOT_LETTERED_UNSAID }
   if (note.kind === 'name-tie-inferred' && note.another)
@@ -1624,6 +1649,7 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     case 'second-figure-not-named': return { text: NOTE_SECOND_FIGURE_NOT_NAMED, place: '{where}', fill: note.where }
     case 'sex-sign-not-quoted': return { text: NOTE_SEX_SIGN_NOT_QUOTED, place: '{where}', fill: note.where }
     case 'file-put-back': return { text: NOTE_FILE_PUT_BACK, place: '{versions}', fill: note.versions }
+    case 'lettering-not-quoted': return { text: NOTE_LETTERING_NOT_QUOTED }
     default: return null
   }
 }

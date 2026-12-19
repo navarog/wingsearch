@@ -2250,6 +2250,8 @@ a page that a note of a record quotes is read by that note,
 what a credit shows is in the words its record quotes,
 a record whose year is not known and that carries the note for it quotes nothing for its date,
 which it tries on planted records,
+a credit that names nobody passes there without quoted lettering where its record carries ONE note that two readings of the scan found no lettering,
+and only then,
 a record that claims no ground stands on its licence alone and is read there as the import reads it,
 with no evidence and no year of death asked of it and its licence held to the words it quotes,
 a record with neither a ground nor a licence and a record with a ground and no evidence are refused there in words,
@@ -4515,6 +4517,45 @@ with a field "Other versions",
 and with a sentence of the page that says that the picture was retouched;
 and no message of it holds the name of the account.
 It holds the words for a changed picture to being the same in the import and in `check-fetched.py`.
+It runs the import on the kind for a credit that names nobody because nothing of the scan could be quoted,
+on the made-up plate that stands on its year and its place,
+whose credit is made to name nobody and whose record quotes no lettering:
+which passes with the kind alone in its credit,
+and is refused without the note,
+in the words the import had for a credit that says "artist not named",
+with a note of another kind in its place and with the note twice,
+beside lettering quoted as read on the plate,
+on a credit that names somebody,
+on the ground of the artist and on the ground of the two years,
+on a record that keeps a year of death for a maker,
+with one reading or with none,
+with a reading that gives a letter,
+between quotation marks,
+in square brackets,
+as a capital inside it,
+as a letter that stands alone or as a figure,
+with a reading that speaks of the print or of the plate,
+with a place of a line,
+with a sentence or a quote typed into it,
+with a form the kind does not have or with none,
+and beside a note that says that a line stands.
+It runs the import on the one more form of the kind for an author who is not credited,
+on the same made-up plate with both notes:
+which passes with the credit told that the note speaks of no small line,
+and is refused with the place of a line,
+with what a line is taken for,
+with readings that are not the readings of the note on the scan's lettering,
+with a reading in capitals and with one reading;
+without the note on the scan's lettering the kind's first form holds,
+in the words it had,
+and is taken as it was.
+It holds the same one more case where the test of what a credit shows holds the rule a second time,
+on planted records:
+a record that quotes its plate's lettering passes,
+one that quotes none is refused,
+with ONE note of the kind it passes,
+and with the note twice,
+with a note of another kind or on the artist ground it is refused.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -18825,7 +18866,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the pack makes no title out of a page's citation of a book or a journal,
   which is all most of them have;
   where a plate's own lettering names nobody who drew it the artist's place says "artist not named",
-  which the import takes only where the record quotes the lettering that was read on the plate and the ground asks for no artist),
+  which the import takes only where the record quotes the lettering that was read on the plate and the ground asks for no artist,
+  or,
+  since 17 December 2026,
+  where the record carries ONE note that two readings of the scan found no lettering (`lettering-not-quoted`) and the ground asks for no artist),
   "Edited for Wingsearch: painted scene removed." where the plate's scene was left out (`scene` in `plates.json`, `.scene-removed` in both templates),
   one line for where the scan is from,
   where the scan is under a licence that asks for credit one line for that (see "A licence that asks for credit"),
@@ -24018,6 +24062,74 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_FILE_PUT_BACK` in `plates.service.ts`).
   No plate came in with the kind itself.
   The Grey Teal's plate (card 293) carries the note since 19 December 2026, which came into the pack with it.
+  **One kind of 17 December 2026 is for a credit that names nobody because nothing of the scan could be quoted, and it is ONE more case of the rule for such a credit.**
+  `lettering-not-quoted`:
+  a credit says "artist not named" only where the record quotes the lettering that was read on the plate;
+  a scan on which two readings,
+  made apart,
+  found no lettering has nothing to quote,
+  and the import refused its record;
+  where a record carries ONE note of this kind,
+  and only then,
+  the import takes "artist not named" without quoted lettering (`lettering_note()` in `import-plates.py`),
+  and the test "what a credit shows is in the words its record quotes" has the same case where it holds that rule a second time (`namesNobodyRightly()` in `test/plates.test.mjs`);
+  without the note,
+  or with it twice,
+  both refuse in the words they had;
+  the note has its form (`form`, one of the import's `LETTERING_FORMS`) and what each of two readers of the scan looked at and found (`readings`),
+  in plain words and with no letter,
+  and quotes no page;
+  the one form that a plate has is `scan-letters-nobody`,
+  for a scan that letters nobody:
+  a reading of it speaks of the scan and not of the print,
+  and the form has no place of a line;
+  a form for a scan whose one small line was not read for certain is not built,
+  because no plate of the pack has such a record;
+  the credit is given the kind alone,
+  and its sentence says that the scan was read for lettering twice,
+  apart,
+  that each reading found none and that the scan shows no line that names a maker,
+  that nothing is quoted and that the credit therefore names nobody.
+  It names no person, says of no line what it is, and does not say that the print itself bears no lettering.
+  **What each refusal reads**:
+  lettering quoted as read on the plate is looked for in every entry of `read.artist` that is marked `"on": "plate"`;
+  a credit that names somebody under `artist`;
+  a ground that rests on who made the plate or on a year of death under `ground`,
+  and a year of death that a record keeps for a maker its ground counts under `evidence.last`,
+  `evidence.died`,
+  `evidence.painter` and `read.died`;
+  `pageSays.people`,
+  the life dates that a page links to the one its author field names,
+  is read by no ground and is not read there;
+  a note that says that a line stands is looked for among the record's other notes (`SAY_A_LINE_STANDS` in the import).
+  The import also refuses the note with fewer than two readings,
+  with a reading that gives a letter (a quotation mark or a square bracket, a capital that does not begin the reading, a letter that stands alone, a figure),
+  with a reading that speaks of the print,
+  the plate,
+  the sheet or the original or that has no word "scan",
+  with a place of a line,
+  with a form the kind does not have,
+  and with a quote or a sentence typed into it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_LETTERING_NOT_QUOTED` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **The kind for what the page says of the one its author field names has one more form by the same rule** (`author-not-credited`, answered on 17 December 2026),
+  for a record whose scan letters nobody,
+  which is a record that carries ONE note `lettering-not-quoted` in the form `scan-letters-nobody`:
+  the scan shows no small line,
+  so the note has neither `where` nor `line`,
+  and its `readings` are the two readings of that note,
+  in small letters.
+  The credit is told so (`noLettering`),
+  and its sentence,
+  the kind's second wording,
+  is the first without its sentence on a small line of the print:
+  it says whom the page names as its author and as what,
+  that the page does not say what that one did for this plate,
+  and that who drew the bird is not known (`NOTE_AUTHOR_NOT_CREDITED_NO_LETTERING` in `plates.service.ts`, a row of the translators' sheets that no language has translated).
+  The import refuses the form with `where` or `line` and with readings that are not the two readings of the note on the scan's lettering;
+  without that note the kind's first form holds,
+  in the words it had.
+  No plate came in with the form itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,

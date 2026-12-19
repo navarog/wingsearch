@@ -1469,7 +1469,9 @@ def printed_name_problems(record):
 
 # The credit of a plate whose own lettering names nobody who drew it (the site owner's ruling of 5 December 2026). The record
 # quotes the whole lettering that was read on the plate, so that what was read is on record, and stands on a
-# ground that asks for no artist.
+# ground that asks for no artist. One more case (answered on 17 December 2026): a record whose scan gave nothing to
+# quote carries ONE note LETTERING_NOT_QUOTED, which says what two readings of the scan found, and stands without
+# quoted lettering (lettering_note()); without that note, or with it twice, the rule is as it was.
 ARTIST_NOT_NAMED = 'artist not named'
 # What stands where the year stands in the credit of a plate whose year no fetched page and no lettering gives
 # (answered on 12 December 2026). The record then has the note "year-not-known" with what was read, quotes
@@ -1484,8 +1486,9 @@ def shown_problems(record):
     names = re.split(r', | and ', text(record.get('artist')))
     if text(record.get('artist')) == ARTIST_NOT_NAMED:
         names = []
+        # (with ONE note LETTERING_NOT_QUOTED the credit stands without quoted lettering: the scan gave nothing to quote)
         if not any(isinstance(entry, dict) and entry.get('on') == 'plate' and text(entry.get('words'))
-                   for entry in record['read'].get('artist') or []):
+                   for entry in record['read'].get('artist') or []) and not lettering_note(record):
             found.append(f'"read.artist": a credit that says "{ARTIST_NOT_NAMED}" quotes the lettering that was read on '
                          f'the plate, marked "on": "plate"')
         if record.get('ground') in DIED_BY:
@@ -2177,6 +2180,10 @@ DOUBT_MARK = re.compile(r'[\[\]?…]|\.\.\.')
 # the line: a name or a letter that two readings do not give alike is given nowhere. Its sentence says whom the
 # page names and as what, that the page does not say what that one did for this plate, and that who drew the
 # bird is not known. It never says that the named one drew, engraved, lithographed or printed this plate.
+# One more form (answered on 17 December 2026), for a record whose scan letters nobody (it carries ONE note
+# LETTERING_NOT_QUOTED in its form LETTERS_NOBODY): the scan shows no small line, so the note has no "where" and no
+# "line", and its "readings" are the two readings of that note, in small letters. The credit is told so
+# ("noLettering"), and its sentence, in a second wording, has no word of a small line.
 AUTHOR_NOT_CREDITED = 'author-not-credited'
 # What two readings can take a small line of a print for, where it was not read for certain.
 SMALL_LINES = ("printer's line",)
@@ -2653,7 +2660,17 @@ SEX_SIGN_NOT_QUOTED = 'sex-sign-not-quoted'
 # and the note has the versions with their times and sizes, and never the name of an account. A page that says in
 # words that the picture was retouched, cropped or changed in colour is quoted in those words, without this note.
 FILE_PUT_BACK = 'file-put-back'
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE, SEX_BY_BOOK_ENTRY, RECORD_RIGHTS_FIELDS, AUTHOR_NO_MAKER, ENGLISH_NAME_TIES, COLOURIST_NOT_TOLD, NAME_TIE_ACCOUNT, SOURCE_SCAN_LICENCE, SECOND_LINE_NOT_READ, SECOND_FIGURE_NOT_NAMED, SEX_SIGN_NOT_QUOTED, FILE_PUT_BACK)
+# A credit that names nobody because nothing of the scan could be quoted (answered on 17 December 2026). A credit says
+# "artist not named" only where the record quotes the lettering that was read on the plate (shown_problems()); a scan
+# on which two readings, made apart, found no lettering has nothing to quote. The note holds its form ("form", one of
+# LETTERING_FORMS) and what each of the two readers found ("readings"), in plain words and with no letter. Where a
+# record carries ONE note of this kind, and only then, shown_problems() takes "artist not named" without quoted
+# lettering. The one form that a plate has is LETTERS_NOBODY, for a scan that letters nobody: its readings speak of
+# the scan and not of the print, and it has no place of a line. The sentence says that two readings found no
+# lettering on the scan, that nothing is quoted and that the credit therefore names nobody; it names no person, says
+# of no line what it is, and does not say that the print itself letters nobody.
+LETTERING_NOT_QUOTED = 'lettering-not-quoted'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE, SEX_BY_BOOK_ENTRY, RECORD_RIGHTS_FIELDS, AUTHOR_NO_MAKER, ENGLISH_NAME_TIES, COLOURIST_NOT_TOLD, NAME_TIE_ACCOUNT, SOURCE_SCAN_LICENCE, SECOND_LINE_NOT_READ, SECOND_FIGURE_NOT_NAMED, SEX_SIGN_NOT_QUOTED, FILE_PUT_BACK, LETTERING_NOT_QUOTED)
 # The kinds of note on a year: a record has the first alone, and the last three stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN, YEAR_PLATE_OR_VOLUME)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -6400,6 +6417,9 @@ def author_not_credited_problems(record, note, kinds):
     author's name, and each with the words of "line", so that the note gives of the line only what both readings
     give alike.
 
+    In the form for a record whose scan letters nobody (lettering_note(), in its form LETTERS_NOBODY) the note has
+    neither "where" nor "line", and its "readings" are the two readings of that note, in small letters.
+
     The note is for a record whose credit says "artist not named" and whose ground does not rest on who made the
     plate or on when they died. It says nothing of what the named one did for this plate: the kind is for a page
     that does not say so, and where a page says it the credit names that one and another kind says the rest."""
@@ -6452,12 +6472,21 @@ def author_not_credited_problems(record, note, kinds):
         found.append(f'"notes" ({kind}): "{said[0]}" says what the named one did for this plate, and the kind is for a page that does not '
                      f'say so: the note never says that the one the page names drew, engraved, lithographed or printed this plate')
     where, line, readings = text(note.get('where')), note.get('line'), note.get('readings')
-    if not where:
+    # The form for a record whose scan letters nobody: no place of a line, and no answer for what a line is taken for.
+    scan = lettering_note(record) or {}
+    no_line = scan.get('form') == LETTERS_NOBODY
+    placed = [name for name in ('where', 'line') if name in note] if no_line else []
+    if placed:
+        found.append(f'"notes" ({kind}): "{placed[0]}" speaks of a small line of the print, and the record\'s note "{LETTERING_NOT_QUOTED}" '
+                     f'says that two readings of the scan found no lettering: in that form the note has neither "where" nor "line"')
+    elif no_line:
+        pass
+    elif not where:
         found.append(f'"notes" ({kind}): "where", where on the print its small line stands, in plain words')
     elif not PART_OF_A_BIRD.fullmatch(where):
         found.append(f'"notes" ({kind}): "where" is {note["where"]!r}: a place on the print in at most twelve plain words, small letters, '
                      f'with no full stop, figure or bracket')
-    if line not in SMALL_LINES:
+    if line not in SMALL_LINES and not no_line:
         found.append(f'"notes" ({kind}): "line", what both readings take the print\'s small line for, one of: {", ".join(SMALL_LINES)}')
     if not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
         found.append(f'"notes" ({kind}): "readings", what each of two readers made of the print\'s small line, in plain words: two readings')
@@ -6470,6 +6499,10 @@ def author_not_credited_problems(record, note, kinds):
                          f'(a quotation mark, a square bracket) or a word of the name {author!r}: a reading says in plain words, small '
                          f'letters throughout, what the reader made of the line, and a letter that the two readings do not give alike is '
                          f'given nowhere, in a note either')
+        elif no_line and [plain(reading) for reading in readings] != [plain(text(reading)) for reading in
+                                                                      (scan.get('readings') if isinstance(scan.get('readings'), list) else [])]:
+            found.append(f'"notes" ({kind}): the two readings are not the two readings of the record\'s note "{LETTERING_NOT_QUOTED}", in small '
+                         f'letters: where the scan letters nobody, this note gives of the scan what that note gives, and nothing else')
         elif line in SMALL_LINES and not all(plain(line) in plain(reading) for reading in readings):
             found.append(f'"notes" ({kind}): the two readings do not both take the line for the {line} '
                          f'({next(reading for reading in readings if plain(line) not in plain(reading))!r} does not say so): the note gives '
@@ -10866,6 +10899,101 @@ def file_put_back_problems(record, note, kinds):
         found.append(f'"notes" ({kind}): the kind, "entries" and "quotes", and nothing else: no field names an account, and no '
                      f'sentence says that the picture was changed or that it was not')
     return found
+
+
+# The form of LETTERING_NOT_QUOTED for a scan that letters nobody, and the forms the kind has.
+LETTERS_NOBODY = 'scan-letters-nobody'
+LETTERING_FORMS = (LETTERS_NOBODY,)
+# What a reading of that form speaks of, the scan, and what it does not speak of: the print, the plate, the sheet or
+# the original. The scan shows what it shows, and nothing that was read says what the print bears beyond it.
+OF_THE_SCAN = re.compile(r'\bscan\b', re.I)
+OF_THE_PRINT = re.compile(r'\b(?:prints?|plates?|sheets?|originals?)\b', re.I)
+# A letter or a figure that a reading gives beside the marks of GIVES_LETTERS: a capital that does not begin the
+# reading, a letter that stands alone (other than "a"), or a figure.
+A_LETTER_GIVEN = re.compile(r"(?<!^)[A-Z]|(?<![\w'’])[b-z](?![\w'’])|\d")
+# The kinds of note that say that the print or the scan bears lettering on a maker: none stands beside a note that
+# says that two readings of the scan found no lettering.
+SAY_A_LINE_STANDS = (MAKER_UNSURE, MAKER_LINE_UNREAD, MAKER_LINE_CUT_OFF, MAKER_LETTERED_NOT_NAMED, DRAWER_NOT_LETTERED, FIRM_LETTERED_ALONE,
+                     STONE_BY_A_FIRM, SIGNATURE_IN_DOUBT, MAKER_LINES_IN_DOUBT, INITIALS_NOT_READ, SECOND_LINE_NOT_READ, MAKER_INITIAL_UNSURE,
+                     MAKER_BY_PAGE_LINES_UNREAD)
+
+
+def lettering_note(record):
+    """The record's note LETTERING_NOT_QUOTED where it carries ONE note of that kind, and None otherwise.
+
+    It is the one more case of the rule for a credit that says "artist not named" (shown_problems()): with ONE such
+    note the credit stands without lettering quoted as read on the plate, and only then."""
+    notes = record.get('notes')
+    mine = [note for note in notes if isinstance(note, dict) and note.get('kind') == LETTERING_NOT_QUOTED] if isinstance(notes, list) else []
+    return mine[0] if len(mine) == 1 else None
+
+
+def lettering_not_quoted_problems(record, note, kinds):
+    """A note on a credit that names nobody because nothing of the scan could be quoted (LETTERING_NOT_QUOTED, answered
+    on 17 December 2026).
+
+    "form" is one of LETTERING_FORMS. In the form LETTERS_NOBODY two readings of the scan, made apart, found no
+    lettering on it. "readings" is what each of the two readers looked at and found, in plain words: a reading speaks
+    of the scan (OF_THE_SCAN) and not of the print (OF_THE_PRINT), and gives no letter (none of the marks of
+    GIVES_LETTERS, and nothing of A_LETTER_GIVEN). The form has no place of a line ("where"): the scan shows none.
+    The note quotes no page and holds no sentence.
+
+    What each refusal reads. Lettering quoted as read on the plate: every entry of "read.artist" that is marked
+    "on": "plate". A credit that names somebody: "artist". A ground that rests on who made the plate or on a year of
+    death: "ground" (GROUNDS_ON_THE_MAKERS), and a year of death that a record keeps for a maker its ground counts:
+    "evidence.last", "evidence.died", "evidence.painter" and "read.died". ("pageSays.people" keeps the life dates
+    that the page links to the one its author field names, whoever that is: no ground reads it, and it is not read
+    here.) A note that says that a line stands: the record's other notes (SAY_A_LINE_STANDS).
+
+    The credit is given the kind alone. Its sentence says that the scan was read for lettering twice, apart, that
+    each reading found none and that the scan shows no line that names a maker, that nothing is quoted and that the
+    credit therefore names nobody. It names no person, says of no line what it is, and does not say that the print
+    has no lettering."""
+    kind, found = note['kind'], []
+    form = note.get('form')
+    if form not in LETTERING_FORMS:
+        found.append(f'"notes" ({kind}): "form", one of: {", ".join(LETTERING_FORMS)}')
+    if text(record.get('artist')) != ARTIST_NOT_NAMED:
+        found.append(f'"notes" ({kind}): the credit names {text(record.get("artist")) or "nobody in words of its own"}: the note is for a credit '
+                     f'that says "{ARTIST_NOT_NAMED}", and says why that credit quotes no lettering')
+    if record.get('ground') in GROUNDS_ON_THE_MAKERS:
+        found.append(f'"notes" ({kind}): the ground "{record["ground"]}" rests on who made the plate and on when they died, and the note '
+                     f'says that the credit names nobody: such a plate stands on another ground '
+                     f'({", ".join(ground for ground in GROUNDS if ground not in GROUNDS_ON_THE_MAKERS)}) or under a licence alone')
+    evidence = record.get('evidence') if isinstance(record.get('evidence'), dict) else {}
+    read = record.get('read') if isinstance(record.get('read'), dict) else {}
+    died = [f'evidence.{name}' for name in ('last', 'died', 'painter') if evidence.get(name)] + (['read.died'] if read.get('died') else [])
+    if died:
+        found.append(f'"notes" ({kind}): the record keeps a year of death for a maker ("{died[0]}"): the note is for a credit that names '
+                     f'nobody, on a ground that counts nobody\'s year of death')
+    if any(isinstance(entry, dict) and entry.get('on') == 'plate' and text(entry.get('words')) for entry in read.get('artist') or []):
+        found.append(f'"notes" ({kind}): the record quotes lettering as read on the plate ("read.artist", "on": "plate"): then the '
+                     f'credit stands by that lettering, and a note that says that two readings found none says what is not so')
+    readings = note.get('readings')
+    if not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
+        found.append(f'"notes" ({kind}): "readings", what each of two readers of the scan looked at and found, in plain words: two readings')
+    else:
+        given = [reading for reading in readings if GIVES_LETTERS.search(reading) or A_LETTER_GIVEN.search(reading.strip())]
+        beyond = [reading for reading in readings if OF_THE_PRINT.search(reading) or not OF_THE_SCAN.search(reading)]
+        if given:
+            found.append(f'"notes" ({kind}): {given[0]!r} gives a letter (a quotation mark or a square bracket, a capital that does '
+                         f'not begin the reading, a letter that stands alone, a figure): a reading says in plain words what the reader '
+                         f'found, and a reading that found lettering is no reading of this kind')
+        elif form == LETTERS_NOBODY and beyond:
+            found.append(f'"notes" ({kind}): {beyond[0]!r} does not speak of the scan alone (it has no word "scan", or it speaks of the '
+                         f'print, the plate, the sheet or the original): two readings of the scan found no lettering on the scan, and '
+                         f'nothing that was read says that the print itself letters nobody')
+    if form == LETTERS_NOBODY and 'where' in note:
+        found.append(f'"notes" ({kind}): "where" is the place of a line, and the form "{LETTERS_NOBODY}" has none: the scan shows no '
+                     f'line that could stand anywhere')
+    beside = [other for other in SAY_A_LINE_STANDS if other in kinds]
+    if beside:
+        found.append(f'"notes" ({kind}): the record also has the note "{beside[0]}", which says that the print bears lettering on its '
+                     f'maker: this note says that two readings of the scan found none, and the two do not stand together')
+    if set(note) - {'kind', 'form', 'readings', 'where'}:
+        found.append(f'"notes" ({kind}): the kind, "form" and "readings", and nothing else: the note quotes no page, and no sentence '
+                     f'of it says that the print, and not the scan, letters nobody')
+    return found
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -11295,6 +11423,9 @@ def notes_problems(record):
         elif kind == FILE_PUT_BACK:
             # The versions the file history lists, with their times and sizes, and the current entry's words, which put the first back.
             found += file_put_back_problems(record, note, kinds)
+        elif kind == LETTERING_NOT_QUOTED:
+            # Which form the note has and what each of two readings of the scan found: no letter, no place of a line and no page.
+            found += lettering_not_quoted_problems(record, note, kinds)
         elif kind == YEAR_PLATE_OR_VOLUME:
             # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
             found += year_plate_or_volume_problems(record, note, kinds)
@@ -11583,6 +11714,8 @@ def notes_credit(record):
               **({'legend': note['legend'].strip()} if note['kind'] == ONE_FIGURE_OF_SEVERAL and 'legend' in note else {}),
               # what the page calls the one its author field names, in the page's own words, beside that name
               **({'called': note['called'].strip()} if note['kind'] == AUTHOR_NOT_CREDITED else {}),
+              # and, in that kind's form for a scan that letters nobody, that the note speaks of no small line of the print
+              **({'noLettering': True} if note['kind'] == AUTHOR_NOT_CREDITED and 'line' not in note else {}),
               # what the choice of the figure rests on: the order of the print's two lines, or the words of the file's own page;
               # and that it is the plate's own book that says that the plate figures a male and a female
               **({'by': note['by']} if note['kind'] == WHICH_FIGURE or (note['kind'] == SEX_NOT_TOLD and 'by' in note) else {}),

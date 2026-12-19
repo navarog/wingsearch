@@ -91,6 +91,7 @@ import {
   NOTE_SECOND_FIGURE_NOT_NAMED,
   NOTE_SEX_SIGN_NOT_QUOTED,
   NOTE_FILE_PUT_BACK,
+  NOTE_LETTERING_NOT_QUOTED, NOTE_AUTHOR_NOT_CREDITED_NO_LETTERING,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2719,6 +2720,59 @@ describe('historical plates', () => {
           expect(groundFacts(noted(putBack), words => words === NOTE_FILE_PUT_BACK ? lost : words)).toEqual([told])
         })
       })
+      // A credit that names nobody because nothing of the scan could be quoted (answered on 17 December 2026): two
+      // readings of the scan, made apart, found no lettering on it.
+      describe('a credit that names nobody because two readings of the scan found no lettering', () => {
+        const nothing: PlateNote = { kind: 'lettering-not-quoted' }
+        const told = 'The scan that this plate is made from was read for lettering twice, apart, and each reading found none: '
+          + 'the scan shows no line that names a maker. Nothing is quoted, and the credit therefore names nobody.'
+
+        it('says that two readings of the scan found no lettering, that nothing is quoted and that the credit names nobody', () => {
+          expect(groundFacts(noted(nothing), english)).toEqual([told])
+          expect(NOTE_LETTERING_NOT_QUOTED.match(/\{\w+\}/g)).toBeNull()
+        })
+
+        it('speaks of the scan, names no person and says of no line what it is', () => {
+          expect(NOTE_LETTERING_NOT_QUOTED).not.toMatch(/\bprint\b|\bsheet\b|printer|drew|drawn|engrav|lithograph|"/)
+        })
+
+        it('is said in a language\'s own sentence where the language has one', () => {
+          const german = 'Der Scan wurde zweimal nach Beschriftung abgesucht, und keine Lesung fand eine.'
+          expect(groundFacts(noted(nothing), words => words === NOTE_LETTERING_NOT_QUOTED ? german : words)).toEqual([german])
+        })
+      })
+
+      // The second wording of the kind for what the page says of the one its author field names (answered on
+      // 17 December 2026), for a plate whose scan shows no lettering.
+      describe('what the page says of the one its author field names, where the scan shows no lettering', () => {
+        const called = 'lithographer and printer'
+        const named: PlateNote = { kind: 'author-not-credited', author: 'Carl Sample', called, noLettering: true }
+        const told = 'The page of this plate names Carl Sample as its author and describes that one as "lithographer and printer"; '
+          + 'it does not say what that one did for this plate. Who drew the bird is not known.'
+
+        it('gives the name and the page\'s words for what that one is, with no word of a small line of the print', () => {
+          expect(groundFacts(noted(named), english)).toEqual([told])
+          expect(NOTE_AUTHOR_NOT_CREDITED_NO_LETTERING.match(/\{\w+\}/g)).toEqual(['{author}', '{called}'])
+          expect(NOTE_AUTHOR_NOT_CREDITED_NO_LETTERING).not.toMatch(/small line|printer|drew the plate|drawn by|engraved|lithographed/)
+        })
+
+        it('stands after the sentence that two readings of the scan found no lettering, in the credit\'s order', () => {
+          const nothing: PlateNote = { kind: 'lettering-not-quoted' }
+          expect(groundFacts(noted(nothing, named), english)).toEqual([english(NOTE_LETTERING_NOT_QUOTED), told])
+        })
+
+        it('puts the name and the page\'s words where a language\'s own second wording has their places', () => {
+          const german = 'Die Seite nennt {author} als Urheber und beschreibt ihn als „{called}“. Wer zeichnete, ist nicht bekannt.'
+          expect(groundFacts(noted(named), words => words === NOTE_AUTHOR_NOT_CREDITED_NO_LETTERING ? german : words))
+            .toEqual(['Die Seite nennt Carl Sample als Urheber und beschreibt ihn als „lithographer and printer“. '
+              + 'Wer zeichnete, ist nicht bekannt.'])
+        })
+
+        it('is the English second wording where a translation of it has lost one of the two places', () => {
+          const lost = 'Die Seite nennt {author} als Urheber. Wer den Vogel zeichnete, ist nicht bekannt.'
+          expect(groundFacts(noted(named), words => words === NOTE_AUTHOR_NOT_CREDITED_NO_LETTERING ? lost : words)).toEqual([told])
+        })
+      })
       // The kind for a printed name that the scan cuts off (answered on 17 December 2026).
       describe('a printed name that the scan cuts off', () => {
         const cutOff: PlateNote = { kind: 'printed-name-cut-off', heading: 'Threskiornis strictipennis, White Ibis',
@@ -3466,7 +3520,8 @@ describe('historical plates', () => {
           'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use',
           'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone',
           'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told', 'name-tie-account',
-          'source-scan-licence', 'second-line-not-read', 'second-figure-not-named', 'sex-sign-not-quoted', 'file-put-back']
+          'source-scan-licence', 'second-line-not-read', 'second-figure-not-named', 'sex-sign-not-quoted', 'file-put-back',
+          'lettering-not-quoted']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

@@ -15587,6 +15587,12 @@
     },
     "The page of this plate lists {versions} versions of its file. By its own entry in the file history the current one is the first version again, with the first one's size. No sentence of the page says that the picture itself was changed.": {
       "Translated": null
+    },
+    "The scan that this plate is made from was read for lettering twice, apart, and each reading found none: the scan shows no line that names a maker. Nothing is quoted, and the credit therefore names nobody.": {
+      "Translated": null
+    },
+    "The page of this plate names {author} as its author and describes that one as \"{called}\"; it does not say what that one did for this plate. Who drew the bird is not known.": {
+      "Translated": null
     }
   },
   "parameters": {
