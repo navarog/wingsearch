@@ -12,7 +12,7 @@ Most plates are by John James Audubon, by John Gerrard Keulemans, or from the bo
 
 ## How many, and which are held back
 
-The 718 plates are in the public domain; the scans of 50 of them are also under a Creative Commons licence (46 under CC BY 2.0, which is what three of those plates' records rest on, the Cocoi Heron's, the Willow Tit's and the Sharp-Tailed Grouse's, three under CC BY-SA 3.0 and one, the Scarlet Ibis's, under CC BY-SA 4.0, which is what that plate's record rests on), and the credit of each names that licence, with a link to its text, and whom it asks to be named: a library for 45 of those under CC BY 2.0 and for the one under CC BY-SA 4.0, the account at Flickr that the scan came from for the forty-sixth under CC BY 2.0, the Great Argus's, and the author of the scan for the three under CC BY-SA 3.0. A further 3 plates have a record and are held back, because the plate is to be looked at again.
+The 719 plates are in the public domain; the scans of 51 of them are also under a Creative Commons licence (47 under CC BY 2.0, which is what three of those plates' records rest on, the Cocoi Heron's, the Willow Tit's and the Sharp-Tailed Grouse's, three under CC BY-SA 3.0 and one, the Scarlet Ibis's, under CC BY-SA 4.0, which is what that plate's record rests on), and the credit of each names that licence, with a link to its text, and whom it asks to be named: a library for 45 of those under CC BY 2.0 and for the one under CC BY-SA 4.0, the account at Flickr that the scan came from for the forty-sixth under CC BY 2.0, the Great Argus's, and the author of the scan for the three under CC BY-SA 3.0. A further 3 plates have a record and are held back, because the plate is to be looked at again.
 
 ## Every plate, from a scan to a card
 
