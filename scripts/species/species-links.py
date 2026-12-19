@@ -138,6 +138,11 @@ APP_LANGUAGES = {
     'pt-PT': 'pt',
     'bg': 'bg',
     'el': 'el',
+    'ko': 'ko',
+    'zh-Hans': 'zh',
+    'zh-Hant': 'zh',
+    'th': 'th',
+    'hi': 'hi',
 }
 
 

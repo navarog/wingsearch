@@ -61,8 +61,13 @@
     // an English part asks for the files it asked for without it: nothing of an English part is left
     // for that face (e2e/bird-texts.spec.ts draws every character that any bird's English part sets
     // in these faces and fails when that face's file is asked for).
-    --head: CardenioModernBold, 'Bird Side Head Space', AmaticSCBold, sans-serif;
-    --text: Jost, 'Bird Side Signs', 'Open Sans', sans-serif;
+    // Each list names the script's property before its generic family, as every list of the site does.
+    // The part says that it is English, and its fixed words are shown in the page's language where the
+    // language has them: on a page in a language whose script has a family of its own, the property
+    // reaches the part from the page, and such a word is drawn by that family and not by a font of the
+    // device. On every other page the property is not set, and each list ends as it did.
+    --head: CardenioModernBold, 'Bird Side Head Space', AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
+    --text: Jost, 'Bird Side Signs', 'Open Sans', var(--script-face, sans-serif), sans-serif;
     // A handed-over page's sheet is 1152px at its widest, and the part 1064px. The site's sheet is
     // wider than that where a plate has a column of its own.
     max-width: 1064px;

@@ -27,6 +27,11 @@ import HuJson from '../../assets/data/i18n/hu.json'
 import PtPtJson from '../../assets/data/i18n/pt-PT.json'
 import BgJson from '../../assets/data/i18n/bg.json'
 import ElJson from '../../assets/data/i18n/el.json'
+import KoJson from '../../assets/data/i18n/ko.json'
+import ZhHansJson from '../../assets/data/i18n/zh-Hans.json'
+import ZhHantJson from '../../assets/data/i18n/zh-Hant.json'
+import ThJson from '../../assets/data/i18n/th.json'
+import HiJson from '../../assets/data/i18n/hi.json'
 import Today from '../../../test/languages-today.json'
 
 /**
@@ -172,6 +177,11 @@ describe('the committed i18n files', () => {
             ['pt-PT', PtPtJson],
             ['bg', BgJson],
             ['el', ElJson],
+            ['ko', KoJson],
+            ['zh-Hans', ZhHansJson],
+            ['zh-Hant', ZhHantJson],
+            ['th', ThJson],
+            ['hi', HiJson],
         ]
 
         it('are the files of every language the list has but English', () => {

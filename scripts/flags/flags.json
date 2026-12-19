@@ -420,6 +420,53 @@
       }
     },
     {
+      "code": "ko",
+      "country": "South Korea",
+      "page": {
+        "title": "File:Flag of South Korea.svg",
+        "address": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg",
+        "fetched": "2026-12-18T07:30:16Z",
+        "bytes": 194865,
+        "sha256": "673eec88dffa6b1e9f6013158a7f88d4bd3693dd4ac8dd3bc9fa9bd50d962240"
+      },
+      "rights": {
+        "named": [
+          "Public domain"
+        ],
+        "states": [
+          "This file is in the public domain in the Republic of Korea (South Korea) because its term of copyright has expired there.",
+          "This image of a flag is ineligible for copyright and therefore in the public domain, because it consists entirely of information that is common property and contains no original authorship."
+        ],
+        "also": [
+          "This image shows a flag, a coat of arms, a seal or some other official insignia. The use of such symbols is restricted in many countries. These restrictions are independent of the copyright status."
+        ],
+        "structured": {
+          "copyright status": [],
+          "copyright license": []
+        }
+      },
+      "file": {
+        "address": "https://upload.wikimedia.org/wikipedia/commons/0/09/Flag_of_South_Korea.svg",
+        "fetched": "2026-12-18T07:34:01Z",
+        "bytes": 589,
+        "sha256": "d8ec2a77a317c28617cbd5e7114c3ec9697120670e343ede5ee5bd0b1b4cd110",
+        "width": 900,
+        "height": 600
+      },
+      "pictures": {
+        "width": 120,
+        "height": 80,
+        "webp": {
+          "bytes": 1340,
+          "sha256": "6c34e4bb0ef2b8885546105aff46df1bf7260398d85b0ca44c99c8bbc7b383af"
+        },
+        "jpg": {
+          "bytes": 4025,
+          "sha256": "750b62b8919484760c508aa0715a0f6a71412b6f3e8eece9ee4cb2208c1fa7e8"
+        }
+      }
+    },
+    {
       "code": "lv",
       "country": "Latvia",
       "page": {
@@ -775,6 +822,221 @@
         "jpg": {
           "bytes": 485,
           "sha256": "d0dfc63cdc94e620db9b679d64feb09066cfa2fdb30ee8f7084c35a90b702bae"
+        }
+      }
+    },
+    {
+      "code": "zh-Hans",
+      "country": "People's Republic of China",
+      "page": {
+        "title": "File:Flag of the People's Republic of China.svg",
+        "address": "https://commons.wikimedia.org/wiki/File:Flag_of_the_People's_Republic_of_China.svg",
+        "fetched": "2026-12-18T07:30:21Z",
+        "bytes": 213804,
+        "sha256": "714b942ccd3df85e1167c6a591283a5a25803c696f0194074025673581e92741"
+      },
+      "rights": {
+        "named": [
+          "Public domain",
+          "PD-PRC-exempt"
+        ],
+        "exempt": {
+          "PD-PRC-exempt": {
+            "longer": "Public domain in the People's Republic of China",
+            "closes": "This work is from any of the items above and is in the public domain in mainland China and possibly other jurisdictions."
+          }
+        },
+        "states": [
+          "This image of simple geometry is ineligible for copyright and therefore in the public domain, because it consists entirely of information that is common property and contains no original authorship.",
+          "Copyright Law of the People's Republic of China: Article 5; This law shall not apply to:",
+          "This work is from any of the items above and is in the public domain in mainland China and possibly other jurisdictions."
+        ],
+        "also": [
+          "This image shows a flag, a coat of arms, a seal or some other official insignia. The use of such symbols is restricted in many countries. These restrictions are independent of the copyright status.",
+          "This image contains a symbol prohibited by law in some nations, owing to it being a representation of communism, socialism, or a similar governmental structure; or of an associated political party/organization:"
+        ],
+        "structured": {
+          "copyright status": [
+            "public domain"
+          ],
+          "copyright license": []
+        }
+      },
+      "file": {
+        "address": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Flag_of_the_People%27s_Republic_of_China.svg",
+        "fetched": "2026-12-18T07:47:17Z",
+        "bytes": 563,
+        "sha256": "5fce7409cd290e6b3c5ecd09c0d2c400ae459e3d59c6c0539793ac0e803d0179",
+        "width": 900,
+        "height": 600
+      },
+      "pictures": {
+        "width": 120,
+        "height": 80,
+        "webp": {
+          "bytes": 488,
+          "sha256": "b08ced0f7325424b5484af4dc6605422d763f65b1a4b2358f07bbb3484d5aed2"
+        },
+        "jpg": {
+          "bytes": 2315,
+          "sha256": "f5b8c24c60457e780dec6230095d8de2fc557bb89e785533a3ecc26053069586"
+        }
+      }
+    },
+    {
+      "code": "zh-Hant",
+      "country": "Republic of China",
+      "page": {
+        "title": "File:Flag of the Republic of China.svg",
+        "address": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_China.svg",
+        "fetched": "2026-12-18T07:30:26Z",
+        "bytes": 187722,
+        "sha256": "329de13116d4184569ba3227c3a6626b1c6c9e5259f10750b475fa20cbd4766d"
+      },
+      "rights": {
+        "named": [
+          "Public domain",
+          "PD-ROC-exempt",
+          "PD-PRC-exempt"
+        ],
+        "exempt": {
+          "PD-ROC-exempt": {
+            "longer": "Public domain in the Republic of China",
+            "closes": "This work is from any of the items above and is in the public domain in Taiwan administered by the Republic of China and possibly other jurisdictions."
+          },
+          "PD-PRC-exempt": {
+            "longer": "Public domain in the People's Republic of China",
+            "closes": "This work is from any of the items above and is in the public domain in mainland China and possibly other jurisdictions."
+          }
+        },
+        "states": [
+          "Copyright Act in effect in Taiwan: Article 9 The following items shall not be the subject matter of copyright: The constitution, acts, regulations, or official documents.",
+          "This work is from any of the items above and is in the public domain in Taiwan administered by the Republic of China and possibly other jurisdictions.",
+          "Copyright Law of the People's Republic of China: Article 5; This law shall not apply to:",
+          "This work is from any of the items above and is in the public domain in mainland China and possibly other jurisdictions."
+        ],
+        "also": [
+          "This image shows a flag, a coat of arms, a seal or some other official insignia. The use of such symbols is restricted in many countries. These restrictions are independent of the copyright status."
+        ],
+        "structured": {
+          "copyright status": [],
+          "copyright license": []
+        }
+      },
+      "file": {
+        "address": "https://upload.wikimedia.org/wikipedia/commons/7/72/Flag_of_the_Republic_of_China.svg",
+        "fetched": "2026-12-18T07:47:22Z",
+        "bytes": 416,
+        "sha256": "11a8acaecfcc6258cfeedc15555fbc4dbe2b1df640497be2d5dcb4f60a5c4167",
+        "width": 900,
+        "height": 600
+      },
+      "pictures": {
+        "width": 120,
+        "height": 80,
+        "webp": {
+          "bytes": 382,
+          "sha256": "efd732088388168c8acf00f6b13695963135b9abc3904c49a3046a2d5842eb83"
+        },
+        "jpg": {
+          "bytes": 2031,
+          "sha256": "63ce0f64a6c509045e085d9aad5bb9631096b7ed92d11bf527172eca63816802"
+        }
+      }
+    },
+    {
+      "code": "th",
+      "country": "Thailand",
+      "page": {
+        "title": "File:Flag of Thailand.svg",
+        "address": "https://commons.wikimedia.org/wiki/File:Flag_of_Thailand.svg",
+        "fetched": "2026-12-18T07:30:31Z",
+        "bytes": 186793,
+        "sha256": "6fd0692b8e8b6f642ef8073f465f933a4c65ad3d1ff58d39b9e7d1ed18a6d713"
+      },
+      "rights": {
+        "named": [
+          "Public domain"
+        ],
+        "states": [
+          "This image or media is now in the public domain in Thailand because its term of copyright has expired",
+          "This image of simple geometry is ineligible for copyright and therefore in the public domain, because it consists entirely of information that is common property and contains no original authorship."
+        ],
+        "also": [
+          "This image shows a flag, a coat of arms, a seal or some other official insignia. The use of such symbols is restricted in many countries. These restrictions are independent of the copyright status."
+        ],
+        "structured": {
+          "copyright status": [
+            "public domain"
+          ],
+          "copyright license": []
+        }
+      },
+      "file": {
+        "address": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Flag_of_Thailand.svg",
+        "fetched": "2026-12-18T07:34:06Z",
+        "bytes": 259,
+        "sha256": "f137bb494e00c3c29e9d03fbf4d15c2650d82f2a8f02cf51341f6a4557117db9",
+        "width": 900,
+        "height": 600
+      },
+      "pictures": {
+        "width": 120,
+        "height": 80,
+        "webp": {
+          "bytes": 86,
+          "sha256": "f28435fec5031cb6ca9cdf07c3bffc9a2572ee8343a2813dd9f98f2fdf9f581f"
+        },
+        "jpg": {
+          "bytes": 1360,
+          "sha256": "f2b85153efc13ca4931c493971e72b28b9ec8d005f2bd976db2939677bfc018e"
+        }
+      }
+    },
+    {
+      "code": "hi",
+      "country": "India",
+      "page": {
+        "title": "File:Flag of India.svg",
+        "address": "https://commons.wikimedia.org/wiki/File:Flag_of_India.svg",
+        "fetched": "2026-12-18T07:30:37Z",
+        "bytes": 210186,
+        "sha256": "2766ead60a6e8e1ca43ccb3cd5b72fe5f4f5f9d11704c126f4b2f6dc204b077e"
+      },
+      "rights": {
+        "named": [
+          "Public domain"
+        ],
+        "states": [
+          "This work is in the public domain in India because its term of copyright has expired or it is ineligible for copyright.",
+          "This image of a flag is ineligible for copyright and therefore in the public domain, because it consists entirely of information that is common property and contains no original authorship."
+        ],
+        "also": [
+          "This image shows a flag, a coat of arms, a seal or some other official insignia. The use of such symbols is restricted in many countries. These restrictions are independent of the copyright status."
+        ],
+        "structured": {
+          "copyright status": [],
+          "copyright license": []
+        }
+      },
+      "file": {
+        "address": "https://upload.wikimedia.org/wikipedia/commons/4/41/Flag_of_India.svg",
+        "fetched": "2026-12-18T07:34:11Z",
+        "bytes": 848,
+        "sha256": "95d7239707482165fbc0f685d5f493633639f16771c1fef9701f7ee66dcdf343",
+        "width": 900,
+        "height": 600
+      },
+      "pictures": {
+        "width": 120,
+        "height": 80,
+        "webp": {
+          "bytes": 572,
+          "sha256": "b86683df7aa7b99b76c28898b1bfb4eb06116c29460d9b57b3d50a48f819ddc2"
+        },
+        "jpg": {
+          "bytes": 2289,
+          "sha256": "a4866162e2478094d73cd8d5978c8fd395596832d9d7a90289eb45972e1e8f57"
         }
       }
     }

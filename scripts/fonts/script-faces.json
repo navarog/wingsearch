@@ -11,6 +11,60 @@
       "cut": true,
       "range": "U+3000-30FF, U+3400-4DBF, U+4E00-9FFF, U+FF00-FFEF",
       "typed": "U+3041-3096, U+30A1-30FA, U+30FC"
+    },
+    {
+      "family": "Noto Sans KR",
+      "languages": ["ko"],
+      "file": "noto-sans-kr-ko-wght.woff2",
+      "package": "@fontsource-variable/noto-sans-kr",
+      "version": "5.3.1",
+      "from": "noto-sans-kr-*-wght-normal.woff2",
+      "cut": true,
+      "range": "U+3000-303F, U+3130-318F, U+3400-4DBF, U+4E00-9FFF, U+AC00-D7AF, U+FF00-FFEF",
+      "typed": "U+3131-3163"
+    },
+    {
+      "family": "Noto Sans SC",
+      "languages": ["zh-Hans"],
+      "file": "noto-sans-sc-zh-hans-wght.woff2",
+      "package": "@fontsource-variable/noto-sans-sc",
+      "version": "5.3.1",
+      "from": "noto-sans-sc-*-wght-normal.woff2",
+      "cut": true,
+      "range": "U+3000-303F, U+3400-4DBF, U+4E00-9FFF, U+FF00-FFEF"
+    },
+    {
+      "family": "Noto Sans TC",
+      "languages": ["zh-Hant"],
+      "file": "noto-sans-tc-zh-hant-wght.woff2",
+      "package": "@fontsource-variable/noto-sans-tc",
+      "version": "5.3.1",
+      "from": "noto-sans-tc-*-wght-normal.woff2",
+      "cut": true,
+      "range": "U+3000-303F, U+3100-312F, U+3400-4DBF, U+4E00-9FFF, U+FF00-FFEF",
+      "typed": "U+3105-3129"
+    },
+    {
+      "family": "Noto Sans Thai",
+      "languages": ["th"],
+      "file": "noto-sans-thai-th-wght.woff2",
+      "package": "@fontsource-variable/noto-sans-thai",
+      "version": "5.3.0",
+      "from": "noto-sans-thai-thai-wght-normal.woff2",
+      "cut": false,
+      "range": "U+02D7, U+0303, U+0331, U+0E00-0E7F, U+200B-200D, U+25CC",
+      "line": "0.18em"
+    },
+    {
+      "family": "Noto Sans Devanagari",
+      "languages": ["hi"],
+      "file": "noto-sans-devanagari-hi-wght.woff2",
+      "package": "@fontsource-variable/noto-sans-devanagari",
+      "version": "5.3.0",
+      "from": "noto-sans-devanagari-devanagari-wght-normal.woff2",
+      "cut": false,
+      "range": "U+0900-097F, U+1CD0-1CFF, U+200B-200D, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09",
+      "line": "0.16em"
     }
   ],
   "names": {

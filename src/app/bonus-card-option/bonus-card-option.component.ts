@@ -1,5 +1,6 @@
 import { Component, Input } from '@angular/core'
 import { BonusCard, englishOnly } from '../store/app.interfaces'
+import { STEP_END } from '../bonus-card/step-end'
 
 /** A piece of a scoring step: its words, with the marks of their pictures, or a number with its feather. */
 export interface Piece { value: string, point: boolean }
@@ -56,7 +57,7 @@ function firstWord(words: string): [string, string] {
  */
 export function scoringSteps(vp: unknown): Run[][] {
   if (vp === null || vp === undefined) return []
-  return String(vp).split(';').filter(step => step.trim()).map(step => {
+  return String(vp).split(STEP_END).filter(step => step.trim()).map(step => {
     const pieces: Piece[] = step.split(NUMBER).filter(value => value !== '').map(value => ({ value, point: NUMBER.test(value) }))
     const runs: Run[] = []
     const words = (value: string) => { if (value) runs.push({ kept: false, pieces: [{ value, point: false }] }) }

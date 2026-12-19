@@ -5,8 +5,8 @@ import { TranslatePipe } from './translate.pipe'
 
 // A symbol in a card's text is a picture, and a browser may end a line after a picture. A mark
 // that follows a symbol must not begin the next line, so the pipe ties the two together. These
-// are the marks it ties: the ones of a text in Latin letters, and the ones of a text in Japanese
-// or Chinese.
+// are the marks it ties: the ones of a text in Latin letters, the ones of a text in Japanese or
+// Chinese, and the danda and the double danda that end a sentence in Hindi.
 describe('IconizePipe', () => {
   let pipe: IconizePipe
 
@@ -24,7 +24,7 @@ describe('IconizePipe', () => {
   }
   const read = (host: HTMLElement) => host.textContent.replace(/\s+/g, '')
 
-  for (const mark of ['.', ',', ';', '-', '_', ')', '、', '。', '，', '：', '；', '！', '？', '）', '」', '』']) {
+  for (const mark of ['.', ',', ';', '-', '_', ')', '、', '。', '，', '：', '；', '！', '？', '）', '」', '』', '”', '।', '॥']) {
     it(`keeps ${mark} on the line of the symbol before it`, () => {
       const host = drawn(`を得る[egg]${mark}次に`)
       const tied = host.querySelectorAll('span.nobr')
@@ -36,7 +36,8 @@ describe('IconizePipe', () => {
     })
   }
 
-  const NO_MARKS = [['a letter', 'を'], ['a space', ' '], ['a bracket that opens', '「'], ['a parenthesis that opens', '（'], ['a digit', '１']]
+  const NO_MARKS = [['a letter', 'を'], ['a space', ' '], ['a bracket that opens', '「'], ['a parenthesis that opens', '（'], ['a digit', '１'],
+    ['a quotation mark that opens', '“']]
   for (const [what, next] of NO_MARKS) {
     it(`ties a symbol to nothing before ${what}`, () => {
       const host = drawn(`[egg]${next}２個`)

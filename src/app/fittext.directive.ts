@@ -221,6 +221,8 @@ class FitColumn {
     }
     private watched: HTMLElement
     private column: FitColumn | undefined
+    /** What the page's language adds to a line (`--script-line`), as the fit that runs now read it. */
+    private scriptLine: string | undefined
 
     constructor() {
       this.el = this.elementRef.nativeElement
@@ -291,6 +293,9 @@ class FitColumn {
 
     /** Fits the text to its own box. A column calls it for its texts; a text alone, for itself. */
     fit() {
+        // What a script adds to a line is read anew for every fit, and once: see `lineOf()`.
+        this.scriptLine = undefined
+
         // Drop our own size first, so getComputedStyle reports what the stylesheet asks for. That
         // is the ceiling, already resolved against the card's current height.
         this.el.style.removeProperty('font-size')
@@ -310,7 +315,7 @@ class FitColumn {
         while (low <= high) {
           const mid = Math.floor((low + high) / 2)
           this.el.style.fontSize = mid + 'px'
-          this.el.style.lineHeight = (mid + 1) + 'px'
+          this.el.style.lineHeight = this.lineOf(mid)
 
           if (this.fits()) {
             best = mid
@@ -321,7 +326,21 @@ class FitColumn {
         }
 
         this.el.style.fontSize = best + 'px'
-        this.el.style.lineHeight = (best + 1) + 'px'
+        this.el.style.lineHeight = this.lineOf(best)
+    }
+
+    /**
+     * The line of a text that the fit sets in `px`: its letters and a pixel, as the stylesheets set
+     * a fitted text, and what a script adds to a line where the page's language sets it
+     * (`--script-line`, in em of the text's own size: see `src/_fonts.scss`). Where no language
+     * does, the line is written as it always was.
+     *
+     * The property is read once for a fit and not at every step of it: it is the page's language's,
+     * and no size that a fit tries changes it. A fit begins by forgetting what the fit before read.
+     */
+    private lineOf(px: number): string {
+      this.scriptLine ??= getComputedStyle(this.el).getPropertyValue('--script-line').trim()
+      return this.scriptLine ? `calc(${px + 1}px + ${this.scriptLine})` : (px + 1) + 'px'
     }
 
     // Whether the lines need more room than the box gives them: the box's height with its height
@@ -390,7 +409,7 @@ class FitColumn {
 
     private size(px: number) {
       this.el.style.fontSize = px + 'px'
-      this.el.style.lineHeight = (px + 1) + 'px'
+      this.el.style.lineHeight = this.lineOf(px)
     }
 
     /**

@@ -8,6 +8,11 @@ import DeJson from '../../assets/data/i18n/de.json'
 import EsJson from '../../assets/data/i18n/es.json'
 import FrJson from '../../assets/data/i18n/fr.json'
 import JaJson from '../../assets/data/i18n/ja.json'
+import KoJson from '../../assets/data/i18n/ko.json'
+import ZhHansJson from '../../assets/data/i18n/zh-Hans.json'
+import ZhHantJson from '../../assets/data/i18n/zh-Hant.json'
+import ThJson from '../../assets/data/i18n/th.json'
+import HiJson from '../../assets/data/i18n/hi.json'
 import LtJson from '../../assets/data/i18n/lt.json'
 import NlJson from '../../assets/data/i18n/nl.json'
 import PlJson from '../../assets/data/i18n/pl.json'
@@ -50,6 +55,11 @@ const formQuery = (main: string, overrides: Partial<SearchQuery> = {}): SearchQu
 const payloads: { [language: string]: unknown } = {
     da: DaJson, de: DeJson, es: EsJson, fr: FrJson, ja: JaJson, lt: LtJson,
     nl: NlJson, pl: PlJson, 'pt-BR': PtBrJson, tr: TrJson, uk: UkJson,
+    ko: KoJson,
+    'zh-Hans': ZhHansJson,
+    'zh-Hant': ZhHantJson,
+    th: ThJson,
+    hi: HiJson,
 }
 
 // One translated state per language, built once: setLanguage builds the card arrays and the indexes.
@@ -339,6 +349,63 @@ describe('the text search in every script', () => {
             expect(resultIds(searchIn('ja', 'ヌヌヌ'))).toEqual([])
         })
     })
+
+    /**
+     * The languages whose script has a font of its own, each with the site's own file: a language
+     * that joins them gets its line here, and its payload above. What is asked is read from the
+     * file: the first bird whose name in the language is one word of four letters or more of the
+     * script, and the first word of two letters or more of that script in its power text.
+     */
+    const OWN_SCRIPT: [language: string, script: RegExp][] = [
+        ['ko', /\p{scx=Hangul}/u],
+        ['zh-Hans', /\p{scx=Han}/u],
+        ['zh-Hant', /\p{scx=Han}/u],
+        ['th', /\p{scx=Thai}/u],
+        ['hi', /\p{scx=Devanagari}/u],
+    ]
+    OWN_SCRIPT.forEach(([language, script]) => describe(
+        `in a language whose script has a font of its own (${language}), with the site's own file`, () => {
+        const ofScript = (text: unknown) => Array.from(String(text || '')).filter(letter => script.test(letter))
+        const birds = () => (stateIn(language).birdCards as unknown as Card[])
+        const bird = () => birds().find(card => {
+            const name = String(card['Common name'])
+            return !/\s/.test(name) && ofScript(name).length >= 4 && ofScript(name).length === Array.from(name).length
+                && ofScript(card['Power text']).length >= 5
+        })
+
+        it('has a bird with a name and a power text in the script', () => {
+            expect(bird()).toBeTruthy()
+        })
+
+        it('finds a bird by its whole name, by the start of it and by letters inside it', () => {
+            const name = Array.from(nameOf(bird()));
+            [name.join(''), name.slice(0, -1).join(''), name.slice(1, -1).join(''), name.slice(1).join('')].forEach(query => {
+                const found = searchIn(language, query)
+
+                expect(names(found)).withContext(query).toContain(nameOf(bird()))
+                expect(found.suggestionsFor).withContext(query).toBeNull()
+                // Every card that is found has the letters in a name or in a text.
+                shown(found).filter(card => !isRuling(card)).forEach(card =>
+                    expect([...NAMES, ...TEXTS].some(field => read(card[field]).includes(read(query))))
+                        .withContext(`${query}: ${nameOf(card)}`).toBe(true))
+            })
+        })
+
+        it('finds a bird by a word of its power text', () => {
+            const word = String(bird()['Power text']).split(/[^\p{L}\p{M}\p{N}]+/u).find(part => ofScript(part).length >= 2)
+            const found = searchIn(language, word)
+
+            expect(resultIds(found)).withContext(word).toContain(bird().id)
+            expect(found.suggestionsFor).withContext(word).toBeNull()
+        })
+
+        it('finds no card for letters that no card has', () => {
+            // The bird's name three times over, which no name and no text holds.
+            const query = nameOf(bird()).repeat(3)
+
+            expect(resultIds(searchIn(language, query))).toEqual([])
+        })
+    }))
 
     /**
      * Cards in scripts the site has no file for. Every name and text below is made up for this spec:
