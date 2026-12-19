@@ -55,4 +55,20 @@ describe('daily guess box: finding a bird by its name', () => {
     expect(german('mallard')).toEqual([2])
     expect(german('stock')).toEqual([2])
   })
+
+  it('keeps a mark that is part of its letter: a Thai or a Hindi name is found by its own letters alone', () => {
+    // The made-up words of the search's spec (cards-search.spec.ts): the same letters under another
+    // tone mark or vowel sign are another bird.
+    const marked = birdFinder([
+      { id: 1, names: ['ไข่'] }, { id: 2, names: ['ไข้'] }, { id: 3, names: ['बया पक्षी'] }, { id: 4, names: ['बयी पक्षी'] },
+    ], () => [])
+    expect(marked('ไข่')).toEqual([1])
+    expect(marked('ไข้')).toEqual([2])
+    expect(marked('बया')).toEqual([3])
+    expect(marked('बयी')).toEqual([4])
+    // By a later word of the name, with its joined consonants and its vowel sign: both birds have it.
+    expect(marked('पक्षी').sort()).toEqual([3, 4])
+    // The word's letters without their signs are no word of either name.
+    expect(marked('पकष')).toEqual([])
+  })
 })

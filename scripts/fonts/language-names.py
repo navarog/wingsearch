@@ -10,7 +10,10 @@ sentences that Latin, Cyrillic and Greek letters do not write, and nothing else.
 The characters are those of every `name` and every `offer` of i18n/languages.json that lie in the
 range of the family that scripts/fonts/script-faces.json names for the language. Each glyph is
 that family's, at weight 400, taken from the files of the family's npm package as
-scripts/fonts/script-subset.py takes them. A language whose script has no family in the record
+scripts/fonts/script-subset.py takes them. The characters of a family that is not cut come with
+that family's layout tables for them, and with the glyphs those tables put in their place: a
+script that joins or stacks its letters draws another word without them. The lines of the made
+font (its ascent and descent) are those of the first family that gives a character. A language whose script has no family in the record
 yet has no character in the font, and its name is drawn by the visitor's device, as before.
 
 Usage, with the fontTools and brotli that scripts/requirements.txt pins:
@@ -160,6 +163,14 @@ def make(record, entries, folders):
             merged = Merger().merge(paths)
         merged['head'].created, merged['head'].modified = font['head'].created, font['head'].modified
         merged.recalcTimestamp = False
+        # The lines of the made font are the first family's. Putting fonts together takes the highest
+        # ascent and the lowest descent of them all, and a family with tall marks would then make every
+        # line taller that holds a name, the names of other scripts among them: a row of the picker
+        # stands where it stood before such a family gave a character.
+        for table, fields in (('hhea', ('ascent', 'descent', 'lineGap')),
+                              ('OS/2', ('sTypoAscender', 'sTypoDescender', 'sTypoLineGap', 'usWinAscent', 'usWinDescent', 'fsSelection'))):
+            for field in fields:
+                setattr(merged[table], field, getattr(font[table], field))
         font = shared.reopened(merged)
 
     count = sum(len(source['characters']) for source in sources)

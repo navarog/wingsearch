@@ -1995,11 +1995,12 @@ describe('CountService', () => {
     const ALONE: readonly string[] = [SHOWN_IN, ...MET]
     /**
      * The pattern a member's name has, by its family: a number where the family is of cards, a code
-     * where it is of languages, and the fixed label of a pill where it is of a typed range.
+     * where it is of languages, and the fixed label of a pill where it is of a typed range. A
+     * language's code is two letters, and after them a region of two letters or a script of four.
      */
     const pattern = (family: Family): RegExp => /^(bonus-filter|view-card-(bird|hummingbird|bonus))$/.test(family)
       ? new RegExp(`^${family}-[1-9][0-9]{0,3}$`)
-      : family === SHOWN_IN || family === 'language-picked' ? new RegExp(`^${family}-[a-z]{2}(-[a-z]{2})?$`)
+      : family === SHOWN_IN || family === 'language-picked' ? new RegExp(`^${family}-[a-z]{2}(-[a-z]{2}|-[a-z]{4})?$`)
         : family === 'filter-points' || family === 'filter-wingspan' ? new RegExp(`^${family}-${PILL}$`)
           : new RegExp(`^${family}-[a-z]+(-[a-z]+)*$`)
 

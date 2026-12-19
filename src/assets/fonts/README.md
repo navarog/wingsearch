@@ -54,7 +54,12 @@ address, and the font file carries the credit and the address.
 | `bird-side-signs-b.otf` | Bird Side Signs B, the sign ⅓, made from Cantarell Light | Dave Crossland, Nikolaus Waxweiler, Florian Fecher, Jacques Le Bailly, Eben Sorkin, Alexei Vanyashin, Alexios Zavras, Emilios Theofanous, Irene Vlachou | OFL-1.1 | `Cantarell-OFL.txt` | https://gitlab.gnome.org/GNOME/cantarell-fonts | the Linux package `abattis-cantarell-fonts` 0.301 | `Cantarell-Light.otf`, subset | `2abd7845b033fd6c3e727831ac22bc969e9ef53396a27c9368c8b2f78f710da2` |
 | `bird-side-signs-c.otf` | Bird Side Signs C, the letters ἕ ἴ ὄ, made from Cantarell Regular | Dave Crossland, Nikolaus Waxweiler, Florian Fecher, Jacques Le Bailly, Eben Sorkin, Alexei Vanyashin, Alexios Zavras, Emilios Theofanous, Irene Vlachou | OFL-1.1 | `Cantarell-OFL.txt` | https://gitlab.gnome.org/GNOME/cantarell-fonts | the Linux package `abattis-cantarell-fonts` 0.301 | `Cantarell-Regular.otf`, subset | `c2980178e20bb9d388993ca24d843e9c1a2ad7f2b215120eae5829c5b0d61845` |
 | `noto-sans-jp-ja-wght.woff2` | Noto Sans JP, weights 400 to 700, the characters of the site's Japanese texts and every kana | Adobe, by the file's own copyright notice; the package names Google Inc. | OFL-1.1 | `NotoSansJP-OFL.txt` | https://github.com/google/fonts | `@fontsource-variable/noto-sans-jp` 5.3.2 | `files/noto-sans-jp-<number>-wght-normal.woff2`, the glyphs of the texts' characters put together | `86d893222db77cd766bb40482fb67f7f665bc4ea1cf56f4e71a4670e4d7e8c7e` |
-| `site-language-names.woff2` | Site Language Names, the characters of the languages' own names that are in no Latin, Cyrillic or Greek letters, made from Noto Sans JP at weight 400 | Adobe, by the file's own copyright notice; the package names Google Inc. | OFL-1.1 | `SiteLanguageNames-OFL.txt` | https://github.com/google/fonts | `@fontsource-variable/noto-sans-jp` 5.3.2 | `files/noto-sans-jp-<number>-wght-normal.woff2`, the glyphs of the names' characters put together | `b058a3afe3f001a3ef8a9c6487bef3e3f8067b2e87f1636840506af34f91f384` |
+| `noto-sans-kr-ko-wght.woff2` | Noto Sans KR, weights 400 to 700, the characters of the site's Korean texts and the letters a Hangul syllable is typed from | Adobe, by the file's own copyright notice; the package names Google Inc. | OFL-1.1 | `NotoSansKR-OFL.txt` | https://github.com/google/fonts | `@fontsource-variable/noto-sans-kr` 5.3.1 | `files/noto-sans-kr-<number>-wght-normal.woff2`, the glyphs of the texts' characters put together | `87092e5f6184c668246c9b44a385d85556f118974bcd56d696f00ea7ec0873d1` |
+| `noto-sans-sc-zh-hans-wght.woff2` | Noto Sans SC, weights 400 to 700, the characters of the site's texts in simplified Chinese | Adobe, by the file's own copyright notice; the package names Google Inc. | OFL-1.1 | `NotoSansSC-OFL.txt` | https://github.com/google/fonts | `@fontsource-variable/noto-sans-sc` 5.3.1 | `files/noto-sans-sc-<number>-wght-normal.woff2`, the glyphs of the texts' characters put together | `514924a13c0e12e268b66fecf763ec2a4b2abe4d4c4630e1e8d3c31c9d5f7cf6` |
+| `noto-sans-tc-zh-hant-wght.woff2` | Noto Sans TC, weights 400 to 700, the characters of the site's texts in traditional Chinese and the letters of Zhuyin | Adobe, by the file's own copyright notice; the package names Google Inc. | OFL-1.1 | `NotoSansTC-OFL.txt` | https://github.com/google/fonts | `@fontsource-variable/noto-sans-tc` 5.3.1 | `files/noto-sans-tc-<number>-wght-normal.woff2`, the glyphs of the texts' characters put together | `4540c5a5eb3c0645f7424ed3ac9cc20874cb991ec53d8e4ee08448831ccbc4d0` |
+| `noto-sans-devanagari-hi-wght.woff2` | Noto Sans Devanagari, weights 400 to 700, every Devanagari letter and mark with the family's layout tables | The Noto Project Authors, by the file's own copyright notice | OFL-1.1 | `NotoSansDevanagari-OFL.txt` | https://github.com/notofonts/devanagari | `@fontsource-variable/noto-sans-devanagari` 5.3.0 | `files/noto-sans-devanagari-devanagari-wght-normal.woff2`, the weight axis limited | `4f18d2a40541bd76401ea7bf3e69b63e50c005377279a273a583d0f8f7afb56a` |
+| `noto-sans-thai-th-wght.woff2` | Noto Sans Thai, weights 400 to 700, every Thai letter and mark with the family's layout tables | The Noto Project Authors, by the file's own copyright notice | OFL-1.1 | `NotoSansThai-OFL.txt` | https://github.com/notofonts/thai | `@fontsource-variable/noto-sans-thai` 5.3.0 | `files/noto-sans-thai-thai-wght-normal.woff2`, the weight axis limited | `0bb1005adb19d2c126542c886edd75f4f63d3013c213199e8f13e7263cb5f596` |
+| `site-language-names.woff2` | Site Language Names, the characters of the languages' own names that are in no Latin, Cyrillic or Greek letters, made from Noto Sans JP, Noto Sans KR, Noto Sans SC, Noto Sans TC, Noto Sans Thai and Noto Sans Devanagari at weight 400 | Adobe and, for Noto Sans Thai and Noto Sans Devanagari, The Noto Project Authors, by the files' own copyright notices; the packages of the first four name Google Inc. | OFL-1.1 | `SiteLanguageNames-OFL.txt` | https://github.com/google/fonts, https://github.com/notofonts/thai, https://github.com/notofonts/devanagari | `@fontsource-variable/noto-sans-jp` 5.3.2, `@fontsource-variable/noto-sans-kr` 5.3.1, `@fontsource-variable/noto-sans-sc` 5.3.1, `@fontsource-variable/noto-sans-tc` 5.3.1, `@fontsource-variable/noto-sans-thai` 5.3.0, `@fontsource-variable/noto-sans-devanagari` 5.3.0 | the files each family's own file is made from, the glyphs of the names' characters put together, with the layout tables of a family that is not cut | `27280bfd61ad88c434429a7b38a4989c2ad8ee6cbb407ab035a50a6ef6012a90` |
 
 What each one is used for:
 
@@ -81,6 +86,12 @@ What each one is used for:
 - **Noto Sans JP**: the Japanese text of a page that is in Japanese, at the weight of the text
   around it, and a Japanese name where a Latin one stands in Cardenio Modern, at weight 700. Only
   a page in Japanese asks for the file. See "The fonts of other scripts" below.
+- **Noto Sans KR**: the Korean text of a page that is in Korean, in the same two ways. Only a page
+  in Korean asks for the file.
+- **Noto Sans SC**: the Chinese text of a page that is in Chinese in simplified characters, in the
+  same two ways. Only such a page asks for the file.
+- **Noto Sans TC**: the Chinese text of a page that is in Chinese in traditional characters, in the
+  same two ways. Only such a page asks for the file.
 - **Site Language Names**: a language's own name in the language picker and in the line that
   offers a language, where the name is written in a script that has a font here. See the same
   section.
@@ -256,11 +267,18 @@ Jost, Open Sans and Pangolin hold, between them, Latin, Cyrillic and Greek lette
 other script used to be left to whatever font the visitor's device has, which is another font on
 every device and on some devices none. A language in such a script has a family of its own here,
 taken from an npm package like the fonts above, and a page asks for the family's file only when
-the page is in that language. Japanese is the first, with Noto Sans JP.
+the page is in that language. Japanese is the first, with Noto Sans JP. Korean has Noto Sans KR,
+Chinese in simplified characters Noto Sans SC and Chinese in traditional characters Noto Sans TC.
+Thai has Noto Sans Thai and Hindi Noto Sans Devanagari.
 
 | Package | Version | Licence file in the package | SHA-256 of the package tarball |
 |---|---|---|---|
 | `@fontsource-variable/noto-sans-jp` | 5.3.2 | `LICENSE` (OFL-1.1), here `NotoSansJP-OFL.txt` | `6086940bc1064b0359e8ffaa9d5d4dac0391c04597a4dd1a43bb90f935d7046a` |
+| `@fontsource-variable/noto-sans-kr` | 5.3.1 | `LICENSE` (OFL-1.1), here `NotoSansKR-OFL.txt` | `9bbb1134818e567b21024f0bf842b53a9419de67608febbf18b23072385c8bfa` |
+| `@fontsource-variable/noto-sans-sc` | 5.3.1 | `LICENSE` (OFL-1.1), here `NotoSansSC-OFL.txt` | `95a11c5bbacd9995d94fc8cf964ee687307aacf20957ca6a4a16077519388163` |
+| `@fontsource-variable/noto-sans-tc` | 5.3.1 | `LICENSE` (OFL-1.1), here `NotoSansTC-OFL.txt` | `8b71fb2cedb863e26379ee441c9d3ee56bbbbb4b4d2d508df23f54ab164dbf6d` |
+| `@fontsource-variable/noto-sans-thai` | 5.3.0 | `LICENSE` (OFL-1.1), here `NotoSansThai-OFL.txt` | `9b3fb4ac74ddc4ec1064a606735dba08bc639450869e08a08a0115bfba964705` |
+| `@fontsource-variable/noto-sans-devanagari` | 5.3.0 | `LICENSE` (OFL-1.1), here `NotoSansDevanagari-OFL.txt` | `b5e77b55d96a5918e559193773490a7a5dd0e512e6354c93103a058ff8996ac0` |
 
 **The record** is `scripts/fonts/script-faces.json`, one entry a family. The two scripts that make
 the files read it, and `test/fonts.test.mjs` holds `src/_fonts.scss` and the files to it.
@@ -273,8 +291,9 @@ the files read it, and `test/fonts.test.mjs` holds `src/_fonts.scss` and the fil
 | `package`, `version` | the npm package the glyphs come from |
 | `from` | which files of the package's folder `files` are read |
 | `cut` | `true`: the file holds the characters of its languages' own texts and the letters that are typed, and no others. `false`: the file is the package's one file for the script, with every letter and its layout tables |
-| `typed` | for a family that is cut: the letters a visitor types the language in, which the file holds whole, whether a text has them or not (Japanese: every hiragana, every katakana and the mark of a long vowel) |
+| `typed` | for a family that is cut: the letters a visitor types the language in, which the file holds whole, whether a text has them or not (Japanese: every hiragana, every katakana and the mark of a long vowel; Korean: the 51 letters a syllable is put together from; Chinese in simplified characters: none, it is typed in Latin letters; Chinese in traditional characters: the 37 letters of Zhuyin) |
 | `range` | the `unicode-range` of the family's rules: the part of Unicode this family draws on the site |
+| `line` | for a family that is not cut: how much taller a line of a card's fitted texts is in its languages, in em of the text's own size (`"0.18em"`). The family's `:lang()` rule sets `--script-line` to it |
 | `names` | the font of the languages' names: its family, its file and its licence text |
 
 **A family that is cut.** A font for Japanese, Chinese or Korean has tens of thousands of
@@ -283,7 +302,10 @@ family's characters, so that a browser fetches the parts a page's text touches; 
 of the site's file touch 45 of them, 1,029,984 bytes. So the site's file is cut to the texts instead:
 it holds every character above U+007F of `src/assets/data/i18n/ja.json`, of
 `src/assets/data/species/ja.json` and of the language's name in `i18n/languages.json` that lies
-in the family's range, each glyph taken from the part of the package that has it.
+in the family's range, each glyph taken from the part of the package that has it. Where a
+language has a rulings file (`src/assets/data/rulings/<code>.json`), the file holds that file's
+characters too: a ruling is shown in the language on a card's page and in the list, and the
+Korean rulings have syllables that no other Korean text of the site has.
 
 Beside those it holds the letters a visitor types, whole (`typed` in the record): every hiragana,
 every katakana and the mark of a long vowel. The search field and the rules question box of a
@@ -293,6 +315,33 @@ alone the file had 52 of the 86 hiragana and 76 of the 90 katakana: one typed wo
 by two fonts, the family's and the device's. A typed kanji that no text of the site has is still
 drawn by the device's font. On 11 December 2026 the file was 458 characters, 410 of the texts
 and 48 more that are typed, in 106,336 bytes.
+
+Korean goes the same way. The package serves Noto Sans KR in 124 files as well, and the
+characters of the site's file touch 43 of them, 1,019,924 bytes. A Korean syllable is one character
+that a keyboard puts together from two or three letters, and until the syllable is whole the text
+box shows the letters themselves. So `typed` is the 51 letters of today's Korean (U+3131 to
+U+3163), which no text of the site has, and not the 11,172 syllables they make, which would be
+a file of about a megabyte: a typed syllable that no text of the site has is drawn by the
+device's font, as a typed kanji is. On 18 December 2026 the file was 968 characters, 917 of the
+texts and 51 that are typed, in 109,208 bytes.
+
+Chinese in simplified characters is cut the same way and has no `typed` letters: it is typed in
+Latin letters, which the site's Latin faces draw. The package serves Noto Sans SC in 101 files,
+and the characters of the site's file touch 67 of them, 3,484,928 bytes. On 18 December 2026 the
+file was 1,828 characters in 469,984 bytes. Seven letters of the texts are in no file of the
+package (䳍 䳭 䴓 䴕 䴘 䴙 鴗, in the names of six birds and in nine flavour texts): the language's
+line of `test/languages-today.json` names them, and they are left to a font of the device ("A
+letter that no file of the package has", below).
+
+Chinese in traditional characters is typed in Latin letters as well, and also in Zhuyin, whose
+letters a keyboard shows while a character's sound is typed. So `typed` is the 37 letters of
+Zhuyin (U+3105 to U+3129), and the family's range has their block. The marks of the tones that
+are typed beside them are no letters of that range: the Latin faces draw the one they have, and
+the device the others. The package serves Noto Sans TC in 108 files, and the characters of the
+site's file touch 72 of them, 3,441,892 bytes. On 18 December 2026 the file was 1,873 characters,
+1,836 of the texts and the 37 that are typed, in 540,620 bytes. Five letters of the texts are in
+no file of the package (䳍 䳭 鳾 and two letters of the simplified form, 红 and 鹮): the
+language's line names them, and they are left to a font of the device.
 
 `scripts/fonts/script-subset.py` makes the file. It draws nothing: every outline, every width and
 how both vary with the weight are the package's, and the script compares each glyph it wrote with
@@ -310,29 +359,72 @@ the package's at the weights 400, 550 and 700 before it writes the file. What it
   description what was done. The licence allows modified versions; it reserves the font name
   "Source", which the family's name does not hold.
 
-A family that is not cut (`"cut": false`, for a script of some hundred letters) is the package's
-one file for the script with the weight axis limited in the same way and nothing else changed: a
-script that joins or stacks its letters cannot be set without its layout tables. No family of the
-record is of that kind yet.
+**A family that is not cut** (`"cut": false`, for a script of some hundred letters) is the
+package's one file for the script with the weight axis limited in the same way and nothing else
+changed: a script that joins or stacks its letters cannot be set without its layout tables, and a
+cut would take the glyphs that those tables put in a letter's place. For such a family
+`script-subset.py` stops where the file it made does not map exactly the characters of the
+package's file, where its layout tables are not the package's, and where a glyph is drawn another
+way at one of the three weights. Its file holds a space and a few signs outside the family's
+range, which the site's own faces draw before it; `test/fonts.test.mjs` fails on anything else
+there. A letter that such a file lacks is one its package lacks: no run of a script brings it,
+the gate says so, and the letter is named in the language's line or the family is taken from
+another package.
+
+Thai's family is the first of that kind. The package has two files for the script, one with a
+weight axis and one with a width axis beside it; the site's file is the first,
+`noto-sans-thai-thai-wght-normal.woff2`, with its weights limited to 400 to 700: 99 characters
+and 130 glyphs in 15,636 bytes. Its `range` is the Thai block, the joiners and the space of no
+width, the dotted circle that a mark without a letter stands on, and the three signs that the
+package's own stylesheet gives the file beside them. Its `line` is `0.18em`.
+
+Hindi's family is Noto Sans Devanagari, made the same way from
+`noto-sans-devanagari-devanagari-wght-normal.woff2`: 231 characters and 769 glyphs in 85,292
+bytes. The glyphs beyond the characters are the joined and reordered forms that the layout tables
+put in a letter's place. Its `range` is the Devanagari block and the blocks of its Vedic and
+extended signs, the joiners and the space of no width, the dotted circle and the rupee's sign.
+Its `line` is `0.16em`.
 
 ```sh
 # in an empty folder, with the fontTools and brotli that scripts/requirements.txt pins
 mkdir pkg && tar -xzf "$(npm pack --silent @fontsource-variable/noto-sans-jp@5.3.2)" -C pkg
 scripts/fonts/script-subset.py ja pkg/package/files        # writes the file and its SHA-256 into the table above
-scripts/fonts/language-names.py pkg/package/files          # the font of the languages' names, below
+# the same for each family, each package in a folder of its own:
+mkdir kr && tar -xzf "$(npm pack --silent @fontsource-variable/noto-sans-kr@5.3.1)" -C kr
+scripts/fonts/script-subset.py ko kr/package/files
+mkdir sc && tar -xzf "$(npm pack --silent @fontsource-variable/noto-sans-sc@5.3.1)" -C sc
+scripts/fonts/script-subset.py zh-Hans sc/package/files
+mkdir tc && tar -xzf "$(npm pack --silent @fontsource-variable/noto-sans-tc@5.3.1)" -C tc
+scripts/fonts/script-subset.py zh-Hant tc/package/files
+mkdir thai && tar -xzf "$(npm pack --silent @fontsource-variable/noto-sans-thai@5.3.0)" -C thai
+scripts/fonts/script-subset.py th thai/package/files
+mkdir deva && tar -xzf "$(npm pack --silent @fontsource-variable/noto-sans-devanagari@5.3.0)" -C deva
+scripts/fonts/script-subset.py hi deva/package/files
+# the font of the languages' names, below: the folder of every family that gives it a character
+scripts/fonts/language-names.py pkg/package/files kr/package/files sc/package/files tc/package/files thai/package/files deva/package/files
 ```
 
 Run again, each gives the same file byte for byte, and with `--check` each writes nothing and
 says whether the file in the repository is the one it makes. Neither makes a request.
 
 **A cut is made again only when the gate fails.** `test/fonts.test.mjs` reads every text of every
-language and fails on a character that no font the site serves for that language holds. It names
+language, its rulings among them, and fails on a character that no font the site serves for that
+language holds. It names
 the character, the file the text is in and the command to run. A text that loses a character
 leaves the character in the file until the file is next made; the test says so in a remark and
 does not fail. One kind of character passes without a glyph: one that a row of the interface
 keeps from its English text and that stands nowhere else in the language's file (the heart of
 the footer's line). The English page shows it from a font of the device, and so does the page of
 the language; the test says in a remark which characters those are.
+
+**A letter that no file of the package has.** A language's texts can hold a rare letter that the
+family's package cannot draw: a name of a bird that people wrote is not reworded to suit a font.
+Such a letter is named in the language's line of `test/languages-today.json` (`noGlyph`, under
+the family), at most ten a language. `script-subset.py` then makes the cut without it and says
+which letters it left out, and a browser takes the letter from a font of the device. The script
+stops at a letter that the package lacks and the line does not name. The gate fails on a named
+letter that no text of the language has and on one that the family's file can draw, so a line
+goes when a later version of the package has the letter: the script says so when it meets one.
 
 **How a page comes by the font** is the second part of `src/_fonts.scss`:
 
@@ -355,7 +447,14 @@ and a first visit can be offered a language in a sentence of that language. Both
 that is in another language, and must not make that page fetch a script's font. So
 `site-language-names.woff2` holds the characters of every `name` and every `offer` of
 `i18n/languages.json` that lie in the range of the language's family, each glyph that family's at
-weight 400, and nothing else: today the three characters of 日本語, in 1,128 bytes.
+weight 400, and nothing else: today the three characters of 日本語, the 19 of Korean's name and of
+the sentence that offers Korean, 16 of the name of Chinese in simplified characters and of its
+sentence, 6 of the name of Chinese in traditional characters and of its sentence, the 31 of
+Thai's name and of its sentence and the 29 of Hindi's, in 23,992 bytes. The characters of a family that is not cut come with that family's layout tables for them
+and with the glyphs those tables put in a character's place, or the name of a language that joins
+its letters would be another word there. The font keeps the lines of its first family: fonts that
+are put together take the highest ascent and the lowest descent of them all, and a family with
+tall marks would otherwise make every row taller that holds a name.
 `scripts/fonts/language-names.py` makes it, writes `SiteLanguageNames-OFL.txt`, which names every
 family a glyph came from with its copyright notice, as the font's own name table does, and prints
 the `unicode-range` its rule has to have. The picker's rows, its button and the line that offers a
@@ -370,7 +469,7 @@ What a change that brings the first language of a script adds, in this order:
 1. A row in the table of files at the top of this file for the family's file, with any 64 hex digits as its SHA-256, and a row in the table of packages of this section.
 1. The licence text of the package, in this folder, under a name that ends in `.txt`.
 1. One run of `scripts/fonts/script-subset.py <code> <the package's files>`, which writes the file and its SHA-256.
-1. In the second part of `src/_fonts.scss`: the family's face, which is the four rules that Noto Sans JP has, and one `:lang()` rule that sets `--script-face` and `--script-name-face`.
+1. In the second part of `src/_fonts.scss`: the family's face, which is the four rules that Noto Sans JP has, and one `:lang()` rule that sets `--script-face` and `--script-name-face`, and `--script-line` where the record says `line`.
 1. One run of `scripts/fonts/language-names.py` with the folders of every family of the record, and the `unicode-range` it prints in the rule of `Site Language Names`.
 
 A second language of a script that has a family adds its code to the family's `languages` and to the `:lang()` rule, and for a family that is cut one run of the script.
@@ -384,8 +483,27 @@ a script's font in a list that the service worker fetches ahead;
 and more than 5 MB of font files in the tree.
 `e2e/script-fonts.spec.ts` holds in a browser which font files a page asks for and which font drew a text.
 
-Thai and Devanagari stack marks over and under their letters, and a line of them is taller than a line of Latin letters of the same size.
-A language in either needs its line heights measured where the site sets them (the cards' texts are fitted to boxes of a fixed height), in the change that brings it: nothing here has measured them.
+### A script that joins or stacks its letters
+
+Such a script's family is not cut, and three things are added to the steps above.
+
+1. The record's entry says `"cut": false`, names the package's one file for the script under `from`, and has no `typed`: the file holds every letter.
+   Its `range` is the script's block and what else of the file's characters no text family of the site draws.
+1. The record's entry says `line`: how much taller a line of a card's fitted texts has to be.
+   A card sets those texts in lines as tall as their letters and one pixel, which is too tight for marks that stand over and under the letters.
+   The texts that are fitted to their box add `var(--script-line, 0px)` to their line (a bird's power text; a bonus card's name, condition, scoring lines, explanation and share of cards), and the fit makes a text smaller where its box does not hold the taller lines.
+   **Measure it by ink, not by boxes**: draw every card in the language and look, cluster by cluster, for a mark of one line that stands in the ink of the next and for a mark that a box cuts.
+   A line's box says nothing of a mark that reaches out of it.
+   The number is the least that leaves no such pair in the fitted texts.
+   A text that is not fitted keeps its line.
+1. The font of the names takes the family's layout tables for its characters by itself; look at the language's name and at the sentence that offers it in the open picker and in the line of a first visit beside the same words in the family's own file.
+
+`npm run test:data` says what is missing here too:
+a family that is not cut without `line`, or a `:lang()` rule whose `--script-line` is not the record's;
+a file of such a family that holds, outside its range, something that no text family draws;
+a font of the names without the layout tables of such a family;
+a fitted text of a card that does not add the property to its line, and a use of the property anywhere else.
+`e2e/script-fonts.spec.ts` holds in a browser that the name and the offer are drawn by the font of the names as the family's own file draws them, and that a line of a power text is taller by what the record says.
 
 ## The icon font
 

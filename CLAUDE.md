@@ -73,6 +73,9 @@ a text that cannot help keeping its size,
 a note that is too long at its least size,
 which has no reach,
 the least share,
+the share that a script adds to a line (`--script-line`) kept on a text that the fit makes smaller,
+and nothing added where no language sets it,
+that share read once for a fit however many sizes the fit tries,
 the order of giving way,
 the same sizes whatever sizes were there before,
 a pass when a font has arrived and when a picture in a text has loaded,
@@ -81,7 +84,9 @@ and one pass a frame.
 the two sizes a condition starts from,
 every text with the card as its column,
 the order in which they give way,
-and the least sizes.
+the least sizes,
+and a scoring line for every step of the card's scoring,
+at the semicolon of a Chinese sentence as at the one of a Latin keyboard.
 `src/app/bonus-card-option/bonus-card-option.component.spec.ts` holds what a row of the bonus cards field's open list says (see "The suggestions of the bonus cards field"):
 for every bonus card its name,
 its condition,
@@ -95,7 +100,8 @@ the number first,
 words alone,
 two numbers in a step,
 a run of letters without a space,
-a picture's mark never parted);
+a picture's mark never parted,
+a step that ends at the semicolon of a Chinese sentence);
 and each text saying whether it is English.
 `src/app/bonus-card-option/option-list-room.directive.spec.ts` holds the room of that list:
 as plain sums,
@@ -602,6 +608,7 @@ and a bird to being found by the scientific name its card has today,
 also where the schedule knows it by an older one.
 The sentence search (see "Reading a search as a sentence") has three:
 `sentence-search.spec.ts` for the parser as plain functions,
+among them a word of Thai and of Devanagari that keeps the marks that are part of its letters,
 `sentence-search.reducer.spec.ts` for what the reducer does with a reading,
 including its rule with the filter panel,
 and `sentence-search.eval.spec.ts`,
@@ -609,7 +616,7 @@ which measures the search on 398 queries and holds it to floors.
 `src/app/ruling-source.pipe.spec.ts` checks that every site the rulings cite has a spoken name (see "Routing and card detail").
 `src/app/iconize.pipe.spec.ts` holds the marks that a symbol in a text keeps on its own line:
 each of them,
-the marks of a Japanese or Chinese sentence among them,
+the marks of a Japanese or Chinese sentence and the two dandas of a Hindi one among them,
 with the symbol in one piece that does not break,
 and a letter,
 a space,
@@ -1212,26 +1219,57 @@ Pangolin and Cardenio Modern have from a face that is Open Sans' Greek file,
 under Open Sans' range and with the family's own weight (see "Fonts are files of the site");
 and `ngsw-config.json` has the service worker fetch the first screen's fonts with every version (see "Fonts are files of the site").
 It also holds the fonts of other scripts (see "A script that the text families do not hold has a font of its own"):
-every character of every language's texts has a glyph in a font the site serves for that language,
+every character of every language's texts,
+which are its language file,
+its species links and its rulings file where it has one,
+has a glyph in a font the site serves for that language,
 and every character of a language's own name in the text families or in the font of the names;
 a character that a row of the interface keeps from its English text and that stands nowhere else in the language's file passes without a glyph,
-because the English page has none for it either (the heart of the footer's line),
+because the English page has none for it either (the heart of the footer's line, and in the same way an arrow that a ruling's translation keeps from the English ruling it is filed under),
 which the test says in a remark and tries on made-up files (a character that is kept,
 one that the translation adds,
 one that is kept in one row and added in another,
 and one that also stands in a card's text,
 in the species links or in the language's name);
-the gate is tried on made-up languages in a folder of temporary files (a letter that the script's file lacks,
+the gate is tried on made-up languages in a folder of temporary files,
+which borrow each family of the record that is cut in its turn (a letter that the script's file lacks,
 a letter outside its family's range,
 a language whose script has no family,
 a letter that the record says is typed and the file lacks,
-a name with a character more),
+and for each language of the record a name with a character more),
+and on a made-up language's line of `test/languages-today.json`:
+a letter that the line names under the family of its script,
+which passes,
+a letter without a glyph that the line does not name,
+a named letter that the family's file can draw,
+that no text has,
+that lies outside the family's range or that is named under a family that is not the language's,
+and an eleventh letter,
 and has to name the character,
 the file its text is in and what to run;
-the Japanese family holds every kana,
-which a visitor types,
+a family that is cut holds every letter that the test says a visitor types in it,
+which for Japanese is every kana,
 whether a text of the site has it or not;
+a family that is not cut is tried on a made-up language too,
+which takes each family of the record in its turn,
+declared whole:
+a letter that such a file lacks is named with what the file is,
+its package's whole file,
+and with no script to run,
+and passes where the language's line names it;
 `src/_fonts.scss` declares every family of `scripts/fonts/script-faces.json` as the record says and ties it to its languages;
+the file of a family that is not cut holds,
+outside its family's range,
+only what draws nothing or what a text family of the site draws;
+the `:lang()` rule of a family sets `--script-line` to what the record says of its lines (`line`),
+and to nothing where the record says nothing,
+a family that is not cut says it,
+and no other file sets the property;
+the texts of a card that are fitted to their box add `var(--script-line, 0px)` to their line,
+by a list of the test's own,
+and no other use of the property stands under `src`;
+the font of the names has the layout tables of each family that is not cut and gives it a character,
+for a script of that family;
 every list of families of a stylesheet that ends in a generic family names the script's property before it,
 which the check is held to on planted lists;
 a list of families of a stylesheet that ends in no generic family is one the test names,
@@ -1612,6 +1650,8 @@ each with the time of its request,
 its size and its SHA-256,
 and quotes words of the page that say public domain,
 with every licence box of the page named public domain or CC0,
+or one of the two boxes that count by their names (`PD-PRC-exempt`, `PD-ROC-exempt`),
+which the test types and whose entries it names,
 and the two lines about rights of the page's structured data;
 what an entry says of its page is held to a mark of what was read there,
 so that a changed word fails until it was held to the fetched page again;
@@ -1627,6 +1667,18 @@ a file without an entry,
 a page under a licence,
 a rendition in the file's place,
 a host that only looks like the file host and others) and fails on a fault that is not found.
+It tries the two boxes that count by their names on made-up entries and on made-up pages,
+typed in the form a file page writes such a box in and fetched from nowhere:
+an entry and a page with one of the boxes and with both,
+which pass,
+and a box of another name,
+a name that only begins as the two do,
+one of the two boxes beside a box that names a licence,
+a box whose entry quotes no closing sentence with the words "public domain",
+a longer name that does not begin with "Public domain",
+a page whose box carries another longer name than the entry says,
+and a page whose box closes with another sentence while the entry's words stand elsewhere on the page,
+each of which stays out.
 A record that is not in order ends the script with what is wrong there, by name, also when it is handed the fetched files, which it then leaves alone.
 So do a record that is no record and a folder of fetched files that is not there.
 It starts the script by a path that has a link in it, where the script once did nothing and ended without a word, and holds it to checking there as well.
@@ -6483,6 +6535,11 @@ and going with its button where the filters scroll by themselves beside the list
 every language's flag loaded in the open picker,
 before its name,
 in a row of one line (the spec names a language whose row takes two),
+on the narrowest phone,
+320px wide,
+the rows that take two lines there,
+those of both kinds of Chinese among them,
+and no row that takes more,
 and a pick by its row showing the page in that language and its flag on the button,
 with the filters left open.
 `e2e/search-row-counts.spec.ts` holds the six counts to the tiles of the first two groups at the head of the filters (see "The filters: tiles, steps, typed ranges and what is set"):
@@ -7562,27 +7619,54 @@ and that no other language downloads the two files that see to it,
 in each family a card sets a text in and in each weight and style the site asks for,
 that no text of a bird's page and of a bonus card's dialog is left to a font of the device,
 and that a page in English asks for no Greek file,
-`e2e/script-fonts.spec.ts` checks the fonts of other scripts (an English visit asks for the font files it asked for before there was one,
+`e2e/script-fonts.spec.ts` checks the fonts of other scripts,
+with its tests of a language made once for each language of `scripts/fonts/script-faces.json`,
+from that language's own files (an English visit asks for the font files it asked for before there was one,
 on the list and on a card's page;
 the open picker,
-and a line that offers Japanese on an English page,
+and a line that offers such a language on an English page,
 add the font of the languages' names and no script's font;
-the picker's button that names Japanese on a page that is still English,
+the sentence of such a line is asked about stretch by stretch,
+and each stretch that the font of the names holds is drawn by that font alone,
+on a device that has a font for the characters beside it and on one that has none;
+the picker's button that names such a language on a page that is still English,
 its language's file held back,
 is drawn by the font of the names and asks for no script's font;
-a page in Japanese asks for its script's file once,
-and a visitor who has read the site in Japanese has the font when they come back without a connection;
-in Japanese no character of a tile,
+a page in the language asks for its script's file once,
+and for no other script's,
+and a visitor who has read the site in the language has the font when they come back without a connection;
+in the language no character of a tile,
 of a card's page with its fold open,
 or of the open filter panel is left to a font of the device,
-which the look is held to on a tile whose lists of families leave Japanese to the device,
+which the look is held to on a tile whose lists of families leave the script to the device,
 and no text reaches sideways out of its box;
-a word typed in kana that no Japanese text of the site has is drawn by the script's family alone,
+a word of the letters that the record says are typed and that no text of the language has,
+which for Japanese are kana,
+is drawn by the script's family alone,
 in the search field,
 where the page says the search back and,
 while the site has the rules question page,
 in the rules question box;
-a Japanese name in a title face is drawn at weight 700 and a text in italics upright;
+a name in the language in a title face is drawn at weight 700 and a text in italics upright;
+the name of a language whose family is not cut,
+and the sentence that offers it,
+are drawn by the font of the names as the family's own file draws them,
+both loaded by the test from the site's two files,
+by the pixels of a canvas;
+a line of a card's power text is taller by a made-up value of `--script-line`,
+set by the test before a card is drawn,
+on every power text of the list's first cards,
+those that the fit has made smaller for it among them,
+each fitted anew and inside its row,
+and carries no such property on the English site;
+in a language whose family's record says `line` a line of every such power text is taller by that share of its letters' size;
+in such a language no mark of a field's label in the open filters is cut by the label's box,
+and no mark of any bird's name of the language in the bar of a card's page,
+by the ink of the text and not by its box;
+in such a language the row of a coloured power covers no ink of the flavour text under it,
+in the list and on a card's own page,
+by four pictures taken at the row's box,
+and that look is held to naming covered ink once the flavour text is painted before the row;
 and the lists of families of a Ukrainian tile end as they did),
 `e2e/marks-over-letters.spec.ts` checks that a letter with a mark has the mark over itself and not over the letter after it (every such letter of the build's data files,
 in every text family the build serves in several files,
@@ -8465,7 +8549,13 @@ The table has the pair `о̄` (U+043E U+0304) now, which is how one card's Frenc
 - **Not done.**
   `œ` is a letter and is not `oe`, so `oeuf` does not find `œuf`.
   Hiragana and katakana are not read as each other, and neither are the forms of the Arabic alef.
-  The sentence reader (`sentence-search.ts`) still leaves out every mark of every script, which makes another word of a Thai or a Hindi word; no language of the site is written in such a script.
+  The sentence reader (`sentence-search.ts`) keeps the marks the index keeps and leaves out the ones the index leaves out (`OPTIONAL_MARK`),
+  and a joiner takes no place in a word,
+  as in the index (`FORMAT`).
+  It left out every mark of every script while no language of the site had marks that are part of its letters: a word of Thai or of Hindi was read as another word, and cut in two at a mark.
+  The name suggestions and the daily puzzle's guess box never left such a mark out:
+  they fold the Latin accents alone,
+  and `typo-search.spec.ts` and `daily-names.spec.ts` pin a name of Thai and of Devanagari to its own letters.
   The name suggestions and the daily puzzle's guess box fold a name with `removeDiacritics` alone, as before.
 
 ### Reading a search as a sentence
@@ -10071,6 +10161,8 @@ A visitor who does not read English finds the button in the open filters, as the
 - **It is a `popover`**, placed by the component in the window's coordinates (`place()`), so nothing of the filters it stands in can cut it off.
   From 600px of window it hangs from the button, its far edge at the button's, 640px wide with two columns that read across and then down.
   The width is what a row of a column needs for its flag, both names and the tag "partly translated" in one line; it was 560px while a row had no flag.
+  A row whose names and tag are longer than its column takes two lines, and `e2e/language-in-filters.spec.ts` names each such language with the screens it does so on (`TWO_LINES`).
+  The rows of both kinds of Chinese are such rows in a wide window and on a phone narrower than 360px, and one line on a phone from 360px wide.
   In a window narrower than 656px it is as wide as its two margins leave the window.
   It is no taller than the window has room on its side of the button, and 600px at the most, so it scrolls by itself and not with the page.
   Where less than 320px are free under the button and more above, it stands above.
@@ -10221,7 +10313,7 @@ the site in that language with the line that says so (`shown`),
 the English site with the line that offers the language (`offered`),
 or the English site and no line (`english`).
 It says whether the language's built files hold a text that a machine translated (`machineTexts`).
-And it names the letters of the language's texts that a text family of the site has no glyph for, where there are any (`noGlyph`).
+And it names the letters of the language's texts that a text family of the site, or the family of its script, has no glyph for, where there are any (`noGlyph`).
 Where a language is only listed although its count of English card texts would make it shipped,
 the line says why (`heldBack`):
 the cards on which one of its texts leaves its box or is cut,
@@ -10504,6 +10596,93 @@ The other languages, in the order of the list:
   More than 2 in 100 of its card texts are shown in English as well (`englishTexts`): the appendix entries that were reworded or added in English after its texts were made.
   It is held back as well: the flavour text of Tree Pipit (card 521) is cut at the lower edge of the card's tile on a phone.
   Its letters in Jost, Pangolin and Cardenio Modern are drawn by Open Sans' Greek files (see "Fonts are files of the site").
+- Korean (`ko`):
+  only listed,
+  with the sentence that offers it kept in the list,
+  so a browser that asks for it gets the English site and no line,
+  and the picker tags it as partly translated;
+  its texts are a machine's but for the birds' names that are Wikidata's,
+  and it has a rulings file.
+  More than 2 in 100 of its card texts are shown in English (`englishTexts`): the appendix entries that were reworded or added in English after its texts were made.
+  It is held back as well:
+  the flavour texts of Greater Racket-Tailed Drongo (card 460),
+  Pacific Sea-Eagle (card 466),
+  Northern Pintail (card 486),
+  Northern Saw-Whet Owl (card 487),
+  North Island Kōkako (card 534),
+  Weka (card 545) and Red-Headed Barbet (card 664) are cut at the lower edge of the card's tile,
+  on a phone and in a wide window.
+  Its letters are drawn by Noto Sans KR, a family of its own (see "A script that the text families do not hold has a font of its own").
+- Chinese in simplified characters (`zh-Hans`):
+  only listed,
+  with the sentence that offers it kept in the list,
+  so a browser that asks for it gets the English site and no line,
+  and the picker tags it as partly translated;
+  its texts are a machine's but for the birds' names that are Wikidata's,
+  and it has a rulings file.
+  More than 2 in 100 of its card texts are shown in English (`englishTexts`): the appendix entries that were reworded or added in English after its texts were made.
+  Its letters are drawn by Noto Sans SC, a family of its own.
+  Seven letters of its texts have no glyph in that family's package and are drawn by a font of the device (`noGlyph`): 䳍, 䳭, 䴓, 䴕, 䴘, 䴙 and 鴗, in the names of six birds and in nine flavour texts.
+  A browser that asks for Chinese without a script or a region, or with a region that writes the simplified characters, is read as asking for this language.
+- Chinese in traditional characters (`zh-Hant`):
+  only listed,
+  with the sentence that offers it kept in the list,
+  so a browser that asks for it gets the English site and no line,
+  and the picker tags it as partly translated;
+  its texts are a machine's but for the birds' names that are Wikidata's,
+  and it has a rulings file.
+  More than 2 in 100 of its card texts are shown in English (`englishTexts`):
+  the appendix entries that were reworded or added in English after its texts were made,
+  and one flavour text that its memory keeps in English.
+  Its letters are drawn by Noto Sans TC, a family of its own.
+  Five letters of its texts have no glyph in that family's package and are drawn by a font of the device (`noGlyph`):
+  䳍,
+  䳭 and 鳾,
+  and 红 and 鹮,
+  two letters of the simplified form,
+  in the names of five birds,
+  in three flavour texts and in seven rulings.
+  A browser that asks for Chinese in the traditional script, or with the region of Taiwan, Hong Kong or Macao, is read as asking for this language.
+- Thai (`th`):
+  only listed,
+  with the sentence that offers it kept in the list,
+  so a browser that asks for it gets the English site and no line,
+  and the picker tags it as partly translated;
+  its texts are a machine's but for the birds' names that are Wikidata's,
+  and it has a rulings file.
+  More than 2 in 100 of its card texts are shown in English (`englishTexts`): the appendix entries that were reworded or added in English after its texts were made.
+  It is held back as well:
+  the flavour texts of Bali Starling (card 448),
+  Purple Sunbird (card 468),
+  Canada Jay (card 475) and Qupanuaq (card 491) are cut at the lower edge of the card's tile,
+  on a phone and in a wide window,
+  and on the card's own page,
+  and the names of Common Cuckoo (card 81),
+  European Robin (card 121) and Emu (card 286) stand in the scientific name under them in the list on a phone,
+  a pixel deep or more by the page's own pixels.
+  Its letters are drawn by Noto Sans Thai, a family of its own that is not cut.
+  The lines of its cards' fitted texts are taller than an English card's.
+- Hindi (`hi`):
+  only listed,
+  with the sentence that offers it kept in the list,
+  so a browser that asks for it gets the English site and no line,
+  and the picker tags it as partly translated;
+  its texts are a machine's but for the birds' names that are Wikidata's,
+  and it has a rulings file.
+  More than 2 in 100 of its card texts are shown in English (`englishTexts`): the appendix entries that were reworded or added in English after its texts were made.
+  It is held back as well:
+  the flavour text of Northern Saw-Whet Owl (card 487) is cut at the lower edge of the card's tile on a phone,
+  and on the card's own page,
+  and the names of Barn Owl (card 22),
+  Eurasian Collared-Dove (card 108),
+  Mute Swan (card 173),
+  Whooping Crane (card 250) and Whooper Swan (card 571) stand in the scientific name under them,
+  a pixel deep or more by the page's own pixels:
+  the first four in the list on a phone,
+  Whooping Crane in a wide window's list and on its own page as well,
+  and Whooper Swan on its own page on a phone.
+  Its letters are drawn by Noto Sans Devanagari, a family of its own that is not cut.
+  The lines of its cards' fitted texts are taller than an English card's.
 
 ### The note on a card's texts that are not printed
 
@@ -12526,20 +12705,19 @@ On the English site nothing is different: the part's files are the same byte for
   so that the list is put right.
   **A language whose alphabet is not on the list is not ready for a pages memory.**
   **Japanese is not on the list, though the site has a family of its own for it** (see "A script that the text families do not hold has a font of its own").
-  A list of families draws a script's letters in that family only where the list names the script's property,
-  and the part's two lists,
-  `--text` and `--head`,
-  do not:
-  they are among the lists that `test/fonts.test.mjs` leaves as they are.
-  The family's file is cut to the characters of the language's file, of its species links and of its name, and nothing reads a pages memory for it.
-  So a Japanese text of a part would be drawn by a font of the device.
-  A Japanese pages memory needs the two lists to name the property, the family's file to hold the memory's characters, and Japanese letters in the test of the letters.
-  **The mark's box does name the property**:
+  A list of families draws a script's letters in that family only where the list names the script's property.
+  The part's two lists, `--text` and `--head`, name it, in the frame's own stylesheet.
+  The part's fixed words are shown in the page's language where the language has them, so in a script that has a family of its own they are that family's.
+  The file of a family that is cut holds the characters of the language's file, of its species links, of its rulings file and of its name, and nothing reads a pages memory for it.
+  So of a Japanese text of a part the family would draw the characters its file has, and a font of the device every other.
+  A Japanese pages memory needs the family's file to hold the memory's characters, and Japanese letters in the test of the letters.
+  **The mark's box names the property as well**:
   its words are the site's own,
   in the site's language,
   and its list is `Jost, var(--script-face, sans-serif), sans-serif`,
   as the lists of the site's two other notes are.
-  `test/fonts.test.mjs` leaves the part's folder but for the note's files, and holds the note's stylesheet to that list.
+  `test/fonts.test.mjs` leaves the part's folder but for the note's files and the frame's stylesheet.
+  It holds the note's stylesheet to that list and the frame's two lists to ending in the script's property and a generic family.
 - **In the frame that a bird's two maps share** a translated text of the range map is shown whichever comes last,
   the frame or the language's texts:
   the frame moves the part's own element,
@@ -14909,6 +15087,12 @@ and the words of a step were broken on 37 cards.
   which two Automa cards have,
   is drawn as the table.
 - **The scoring is every step of `VP`, in the data's order, side by side** (`scoringSteps()` in the component cuts the line at its semicolons).
+  **A step ends at a semicolon, the one a keyboard of Latin letters types or the one a Chinese sentence writes** (`；`, U+FF1B; `STEP_END` in `src/app/bonus-card/step-end.ts`).
+  The card cuts its scoring line by the same rule (`getPointConditions()` in `bonus-card.component.ts`), so a card shows every step its row shows.
+  Until the rule knew the second semicolon, a Chinese line was one step: the card drew it up to its first number and nothing after it, and the row drew it as one step that was wider than the list.
+  The scoring lines of both kinds of Chinese write that semicolon, and no other language's file has one.
+  A colon and a comma of either kind end no step.
+  The browser tests' measure of a row reads a card's steps by the same rule, which it takes from that file.
   A step is one block: its words and then its number with the feather, on one line, in the card's own faces.
   A block that has no room on a line goes to the next line whole.
   **A number never stands on a line alone**: it is kept on the line of the word next to it (`.keep`), the last word before it or, where the number comes first, the first word after it.
@@ -15698,6 +15882,7 @@ Those requests are the whole count: no script of the counter's is loaded.
   or the browser's when the list is seen in a page view that held it back (below).
   The family's members are the codes of `i18n/languages.json`, which is the list the language picker shows.
   A code is said as every member is, in small letters: a code with a region in capitals (`xx-YY`) is sent as `language-shown-xx-yy`.
+  So is a code with a script: `zh-Hans` is sent as `language-shown-zh-hans`.
   **A language that the visitor picks has a name of its own beside it** (`language-picked`, and after it `language-picked-<code>`):
   a row of the picker,
   or a button of a first visit's line about its language,
@@ -16181,7 +16366,7 @@ Those requests are the whole count: no script of the counter's is loaded.
 | `card-page-jump-<container>` | 2: `card`, `bird` | `PAGE_PARTS` in `src/app/bird-card/card-page-parts.ts` | `card-page-jump` |
 | `search-typed-<kind>` | 4: `text`, `names`, `sentence`, `nothing` | `SEARCH_KINDS` in `src/app/count-families.ts` | `search-typed` |
 | `bird-display-<display>` | 3: `silhouette`, `robbie`, `plates` | `SILHOUETTES`, `ROBBIE` and `PLATES` in `src/app/store/asset-packs.ts`, the displays every build's list has | `bird-display` |
-| `language-picked-<code>` | 26, each a language's code in small letters | `code` in `i18n/languages.json` | `language-picked` |
+| `language-picked-<code>` | 31, each a language's code in small letters | `code` in `i18n/languages.json` | `language-picked` |
 | `first-visit-way-<button>` | 3: `english`, `kept`, `taken` | `FIRST_VISIT_WAYS` in `src/app/count-families.ts`, a word for each button of the line | `first-visit-way` |
 | `rulings-asked-<outcome>` | 2: `found`, `nothing` | `QUESTION_OUTCOMES` in `src/app/count-families.ts` | `rulings-asked` |
 | `bird-page-form-<form>` | 2: `propose`, `correct` | `PAGE_FORMS` in `src/app/count-families.ts`, a word for each of the two forms | `bird-page-form` |
@@ -16193,7 +16378,7 @@ Those requests are the whole count: no script of the counter's is loaded.
 | `view-card-bird-<a bird card's number>` | 707, each a bird card's number | `id` in `src/assets/data/master.json` | `view-card-bird` |
 | `view-card-hummingbird-<a hummingbird card's number>` | 40, each a hummingbird card's number | `id` in `src/assets/data/hummingbirds.json` | `view-card-hummingbird` |
 | `view-card-bonus-<a bonus card's number>` | 61, each a bonus card's number | `id` in `src/assets/data/bonus.json` | `view-card-bonus` |
-| `language-shown-<code>` | 26, each a language's code in small letters | `code` in `i18n/languages.json` | `/`, the visit: every page that is loaded shows the site in one language |
+| `language-shown-<code>` | 31, each a language's code in small letters | `code` in `i18n/languages.json` | `/`, the visit: every page that is loaded shows the site in one language |
 | `first-visit-line-<kind>` | 2: `shown`, `offered` | The two kinds of `FirstVisit` in `src/app/store/language-choice.ts` | none (its members are sent alone: no page load sends both) |
 | `view-bird-maps-<maps>` | 4: `both`, `range`, `sightings`, `none` | `PAGE_MAPS` in `src/app/count-families.ts` | none (its members are sent alone: `view-card-bird` and `view-card-hummingbird` are the pages that say one) |
 | `error-file-<kind>` | 8: `language`, `bird-part`, `sightings`, `plates`, `fan-art`, `species`, `rulings`, `birdle` | `FILE_KINDS` in `src/app/count-families.ts` | none (its members are sent alone) |
@@ -17505,6 +17690,11 @@ Jost, Open Sans and Pangolin hold, between them, Latin, Cyrillic and Greek lette
 Text in any other script was left to whatever font the visitor's device has: another font on every device, and on some none.
 A language in such a script has a family of its own, taken from an npm package like the other fonts, **and a page asks for the family's file only when the page is in that language**.
 Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.3.2, under the Open Font License.
+Korean has Noto Sans KR, from `@fontsource-variable/noto-sans-kr` 5.3.1, under the same licence.
+Chinese in simplified characters has Noto Sans SC, from `@fontsource-variable/noto-sans-sc` 5.3.1, under the same licence.
+Chinese in traditional characters has Noto Sans TC, from `@fontsource-variable/noto-sans-tc` 5.3.1, under the same licence.
+Thai has Noto Sans Thai, from `@fontsource-variable/noto-sans-thai` 5.3.0, under the same licence.
+Hindi has Noto Sans Devanagari, from `@fontsource-variable/noto-sans-devanagari` 5.3.0, under the same licence.
 [src/assets/fonts/README.md](src/assets/fonts/README.md), "The fonts of other scripts", has the package, the commands and the fields of the record.
 
 - **The record is `scripts/fonts/script-faces.json`**,
@@ -17515,14 +17705,21 @@ Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.
   its package,
   whether it is cut,
   its `unicode-range`,
-  and for a family that is cut the letters that are typed.
+  for a family that is cut the letters that are typed,
+  and for a family that is not cut how much taller its lines are (`line`).
   The two scripts that make the files read it, and `test/fonts.test.mjs` holds `src/_fonts.scss` and the files to it.
 - **A family of Japanese, Chinese or Korean is cut to its language's own texts.**
   Such a family has tens of thousands of characters, and its package serves it in parts: Noto Sans JP in 124 files, of which the characters of the site's file touch 45, 1,029,984 bytes.
   `scripts/fonts/script-subset.py` makes one file of them:
   every character above U+007F of the language's file,
-  of its species links' file and of its name that lies in the family's range,
+  of its species links' file,
+  of its rulings file where it has one,
+  and of its name that lies in the family's range,
   each glyph taken from the part that has it.
+  **The rulings count**:
+  a ruling is shown in the language on a card's page,
+  in the list and where a rules question is answered,
+  and the Korean rulings have eleven syllables that no other Korean text of the site has.
   **Beside the texts' characters the file holds the letters a visitor types,
   whole** (`typed` in the record):
   for Japanese every hiragana,
@@ -17535,6 +17732,25 @@ Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.
   the family's for the letters the texts have and the device's for the others.
   **A typed kanji that no text of the site has is still the device's**, beside letters of the family: nobody can list the kanji a visitor will type.
   On 11 December 2026 the file was 458 characters, 410 of the texts and 48 more that are typed, in 106,336 bytes.
+  **For Korean the typed letters are the 51 letters a syllable is put together from** (U+3131 to U+3163), which no text of the site has.
+  A Korean syllable is one character, which a keyboard puts together from two or three letters, and until it is whole the text box shows the letters themselves.
+  The 11,172 syllables those letters make are not in the file, which with all of them would be about a megabyte: **a typed syllable that no text of the site has is the device's**, as a typed kanji is.
+  Noto Sans KR comes in 124 files as well, of which the characters of the site's file touch 43, 1,019,924 bytes.
+  On 18 December 2026 the Korean file was 968 characters, 917 of the texts and the 51 that are typed, in 109,208 bytes.
+  **Chinese in simplified characters has no typed letters**: it is typed in Latin letters, which the site's Latin faces draw, and a keyboard turns them into characters.
+  A typed character that no text of the site has is the device's, as a typed kanji is.
+  Noto Sans SC comes in 101 files, of which the characters of the site's file touch 67, 3,484,928 bytes.
+  On 18 December 2026 that file was 1,828 characters in 469,984 bytes.
+  **Seven letters of the Chinese texts are in no file of that package**, and the language's line names them (`noGlyph`): 䳍, 䳭, 䴓, 䴕, 䴘 and 䴙, and 鴗.
+  They stand in the names of six birds, which people wrote, and in nine flavour texts, and a browser takes them from a font of the device (the gate, below).
+  **For Chinese in traditional characters the typed letters are the 37 letters of Zhuyin** (U+3105 to U+3129),
+  which a keyboard shows while a character's sound is typed,
+  and the family's range has their block.
+  It is typed in Latin letters as well, which the Latin faces draw.
+  The marks of the tones that are typed beside the letters of Zhuyin are no letters of the family's range: the Latin faces draw the one they have, and the device the others.
+  Noto Sans TC comes in 108 files, of which the characters of the site's file touch 72, 3,441,892 bytes.
+  On 18 December 2026 that file was 1,873 characters, 1,836 of the texts and the 37 that are typed, in 540,620 bytes.
+  **Five letters of its texts are in no file of that package**, and the language's line names them: 䳍, 䳭 and 鳾, and 红 and 鹮, two letters of the simplified form that its texts hold.
   No outline is drawn or changed: the script compares every glyph it wrote with the package's at three weights and stops when one is more than a unit away.
   The weight axis is limited to 400 to 700, the weights the site sets text in; a text at weight 300 is drawn at 400.
   Of the layout tables the file keeps the kerning and the half widths of punctuation marks that stand side by side,
@@ -17557,6 +17773,24 @@ Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.
   The English page shows it from a font of the device, and the page of a language whose translation keeps the heart shows it the same way, so no font is owed for it.
   A character that a translation adds fails like any other, and so does one that also stands in a card's text, in the species links or in the language's name.
   The test says in a remark which characters are left to the device that way, and in which languages.
+  **A second kind passes: a letter that the language's line of `test/languages-today.json` names under the family of its script (`noGlyph`).**
+  A cut is made of the files of one package, and a language's texts can hold a rare letter that no file of that package has.
+  Such letters stand in names of birds that people wrote, and a name is not reworded to suit a font.
+  So the line names the letter,
+  the cut's script leaves it out and says so,
+  and a browser takes it from a font of the device,
+  in another face than its neighbours,
+  or draws a box where the device has none.
+  The site leaves a Latin or a Cyrillic letter that a text family lacks to the device in the same way, by the same field.
+  **The gate takes a named letter and no other,
+  and holds each named letter both ways**:
+  a text of the language has it,
+  and neither the family's file nor a text family can draw it,
+  so that a line does not outlive a better package;
+  the letter lies in the family's range.
+  **At most ten letters a language are named so**: a language whose package lacks more does not come onto the site.
+  The cut's script stops at a letter that the package lacks and the line does not name, as before, and says of a named letter that the package has that it is to be taken out of the line.
+  The test tries each of these on a made-up language and says in a remark which letters are left to the device, and in which languages.
 - **One file, two family names.**
   `Noto Sans JP` is the file at the weight its text asks for.
   `Noto Sans JP Bold` is the same file at weight 700 whatever its text asks for:
@@ -17585,9 +17819,11 @@ Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.
   Left as they are:
   a list of generic families alone,
   which asks for a font of the device on purpose (`system-ui, sans-serif`, for the sign of a page that waits),
-  and the part about the bird,
-  which says that it is English and whose style sheet is taken in (`STACKS_LEFT` in the test).
+  and the part about the bird's own style sheet,
+  which is taken in and never changed (`STACKS_LEFT` in the test).
   Not left: the mark of a part whose texts are shown in a language, whose box holds the site's own words and names the property as the site's two other notes do (see "The part's texts in a language").
+  Not left either: the stylesheet of the part's frame, which hands the part its two lists of families.
+  A fixed word of the part is shown in the page's language where the language has it, and in a script that has a family of its own such a word is that family's.
   **A list that ends in no generic family is read as well**: after its last family a browser goes on to a font of the device all the same.
   The test names each such list of a stylesheet with why no text in another script is drawn by it (`NO_GENERIC_LEFT`:
   the icon font's class,
@@ -17611,7 +17847,18 @@ Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.
   The font holds the characters of every `name` and every `offer` of `i18n/languages.json` that lie in the range of the language's family,
   each glyph that family's at weight 400:
   today the three characters of 日本語,
-  in 1,128 bytes.
+  the 19 of Korean's name and of the sentence that offers Korean,
+  16 of the name of Chinese in simplified characters and of the sentence that offers it,
+  6 of the name of Chinese in traditional characters and of its sentence,
+  the 31 of Thai's name and of its sentence,
+  and the 29 of Hindi's,
+  each with its family's layout tables for them,
+  in 23,992 bytes.
+  **हिन्दी is three letters, a sign that joins two of them, and a vowel sign that is drawn before the letter it follows.**
+  Without Noto Sans Devanagari's layout tables the font drew another word.
+  **A character that two languages share has one glyph there, that of the family the first of them in the list's order took it from.**
+  本 stands in 日本語 and in the sentence that offers Chinese in simplified characters, so that sentence has it in Noto Sans JP's shape; the script says so for each such character.
+  The two kinds of Chinese share 中 and 文 of their names and nine more characters of their sentences, each in Noto Sans SC's shape, which is the earlier of the two in the list.
   Its rule has a `unicode-range` of exactly those characters,
   so no page asks for it but one that shows such a name:
   the open picker,
@@ -17621,9 +17868,23 @@ Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.
   The picker's rows, its button and that line name the font in lists of their own and never the two properties; the data test holds them to it.
   Its weight is 400; a row of the picker that is set heavier is made bold by the browser.
   Its licence text names every family a glyph came from with its copyright notice, as the font's own name table does.
+  **The characters of a family that is not cut come with that family's layout tables for them**,
+  and with the glyphs those tables put in a character's place:
+  a script that joins its letters or stacks marks on them draws another word without them.
+  **The lines of the font are the first family's.**
+  Fonts that are put together take the highest ascent and the lowest descent of them all,
+  and a family with tall marks would make every line taller that holds a name,
+  the names of the other scripts among them;
+  the script keeps the ascent and the descent the font had,
+  so a row of the picker stands where it stood.
 - **Loading.**
   An English visit asks for the font files it asked for before, on the list and on a card's page, at both sizes; `e2e/script-fonts.spec.ts` holds it to the list of names and not to a count.
   A page in Japanese asks for two files more than before: the script's, 106,336 bytes, and the font of the names, for the name on the picker's button.
+  A page in Korean asks for its own two in the same way: the script's, 109,208 bytes, and the font of the names.
+  So does a page in Chinese in simplified characters: the script's, 469,984 bytes, and the font of the names.
+  And a page in Chinese in traditional characters: the script's, 540,620 bytes, and the font of the names.
+  A page in Thai asks for the script's file, 15,636 bytes, and the font of the names.
+  A page in Hindi asks for the script's file, 85,292 bytes, and the font of the names.
   **The file is in no list that the service worker fetches ahead**,
   or every visitor's worker would download it:
   it is a file of the lazy group,
@@ -17632,6 +17893,27 @@ Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.
   and a visitor whose worker has never seen a Japanese page with a connection gets the device's font,
   as before.
   The font of the names is left to the visit in the same way.
+- **To the browser's account a box is a glyph, and a test counts a font's glyphs only where a box beside them changes nothing.**
+  The browser tests ask the browser which fonts drew a text, and the answer is a count of glyphs a font.
+  A character that no font of the page or of the device has is drawn as a box, and the box is that of the first font the browser tried for the character's run of the text.
+  It tries a face of the site for a run as soon as the face's range holds one character of the run, and a face without a range for every run.
+  So a font's count for a whole text is the number of its own characters only on a device that has a font for every other character of the text.
+  The machines the tests are written on have fonts of their own for kana and Han characters, and the workflow's machine draws a kana or a kanji that no font of the site holds as a box.
+  The line that offers Japanese showed it.
+  The test's own sentence has kana that the font of the names lacks, before a full stop that the font holds since two sentences of the list brought it.
+  On a device with a font for kana the font of the names drew 4 glyphs of that sentence, and on one without it drew 7: its own box for the three kana before the full stop.
+  Nothing a visitor sees was wrong:
+  every sentence of the list is drawn whole by the font of the names on both kinds of device,
+  and no sentence of the list holds a character of its script that the font lacks.
+  The test asks about the sentence stretch by stretch now (`drawnInStretches` in `e2e/script-fonts.spec.ts`), and a stretch that the font holds is the font's on every device.
+  The test of a letter that a language's line names counts the family's glyphs in the page's heading and in the name the card prints,
+  where the box of the letter is a title face's,
+  and in no text set in a text face,
+  where the box would be the family's own.
+  **What the account cannot tell on a device without a font for a script is a box inside a stretch that a font holds**,
+  for a character that the font's rule has lost:
+  `test/fonts.test.mjs` holds the rule's range to the file's characters on every machine.
+  **A test that counts a family's glyphs in a text is run once in a browser that has Latin fonts alone before it is merged**: `e2e/README.md` says how such a browser is made.
 - **What a Japanese page looks like with it** was looked at in the tests' browser alone:
   a name and a heading are bold where the device's font drew them at its one weight,
   and the texts are Noto Sans JP's letters.
@@ -17642,6 +17924,8 @@ Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.
 - **A symbol in a Japanese sentence keeps its mark.**
   `IconizePipe` ties a symbol to the mark that follows it, so that no line begins with a full stop.
   Its list has the marks of a Japanese or Chinese sentence as well: `、 。 ， ： ； ！ ？ ） 」 』`.
+  And it has the quotation mark that closes, `”`, which a Chinese text in simplified characters sets after a symbol it quotes; the mark that opens ties nothing.
+  And it has the danda and the double danda, `।` and `॥`, which end a Hindi sentence as a full stop ends an English one.
 - **A new script's first language** adds,
   in this order:
   one `npm pack` of the family's package,
@@ -17664,12 +17948,124 @@ Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.
   a file without its row or its licence text,
   a script's font in a list the worker fetches ahead,
   and more than 5 MB of font files in the tree.
-  **A family of a script that joins or stacks its letters is not cut** (`"cut": false`): it is the package's one file for the script, with its layout tables.
-  **Thai and Devanagari need their line heights measured in the change that brings them**:
-  they stack marks over and under their letters,
-  a line of them is taller than a line of Latin letters of the same size,
-  and the cards' texts are fitted to boxes of a fixed height.
-  Nothing here has measured them.
+- **A family of a script that joins or stacks its letters is not cut** (`"cut": false`).
+  Its file is the package's one file for the script, whole, with its layout tables: a cut would take the glyphs that those tables put in a letter's place.
+  `scripts/fonts/script-subset.py` limits the weight axis to 400 to 700,
+  as for every family,
+  and changes nothing else;
+  it stops where the made file does not map exactly the characters of the package's file,
+  where its layout tables are not the package's,
+  or where a glyph is drawn another way at one of three weights.
+  Such a file holds a space and a few signs outside its family's range, which the site's own faces draw before it.
+  **A letter that such a file lacks is one its package lacks**:
+  no run of a script brings it,
+  the gate says so,
+  and the letter is named in the language's line (`noGlyph`) or the family is taken from another package.
+  `e2e/script-fonts.spec.ts` does not count such a family's glyphs against its characters,
+  which are not so many:
+  a text with a character of the script has to have a glyph of the family and none of the device.
+  **Thai's family is the first of that kind.**
+  Noto Sans Thai is the package's file `noto-sans-thai-thai-wght-normal.woff2` with its weights limited: 99 characters and 130 glyphs in 15,636 bytes.
+  Its range is the Thai block, the joiners and the space of no width, the dotted circle that a mark without a letter stands on, and three signs that the package's stylesheet gives the file.
+  Thai is written without spaces between its words, and a browser breaks its lines at the words it knows.
+  No Thai text of a card left its box sideways when every card was measured.
+  **Hindi's family is Noto Sans Devanagari.**
+  It is the package's file `noto-sans-devanagari-devanagari-wght-normal.woff2` with its weights limited: 231 characters and 769 glyphs in 85,292 bytes.
+  The letters of a Hindi word are joined and put in order by the family's layout tables, which is what the glyphs beyond its characters are for.
+  Its range is the Devanagari block and the blocks of its Vedic and extended signs, the joiners and the space of no width, the dotted circle, and the rupee's sign.
+  **No Hindi text of the site has a joiner** (U+200C, U+200D).
+  A word with one was drawn in the two lists of families a page sets a text in and by the family alone (18 December 2026, in the tests' browser):
+  each time it is the word the family alone draws,
+  as wide to the pixel.
+  With U+200D every glyph of the word is the family's.
+  With U+200C the browser counts one glyph for the list's first text family beside the family's,
+  though no file of that family has the character:
+  a joiner draws nothing,
+  and the letters around it are shaped as the family alone shapes them.
+- **The lines of a script that stacks marks.**
+  A card sets its texts in lines as tall as their letters and one pixel.
+  That is right for Latin letters and too tight for a script whose marks stand over and under its letters: a mark under a letter of one line then stands in a mark over a letter of the next.
+  So the texts of a card that are fitted to their box add `var(--script-line, 0px)` to their line: a bird's power text, and a bonus card's name, condition, scoring lines, explanation and share of cards.
+  `:lang()` sets the property for a language whose family's record says `line`, in em of the text's own size, beside the two properties of its faces in `src/_fonts.scss`.
+  The fit then makes such a text smaller where its box does not hold the taller lines (see "Cards size their own typography with container queries").
+  **The fit writes the line of a text that it makes smaller, and it writes the script's share into that line** (`lineOf()` in `fittext.directive.ts`).
+  It reads the property once for a fit, and not at every size the fit tries.
+  It wrote such a line as the letters and a pixel alone at first, so exactly the texts that the taller line had made smaller had lines as tight as before.
+  Where no language sets the property the fit writes a line as it always did.
+  **Where no language sets the property a line is what it was**: `0px` is what is added, and every use of the property says so.
+  **A text that is not fitted to its box keeps its line**: a bird's name, which is one line on nearly every card, and its flavour text, which has no room for a taller one.
+  **A family that is not cut has its lines measured in the change that brings it**,
+  by the ink of its letters and not by their boxes:
+  a line's box says nothing of a mark that stands higher than the box or hangs under it.
+  The record's `line` is what that measure came to.
+  **The ink was measured in two ways, and the two do not count alike.**
+  The first takes each letter with its marks, asks the browser how far its ink reaches, and counts two letters of two lines whose ink shares a quarter of a square pixel or more.
+  The second reads the page's own pixels: it paints a card's lines by turns and counts every pixel that two neighbouring lines both put ink into.
+  It counts a single pixel in which two marks touch, so it finds more than the first.
+  By the second no two lines of an English card share a pixel, in the list or on a card's page, at either size.
+  **Thai's is 0.18em**, the least that leaves no two lines of a fitted text sharing ink on a card of the list by the first measure.
+  It was measured on 18 December 2026 on every card, in the list and on its own page, at both sizes, in the tests' browser.
+  With the lines as they were, a tone mark of one line of a power text stood in a vowel under the line above it on 18 cards of a wide window's list, 2 px deep at the most.
+  No two lines of a text of an English card share ink more than 0.75 px deep.
+  With the taller line no fitted text of a Thai card of the list does.
+  On a card's own page, where the letters are larger, no fitted text does either.
+  By the page's pixels two lines of a Thai power text still touch on two cards of a wide window's list,
+  in one pixel each,
+  and on the own pages of three cards,
+  in six pixels at the most and never deeper than one pixel.
+  A Thai flavour text keeps its line: with the taller line 44 flavour texts were cut at their tile's lower edge where 4 are.
+  So two lines of a Thai flavour text share ink on some cards.
+  By the first measure they do on three cards of a wide window's list, 1.25 px deep, and on the own pages of 16 cards, 2.5 px deep at the most.
+  By the page's pixels they do on 20 cards of a phone's list and on 33 of a wide window's,
+  2 px deep at the most,
+  and on the own pages of 35 cards on a phone and of 19 in a wide window,
+  3 px deep at the most.
+  **Hindi's is 0.16em.**
+  It was measured the same day, the same way.
+  With the lines as they were,
+  a vowel sign over one line of a bonus card's condition stood in a sign under the line above it,
+  1.75 px deep at the most,
+  and so did two lines of a power text,
+  1.25 px deep.
+  With the taller line no fitted text of a Hindi card of the list does.
+  On a card's own page no fitted text does either.
+  By the page's pixels two lines of a Hindi power text touch on one card of a phone's list, in two pixels.
+  A Hindi flavour text keeps its line as well.
+  By the first measure two lines of one share ink on the own pages of 45 cards, 2.25 px deep at the most, and on no card of the list.
+  By the page's pixels they do on 88 cards of a phone's list and on 74 of a wide window's,
+  2 px deep at the most,
+  and on the own pages of 161 cards on a phone and of 119 in a wide window,
+  2 px deep at the most.
+- **Two tight boxes let a mark reach out of them, in a language whose marks reach further than a Latin letter's** (`src/styles.scss`).
+  The floating label of a field of the filters and the card's name in the bar of a card's page are each one tight line.
+  Each cuts off what leaves its box, for the ellipsis of a text that is too long.
+  The top of a Thai tone mark that stands over a vowel sign was cut there, in the bar's name of 157 birds: 1.25 px of it, by the pixels of the page.
+  In Thai each box cuts 0.3em further out, and no size and no place changes.
+  In Hindi the top of a vowel sign over a label of the filters was cut, 2 px of it, and so was a vowel sign under a letter of a name in the bar.
+  In Hindi each box cuts 0.3em further out as well.
+  The rule names its languages, and a language whose family is not cut is looked at for it in the change that brings it.
+- **In Thai and in Hindi the flavour text of a bird's card is painted after the row of the card's power** (`.footer-flavor` in `bird-card.component.scss`).
+  The row of a power makes a stacking order of its own, for the glow under its symbols (see "The glow under a symbol in a power's text"), so it is painted after the texts around it.
+  A mark of the flavour text's first line that reaches up into the row's box was then painted under the band of a coloured power.
+  In Thai a tone mark over a vowel sign lost its top:
+  in the list on 391 of the 707 bird cards in a wide window,
+  1 px deep,
+  and on 465 on a phone,
+  and on a card's own page on 459 of the 707,
+  2 px deep in a wide window and 1.67 px on a phone,
+  by the page's pixels (19 December 2026, in the tests' browser).
+  In Hindi nothing was covered in the list or on a card's own page in a wide window.
+  On a phone one row of device pixels at the top of a vowel sign, a third of a pixel, was covered on the own pages of 339 of the 707 bird cards.
+  The measure paints a card's texts black and then white, with the row not painted and with the row as it is: white less black is, in each pixel, how much of it is ink as the page paints it.
+  In the two languages the flavour text's box is a positioned box.
+  Such a box is painted with the boxes that make a stacking order, in the document's order, and the footer follows the row, so the text is painted over the band.
+  No size and no place changes.
+  Nothing is laid out against that box: it holds the text alone, and the Swift Start marker's box is still the card's.
+  The rule names its languages, as the rule of the two tight boxes does: in every other language the flavour text is painted as it was.
+  A row covers ink only where it has a band, and a white power has none.
+  `e2e/script-fonts.spec.ts` holds the rule in every language whose family's record says `line`,
+  on the cards it opens:
+  a language that joins the record with such a family and whose marks the row covers there is red until the rule names it.
 
 ### What the service worker keeps for a visit without a connection
 
@@ -25520,6 +25916,19 @@ and the two pictures made of it.
 The twelve from before are listed there by their codes and nothing else is said of them.
 The test names those twelve and holds each of their files to being the file it was, so the list never grows.
 **A flag comes in only where its page states that the file is in the public domain or under CC0**: every licence box of the page is named so, and the entry quotes the page's words.
+**Two boxes more count,
+by their names and by nothing wider**:
+`PD-PRC-exempt` and `PD-ROC-exempt`,
+which quote an article of the copyright law of the People's Republic of China,
+or of the Republic of China,
+by which the law does not apply to such a work,
+and close with the sentence that the work is in the public domain there.
+Such a box counts where the longer name it carries for programs begins with "Public domain",
+where the entry quotes the sentence the box closes with,
+which has the words "public domain",
+and where every other box of the page is named public domain or CC0 or is the other of the two.
+The entry says the longer name and the sentence under `rights.exempt`, and the check holds both to the fetched page.
+A box of a third name keeps a flag out, and the test names the entries that have such a box.
 An entry also quotes the two lines about rights of the page's part "Structured data", "copyright status" and "copyright license", which volunteers and programs fill in apart from the page's own text.
 **Serbia's page says "copyrighted" there**, as a second value beside "copyrighted, dedicated to the public domain by copyright holder", while its licence box and its licence line say public domain.
 The flag is in the folder with that on record: the check says it at every run, and the test names it, so that a second such page is looked at before its flag comes in.

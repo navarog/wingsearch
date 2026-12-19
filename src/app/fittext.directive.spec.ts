@@ -112,6 +112,62 @@ describe('FitTextDirective', () => {
       expect(written('alone')).toBe('')
     })
 
+    it('keeps what a script adds to a line when it makes the text smaller, and adds nothing where no language sets it', async () => {
+      // A language whose marks stand over and under its letters sets `--script-line`, here half of
+      // the letters' size. 3 lines in 40 px are 13.33 px each at most: a size s with s + 1 + s / 2
+      // of line is 8 px at most, with lines of 13 px. Without the property it is 12 px (above).
+      const page = fixture.nativeElement as HTMLElement
+      page.style.setProperty('--script-line', '0.5em')
+      host.alone.set(3)
+      await settle()
+      expect(written('alone')).toBe('8px')
+      expect(getComputedStyle(el('alone')).lineHeight).toBe('13px')
+
+      // The property gone, the text is fitted as it always was, and its line is written as it always was.
+      page.style.removeProperty('--script-line')
+      host.alone.set(4)
+      await settle()
+      expect(written('alone')).toBe('9px')
+      expect(el('alone').style.lineHeight).toBe('10px')
+    })
+
+    it('reads what a script adds to a line once for a fit, however many sizes the fit tries', async () => {
+      // 3 lines in 40 px with half a size more a line: the fit tries 11, 8 and 9 px before it
+      // writes 8 px, and sets a line at each. The property is the language's: one read serves them.
+      const page = fixture.nativeElement as HTMLElement
+      page.style.setProperty('--script-line', '0.5em')
+      const text = el('alone')
+      const real = window.getComputedStyle.bind(window)
+      let reads = 0
+      spyOn(window, 'getComputedStyle').and.callFake((element: Element, pseudo?: string | null) => {
+        const style = real(element, pseudo)
+        if (element !== text) {
+          return style
+        }
+        return new Proxy(style, {
+          get(target, key) {
+            if (key === 'getPropertyValue') {
+              return (name: string) => {
+                reads += name === '--script-line' ? 1 : 0
+                return target.getPropertyValue(name)
+              }
+            }
+            const value = Reflect.get(target, key)
+            return typeof value === 'function' ? value.bind(target) : value
+          },
+        })
+      })
+      const fits = spyOn(FitTextDirective.prototype, 'fit').and.callThrough()
+      host.alone.set(3)
+      await settle()
+      expect(written('alone')).toBe('8px')
+      const own = fits.calls.all().filter(call => (call.object as FitTextDirective).el === text).length
+      expect(own).toBeGreaterThan(0)
+      expect(reads).toBe(own)
+
+      page.style.removeProperty('--script-line')
+    })
+
     it('stops at a share of the stylesheet\'s size where it is given one that is larger than its least size', async () => {
       // Half of 16 px is 8 px, where 9 lines are still 81 px in the box of 40 px.
       host.alone.set(9)

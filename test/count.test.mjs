@@ -751,7 +751,7 @@ test('a member\'s name is small letters, digits and hyphens after its family\'s 
   for (const family of Object.keys(FAMILIES)) {
     assert.ok(membersOf(family).length > 0, `${family} has members`)
     for (const member of membersOf(family))
-      assert.match(member, OF_CARDS.includes(family) ? /^[1-9][0-9]{0,3}$/ : OF_PILLS.includes(family) ? PILL : family === SHOWN_IN ? /^[a-z]{2}(-[a-z]{2})?$/
+      assert.match(member, OF_CARDS.includes(family) ? /^[1-9][0-9]{0,3}$/ : OF_PILLS.includes(family) ? PILL : family === SHOWN_IN ? /^[a-z]{2}(-[a-z]{2}|-[a-z]{4})?$/
         : /^[a-z]+(-[a-z]+)*$/, `${family}-${member}`)
     assert.equal(new Set(membersOf(family)).size, membersOf(family).length, `${family}: two values of the data are said the same way`)
   }

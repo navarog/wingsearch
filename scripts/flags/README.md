@@ -30,6 +30,7 @@ copies a `.jpg`.
 | `hu` | Hungary | [File:Flag of Hungary.svg](https://commons.wikimedia.org/wiki/File:Flag_of_Hungary.svg) | Public domain | 160 × 80 |
 | `id` | Indonesia | [File:Flag of Indonesia.svg](https://commons.wikimedia.org/wiki/File:Flag_of_Indonesia.svg) | Public domain | 120 × 80 |
 | `it` | Italy | [File:Flag of Italy.svg](https://commons.wikimedia.org/wiki/File:Flag_of_Italy.svg) | Public domain | 120 × 80 |
+| `ko` | South Korea | [File:Flag of South Korea.svg](https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg) | Public domain | 120 × 80 |
 | `lv` | Latvia | [File:Flag of Latvia.svg](https://commons.wikimedia.org/wiki/File:Flag_of_Latvia.svg) | Public domain | 160 × 80 |
 | `nb` | Norway | [File:Flag of Norway.svg](https://commons.wikimedia.org/wiki/File:Flag_of_Norway.svg) | Public domain | 110 × 80 |
 | `pt-BR` | Brazil | [File:Flag of Brazil.svg](https://commons.wikimedia.org/wiki/File:Flag_of_Brazil.svg) | Public domain | 114 × 80 |
@@ -37,13 +38,21 @@ copies a `.jpg`.
 | `ro` | Romania | [File:Flag of Romania.svg](https://commons.wikimedia.org/wiki/File:Flag_of_Romania.svg) | Public domain | 120 × 80 |
 | `sr` | Serbia | [File:Flag of Serbia.svg](https://commons.wikimedia.org/wiki/File:Flag_of_Serbia.svg) | Public domain | 120 × 80 |
 | `sv` | Sweden | [File:Flag of Sweden.svg](https://commons.wikimedia.org/wiki/File:Flag_of_Sweden.svg) | Public domain | 128 × 80 |
+| `zh-Hans` | People's Republic of China | [File:Flag of the People's Republic of China.svg](https://commons.wikimedia.org/wiki/File:Flag_of_the_People's_Republic_of_China.svg) | Public domain, PD-PRC-exempt | 120 × 80 |
+| `zh-Hant` | Republic of China | [File:Flag of the Republic of China.svg](https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_China.svg) | Public domain, PD-ROC-exempt, PD-PRC-exempt | 120 × 80 |
+| `th` | Thailand | [File:Flag of Thailand.svg](https://commons.wikimedia.org/wiki/File:Flag_of_Thailand.svg) | Public domain | 120 × 80 |
+| `hi` | India | [File:Flag of India.svg](https://commons.wikimedia.org/wiki/File:Flag_of_India.svg) | Public domain | 120 × 80 |
 
 `test/flags.test.mjs` holds this table to the record.
 
 A flag stands for a country and a language is not one, so which flag a language gets is a
 choice: here it is the flag of the country the language is named after, and for the two kinds of
 Portuguese the flag of Brazil and the flag of Portugal. The `pt` file from before the record shows
-Portugal's flag as well.
+Portugal's flag as well. Korean is named after Korea, which is two states today; its flag here is
+South Korea's. Chinese is written in two forms and is named after no one state: Chinese in
+simplified characters has the flag of the People's Republic of China, whose usage its texts
+follow, and Chinese in traditional characters the flag of the Republic of China (Taiwan), whose
+usage its texts follow.
 
 ## The twelve from before
 
@@ -68,13 +77,30 @@ CC0.** That is held in two ways:
 
 - `rights.named` is what the page's licence boxes are called in the field they carry for programs
   (`licensetpl_short`). Every box has to be one of `Public domain`, `PDM` (Creative Commons' Public
-  Domain Mark) or `CC0`. A page with a box of any other name is out, also where it has a
-  public-domain box beside it.
+  Domain Mark) or `CC0`, or one of the two boxes of the next point. A page with a box of any
+  other name is out, also where it has a public-domain box beside it.
+- **Two boxes more count, by their names and by nothing wider: `PD-PRC-exempt` and
+  `PD-ROC-exempt`.** Each quotes an article of a copyright law, of the People's Republic of China
+  or of the Republic of China, by which that law does not apply to such a work, and closes with a
+  sentence of its own: "This work is from any of the items above and is in the public domain in
+  mainland China and possibly other jurisdictions.", and "This work is from any of the items
+  above and is in the public domain in Taiwan administered by the Republic of China and possibly
+  other jurisdictions." Such a box states public domain in its own words, as the boxes of three
+  pages of the record do that say a law exempts a flag; what differs is its name for programs.
+  It counts where three things hold, and the script holds each: the longer name the box carries
+  for programs (`licensetpl_long`) begins with "Public domain"; `rights.states` quotes the
+  sentence the box closes with, and that sentence has the words "public domain"; and every other
+  box of the page is `Public domain`, `PDM`, `CC0` or the other of the two. The entry says the
+  longer name and the closing sentence under `rights.exempt`, by the box's name, and the check
+  holds both to the fetched page: the name letter for letter, the sentence as the paragraph the
+  box closes with. It is no pattern: a box of a third name, one that begins as these two do
+  among them, keeps the file out, and `test/flags.test.mjs` names the entries that have such a
+  box, so that the next one is looked at.
 - `rights.states` quotes the page's own words, word for word, and some of them have to say
   "public domain" or "CC0".
 
 A page that states another licence, or nothing that can be read, gets no entry. No licence box
-of the fifteen pages names a licence, and each page states public domain in its own words.
+of the twenty pages names a licence, and each page states public domain in its own words.
 
 ### What a page's structured data says
 
@@ -84,9 +110,9 @@ text. Two of its lines are about rights, "copyright status" and "copyright licen
 `rights.structured` quotes the values of both, in the page's order, with an empty list where the
 page has no such line, and `--check <folder>` holds them to the page.
 
-- Ten pages say "public domain" under "copyright status" and have no line "copyright license":
-  `el fi hu id it nb pt-BR pt-PT ro sv`.
-- Estonia's page has neither line.
+- Twelve pages say "public domain" under "copyright status" and have no line "copyright license":
+  `el fi hu id it nb pt-BR pt-PT ro sv zh-Hans th`.
+- Estonia's, South Korea's and India's page and the page of the Republic of China's flag have neither line.
 - Bulgaria's, the Czech and Latvia's page say "copyrighted, dedicated to the public domain by
   copyright holder" and "released into the public domain by the copyright holder". That is
   another ground than their licence boxes give, which say that the flag cannot be copyrighted or
@@ -126,11 +152,12 @@ the file is a symbol of. The file is Latvia's flag.
   box's first words, the item of the law that names flags or state symbols, and the box's
   conclusion, each as a string of its own.
 - `rights.also` is what the page says beside that statement, word for word: notices about laws
-  other than copyright. Fourteen of the fifteen pages carry the box "This image shows a flag, a
+  other than copyright. Nineteen of the twenty pages carry the box "This image shows a flag, a
   coat of arms, a seal or some other official insignia. The use of such symbols is restricted in
   many countries. These restrictions are independent of the copyright status." The Czech and the
   Estonian page say that "in some instances the use" of the file "might be regulated by other
-  laws", the Czech page has a second box about symbols that some nations prohibit by law, and
+  laws", the Czech page and the page of the People's Republic of China's flag have a second box
+  about symbols that some nations prohibit by law, and
   some pages have a note of their own (Hungary's on the law about the use of flags, Sweden's on
   the law about the flag in a trademark). None of them is a condition of a licence, so none keeps
   a flag out; they are on record so that whoever shows a flag has read them. `--check <folder>`
@@ -147,7 +174,7 @@ A person writes the code, the country, the two addresses, the page's title and t
 `make` writes everything that is measured, and never a word of a page.
 
 Some statements are about one country's law ("in the public domain in Brazil", "in Finland",
-"in Indonesia") and the record quotes them as they stand. Latvia's box quotes the law's list of
+"in Indonesia", "in the Republic of Korea (South Korea)", "in mainland China", "in Taiwan administered by the Republic of China") and the record quotes them as they stand. Latvia's box quotes the law's list of
 works that are not protected and has the words "Public domain" only as its name. The page of
 Portugal's flag is headed "The factual accuracy of this file is disputed", which is about how the
 flag is drawn and not about its rights; the record does not quote it.
@@ -218,6 +245,7 @@ leaves among the temporary files, which is nothing.
 
 1. Fetch the file's page on Wikimedia Commons and read what it states about the file's rights,
    down to the end of its part "Structured data". If every licence box is public domain or CC0,
+   or one of the two boxes that count by name with what such a box has to say (above),
    write an entry: the code, the country, the page's title and address, `rights` in the page's
    words, and the address of the original file as the page names it. A page whose structured
    data says something else than public domain is a question for the site's owner first.
@@ -226,7 +254,9 @@ leaves among the temporary files, which is nothing.
    page, at a licence box of another name, at a notice of which nothing is quoted and at a line
    of the structured data that is not the entry's.
 4. Add a line to `CAME_IN` in `test/flags.test.mjs`: the code, the country and the mark of what
-   was read on the page, which the failing test prints. Add a row to the table above.
+   was read on the page, which the failing test prints. Add a row to the table above. An entry
+   whose page has one of the two boxes that count by name gets its line in `WITH_AN_EXEMPT_BOX`
+   there as well, with the names of those boxes as the page gives them.
 5. Where the flag's language is not in `i18n/languages.json` yet, add the line
    `"icons/i18n/<code>.*"` to the `ignore` list of each of the two copies of `src/assets` in
    `angular.json`, so that no build ships the flag; `test/languages.test.mjs` fails until both

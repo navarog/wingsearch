@@ -2,6 +2,7 @@ import { Component, Input, inject } from '@angular/core'
 import { BonusCard, englishOnly } from '../store/app.interfaces'
 import { MatDialog } from '@angular/material/dialog'
 import { TranslatePipe } from '../translate.pipe'
+import { STEP_END } from './step-end'
 
 /** See `conditionLeastShare`. */
 export const CONDITION_LEAST_SHARE = 0.6
@@ -31,7 +32,7 @@ export class BonusCardComponent {
   }
 
   getPointConditions(): { value: string, point: boolean }[][] {
-    return this.card.VP ? this.card.VP.split(';').reduce((acc, condition) => {
+    return this.card.VP ? this.card.VP.split(STEP_END).reduce((acc, condition) => {
       const match = condition.match(/[0-9]+\[point\]/)
 
       if (!match)

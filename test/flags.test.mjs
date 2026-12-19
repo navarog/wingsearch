@@ -64,6 +64,7 @@ const CAME_IN = [
   ['hu', 'Hungary', 'ffc066bd56357850'],
   ['id', 'Indonesia', '4b707949af72c26a'],
   ['it', 'Italy', '6acdb2652c15d734'],
+  ['ko', 'South Korea', '37892e753ec9459e'],
   ['lv', 'Latvia', '3f9526af6027219d'],
   ['nb', 'Norway', 'c4adaecfc9a5f4b3'],
   ['pt-BR', 'Brazil', 'aa7a0124216f4e3b'],
@@ -71,6 +72,10 @@ const CAME_IN = [
   ['ro', 'Romania', '5f23bcf1f8e0327b'],
   ['sr', 'Serbia', '12f40d0ff35fac02'],
   ['sv', 'Sweden', '443608cef2caa75f'],
+  ['zh-Hans', 'People\'s Republic of China', 'a76ae262eb791b6c'],
+  ['zh-Hant', 'Republic of China', '28c2b1d05d54d5df'],
+  ['th', 'Thailand', 'd6eae9338d6a35fe'],
+  ['hi', 'India', '2eca07e4a500a12e'],
 ]
 const CODES = CAME_IN.map(([code]) => code)
 // What an entry says of its page, as one mark: the first sixteen figures of the SHA-256 of the
@@ -104,6 +109,17 @@ const BEFORE = [
 // quotes all of it, and the check says the second value at every run. A second such page fails
 // here until it was looked at and is named.
 const SAYS_OTHERWISE = { sr: ['copyright status: copyrighted'] }
+
+// The entries whose page has a licence box that is named neither Public domain, PDM nor CC0, each
+// with the names of such boxes as its page gives them. Two names count, by letter and no other:
+// `PD-PRC-exempt` and `PD-ROC-exempt`, the boxes that quote an article of the copyright law of the
+// People's Republic of China, or of the Republic of China, by which the law does not apply to
+// such a work, and that close with the sentence that the work is in the public domain there. Such
+// a box counts where the longer name it carries for programs begins with "Public domain" and the
+// entry quotes the sentence it closes with. An entry with such a box that is not listed here, or
+// a box of a third name, fails here until somebody has looked at its page.
+const WITH_AN_EXEMPT_BOX = { 'zh-Hans': ['PD-PRC-exempt'], 'zh-Hant': ['PD-ROC-exempt', 'PD-PRC-exempt'] }
+const EXEMPT_BOXES = ['PD-PRC-exempt', 'PD-ROC-exempt']
 
 test('every flag that came in with a record has its entry and its two files, 80 px high', () => {
   assert.equal(HEIGHT, 80)
@@ -152,21 +168,25 @@ test('an entry says where its flag is from and what the page states about its ri
     assert.ok(flag.page.title.includes(flag.country), `${flag.code}: the flag of ${flag.country}`)
     assert.match(flag.file.address, /^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/[0-9a-f]\/[0-9a-f]{2}\/[^/?#]+$/,
       `${flag.code}: the file as it was uploaded, not a rendition and not an older version`)
-    assert.ok(flag.file.address.endsWith(`/${name}`), `${flag.code}: the file of that page`)
+    // A page's address and its file's can write one letter of the name two ways (an apostrophe, and its escape).
+    assert.ok(decodeURIComponent(flag.file.address).endsWith(`/${decodeURIComponent(name)}`), `${flag.code}: the file of that page`)
     for (const fetched of [flag.page, flag.file]) {
       assert.match(fetched.fetched, /^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ$/, `${flag.code}: the time of the request`)
       assert.match(fetched.sha256, /^[0-9a-f]{64}$/, `${flag.code}: the SHA-256 of what came`)
       assert.ok(Number.isInteger(fetched.bytes) && fetched.bytes > 0, `${flag.code}: the size of what came`)
     }
     assert.ok(flag.page.fetched < flag.file.fetched, `${flag.code}: the page was read before its file was asked for`)
-    assert.ok(flag.rights.named.length && flag.rights.named.every(name => GROUNDS.includes(name)),
-      `${flag.code}: every licence box of the page is one of ${GROUNDS.join(', ')}`)
+    const exempt = flag.rights.named.filter(name => !GROUNDS.includes(name))
+    assert.deepEqual(exempt, WITH_AN_EXEMPT_BOX[flag.code] ?? [],
+      `${flag.code}: every licence box of the page is one of ${GROUNDS.join(', ')}, or a box that this file names for the entry (WITH_AN_EXEMPT_BOX)`)
+    assert.ok(flag.rights.named.length && exempt.every(name => EXEMPT_BOXES.includes(name)), `${flag.code}: a box of another name than ${EXEMPT_BOXES.join(' and ')}`)
     assert.ok(flag.rights.states.some(words => /public domain|CC0/i.test(words)), `${flag.code}: words of the page that say public domain`)
     assert.ok(Array.isArray(flag.rights.also), `${flag.code}: the notices the page has beside its statement`)
     assert.deepEqual(Object.keys(flag.rights.structured), ['copyright status', 'copyright license'], `${flag.code}: the two lines about rights of the page's structured data`)
     assert.ok(Object.values(flag.rights.structured).every(values => Array.isArray(values)), `${flag.code}: each line as the list of its values`)
   }
   assert.deepEqual(STRUCTURED, ['copyright status', 'copyright license'])
+  assert.deepEqual(Object.keys(WITH_AN_EXEMPT_BOX).filter(code => !record.flags.some(flag => flag.code === code)), [], 'WITH_AN_EXEMPT_BOX names an entry the record does not have')
   assert.deepEqual(faults(root), [], 'the check of scripts/flags/flags.mjs on the repository')
 })
 
@@ -251,6 +271,130 @@ test('the check finds a fault that is planted, and names where it is', t => {
     const at = copy(t)
     plant(at)
     const found = faults(at)
+    assert.ok(found.some(line => finding.test(line)), `${what}: not found. The check says: ${JSON.stringify(found)}`)
+  }
+})
+
+// The two boxes that count beside Public domain, PDM and CC0. What each says is typed here as the
+// two pages that have them say it: the box's name for programs, the longer name beside it, and the
+// sentence the box closes with. No page is fetched for this: the pages are made up, in the form a
+// file page writes such a box in.
+const PRC = {
+  name: 'PD-PRC-exempt',
+  longer: 'Public domain in the People\'s Republic of China',
+  closes: 'This work is from any of the items above and is in the public domain in mainland China and possibly other jurisdictions.',
+}
+const ROC = {
+  name: 'PD-ROC-exempt',
+  longer: 'Public domain in the Republic of China',
+  closes: 'This work is from any of the items above and is in the public domain in Taiwan administered by the Republic of China and possibly other jurisdictions.',
+}
+const INELIGIBLE = 'This image of simple geometry is ineligible for copyright and therefore in the public domain.'
+/** The rights of an entry whose page has a plain public-domain box and these boxes after it. */
+const withBoxes = (...boxes) => ({
+  named: ['Public domain', ...boxes.map(box => box.name)],
+  exempt: Object.fromEntries(boxes.map(box => [box.name, { longer: box.longer, closes: box.closes }])),
+  states: [INELIGIBLE, ...boxes.map(box => box.closes)],
+  also: [],
+  structured: { 'copyright status': ['public domain'], 'copyright license': [] },
+})
+
+test('a box that says a law of China does not apply to a flag counts where its entry says its longer name and the sentence it closes with', t => {
+  const changed = rights => at => {
+    const path = join(at, RECORD)
+    const copied = JSON.parse(readFileSync(path, 'utf8'))
+    Object.assign(copied.flags.find(flag => flag.code === 'sr'), { rights })
+    writeFileSync(path, JSON.stringify(copied, null, 2) + '\n')
+  }
+  const of = rights => {
+    const at = copy(t)
+    changed(rights)(at)
+    return faults(at).filter(line => line.startsWith('sr: '))
+  }
+  // The two pages: one with the first box, one with both.
+  assert.deepEqual(of(withBoxes(PRC)), [], 'an entry whose page has the box PD-PRC-exempt')
+  assert.deepEqual(of(withBoxes(ROC, PRC)), [], 'an entry whose page has the boxes PD-ROC-exempt and PD-PRC-exempt')
+  assert.deepEqual(of({ ...withBoxes(ROC, PRC), named: ['PD-ROC-exempt', 'PD-PRC-exempt'] }), [], 'the two boxes alone')
+
+  const without = (rights, change) => { const copied = JSON.parse(JSON.stringify(rights)); change(copied); return copied }
+  const OUT = [
+    ['a box of another name', { ...withBoxes(PRC), named: ['Public domain', 'PD-Other'], exempt: { 'PD-Other': PRC } },
+      /^sr: rights\.named is \["Public domain","PD-Other"\]: a flag comes in where every licence box of its page is one of Public domain, PDM, CC0, or one of PD-PRC-exempt, PD-ROC-exempt/],
+    ['a name that only begins as the two do', { ...withBoxes(PRC), named: ['Public domain', 'PD-PRC-exempt-2'] }, /^sr: rights\.named is \["Public domain","PD-PRC-exempt-2"\]/],
+    ['one of the two boxes beside a box that names a licence', without(withBoxes(PRC), rights => rights.named.push('CC BY-SA 4.0')),
+      /^sr: rights\.named is \["Public domain","PD-PRC-exempt","CC BY-SA 4\.0"\]/],
+    ['no sentence that the box closes with', without(withBoxes(PRC), rights => { delete rights.exempt['PD-PRC-exempt'].closes }),
+      /^sr: rights\.exempt: the sentence the box PD-PRC-exempt closes with is undefined, and such a box counts only where that sentence has the words "public domain"/],
+    ['a closing sentence without the words', without(withBoxes(PRC), rights => { rights.states[1] = rights.exempt['PD-PRC-exempt'].closes = 'This work is from any of the items above.' }),
+      /^sr: rights\.exempt: the sentence the box PD-PRC-exempt closes with is "This work is from any of the items above\.", and such a box counts only where that sentence has the words "public domain"/],
+    ['a closing sentence that the entry does not quote among what the page states', without(withBoxes(PRC), rights => { rights.states = [INELIGIBLE] }),
+      /^sr: rights\.exempt: rights\.states does not quote the sentence the box PD-PRC-exempt closes with/],
+    ['a longer name that does not begin with "Public domain"', without(withBoxes(PRC), rights => { rights.exempt['PD-PRC-exempt'].longer = 'Exempt from copyright in the People\'s Republic of China' }),
+      /^sr: rights\.exempt: the longer name of the box PD-PRC-exempt is "Exempt from copyright in the People's Republic of China", and such a box counts only where that name begins with "Public domain"/],
+    ['no longer name', without(withBoxes(PRC), rights => { delete rights.exempt['PD-PRC-exempt'].longer }), /^sr: rights\.exempt: the longer name of the box PD-PRC-exempt is undefined/],
+    ['nothing said of the box', without(withBoxes(PRC), rights => { delete rights.exempt }),
+      /^sr: rights\.exempt does not say, for the box PD-PRC-exempt, the longer name it carries for programs and the sentence it closes with/],
+    ['one of two boxes left unsaid', without(withBoxes(ROC, PRC), rights => { delete rights.exempt['PD-ROC-exempt'] }), /^sr: rights\.exempt does not say, for the box PD-ROC-exempt/],
+    ['something said of a box the page does not have', without(withBoxes(PRC), rights => { rights.exempt['PD-ROC-exempt'] = ROC }),
+      /^sr: rights\.exempt speaks of PD-ROC-exempt, which rights\.named does not have/],
+    ['something said of a box on a page that has neither', { ...withBoxes(), exempt: {} }, /^sr: rights\.exempt is there, and rights\.named has neither PD-PRC-exempt nor PD-ROC-exempt/],
+  ]
+  for (const [what, rights, finding] of OUT) {
+    const found = of(rights)
+    assert.ok(found.some(line => finding.test(line)), `${what}: not found. The check says: ${JSON.stringify(found)}`)
+  }
+
+  // A page's address and its file's may write one letter of the file's name two ways; another page's file is still named.
+  const escaped = copy(t)
+  const path = join(escaped, RECORD)
+  const copied = JSON.parse(readFileSync(path, 'utf8'))
+  const italy = copied.flags.find(flag => flag.code === 'it')
+  italy.file.address = italy.file.address.replace('Italy', 'It%61ly')
+  writeFileSync(path, JSON.stringify(copied, null, 2) + '\n')
+  assert.deepEqual(faults(escaped).filter(line => line.startsWith('it: ')), [], 'a letter of the file\'s name written as its escape')
+})
+
+test('a fetched page is held to what an entry says of such a box: its longer name, and the sentence it closes with', () => {
+  const entry = rights => ({
+    page: { title: 'File:Flag of Nowhere.svg' },
+    file: { address: 'https://upload.wikimedia.org/wikipedia/commons/0/00/Flag_of_Nowhere.svg' },
+    rights,
+  })
+  const plain = '<table class="licensetpl" style="display:none"><tbody><tr><td><span class="licensetpl&#95;short">Public domain</span><span class="licensetpl&#95;long">Public domain</span>'
+    + '<span class="licensetpl&#95;link&#95;req">false</span></td></tr></tbody></table>'
+  // The box as a page sets it: an article of a law, a rule, the sentence it closes with, and under it, not shown, its names for programs.
+  const lawBox = ({ name, longer, closes }, { more = ' For works whose copyright has expired, see also <a href="/wiki/Template:PD-China">&#123;&#123;PD-China&#125;&#125;</a>.', linked = true } = {}) => {
+    const words = linked ? closes.replace('public domain', '<a href="https://en.wikipedia.org/wiki/en:public_domain" title="w:en:public domain">public domain</a>') : closes
+    const long = linked ? longer.replace('Public domain', '<a href="https://en.wikipedia.org/wiki/Public_domain" title="w:Public domain">Public domain</a>') : longer
+    return `<table class="layouttemplate"><tbody><tr><td><div class="description en">A law: Article 5; This law shall not apply to:\n<dl><dd>(1) laws and regulations;</dd></dl></div></td></tr>
+<tr><td colspan="3">\n<hr />\n<p>${words}${more}\n</p>\n<div style="display: none">\n<p><span class="licensetpl&#95;short">${name}</span>
+<span class="licensetpl&#95;long">${long}</span>\n<span class="licensetpl&#95;link">//commons.wikimedia.org/wiki/File:Flag_of_Nowhere.svg</span>\n</p>\n</div>\n</td></tr></tbody></table>`
+  }
+  const page = (...boxes) => `<html><head><title>File:Flag of Nowhere.svg - Wikimedia Commons</title></head><body>
+    <a href="//upload.wikimedia.org/wikipedia/commons/0/00/Flag_of_Nowhere.svg">Original file</a>${plain}<p>${INELIGIBLE}</p>${boxes.join('\n')}
+    <h2>Structured data</h2><div id='P6216' data-mw-property='P6216' class='wbmi-entityview-statementsGroup'><div class='wbmi-statement-header'><div class='wbmi-entity-title'><h4 class='wbmi-entity-label'><bdi><a>copyright status</a></bdi></h4></div></div>`
+    + '<div class=\'wbmi-content-items-group\'><div class=\'wbmi-item wbmi-item-read\'><div class=\'wbmi-item-container\'><div class=\'wbmi-entity-title\'><h4 class=\'wbmi-entity-label\'><bdi><a>public domain</a></bdi></h4></div></div></div></div></div></body></html>'
+
+  // The two pages, as they say it: the first has one such box, the second both.
+  assert.deepEqual(pageFaults(entry(withBoxes(PRC)), page(lawBox(PRC))), [], 'a page with the box PD-PRC-exempt')
+  assert.deepEqual(pageFaults(entry(withBoxes(ROC, PRC)), page(lawBox(ROC), lawBox(PRC))), [], 'a page with both boxes')
+  assert.deepEqual(pageFaults(entry(withBoxes(PRC)), page(lawBox(PRC, { linked: false, more: '' }))), [], 'the same box without a link in its words')
+
+  const OUT = [
+    ['a box of another name on the page', withBoxes(PRC), page(lawBox({ ...PRC, name: 'PD-Other' })), /licence boxes of the fetched page are named \["Public domain","PD-Other"\], and rights\.named says \["Public domain","PD-PRC-exempt"\]/],
+    ['a box that the entry does not name', withBoxes(), page(lawBox(PRC)), /licence boxes of the fetched page are named \["Public domain","PD-PRC-exempt"\]/],
+    ['a longer name of the page that is not the entry\'s', withBoxes(PRC), page(lawBox({ ...PRC, longer: 'Exempt from copyright in the People\'s Republic of China' })),
+      /rights\.exempt: the box PD-PRC-exempt of the fetched page carries the longer name "Exempt from copyright in the People's Republic of China", and the entry says "Public domain in the People's Republic of China"/],
+    ['a box that closes with another sentence, while the entry\'s words stand elsewhere on the page', withBoxes(PRC),
+      page(lawBox({ ...PRC, closes: 'This work is from any of the items above.' })) + `<p>${PRC.closes}</p>`,
+      /rights\.exempt: the box PD-PRC-exempt of the fetched page closes with "This work is from any of the items above\./],
+    ['a sentence that only begins as the box\'s closing sentence does', { ...withBoxes(PRC), exempt: { [PRC.name]: { longer: PRC.longer, closes: 'This work is from any of the items above and is in the public domain' } }, states: [INELIGIBLE, 'This work is from any of the items above and is in the public domain'] },
+      page(lawBox(PRC)), /rights\.exempt: the box PD-PRC-exempt of the fetched page closes with "This work is from any of the items above and is in the public domain in mainland China/],
+    ['a box of the page that the entry says nothing of', { ...withBoxes(PRC), exempt: undefined }, page(lawBox(PRC)),
+      /the fetched page has a box PD-PRC-exempt, and rights\.exempt does not say its longer name and the sentence it closes with/],
+  ]
+  for (const [what, rights, fetched, finding] of OUT) {
+    const found = pageFaults(entry(rights), fetched)
     assert.ok(found.some(line => finding.test(line)), `${what}: not found. The check says: ${JSON.stringify(found)}`)
   }
 })

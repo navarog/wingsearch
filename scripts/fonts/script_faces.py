@@ -14,7 +14,7 @@ from pathlib import Path
 import brotli
 import fontTools
 from fontTools import subset
-from fontTools.pens.recordingPen import RecordingPen
+from fontTools.pens.recordingPen import DecomposingRecordingPen
 from fontTools.ttLib import TTFont
 from fontTools.ttLib.tables._c_m_a_p import CmapSubtable
 from fontTools.varLib.hvar import add_HVAR
@@ -28,6 +28,15 @@ LANGUAGES = ROOT / 'i18n/languages.json'
 # The files that hold a language's texts: every text of its cards and of the interface, and the
 # names of its species links.
 TEXTS = ('src/assets/data/i18n/{code}.json', 'src/assets/data/species/{code}.json')
+# And, where the language has one, its rulings: a ruling is shown in the language on a card's page,
+# in the list and where a rules question is answered, so its letters are letters of the language's
+# pages. A language whose texts are its workbook's alone has no such file.
+MORE_TEXTS = ('src/assets/data/rulings/{code}.json',)
+# What each language is today. A line there can name letters of the language's texts that no file
+# of its family's package has ("noGlyph", under the family): those are left to a font of the
+# device, and a cut is made without them. test/fonts.test.mjs holds the same bound.
+TODAY = ROOT / 'test/languages-today.json'
+NAMED_AT_MOST = 10
 # The weights the site sets text in lie between these two (300 is drawn as 400).
 WEIGHTS = (400, 700)
 # The positioning a browser applies to running text without being asked: kerning, and the half
@@ -120,6 +129,11 @@ def characters_of(code):
             fail(f'{path.relative_to(ROOT)} is not there')
         for text in strings(json.loads(path.read_text(encoding='utf-8'))):
             found.update(text)
+    for pattern in MORE_TEXTS:
+        path = ROOT / pattern.format(code=code)
+        if path.exists():
+            for text in strings(json.loads(path.read_text(encoding='utf-8'))):
+                found.update(text)
     return {ord(character) for character in found if ord(character) > 0x7F}
 
 
@@ -138,6 +152,26 @@ def typed_of(face):
     if outside:
         fail(f'{RECORD.relative_to(ROOT)}: "typed" of {face["family"]} names U+{outside[0]:04X}, which lies outside the family\'s range')
     return typed
+
+
+def named_of(face):
+    """The letters that the lines of a family's languages name as left to a font of the device.
+
+    A cut is made of the files of one package, and a language's texts can hold a rare letter that
+    none of them has: a name of a bird that people wrote is not reworded to suit a font. Such a
+    letter is named in the language's line of test/languages-today.json ("noGlyph", under the
+    family), at most NAMED_AT_MOST a language, and a browser then takes it from a font of the
+    device. The cut leaves out a named letter that the package lacks and stops at one that is
+    not named.
+    """
+    today = json.loads(TODAY.read_text(encoding='utf-8'))['languages']
+    named = set()
+    for code in face['languages']:
+        letters = set(today.get(code, {}).get('noGlyph', {}).get(face['family'], ''))
+        if len(letters) > NAMED_AT_MOST:
+            fail(f'{TODAY.relative_to(ROOT)} names {len(letters)} letters of {code} under {face["family"]}; at most {NAMED_AT_MOST} may be left to a font of the device')
+        named.update(ord(letter) for letter in letters)
+    return named
 
 
 def names_and_offers():
@@ -200,11 +234,13 @@ def same_frame(first, other, path):
             fail(f'{path.name} is not a part of the same font as the first file read: its {key} differ')
 
 
-def assign(paths, wanted):
+def assign(paths, wanted, named=None):
     """For each file of the package that gives a wanted character, the characters it gives and their glyphs.
 
     A file of the package holds one part of the family's characters, so the glyphs of a text come
-    from many. A character that several files have is taken from the first of them.
+    from many. A character that several files have is taken from the first of them. A wanted
+    character that no file has stops the script, but for one of `named` (named_of, above), which
+    is left out.
     """
     left, files = set(wanted), {}
     for path in paths:
@@ -213,12 +249,15 @@ def assign(paths, wanted):
         if here:
             files[path] = here
             left -= set(here)
-    if left:
-        fail('the package has no glyph for ' + ' '.join(f'U+{code_point:04X}' for code_point in sorted(left)))
+    lacking = sorted(left - (named or set()))
+    if lacking:
+        fail('the package has no glyph for ' + ' '.join(f'U+{code_point:04X}' for code_point in lacking)
+             + ('' if named is None else f'. A letter of a language\'s texts that no file of the package has can be named in the language\'s line of '
+                f'{TODAY.relative_to(ROOT)} ("noGlyph", under the family), at most {NAMED_AT_MOST} of them, and is then left to a font of the device'))
     return files
 
 
-def join(paths, wanted, positioning=True):
+def join(paths, wanted, positioning=True, named=None):
     """One font with the glyphs of the wanted characters, and which file each came from.
 
     The font is built on the file that gives the most characters: that file cut to its wanted
@@ -229,8 +268,10 @@ def join(paths, wanted, positioning=True):
     file of the package has the kerning of its own part of the characters only, so the pairs
     between the characters of two files are in no file. The substitutions go, and so do the tables
     for text set downwards, which the site does not set.
+
+    A wanted character of `named` that no file has is left out (assign, above).
     """
-    files = assign(paths, wanted)
+    files = assign(paths, wanted, named)
     first = max(files, key=lambda path: len(files[path]))
     options = subset.Options()
     options.layout_features = list(KEPT) if positioning else []
@@ -288,12 +329,17 @@ def join(paths, wanted, positioning=True):
 
 
 def drawn(font, names, weights):
-    """For each weight, each glyph's width and outline as the font draws it there."""
+    """For each weight, each glyph's width and outline as the font draws it there.
+
+    A glyph that is put together from other glyphs (a Thai vowel over a consonant's lower form, a
+    Devanagari conjunct) is drawn as the outlines it comes to: two fonts that draw the same shape
+    need not name its parts alike.
+    """
     result = {}
     for weight in weights:
         glyphs = font.getGlyphSet(location={'wght': weight}) if 'fvar' in font else font.getGlyphSet()
         for key, name in names.items():
-            pen = RecordingPen()
+            pen = DecomposingRecordingPen(glyphs)
             glyphs[name].draw(pen)
             result[key, weight] = (glyphs[name].width, pen.value)
     return result
@@ -304,7 +350,7 @@ def furthest(before, after):
     most = 0.0
     for (code_point, weight), (width, outline) in before.items():
         other_width, other_outline = after[code_point, weight]
-        where = f'U+{code_point:04X} at weight {weight}'
+        where = f'{f"U+{code_point:04X}" if isinstance(code_point, int) else f"the glyph {code_point}"} at weight {weight}'
         if [(operation, len(points)) for operation, points in outline] != [(operation, len(points)) for operation, points in other_outline]:
             fail(f'{where} is not the outline the package has')
         most = max(most, abs(width - other_width))

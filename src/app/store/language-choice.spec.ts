@@ -299,6 +299,20 @@ describe('the language a visitor is shown', () => {
             ['sr-Latn-RS', 'sr'],
             ['nb-NO', 'nb'],
             ['no', 'nb'],
+            ['ko-KR', 'ko'],
+            ['zh', 'zh-Hans'],
+            ['zh-CN', 'zh-Hans'],
+            ['zh-SG', 'zh-Hans'],
+            ['zh-Hans', 'zh-Hans'],
+            ['zh-Hans-CN', 'zh-Hans'],
+            ['zh-TW', 'zh-Hant'],
+            ['zh-HK', 'zh-Hant'],
+            ['zh-MO', 'zh-Hant'],
+            ['zh-Hant', 'zh-Hant'],
+            ['zh-Hant-TW', 'zh-Hant'],
+            ['zh-Hant-CN', 'zh-Hant'],
+            ['th-TH', 'th'],
+            ['hi-IN', 'hi'],
         ]
 
         it('reads a browser\'s tag with a region or a script as the language of the list it names', () => {

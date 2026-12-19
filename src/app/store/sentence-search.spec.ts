@@ -74,6 +74,28 @@ describe('reading a search as a sentence', () => {
             expect(tokenize('E\u0301gothe\u0300le de Nouvelle-Cale\u0301donie')).toEqual(['egothele', 'de', 'nouvelle', 'caledonie'])
         })
 
+        it('keeps a mark that is part of its letter, as the index keeps it, and leaves out one that people leave out', () => {
+            // The made-up words of cards-search.spec.ts. A Thai word under its tone mark, and the same
+            // letters under another one, which is another word.
+            expect(tokenize('ไข่')).toEqual(['ไข่'])
+            expect(tokenize('ไข้')).toEqual(['ไข้'])
+            expect(tokenize('ไข่')).not.toEqual(tokenize('ไข้'))
+            // Devanagari: the vowel signs and the sign that joins two consonants stay, and a word is one word.
+            expect(tokenize('पक्षी अंडा')).toEqual(['पक्षी', 'अंडा'])
+            expect(tokenize('बया')).not.toEqual(tokenize('बयी'))
+            // A joiner takes no place in a word: the word with one is the word without.
+            expect(tokenize('पक्\u200dषी')).toEqual(['पक्षी'])
+            expect(tokenize('पक्\u200cषी')).toEqual(['पक्षी'])
+            // Bengali, as Devanagari.
+            expect(tokenize('বাবুই পাখি')).toEqual(['বাবুই', 'পাখি'])
+            // The marks that belong to no one script, and the points of Hebrew and Arabic, are left out as before.
+            expect(tokenize('a\u0301 e\u0308')).toEqual(['a', 'e'])
+            expect(tokenize('\u05e9\u05b8\u05c1\u05dc\u05d5\u05b9\u05dd')).toEqual(['\u05e9\u05dc\u05d5\u05dd'])
+            expect(tokenize('\u0643\u064e\u062a\u064e\u0628')).toEqual(['\u0643\u062a\u0628'])
+            // A number beside such a word is still parted from it.
+            expect(tokenize('ไข่ 2 ฟอง')).toEqual(['ไข่', '2', 'ฟอง'])
+        })
+
         it('gives nothing for nothing', () => {
             expect(tokenize('')).toEqual([])
             expect(tokenize(undefined)).toEqual([])

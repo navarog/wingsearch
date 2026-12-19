@@ -62,6 +62,18 @@ const UPLOADED = /^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/[0-9a-f
 export const GROUNDS = ['Public domain', 'PDM', 'CC0']
 const STATES_IT = /public domain|CC0/i
 /**
+ * Two names more, by letter and no other: the boxes that quote an article of the copyright law of
+ * the People's Republic of China, or of the Republic of China, by which the law does not apply to
+ * such a work, and that close with the sentence that the work is in the public domain there.
+ * Such a box counts as a public-domain box where the longer name it carries for programs begins
+ * with "Public domain" and the entry quotes, among what the page states (`rights.states`), the
+ * sentence the box closes with, which has the words "public domain". The entry says both under
+ * `rights.exempt`, by the box's name. It is no pattern: a box of any third name keeps the file out.
+ */
+export const EXEMPT = ['PD-PRC-exempt', 'PD-ROC-exempt']
+const BEGINS = 'Public domain'
+const HAS_THE_WORDS = /public domain/i
+/**
  * The two lines about rights that a file page has in its part "Structured data", as the page heads
  * them. That part is a list of statements in the form Wikidata uses, filled in by volunteers and by
  * programs apart from the page's own text. An entry quotes the values of both lines, in the page's
@@ -122,6 +134,28 @@ export function pageGrounds(page) {
 }
 
 const strip = markup => unescape(markup.replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ').trim()
+
+/**
+ * The licence boxes of a file page, in the page's order: the name each carries for programs, the
+ * longer name beside it, and what the box closes with, which is the paragraph that stands before
+ * the paragraph of those names (a box whose names stand in a table of their own has no such
+ * paragraph, and nothing is asked of what is read for it).
+ */
+export function pageBoxes(page) {
+  const names = [...page.matchAll(/<span\s+class="licensetpl(?:_|&#95;)short"[^>]*>([^<]*)<\/span>/g)]
+  const paragraph = /<p(?=[\s>])[^>]*>/g
+  return names.map((match, at) => {
+    const after = page.slice(match.index + match[0].length, names[at + 1]?.index ?? page.length)
+    const longer = /<span\s+class="licensetpl(?:_|&#95;)long"[^>]*>([\s\S]*?)<\/span>/.exec(after)
+    const before = page.slice(0, match.index)
+    const opened = [...before.matchAll(paragraph)].map(found => found.index)
+    // The paragraph the names stand in is the last one opened; the one before it is closed before that.
+    const own = opened.at(-1) ?? -1
+    const start = opened.at(-2) ?? -1
+    const end = start < 0 ? -1 : before.indexOf('</p>', start)
+    return { name: unescape(match[1]).trim(), longer: longer ? strip(longer[1]) : '', closes: end < 0 || end > own ? '' : strip(before.slice(start, end)) }
+  })
+}
 
 /** Where a line of a file page's part "Structured data" begins, as the pages that were read write it. */
 const PANEL = /<div id=(['"])(P\d+)\1 data-mw-property=(['"])\2\3/g
@@ -204,6 +238,14 @@ export function svgReaches(svg) {
 }
 
 const isText = value => typeof value === 'string' && value.trim() !== ''
+/** Whether two names of a file are one name: an address can write a letter as it is or as its escape. */
+function sameName(one, other) {
+  try {
+    return decodeURIComponent(one) === decodeURIComponent(other)
+  } catch {
+    return one === other
+  }
+}
 /** The title of the file page whose address ends with this name; null for a name no address can end with. */
 function titleOf(name) {
   try {
@@ -261,7 +303,7 @@ export function faults(root = ROOT) {
     const file = flag.file ?? {}
     if (!isText(file.address) || !UPLOADED.test(file.address))
       say(`file.address is not a file of Wikimedia Commons as it was uploaded, ${COMMONS_FILE}<x>/<xy>/<name>`)
-    else if (file.address.split('/').pop() !== name) say('file.address is not the file of the page at page.address')
+    else if (!sameName(file.address.split('/').pop(), name)) say('file.address is not the file of the page at page.address')
     for (const [what, fetched] of [['page', page], ['file', file]]) {
       if (!isTime(fetched.fetched)) say(`${what}.fetched is not the time of a request (UTC, to the second)`)
       if (!isCount(fetched.bytes)) say(`${what}.bytes is not a size`)
@@ -271,11 +313,29 @@ export function faults(root = ROOT) {
 
     const rights = flag.rights ?? {}
     const named = Array.isArray(rights.named) ? rights.named : []
-    if (!named.length || !named.every(name => GROUNDS.includes(name)))
-      say(`rights.named is ${JSON.stringify(rights.named)}: a flag comes in where every licence box of its page is one of ${GROUNDS.join(', ')}`)
+    if (!named.length || !named.every(name => GROUNDS.includes(name) || EXEMPT.includes(name)))
+      say(`rights.named is ${JSON.stringify(rights.named)}: a flag comes in where every licence box of its page is one of ${GROUNDS.join(', ')}, `
+        + `or one of ${EXEMPT.join(', ')} with what rights.exempt says of such a box`)
     const states = Array.isArray(rights.states) ? rights.states : []
     if (!states.length || !states.every(isText)) say('rights.states does not quote what the page states about the rights')
     else if (!states.some(words => STATES_IT.test(words))) say('rights.states quotes no words that say public domain or CC0')
+    // One of the two boxes that count by name: its longer name, and the sentence it closes with, which rights.states quotes.
+    const boxes = named.filter(name => EXEMPT.includes(name))
+    const exempt = rights.exempt
+    if (exempt !== undefined && (exempt === null || typeof exempt !== 'object' || Array.isArray(exempt))) say('rights.exempt does not say of each such box, by its name, its longer name and the sentence it closes with')
+    else if (exempt !== undefined && !boxes.length) say(`rights.exempt is there, and rights.named has neither ${EXEMPT.join(' nor ')}`)
+    else {
+      for (const name of Object.keys(exempt ?? {})) if (!boxes.includes(name)) say(`rights.exempt speaks of ${name}, which rights.named does not have`)
+      for (const name of boxes) {
+        const said = exempt?.[name]
+        if (said === null || typeof said !== 'object') { say(`rights.exempt does not say, for the box ${name}, the longer name it carries for programs and the sentence it closes with`); continue }
+        if (!isText(said.longer) || !said.longer.startsWith(BEGINS))
+          say(`rights.exempt: the longer name of the box ${name} is ${JSON.stringify(said.longer)}, and such a box counts only where that name begins with "${BEGINS}"`)
+        if (!isText(said.closes) || !HAS_THE_WORDS.test(said.closes))
+          say(`rights.exempt: the sentence the box ${name} closes with is ${JSON.stringify(said.closes)}, and such a box counts only where that sentence has the words "public domain"`)
+        else if (!states.includes(said.closes)) say(`rights.exempt: rights.states does not quote the sentence the box ${name} closes with`)
+      }
+    }
     if (!Array.isArray(rights.also) || !rights.also.every(isText)) say('rights.also is not a list of the notices the page has beside its statement')
     const structured = rights.structured ?? {}
     if (JSON.stringify(Object.keys(structured)) !== JSON.stringify(STRUCTURED) || !STRUCTURED.every(line => Array.isArray(structured[line]) && structured[line].every(isText)))
@@ -340,6 +400,18 @@ export function pageFaults(flag, page) {
   if (!grounds.length) found.push('the fetched page has no licence box that names the file\'s rights')
   if (JSON.stringify([...grounds].sort()) !== JSON.stringify([...named].sort()))
     found.push(`the licence boxes of the fetched page are named ${JSON.stringify(grounds)}, and rights.named says ${JSON.stringify(rights.named)}`)
+  // A box that counts by its name: the page gives it the longer name the entry says, and closes it with the sentence the entry says.
+  const whole = words => String(words ?? '').replace(/[\s\u00a0]+/g, ' ').trim()
+  for (const box of pageBoxes(page).filter(box => EXEMPT.includes(box.name))) {
+    const said = rights.exempt?.[box.name]
+    if (said === null || typeof said !== 'object') { found.push(`the fetched page has a box ${box.name}, and rights.exempt does not say its longer name and the sentence it closes with`); continue }
+    if (whole(box.longer) !== whole(said.longer))
+      found.push(`rights.exempt: the box ${box.name} of the fetched page carries the longer name "${box.longer}", and the entry says "${said.longer}"`)
+    const [closes, quoted] = [whole(box.closes), whole(said.closes)]
+    // The sentence, whole: the box's last paragraph is it, or begins with it and goes on with another sentence.
+    if (!quoted || !/[.!?]$/.test(quoted) || !(closes === quoted || closes.startsWith(`${quoted} `)))
+      found.push(`rights.exempt: the box ${box.name} of the fetched page closes with "${box.closes.slice(0, 200)}", and the entry says "${said.closes}"`)
+  }
   // Every box the page marks as a notice about the file's use is quoted, at least in part.
   const quoted = also.map(squash)
   for (const notice of pageNotices(page))

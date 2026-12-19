@@ -1,4 +1,4 @@
-import { removeDiacritics } from './cards-search'
+import { FORMAT, OPTIONAL_MARK, removeDiacritics } from './cards-search'
 import { SearchQuery } from './app.interfaces'
 import { fanArtFilter } from './fan-art-filter'
 
@@ -285,8 +285,12 @@ const fold = (text: string): string => removeDiacritics(String(text || '').toLow
 
 const split = (folded: string): string[] => folded
     // An accent typed or stored as a mark of its own (`e` + U+0301, as in fifty of the French names) is
-    // part of its letter, not a gap between two words.
-    .replace(/\p{M}+/gu, '')
+    // part of its letter, not a gap between two words: it is left out, as the index leaves it out
+    // (`OPTIONAL_MARK`). A mark that is part of its letter stays, as the index keeps it: a vowel sign or
+    // a tone mark of Thai, a vowel sign of Devanagari or the sign that joins two of its consonants.
+    // Without it a word is another word, and cut at it a word is two. A joiner takes no place in a word.
+    .replace(OPTIONAL_MARK, '')
+    .replace(FORMAT, '')
     .replace(/[’`´]/g, '\'')
     .replace(/≥/g, '>=')
     .replace(/≤/g, '<=')
@@ -296,7 +300,7 @@ const split = (folded: string): string[] => folded
     .replace(/(\d\s*\p{L}+(?: \p{L}+)?)\s*[-–—]\s*(?=\d)/gu, '$1 to ')
     .replace(/(\d)(?=[^\d\s.,])/g, '$1 ')
     .replace(/([^\d\s.,])(?=\d)/g, '$1 ')
-    .replace(/[^\p{L}\p{N}+<>=' ]+/gu, ' ')
+    .replace(/[^\p{L}\p{M}\p{N}+<>=' ]+/gu, ' ')
     .split(' ')
     .map(word => word.replace(/^'+|'+$/g, ''))
     .filter(Boolean)

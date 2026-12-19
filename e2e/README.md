@@ -632,6 +632,19 @@ a language that is written in no Latin,
 Cyrillic or Greek letters has a family of its own,
 which only a page in that language asks for,
 and Japanese is the first (Noto Sans JP, cut to the characters of the site's Japanese texts and the kana a visitor types).
+**The tests of a language are made from the record.**
+`scripts/fonts/script-faces.json` names the families and their languages,
+and the spec makes its tests of loading,
+of drawing and of a visit without a connection once for each language of it:
+a language that joins the record has them by its entry and copies no test.
+What a test needs of a language it reads from the language's own files:
+its name and the sentence that offers it from the list,
+the first bird whose name and power text are written in the script,
+that has a plate and whose name finds no other card,
+the first bonus card with a name in the script,
+and for a family that is cut the letters that the record says are typed and that no text has.
+Its first test fails on a language of the record that has no such bird.
+What follows tells the tests by Japanese.
 Loading comes first.
 An English visit must ask for exactly the font files it asked for before there was such a font,
 on the list and on a card's page:
@@ -650,13 +663,29 @@ may add one file,
 the font of those names,
 and files of Jost;
 it must add no script's font,
-and the Japanese name in its row must be drawn by the font of the names.
+and the name of each language of the record must be drawn whole by the font of the names in its row.
 The picker's button stands among the filters, so the test shows them before it reads the fonts the page has: what is added after that is the picker's alone.
 A line that offers Japanese on an English page,
 which the test brings about with a list of languages of its own ([made-up-languages.ts](made-up-languages.ts)) and a browser that asks for Japanese,
 must ask for no script's font either:
 its button is drawn by the font of the names,
 and so are the characters of its sentence that the names have.
+**The sentence is asked about stretch by stretch, and its whole count is not asked** (`drawnInStretches`).
+The test cuts the sentence where the characters that the font of the names holds end and begin,
+and each stretch that the font holds has to be drawn by that font and by nothing else,
+a glyph a character where the family is cut.
+The browser's account of a text is a count of glyphs a font, and it counts a box as a glyph.
+A character that no font of the page or of the device has is drawn as the box of the first font the browser tried for the character's run of the text,
+and it tries a face of the site for a run as soon as the face's range holds one character of the run.
+The test's own Japanese sentence has kana and a kanji that the font of the names lacks, and it ends in a full stop that the font holds since two sentences of the list brought it.
+So on a device without a font for kana the three kana before the full stop are the box of the font of the names,
+and the font's count for the whole sentence is 7 where a device with such a font counts 4.
+The cut is made in the sentence's own text and taken back:
+its one text node is cut at the stretches' borders and each part put into a plain `span`,
+which changes nothing of what is drawn,
+because a browser shapes the text of neighbouring plain spans as one run;
+the test holds that by the stretches' glyphs adding up to the sentence's own,
+font by font.
 The picker's own button names another language on a page of another language at one time only: while the file of the language that was asked for is on its way.
 One test holds the Japanese file back,
 so that the page is English and the button says 日本語,
@@ -664,6 +693,7 @@ and requires the name to be drawn by the font of the names with no script's font
 then it lets the file go and requires the same of the name on the Japanese page.
 (The test of the open picker does not see the button's list of families: on an English page the button says "English".)
 A page in Japanese must ask for the script's file once, on the list and then on a card's page, which sets Japanese at two weights and in italics through four rules that name the one file.
+It must ask for no other script's file.
 And a visitor who has read the site in Japanese must have the font when they come back without a connection:
 the test lets the service worker register,
 waits until the worker has what it fetches by itself and what the page handed it,
@@ -696,7 +726,9 @@ With a file of the texts' characters alone the test fails and names the font of 
 It types no kanji: a kanji that no text of the site has is the device's.
 No text of the three views may end sideways past what cuts it off.
 That is a coarse look: the fit of a text to its line of a card is held by the cards' own specs.
-One test draws a line of Japanese on a canvas and counts its ink:
+One test draws the language's own name twice on a canvas,
+which is letters that the family's file holds whatever the texts are,
+and counts its ink:
 weight 300 is drawn as 400 and weight 900 as 700,
 the family's second name is weight 700 whatever is asked for,
 and italics are the same picture as upright.
@@ -710,6 +742,67 @@ The other half was tried there with a stand-in:
 two static files of the family under a fontconfig file of the run's own (`FONTCONFIG_FILE=<file> npx playwright test e2e/script-fonts.spec.ts`),
 with which every test passes and no page asks for the script's file.
 With such a copy of one weight a text at weight 700 is no heavier than at 400, so the test of the weights compares a text at 700 with a text at 400 only where the site's file draws both.
+**Nor does a test rest on the device having a font for a script.**
+The machines the tests were written on have fonts of their own for kana,
+Han characters,
+Thai and Devanagari,
+and the workflow's machine draws a kana or a kanji that no font of the site holds as a box.
+A device of that kind is made with a fontconfig file of the run's own that names one folder of Latin fonts and nothing else,
+a `<dir>`,
+a `<cachedir>` and no `<include>` of the machine's configuration:
+`FONTCONFIG_FILE=<file> fc-list :lang=ja` then lists nothing,
+and so it is for `ko`,
+`zh-cn`,
+`zh-tw`,
+`th` and `hi`.
+With `FONTCONFIG_FILE=<file> npx playwright test e2e/script-fonts.spec.ts` every test of the file passes there as well.
+**What the browser's account cannot tell on such a device is a box from a glyph.**
+A box is counted under the first font the browser tried,
+which is a face of the site where the list of families names a face without a `unicode-range`,
+as the lists of the title faces do,
+or where the run holds a character of a face's range.
+So the two tests that count a family's glyphs beside a character that can be a box count where the count is the same on both kinds of device.
+The line that offers a language counts by stretches (above).
+The test of a letter that a language's line names as left to the device counts the family's glyphs in the page's heading and in the name the card prints,
+and in no other text that holds the letter:
+it counts in a text whose list of families has a face without a `unicode-range` before the script's family,
+which it reads from the stylesheets,
+and fails where fewer than two texts of the page are such.
+There the box of the letter is the title face's, and the family's glyphs are the rest of the name on every device.
+In a text set in a text face the first font the browser tries for the letter is the script's family itself,
+whose range holds the letter,
+so on a device without a font for the letter the box would be counted as the family's.
+The flavour text of some birds holds such a letter as the bird's name does:
+with the test pointed at such a bird,
+a count made in every text of the page was one too many in the flavour text on a device with Latin fonts alone,
+and right on a device with a font for the letter.
+**A test that counts a family's glyphs in a text is run once in such a browser before it is merged.**
+**A mark under the row of a card's power.**
+The row of a bird card's power makes a stacking order of its own, for the glow under its symbols, so it is painted after the texts around it.
+A mark of the flavour text's first line that reaches up into the row's box was painted under the band of a coloured power: a Thai tone mark over a vowel sign lost its top.
+In a language whose family's record says `line` the flavour text is painted after the row,
+and two tests of each such language hold it:
+in the list,
+on the first ten cards of the first page that have a coloured power,
+and on the own pages of six birds:
+the first three of the card data that have a coloured power and a flavour text in the script,
+and the first three of them whose card prints a native name under its name.
+The look sees ink by four pictures of the row's box and of one CSS pixel above and below it:
+the flavour text painted black and then white,
+with the row not painted and with the row as the page has it.
+A browser paints a box at whole device pixels,
+by where the page is scrolled to,
+which can be a row of device pixels off the box as the page reckons it,
+so the pictures are a pixel taller than the box at either end.
+In a pixel, white less black is how much of the pixel is the text's ink as the page paints it, whatever lies under it, and nothing where something is painted over it.
+A pixel has ink where that is more than 32 of 255 without the row, and the row covers it where it has that much less ink with the row.
+No card may have a covered pixel.
+A third test makes the fault in the page, with the flavour text put back among the texts that are painted before the row, and the look has to name covered ink in a language of the record.
+The look does not see ink that the row covers by less than an eighth of a pixel,
+a text of the card that is no flavour text,
+a card with a white power,
+whose row has no band,
+or a card that the tests do not open.
 
 [marks-over-letters.spec.ts](marks-over-letters.spec.ts) is about where the mark of a letter is drawn.
 A reader of the Kea's page saw "Maōri" where the text says "Māori".
@@ -4170,6 +4263,11 @@ at the start of its row before the name,
 in a box of 32 by 16px,
 and every row is one line.
 A language whose two names and mark are longer than a column is wide is named in the spec (`TWO_LINES`) with the screens on which its row takes two lines, and is held to two there.
+On the narrowest phone,
+320px wide,
+a row has less room than at 390px:
+one test holds the rows that take two lines there to the ones the spec names (`TWO_LINES_AT_320`, the two kinds of Chinese among them, which are one line from 360px),
+and every row to two lines at the most.
 A pick by its row shows the page in that language and its flag on the button, and leaves the filters open.
 The button's name there is read from the build's file of that language.
 
