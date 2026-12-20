@@ -2135,6 +2135,12 @@ it tells the count its own name and stands inside no other element that counts a
 its words are a row of every language file,
 listed for the script that adds it;
 and this guide names the list and its commands.
+The same test holds every bird's and every hummingbird's card to one of three,
+a historical plate,
+a place on the list or a record of the plates that is held back,
+names each card that has none,
+and lets a card pass whose plate is held back and which is not on the list:
+such a card shows its silhouette without the sign until its plate comes back or a new list names it.
 `test/draw-ask.test.mjs` holds the place that the sign opens to the files beside the app (see "The sign that asks for hand-made art"):
 what the place says of a picture,
 of its file,
@@ -19151,6 +19157,12 @@ It is shown to a visitor whose display is the historical plates, on the bird's p
   and with an entry whose name is another card's now moved to that card.
   **Run it after an import of plates and after card data was made again.**
   `--check` changes nothing and names each fault, and `test/art-wanted.test.mjs` fails on the same faults, with the command.
+  The same test holds every bird's and every hummingbird's card to one of three,
+  a historical plate,
+  a place on the list or a record of the plates that is held back,
+  names each card that has none,
+  and lets a card pass whose plate is held back and which is not on the list:
+  such a card shows its silhouette without the sign until its plate comes back or a new list names it.
   `node scripts/art-wanted/art-wanted.mjs --count` prints how many cards carry the sign.
   The script is plain Node, with no package and no request.
 - **The list travels in the bundle, and a visit asks for nothing because of the sign or of its place.**
