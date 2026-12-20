@@ -11727,8 +11727,7 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     it opens the bird's credit that says the most in every language of the site on a screen 320px wide and fails where the credit leaves less than two of its lines free in the room,
     one for the line that a visitor's browser was measured to set more than the tests' own,
     and one to spare.
-    **A plate import that brings a longer credit measures it in both browsers** (`MEASURE_WHOLE=1` is the whole Chromium in the measure of that day),
-    and that test is red until the room has its line again.
+    **A plate import that brings a longer credit measures it in both browsers**, and that test is red until the room has its line again.
     The Grey Teal's plate is a file of Wikimedia Commons on the ground of the two years,
     whose line says both years,
     it was edited after the cut,
