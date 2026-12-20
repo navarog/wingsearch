@@ -17792,6 +17792,40 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     const front = read(PLATES_PAGE).match(/The (\d+) plates are in the public domain; the scans of (\d+) of them are also under a Creative Commons licence.* A further (\d+) plates have a record and are held back,/)
     assert.ok(front, `${PLATES_PAGE} no longer has the sentences with the pack's numbers`)
     assert.deepEqual(front.slice(1).map(Number), [total, licensed.length, Object.keys(held).length], PLATES_PAGE)
+    // The same sentence says how many of those scans are under CC BY 2.0 and whom their credits name: a library, but
+    // for the one scan whose licence the review of its upload confirmed, which came from an account at Flickr that
+    // its credit names. Nothing held those numbers: the sentence said "a library for 45 of those under CC BY 2.0" and
+    // "the forty-sixth under CC BY 2.0" while 47 such credits named a library and the account's was the forty-eighth.
+    const FIRST_TO = ['', 'first', 'second', 'third', 'fourth', 'fifth', 'sixth', 'seventh', 'eighth', 'ninth', 'tenth', 'eleventh', 'twelfth', 'thirteenth',
+        'fourteenth', 'fifteenth', 'sixteenth', 'seventeenth', 'eighteenth', 'nineteenth']
+    const TENS = ['', '', 'twent', 'thirt', 'fort', 'fift', 'sixt', 'sevent', 'eight', 'ninet']
+    const ordinal = n => n < 20 ? FIRST_TO[n] : n >= 100 ? `${n}th` : n % 10 ? `${TENS[Math.floor(n / 10)]}y-${FIRST_TO[n % 10]}` : `${TENS[n / 10]}ieth`
+    assert.deepEqual([3, 12, 20, 21, 40, 46, 48, 80].map(ordinal), ['third', 'twelfth', 'twentieth', 'twenty-first', 'fortieth', 'forty-sixth', 'forty-eighth', 'eightieth'])
+    const underByTwo = Object.keys(manifest).filter(id => manifest[id].licence && titleOf(manifest[id].licence) === 'CC BY 2.0')
+    const fromAnAccount = underByTwo.filter(id => plates[id].licence.confirmed === 'review').length
+    const whomTheyName = (page, all = underByTwo.length, accounts = fromAnAccount) => {
+        const said = page.match(/\((\d+) under CC BY 2\.0,[^\n]*? a library for (\d+) of those under CC BY 2\.0\b[^\n]*?, the account at Flickr that the scan came from for the ([a-z-]+) under CC BY 2\.0,/)
+        if (!said) return [`${PLATES_PAGE} no longer says how many scans are under CC BY 2.0 and whom their credits name, a library or the account at Flickr that the scan came from`]
+        if (accounts !== 1) return [`${PLATES_PAGE}: ${accounts} credits under CC BY 2.0 name an account at Flickr whose licence the review of the upload confirmed; the sentence, and this test with it, is written for one`]
+        return [
+            Number(said[1]) === all ? null : `${PLATES_PAGE}: ${all} credits are under CC BY 2.0, and the page says ${said[1]}`,
+            Number(said[2]) === all - 1 ? null : `${PLATES_PAGE}: ${all - 1} of the credits under CC BY 2.0 name a library, and the page says ${said[2]}`,
+            said[3] === ordinal(all) ? null : `${PLATES_PAGE}: the credit under CC BY 2.0 that names an account at Flickr is the ${ordinal(all)} of them, and the page says the ${said[3]}`,
+        ].filter(Boolean)
+    }
+    assert.deepEqual(whomTheyName(read(PLATES_PAGE)), [])
+    {
+        // And it can fail: the sentence as it stood, two plates behind in both places, names both; so does a count under
+        // CC BY 2.0 that is one short, and a pack with a second such account.
+        const page = read(PLATES_PAGE), all = underByTwo.length
+        const asItStood = page.replace(`a library for ${all - 1} of those`, `a library for ${all - 3} of those`).replace(`for the ${ordinal(all)} under`, `for the ${ordinal(all - 2)} under`)
+        assert.deepEqual(whomTheyName(asItStood).map(problem => problem.replace(/^.*?: /, '')),
+            [`${all - 1} of the credits under CC BY 2.0 name a library, and the page says ${all - 3}`,
+                `the credit under CC BY 2.0 that names an account at Flickr is the ${ordinal(all)} of them, and the page says the ${ordinal(all - 2)}`])
+        assert.match(whomTheyName(page.replace(`(${all} under CC BY 2.0,`, `(${all - 1} under CC BY 2.0,`)).join(), new RegExp(`${all} credits are under CC BY 2\\.0, and the page says ${all - 1}$`))
+        assert.match(whomTheyName(page, all, 2).join(), /2 credits under CC BY 2\.0 name an account at Flickr/)
+        assert.match(whomTheyName(page.replace('a library for', 'libraries for')).join(), /no longer says how many scans are under CC BY 2\.0/)
+    }
     // The same paragraph says on which days the files were fetched: the first and the last day of the fetch table.
     // It said "from 4 to 9 December" while the table had rows of 10 December, because nothing held it.
     const fetchedFrom = read(PLATES_PAGE).match(/were fetched from (\d+) to (\d+) December 2026,/)

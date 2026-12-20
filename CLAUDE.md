@@ -26443,6 +26443,14 @@ and the fonts.
   as it does in the list of all credits,
   and the change that holds the first plate back for a reason brings its clause.
   The page first lacked the clause of a plate that is held back to be looked at again: no test held the list then.
+  The same page says how many of the licensed scans are under CC BY 2.0 and whom their credits name,
+  a library or,
+  for one of them,
+  the account at Flickr that the scan came from,
+  and `test/plates.test.mjs` holds those numbers to the credits and to the records,
+  in its test of the pack's numbers,
+  which tries its reading on the sentence as it stood.
+  That sentence said "a library for 45" and "the forty-sixth" while 47 such credits named a library and the account's was the forty-eighth: no test held the two numbers then.
 - **Two parts of the README are folded.**
   In "What is counted" everything from "The rest of this part is what exactly is sent." on,
   and in "License" the paragraphs that say what is not under the licence,
