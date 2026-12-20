@@ -3467,8 +3467,9 @@ test('the Masked Lapwing\'s credit names the one its print is signed by, and its
 // another ground, is no longer held here. So is the plate on the site owner's answer that a page's author field is
 // enough for this ground where a print letters nobody: this test then goes with the plate's line under `held`.
 // Since 19 Dec 2026 the record names nobody and stands on the ground of an old publication, so this test asks nothing of
-// the record as it is. The plate is held back all the same, by a line of its own: a credit of that record would show the
-// year of the library's record without the mark of doubt that the plate's own page gives it with.
+// the record as it is. The plate was held back all the same until 20 Dec 2026, by a line of its own: a credit of that
+// record without a note showed the year of the library's record without the mark of doubt that the plate's own page gives
+// it with. Since that day the record carries the note for such a year, and the plate is in the pack.
 test('the Great Potoo\'s plate is held back while its record names the people of its page\'s author field on the ground that rests on the artist', () => {
     const id = '631'
     const plate = everything[id]
