@@ -11724,7 +11724,7 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     is a measure and was never a room that the site had:
     the whole Chromium's credit is a line taller than it in seventeen languages,
     and in a room of that height what follows the Grey Teal's plate would have moved down by a line on a phone 320px wide when a late credit came.
-    A hummingbird's room has no line to spare and was measured in the tests' own browser alone.
+    A hummingbird's room has no line to spare: on 20 December 2026 its two credits that say the most were 281.8px in the column in every language, in the tests' own browser and in the whole Chromium.
     `e2e/credits-gap.spec.ts` holds the room of a bird's page with lines to spare:
     it opens the bird's credit that says the most in every language of the site on a screen 320px wide and fails where the credit leaves less than two of its lines free in the room,
     one for the line that a visitor's browser was measured to set more than the tests' own,
