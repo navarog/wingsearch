@@ -19520,7 +19520,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `test/plates.test.mjs` fails on a translation that loses one.
   The other packs' texts are as they were, and the note is headed by the chosen pack's name.
 - **The credit is under the plate on the bird's page.**
-  `assets/data/plates.json` (277 kB, 28 kB gzipped) is not in the bundle.
+  `assets/data/plates.json` (278 kB, 28 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
   artist · work · year (51 of the 718 show no work,
@@ -19562,7 +19562,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and `test/plate-style.test.mjs` to the ones about the edited plates.
   - **Where the scan comes from.**
     Where the page of a scan names the library,
-    museum or other holder the scan comes from (`scan` in `plates.json`, 437 of the 718),
+    museum or other holder the scan comes from (`scan` in `plates.json`, 438 of the 718),
     the line reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons";
     where it names nobody,
     "Source: Wikimedia Commons".
@@ -19766,7 +19766,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   A plate is never flipped: the bird faces as it was drawn, on an edited plate and on one whose painted scene was left out too.
   Which way a plate faces is only known from the survey's automatic reading (`plateFaces` in `scripts/plates/records.json`),
   which nobody checked by hand:
-  it calls 119 of the 396 plates it read opposite to the printed card and 122 unclear,
+  it calls 119 of the 395 plates it read opposite to the printed card and 121 unclear,
   the survey itself calls these calls noisy,
   and a look at 56 plates found at least 4 read the wrong way,
   in both directions.
@@ -19943,7 +19943,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   a plate whose page states a licence that asks for credit,
   and whose record has none,
   is refused ("A licence that asks for credit" below).
-  397 of the plates from Wikimedia Commons that have a record were picked by the plate survey (a separate folder, not in this repository);
+  396 of the plates from Wikimedia Commons that have a record were picked by the plate survey (a separate folder, not in this repository);
   what was kept of its first import (the bird, the file, the picture and the survey's notes of every plate) is held by a hash in the test.
   The other 169 were found later by the bird's name,
   on the pages of the categories Commons keeps under the card's scientific name and its older names,
@@ -20746,9 +20746,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     `plate_style.py check` makes every one again byte for byte, and with `--green` it measures the picture's colours and its opacity at its own size against the scan's.
     The import holds the file to its entry and refuses an upscaler's name on it; it reads no scan, so it cannot tell whether the pinned picture is the edit's.
     `cut-plate.py --check` cuts no such picture and fails on an entry that pins the cutter's own cut-out.
-    223 of the 345 plates that were edited after the cut have the larger picture of their edit.
+    222 of the 344 plates that were edited after the cut have the larger picture of their edit.
     18 have a scan that gives none worth its file.
-    **Each of the other 327 was looked at before it came in**,
+    **Each of the other 326 was looked at before it came in**,
     because a larger picture shows a fault of a mask's edge two to three times as large as the card does:
     as a phone with three device pixels draws it,
     on white and on a dark ground,
@@ -21330,10 +21330,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   of the one plate whose picture was made by 18 December;
   one file page on 12 December and one rendition on 12 December,
   of the one plate whose picture was made on 12 December;
-  two renditions on 11 December,
-  of the two better pictures that took the place of the plates their cards had,
+  one file page on 11 December and three renditions on 11 December,
+  of the three better pictures that took the place of the plates their cards had,
   whose other two files are of 4 December),
-  each once (the pictures of the first 395 were cut on 3 December from an earlier fetch of the same bytes,
+  each once (the pictures of the first 394 were cut on 3 December from an earlier fetch of the same bytes,
   which the folder's README says and each record's hashes hold;
   those of the first 20 files found later were cut on 5 December from the files of the table,
   the American Bittern's,
@@ -25103,9 +25103,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   files of Wikimedia Commons,
   whose bird stands in a vignette of ground,
   water and sky that the survey's cutter kept (the American Oystercatcher, the Common Kingfisher, the Snowy Owl).
-  200 plates of that kind have had their scene taken away since (the American White Pelican's,
+  199 plates of that kind have had their scene taken away since (the American White Pelican's,
   the Anhinga's and the American Bittern's first,
-  and fifty-seven more that the table of the folder's README names,
+  and fifty-six more that the table of the folder's README names,
   the House Sparrow's,
   the Common Kingfisher's,
   the Common Snipe's,

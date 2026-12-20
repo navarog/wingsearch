@@ -28,7 +28,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 ## What the pack holds
 
 <!-- numbers -->
-The pack holds 718 plates: 678 birds and 40 hummingbirds; 563 are files of Wikimedia Commons and 155 are leaves of books at the Internet Archive. The scans of 51 of them are under a licence that asks for credit, 47 under CC BY 2.0 and 4 under a ShareAlike licence, and their credits name it. 7 picture files of the pack are offered under a ShareAlike licence. 15 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 4 more have a record and are held back: 1 whose file was changed after the scan was made, and 3 held to be looked at again. 437 credits name who the scan comes from.
+The pack holds 718 plates: 678 birds and 40 hummingbirds; 563 are files of Wikimedia Commons and 155 are leaves of books at the Internet Archive. The scans of 51 of them are under a licence that asks for credit, 47 under CC BY 2.0 and 4 under a ShareAlike licence, and their credits name it. 7 picture files of the pack are offered under a ShareAlike licence. 15 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 4 more have a record and are held back: 1 whose file was changed after the scan was made, and 3 held to be looked at again. 438 credits name who the scan comes from.
 <!-- /numbers -->
 `import-plates.py --check` prints the count, and `test/plates.test.mjs` fails when this paragraph
 no longer agrees with the records.
@@ -44,7 +44,7 @@ times are in it. The pictures themselves were cut a day earlier, by the plate su
 fetch of the same renditions; every rendition in the table is byte for byte the file its picture
 was cut from ("Where the first 403 plates come from", below). So the table says what each file was
 when it was fetched on 4 December, not that this was the only time anyone asked for it.
-That is the 397 records that are still of the first import's 403. Twenty more are of files that
+That is the 396 records that are still of the first import's 403. Twenty more are of files that
 were found later, by the bird's name ("The plates found by the bird's name", below): their file
 pages and renditions were fetched in the same way on 4 December 2026, one rendition on 5 December,
 each once, and their pictures were cut here on 5 December from those very files. Seven more files
@@ -1337,9 +1337,9 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   sky, which the survey's cutter kept with the bird: the American Oystercatcher (card 9), the
   Common Kingfisher (84), the House Sparrow (152), the Common Cuckoo (81), the Snowy Owl (224),
   the Wrybill (357) and the Malleefowl (310) are seven of at least 22 that were counted before
-  any plate was edited. 200 plates of that kind have had their scene taken away since (the
+  any plate was edited. 199 plates of that kind have had their scene taken away since (the
   first were the American White Pelican, card 12, which was kept whole as a rectangle with its
-  border, the Anhinga, 14, and the American Bittern, 4: "The edit", below; and fifty-seven more,
+  border, the Anhinga, 14, and the American Bittern, 4: "The edit", below; and fifty-six more,
   which the table of "The plates that were edited" names, and says "background removed" for each:
   the Australasian Shoveler, 265, the Common Chaffinch, 79,
   the Desert Wheatear, 380, the Northern Pintail, 486, the Northern Shoveler, 181, the Red
@@ -1347,7 +1347,7 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   White-Throated Kingfisher, 444; the Common Cuckoo and the Malleefowl,
   two of the seven named here; the Eurasian Tree Sparrow (117), the Eurasian Hoopoe (383),
   the Rock Pigeon (422), the Indian Paradise Flycatcher (463), the Rock Ptarmigan (492), the
-  Eurasian Skylark (551) and the Willow Warbler (572); the Bearded Reedling (362), the
+  Eurasian Skylark (551) and the Willow Warbler (572); the
   Bobolink (47), the Common Starling (92), the European Golden Plover (553), the Forest Owlet
   (388), the Pūkeko (327), the Rosy Starling (425) and the White Stork (242); the Common
   Swift (93), the Common
@@ -2075,7 +2075,6 @@ masks:
 | Rock Pigeon (422) | the cut kept ragged pieces of the painted scene left of the two birds, streaks of a pink sky and a block of sea beside the rock: they are taken away, and both birds stay on the rock they stand on | background removed |
 | Rock Ptarmigan (492) | a grey wash of mountains and a stretch of land wider than the birds stood behind the two birds, and the cut had taken the white bird's body for paper, drawing and all: the scene is taken away, both birds stand as their mask outlines them, so the white bird shows as the scan has it, and a soft patch of ground is kept under the feet | background removed, edges softened |
 | Willow Warbler (572) | a painted scene filled the block behind the bird, a stippled wash of far foliage with a lichened stump in it and ragged pieces of a yellow sky, and the cut had taken the white throat, breast and belly for paper: the scene is taken away, also where its stipple shows between two leaves, the bird stays on its oak twig with the leaves that grow from it, and its throat, breast and belly show as the scan has them; the white under the tail's base and three bristles at the bill are not in the picture | background removed |
-| Bearded Reedling (362) | the plate was kept as a block of painted reeds, water and a mud bank behind two birds on a hanging twig: the scene is taken away, both birds stay whole on the twig with its branch and leaves, and the female's white breast is back in the scan's own colour | background removed |
 | Bobolink (47) | the plate was kept as a block of painted meadow wash behind the bird on its grass stalk, with a bite of the cream back taken for paper: the wash is taken away, the bird stays whole on the stalk it holds and the cream of its back comes back from the scan | background removed |
 | Common Starling (92) | the plate was kept as a block of painted scene with a sky, a far town, a bridge and plants round the starling: the scene is taken away, the bird stays whole on its branch with the trunk, the dead twigs and the spray of leaves that grow from it | background removed |
 | European Golden Plover (553) | the plate was kept as a block of painted sky, dunes and grass with the sheet's printed fraction at its right edge: the scene and the fraction are taken away, the plover stays whole on a soft patch of earth under its feet, and its white band comes back from the scan | background removed, edges softened |
@@ -2476,7 +2475,7 @@ screen with one and a half device pixels to a CSS pixel or more.
 enlarged by an upscaler. 138 keep the card's picture: 9 because the scan has hardly more of the
 bird than the card's picture shows, and an enlarged picture of it did not pass the checks below,
 and 122 that were edited after the cut and have no larger picture of their edit
-(223 of the 345 plates that were edited after the cut have the larger picture of their edit: "An
+(222 of the 344 plates that were edited after the cut have the larger picture of their edit: "An
 edited plate has the larger picture of its edit", below).
 One had a larger picture that was taken out of the pack again when it was looked at (card 174: "The
 larger pictures that were looked at after their plates came in on the answer of 12 December 2026:
@@ -2525,9 +2524,9 @@ the card off.) Its size is the pack's
 rule, as for every plate (`PAGE_BOX`, a scale of 1 at the most, `WORTH`), and its quality is
 `quality()`'s. The record pins it under `large`, beside the `edit` and not in it.
 
-Of the 345 plates that were edited, 18 have a scan that gives no larger picture worth its file (cards
+Of the 344 plates that were edited, 18 have a scan that gives no larger picture worth its file (cards
 157, 219, 254, 310, 321, 448, 480, 492, 496, 523, 562, 574, 617, 658, 668, 684, 706 and 2007), and they keep the card's picture. A larger picture shows a
-fault of a mask's edge two to three times as large as the card does, so **each of the other 327 was
+fault of a mask's edge two to three times as large as the card does, so **each of the other 326 was
 looked at before it came into the pack**, by a reader who had not made it (a fresh run of a language
 model that was given the pictures and the questions and nothing else): the larger picture as a phone
 with three device pixels to a CSS pixel draws it, on the frame's white and on a dark ground, beside
@@ -2569,8 +2568,8 @@ wider (`WORTH`, 1.25) than the bird is in the card's picture.
 `test/plates-large.test.mjs` failed above that. The qualities were chosen for 40 MB when the pack was
 weighed and stay as they are; the bound is 45 MB since 17 December 2026 (answered on that day), and the
 test fails above that. Written at quality 80, as the card's pictures are,
-the 456 larger pictures that the scans' own pixels gave when this was weighed are 50.6 MB (eighteen
-plates came later, one hundred and seventeen were edited and lost theirs, two hundred and twenty-three edited plates
+the 456 larger pictures that the scans' own pixels gave when this was weighed are 50.6 MB (nineteen
+plates came later, one hundred and seventeen were edited and lost theirs, two hundred and twenty-two edited plates
 have the larger picture of their edit, and the pack has 580). Two ways lead under 40, fewer pixels or
 a lower quality, and at about the same bytes the lower quality is closer to the scan on a phone's
 screen. That was measured on the 23 plates whose scan has at least one and a half times the box:
@@ -2600,8 +2599,8 @@ colour than the card's picture is.
 
 45 and 70 is the pair that was taken, because it leaves room for later plates and for pictures an
 upscaler enlarges (below; sixteen such pictures, which the pack had for a time, added 1.1 MB);
-the pairs under 40 MB differ by little. With the eighteen plates that came later, without the cutter's
-pictures of the one hundred and seventeen that were edited after the cut, and with the two hundred and twenty-three larger
+the pairs under 40 MB differ by little. With the nineteen plates that came later, without the cutter's
+pictures of the one hundred and seventeen that were edited after the cut, and with the two hundred and twenty-two larger
 pictures of edited plates, the pack's larger pictures are 40.8 MB. At these qualities no picture of the 456 is
 farther from the scan in brightness than the card's picture is, and the 27 that are farther in
 colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
@@ -10958,6 +10957,31 @@ before, by two who each said yes, as the rule above asks.
   the wider scan where they were 378 by 473, so the larger picture of the card's page is 644 by 805
   pixels, where it was 378 by 473. The plate the card had is kept whole, with its picture and its
   larger picture, and `scripts/plates/swap-plate.py 175` brings it back.
+- **The Bearded Reedling (card 362): another picture.** The record is of another file of Wikimedia
+  Commons, "Aegithalus biarmicus - 1825-1834 - Print - Iconographia Zoologica - Special Collections
+  University of Amsterdam - UBA01 IZ16100191.tif", a print on a mount; the plate the card had is a
+  file of the first import. The file page and the rendition of 1,920 pixels were fetched on 11
+  December 2026, each once and by its own address. The credit is the new page's: its Artist field
+  names Paul Louis Oudart (1796–1860) and Godefroy Engelmann the Elder (1788–1839), each in a box
+  with life dates, the work is the collection its Notes field names, Iconographia Zoologica, the
+  date is the page's ("between 1825 and 1834"), and the scan is of the Special Collections of the
+  University of Amsterdam, by the page's category. The plate stands on the ground `artist`. The
+  caption printed under the picture is "La Mésange moustache, Parus biarmicus.", as two readings
+  of the scan give it alike. The page's fields give the sheet the old name "Aegithalus biarmicus",
+  which is also written by hand on the mount, and the new name "Panurus biarmicus", which is the
+  card's: the record quotes the field "New Latin name" and the page's category under `read.name`,
+  and the credit says which name the plate letters (a note `name-tie-page`), as the credits of
+  other prints of that collection do. The record is held to the rules of a file found later ("The
+  plates found by the bird's name", above): its file history lists one version, and it has a
+  `grade` and none of the survey's readings. The data stored in the file name a program, and the
+  page says nothing of a change: the record carries no note for that, as most records of that
+  collection carry none, and a look at the scan for a sign of a change found none. The cut is
+  from a box inside the mount (`cut.box`), and nothing was done after the cut: the plate has no
+  `edit`, where the plate the card had was edited. The larger picture of the card's page is 644 by
+  907 pixels of the scan's own. The plate the card had is kept whole, with its picture, its larger
+  picture and its two masks, and `scripts/plates/swap-plate.py 362` brings it back: the card is a
+  card of the first import again then, and its row of the table of the plates that were edited
+  comes back with it.
 
 ## The hand review
 
