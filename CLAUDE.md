@@ -19452,7 +19452,7 @@ listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds
 a plate for 718 of the 747 bird and hummingbird cards (96.1%).
 580 of the 718 plates have a larger picture for a card's page as well,
 in `assets/cards/birds-plates/large/<id>.webp`,
-40.7 MB,
+40.8 MB,
 which no list names and only that page asks for ("The larger picture" below).
 563 are files of Wikimedia Commons and 155 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 51 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
@@ -20710,7 +20710,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the folder's README,
   "The larger pictures that were looked at after their plates came in on the answer of 12 December 2026: cards 151, 174 and 220").
   The other 6 came into the pack after the larger pictures were made and have none yet (cards 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-  Together they are 40.7 MB, 70 kB a plate and 220 kB at the most.
+  Together they are 40.8 MB, 70 kB a plate and 220 kB at the most.
   - **It is the bird's box alone**,
     without the card-shaped canvas:
     the cutter's cut-out,
@@ -21330,10 +21330,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   of the one plate whose picture was made by 18 December;
   one file page on 12 December and one rendition on 12 December,
   of the one plate whose picture was made on 12 December;
-  one rendition on 11 December,
-  of the one better picture that took the place of the plate its card had,
-  whose other one file is of 4 December),
-  each once (the pictures of the first 396 were cut on 3 December from an earlier fetch of the same bytes,
+  two renditions on 11 December,
+  of the two better pictures that took the place of the plates their cards had,
+  whose other two files are of 4 December),
+  each once (the pictures of the first 395 were cut on 3 December from an earlier fetch of the same bytes,
   which the folder's README says and each record's hashes hold;
   those of the first 20 files found later were cut on 5 December from the files of the table,
   the American Bittern's,

@@ -2483,7 +2483,7 @@ larger pictures that were looked at after their plates came in on the answer of 
 cards 151, 174 and 220", below).
 The other 6 came into the pack after the larger pictures were made and have none yet (cards
 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-Together the larger pictures are 40.7 MB (the card's pictures are 18.9 MB); the mean is 70 kB and
+Together the larger pictures are 40.8 MB (the card's pictures are 18.9 MB); the mean is 70 kB and
 the largest 220 kB. A visitor is sent one only on the page of its bird.
 
 **What the file is.** The bird's box alone: the cut-out `cut-plate.py` makes for the card, from the
@@ -2602,7 +2602,7 @@ colour than the card's picture is.
 upscaler enlarges (below; sixteen such pictures, which the pack had for a time, added 1.1 MB);
 the pairs under 40 MB differ by little. With the eighteen plates that came later, without the cutter's
 pictures of the one hundred and seventeen that were edited after the cut, and with the two hundred and twenty-three larger
-pictures of edited plates, the pack's larger pictures are 40.7 MB. At these qualities no picture of the 456 is
+pictures of edited plates, the pack's larger pictures are 40.8 MB. At these qualities no picture of the 456 is
 farther from the scan in brightness than the card's picture is, and the 27 that are farther in
 colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
 is the second row: 7.22 where the pack has 7.80, and at two device pixels 4.95 where it has 5.71.
@@ -10947,6 +10947,17 @@ before, by two who each said yes, as the rule above asks.
   where it was 384 by 547, so the larger picture of the card's page is 644 by 930 pixels of the
   scan's own, where it was 384 by 547. The plate the card had is kept whole, with its picture and
   its larger picture, and `scripts/plates/swap-plate.py 153` brings it back.
+- **The Northern Cardinal (card 175): a better scan of the same plate.** The record is of the same
+  file of Wikimedia Commons as before, "159 Cardinal Grosbeak.jpg", fetched 1,920 pixels wide where
+  the plate the card had was cut from the rendition of 960 pixels. The file page is the row it was,
+  fetched on 4 December 2026, and the wider rendition was fetched on 11 December 2026, once and by
+  its own address. The credit is that page's, word for word what it was: the record differs from
+  the line the card had in the rendition's address and sum, in the picture and in the larger
+  picture, and in nothing else. The cut has no settings, and nothing was done after the cut: the
+  plate has no `edit`, as the plate the card had has none. The two birds are 757 by 946 pixels in
+  the wider scan where they were 378 by 473, so the larger picture of the card's page is 644 by 805
+  pixels, where it was 378 by 473. The plate the card had is kept whole, with its picture and its
+  larger picture, and `scripts/plates/swap-plate.py 175` brings it back.
 
 ## The hand review
 
