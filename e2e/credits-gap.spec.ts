@@ -548,6 +548,12 @@ for (let first = 0; first < MAPS_ALONE.length; first += MAPS_A_TEST) {
 // is opened in every language of the site on a screen 320px wide, where a credit is narrowest, and has to leave two
 // of its lines free in the room: one is the line that a visitor's browser was measured to set more, and the other is
 // the line that the room has to spare over the tallest credit.
+//
+// The limit of this test: that credit is found by a stand-in for its height. mostFirst() ranks the credits by the
+// letters of their entries in the file of credits, their addresses left out, and not by how tall they are on the
+// page, which no file says. A credit that is taller on the page and shorter in that file is not opened here: it is
+// held by e2e/bird-side.spec.ts, to half a pixel in the browser of these tests, and by the rule that a plate import
+// which brings a longer credit measures it in both browsers.
 const SAYS_THE_MOST = mostFirst(BIRDS)[0]
 const LANGUAGES: string[] = (JSON.parse(repo('i18n/languages.json')) as { code: string }[]).map(language => language.code)
 const LANGUAGES_A_TEST = 6

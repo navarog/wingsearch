@@ -10,6 +10,8 @@
 // - That command does what its first lines say, on copies in a folder of temporary files: it names
 //   each kind of fault, mends what it can know, stops at what it cannot, takes a new list, and
 //   prints the number of cards that carry the sign.
+// - Every bird's and every hummingbird's card has a plate, stands on the list, or has a record of
+//   the plates that is held back: a card with none of the three is named.
 // - The list travels in the bundle: the app imports it, nothing fetches it, and no build copies it
 //   as a file. Only a spec can try another list.
 // - The sign is a link of its own, drawn by a bird's page and by nothing else: not by the list,
@@ -78,6 +80,51 @@ test('the number of cards that carry the sign is the cards of the list that have
   const run = spawnSync('node', [SCRIPT, '--count'], { cwd: root, encoding: 'utf8' })
   assert.equal(run.status, 0, run.stderr)
   assert.equal(run.stdout, `${counted}\n`, '`--count` prints the number and nothing else')
+})
+
+// ---- every card: a plate, the sign, or a record that is held back ----
+
+// The list is in order with any card left off it, so nothing above sees a card that the site shows
+// as a silhouette with no sign under it: a bird without a plate that no list names. This holds the
+// pack as a whole. Every bird's and every hummingbird's card of the card data has a historical
+// plate (an entry of the packs' index), or stands on the list, or has a record of the plates that
+// is held back (a line under "held" of the plates' hand review).
+//
+// Its limit: a card whose plate is held back and which is not on the list passes. A plate leaves
+// the site by one line under "held", and this asks for no second step. Such a card shows its
+// silhouette without the sign until its plate comes back or a new list names it.
+//
+// It reads the card data, the packs' index, the list and the hand review, and no build. It holds no
+// number and names no card.
+const HELD = 'scripts/plates/decisions.json'
+const CARDS = ['src/assets/data/master.json', 'src/assets/data/hummingbirds.json']
+/** The cards with none of the three, each as the message names it. */
+const withNone = (cards, plates, listed, held) => cards
+  .filter(card => !plates.has(card.id) && !listed.has(card.id) && !held.has(card.id))
+  .map(card => `card ${card.id} (${card['Common name']})`)
+
+test('every bird and hummingbird card has a plate, stands on the list, or has a record that is held back', () => {
+  const cards = CARDS.flatMap(file => JSON.parse(read(file))).filter(card => ['Bird', 'Hummingbird'].includes(card.CardType))
+  const plates = new Set(Object.keys(JSON.parse(read('src/assets/data/extra-assets.json')).plates).map(Number))
+  const listed = new Set(JSON.parse(read(LIST)).ids)
+  const held = new Set(Object.keys(JSON.parse(read(HELD)).held).filter(id => /^\d+$/.test(id)).map(Number))
+
+  assert.ok(cards.length > 0 && plates.size > 0 && listed.size > 0, 'the card data, the packs\' index and the list each hold a card')
+  assert.deepEqual(withNone(cards, plates, listed, held), [],
+    `a card has no historical plate, does not stand on the list (${LIST}) and has no record that is held back (${HELD}, under "held"): `
+    + 'its page shows a silhouette with no sign under it. A plate brings such a card in; so does a new list that names it: '
+    + `\`${COMMAND} <list.tsv>\`.`)
+
+  // And the rule can fail. A card of the list that has no plate and no record that is held back, taken off the list:
+  const onlyListed = cards.find(card => listed.has(card.id) && !plates.has(card.id) && !held.has(card.id))
+  assert.ok(onlyListed, 'a card that the list alone holds')
+  assert.deepEqual(withNone(cards, plates, new Set([...listed].filter(id => id !== onlyListed.id)), held),
+    [`card ${onlyListed.id} (${onlyListed['Common name']})`])
+  // and a card with a plate that is not on the list and has no record that is held back, without its plate.
+  const onlyPlate = cards.find(card => plates.has(card.id) && !listed.has(card.id) && !held.has(card.id))
+  assert.ok(onlyPlate, 'a card that its plate alone holds')
+  assert.deepEqual(withNone(cards, new Set([...plates].filter(id => id !== onlyPlate.id)), listed, held),
+    [`card ${onlyPlate.id} (${onlyPlate['Common name']})`])
 })
 
 // ---- the check, on lists with one fault each ----

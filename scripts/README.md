@@ -479,6 +479,10 @@ was made again: without the cards that have a plate, and with an entry whose nam
 card's now moved to that card. `--check` writes nothing and names each fault, and `--count`
 prints how many cards carry the sign. Plain Node, no package, no request;
 `test/art-wanted.test.mjs` runs it on the committed list and on changed copies.
+The same test holds every bird's and every hummingbird's card to one of three, a historical plate,
+a place on the list or a record of the plates that is held back, names each card that has none, and
+lets a card pass whose plate is held back and which is not on the list: such a card shows its
+silhouette without the sign until its plate comes back or a new list names it.
 
 `add-strings.py` is the one change the sign makes to the translation workbooks, as a script that
 can be run again on a newer `master`: it adds the sign's words, which it reads from
