@@ -20009,6 +20009,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The test keeps the line the card had in the first import,
   proves with it that the 403 plates of that import gave the hash the test held before,
   and holds the new record to the rules of a file found later.
+  A better picture that took the place of the plate a card had is counted in neither number while it is in the pack (see "A card can have two plates", below).
+  Where it is a better scan of the same plate, its card is a card of the first import still.
+  Where it is another picture, it is held to the rules of a file found later, and it is no file that was found for a bird without a plate.
   **A plate of the first import can leave the pack and leave no record** (answered on 16 December 2026).
   Until then the test said of every plate that left the first import's list that it still has a record, of the print it left for.
   Where the file of a card's record stays out and no other print of the bird is brought in, the record can be taken out, with its line under `held` and its rows of the fetch table.
@@ -21326,8 +21329,11 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   one file page on 11 December and one rendition on 9 December,
   of the one plate whose picture was made by 18 December;
   one file page on 12 December and one rendition on 12 December,
-  of the one plate whose picture was made on 12 December),
-  each once (the pictures of the first 397 were cut on 3 December from an earlier fetch of the same bytes,
+  of the one plate whose picture was made on 12 December;
+  one rendition on 11 December,
+  of the one better picture that took the place of the plate its card had,
+  whose other one file is of 4 December),
+  each once (the pictures of the first 396 were cut on 3 December from an earlier fetch of the same bytes,
   which the folder's README says and each record's hashes hold;
   those of the first 20 files found later were cut on 5 December from the files of the table,
   the American Bittern's,

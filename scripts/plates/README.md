@@ -2607,7 +2607,7 @@ farther from the scan in brightness than the card's picture is, and the 27 that 
 colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
 is the second row: 7.22 where the pack has 7.80, and at two device pixels 4.95 where it has 5.71.
 
-**When the 45 MB are full.** A larger picture is about 70 kB, so the pack has room for about sixty-two more.
+**When the 45 MB are full.** A larger picture is about 70 kB, so the pack has room for about sixty-one more.
 A plate needs no larger picture: without one its page draws the card's picture, as every page did
 before. So when a new plate's larger picture would take the pack past 45 MB, leave it out (no
 `--large`, no `large` in the record) until the bound is raised or the qualities are lowered for
@@ -10927,6 +10927,26 @@ scripts/plates/swap-plate.py <card id> --check    # writes nothing: says which p
   is the kept one: the import's rules hold it then, and nothing else does. And the command carries
   no row of the list of painted scenes (`scenes` in `decisions.json`) and no line under `held`:
   it stops at a card that has either.
+
+### The cards whose plate gave way to a better picture
+
+Which cards get a better picture was answered on 11 December 2026. Each is told here once its
+better picture is in the pack, in the order in which they came in: which file its record is of
+now, when its two files were fetched, whose words its credit has, what was done after the cut, and
+how the plate the card had comes back. The two pictures of each were looked at side by side
+before, by two who each said yes, as the rule above asks.
+
+- **The House Wren (card 153): a better scan of the same plate.** The record is of the same file
+  of Wikimedia Commons as before, "179 Wood Wren.jpg", fetched 1,920 pixels wide where the plate
+  the card had was cut from the rendition of 960 pixels. The file page is the row it was, fetched
+  on 4 December 2026, and the wider rendition was fetched on 11 December 2026, once and by its own
+  address. The credit is that page's, word for word what it was: the record differs from the line
+  the card had in the rendition's address and sum, in the picture and in the larger picture, and
+  in nothing else. The cut has no settings, and nothing was done after the cut: the plate has no
+  `edit`, as the plate the card had has none. The bird is 780 by 1,127 pixels in the wider scan
+  where it was 384 by 547, so the larger picture of the card's page is 644 by 930 pixels of the
+  scan's own, where it was 384 by 547. The plate the card had is kept whole, with its picture and
+  its larger picture, and `scripts/plates/swap-plate.py 153` brings it back.
 
 ## The hand review
 

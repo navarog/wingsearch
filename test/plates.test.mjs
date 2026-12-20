@@ -656,8 +656,8 @@ const GROUNDS = ['artist', 'before-1870', 'us-before-1929', 'old-publication', '
 // of the plate the card had, and the plate the card had is kept whole under "replaced" in the records' file, with its
 // files in scripts/plates/replaced/, so that scripts/plates/swap-plate.py <id> can exchange the two, there and back.
 // Such a card is in one of two states, and every test of this file holds in both. TWO_PLATES is the typed place: for
-// each such card the kind of its better picture, and the SHA-256 of the line the card had under "plates" on the day it
-// gave way. Which of the two plates is in the pack is read from the records and typed nowhere: the line of that
+// each such card the kind of its better picture, the SHA-256 of the line the card had under "plates" on the day it
+// gave way, and the two rows the fetch table has of its better picture, each with its day. Which of the two plates is in the pack is read from the records and typed nowhere: the line of that
 // SHA-256 stands under "plates" or is the kept record, and the other plate is the other of the two.
 //
 // A better picture is of one of two kinds. A better scan of the same plate is the same file of Wikimedia Commons,
@@ -668,7 +668,9 @@ const GROUNDS = ['artist', 'before-1870', 'us-before-1929', 'old-publication', '
 // import again. Either way the first import's hash and numbers are proved with the plate the card had in its place.
 const BETTER_SCAN = 'a better scan of the same plate'
 const ANOTHER_PICTURE = 'another picture'
-const TWO_PLATES = {}
+const TWO_PLATES = {
+    153: { kind: BETTER_SCAN, had: '9028a8a500cbc64c766328c120b7cf872298671b5f68ec3574fe3a94ce6bd26e', files: ['2026-12-04: House Wren, page', '2026-12-11: House Wren, rendition'] },
+}
 const HAD = 'the plate the card had'
 const BETTER = 'the better picture'
 
@@ -753,6 +755,10 @@ const FIRST_IMPORT_LIST = `3 6 7 8 9 10 11 12 13 14 15 17 18 21 22 23 24 25 26 2
 // The plates of the first import as the pack has them now: the typed list, less the cards whose plate is another picture
 // while that picture is in the pack.
 const FIRST_IMPORT = FIRST_IMPORT_LIST.filter(id => !(TWO_PLATES[id]?.kind === ANOTHER_PICTURE && !hadIsInThePack(id)))
+// The cards whose better picture is in the pack now. A typed list of plates further down that names such a card is
+// read without it while the better picture is in the pack: the plate that the list tells of is the kept one then.
+const BETTER_IN = Object.keys(TWO_PLATES).filter(id => !hadIsInThePack(id))
+const withThePlateItHad = id => !BETTER_IN.includes(id)
 // The typed list with the plate each card had from the first import: the record of the pack, or the plate the card had.
 const firstImportOf = (typed = TWO_PLATES, lines = theRecords) =>
     FIRST_IMPORT_LIST.map(id => [id, id in typed ? plateTheCardHad(id, typed, lines) : JSON.parse(lines.plates[id] ?? 'null')])
@@ -986,11 +992,12 @@ test('the plates of the first import are the files and the pictures the first im
         scan: { ...had.scan, file: 'Another made-up print.jpg', page: `${had.source.page}_(another_print)`, original: `${had.scan.original}?another` },
         picture: { bytes: had.picture.bytes + 1, sha256: 'a made-up sum' },
     })
-    const betterIn = better => ({ plates: { ...theRecords.plates, [card]: better }, kept: { [card]: { holds: HAD, record: hadLine } } })
-    const hadIn = better => ({ plates: theRecords.plates, kept: { [card]: { holds: BETTER, record: better } } })
+    const betterIn = better => ({ plates: { ...theRecords.plates, [card]: better }, kept: { ...theRecords.kept, [card]: { holds: HAD, record: hadLine } } })
+    const hadIn = better => ({ plates: theRecords.plates, kept: { ...theRecords.kept, [card]: { holds: BETTER, record: better } } })
+    const keptAs = (lines, entry) => ({ ...lines, kept: { ...lines.kept, [card]: entry } })
     const hashOf = (typed, lines) => sha256(onePerLine(firstImportOf(typed, lines).map(([id, plate]) => [id, firstImportLine(plate)])))
     for (const [kind, better] of [[BETTER_SCAN, betterScan], [ANOTHER_PICTURE, anotherPicture]]) {
-        const typed = { [card]: { kind, had: sha256(hadLine) } }
+        const typed = { ...TWO_PLATES, [card]: { kind, had: sha256(hadLine) } }
         for (const lines of [betterIn(better), hadIn(better)]) {
             assert.deepEqual(twoPlatesProblems(typed, lines), [], kind)
             assert.equal(hashOf(typed, lines), FIRST_IMPORT_KEPT_SHA256, `${kind}: with the plate the card had in its place the list is the first import's`)
@@ -1001,30 +1008,30 @@ test('the plates of the first import are the files and the pictures the first im
         // a kept record whose line was changed in one value: neither line is the line the card had
         const changed = hadLine.replace(`"grade": "${had.grade}"`, `"grade": "${had.grade === 'good' ? 'usable' : 'good'}"`)
         assert.notEqual(changed, hadLine)
-        assert.deepEqual(twoPlatesProblems(typed, { ...betterIn(better), kept: { [card]: { holds: HAD, record: changed } } }),
+        assert.deepEqual(twoPlatesProblems(typed, keptAs(betterIn(better), { holds: HAD, record: changed })),
             [`${card}: neither the card's line under "plates" nor its kept record is the line the card had (SHA-256 ${sha256(hadLine)}): a value of a record was changed, or the two are one plate`])
         // and with the changed line's own sum typed in its place the first import's hash is another
-        assert.notEqual(hashOf({ [card]: { kind, had: sha256(changed) } }, { ...betterIn(better), kept: { [card]: { holds: HAD, record: changed } } }), FIRST_IMPORT_KEPT_SHA256)
+        assert.notEqual(hashOf({ ...TWO_PLATES, [card]: { kind, had: sha256(changed) } }, keptAs(betterIn(better), { holds: HAD, record: changed })), FIRST_IMPORT_KEPT_SHA256)
         // a kept entry that says the wrong plate
-        assert.deepEqual(twoPlatesProblems(typed, { ...betterIn(better), kept: { [card]: { holds: BETTER, record: hadLine } } }),
+        assert.deepEqual(twoPlatesProblems(typed, keptAs(betterIn(better), { holds: BETTER, record: hadLine })),
             [`${card}: the kept entry says that it holds ${BETTER}, and it holds ${HAD}`])
-        assert.deepEqual(twoPlatesProblems(typed, { ...hadIn(better), kept: { [card]: { holds: HAD, record: better } } }),
+        assert.deepEqual(twoPlatesProblems(typed, keptAs(hadIn(better), { holds: HAD, record: better })),
             [`${card}: the kept entry says that it holds ${HAD}, and it holds ${BETTER}`])
         // the plate the card had on both sides, and a card without a kept plate
-        assert.match(twoPlatesProblems(typed, { plates: theRecords.plates, kept: { [card]: { holds: BETTER, record: hadLine } } }).join('\n'), /both the card's line under "plates" and its kept record are the line the card had/)
+        assert.match(twoPlatesProblems(typed, keptAs(theRecords, { holds: BETTER, record: hadLine })).join('\n'), /both the card's line under "plates" and its kept record are the line the card had/)
         assert.deepEqual(twoPlatesProblems(typed, theRecords), [`${card}: a card with two plates has no plate kept under "replaced"`])
         // a plate that is kept for a card that is not on the list
-        assert.deepEqual(twoPlatesProblems({}, betterIn(better)),
+        assert.deepEqual(twoPlatesProblems(TWO_PLATES, betterIn(better)),
             [`${card}: a plate is kept for the card under "replaced", and the card is not on the list of the cards with two plates (TWO_PLATES)`])
     }
     // each kind is held to what it says: a better scan is the same file, another picture is another
-    assert.deepEqual(twoPlatesProblems({ [card]: { kind: BETTER_SCAN, had: sha256(hadLine) } }, betterIn(anotherPicture)),
+    assert.deepEqual(twoPlatesProblems({ ...TWO_PLATES, [card]: { kind: BETTER_SCAN, had: sha256(hadLine) } }, betterIn(anotherPicture)),
         [`${card}: a better scan of the same plate, and it differs from the plate the card had in more than its picture: file, page, original`])
-    assert.deepEqual(twoPlatesProblems({ [card]: { kind: ANOTHER_PICTURE, had: sha256(hadLine) } }, betterIn(betterScan)),
+    assert.deepEqual(twoPlatesProblems({ ...TWO_PLATES, [card]: { kind: ANOTHER_PICTURE, had: sha256(hadLine) } }, betterIn(betterScan)),
         [`${card}: another picture, and it is of the file the card had (${had.scan.file})`])
-    assert.deepEqual(twoPlatesProblems({ [card]: { kind: ANOTHER_PICTURE, had: sha256(hadLine) } }, betterIn(line({ ...JSON.parse(anotherPicture), picture: had.picture }))),
+    assert.deepEqual(twoPlatesProblems({ ...TWO_PLATES, [card]: { kind: ANOTHER_PICTURE, had: sha256(hadLine) } }, betterIn(line({ ...JSON.parse(anotherPicture), picture: had.picture }))),
         [`${card}: the better picture is the picture the card had`])
-    assert.deepEqual(twoPlatesProblems({ [card]: { kind: 'a third kind', had: sha256(hadLine) } }, betterIn(betterScan)), [`${card}: "a third kind" is no kind of a better picture`])
+    assert.deepEqual(twoPlatesProblems({ ...TWO_PLATES, [card]: { kind: 'a third kind', had: sha256(hadLine) } }, betterIn(betterScan)), [`${card}: "a third kind" is no kind of a better picture`])
 })
 
 // ---- The plates found by the bird's name ----------------------------------------------------------
@@ -1151,7 +1158,7 @@ const olderNameProblems = (id, plate, ofThePage, line, entries) => {
 // American Bittern's wider scan on 6 Dec): the test of the typed numbers holds the project notes to it.
 const CUT_ON_7_DECEMBER = ['173', '326', '413', '418', '443', '528', '546', '564', '599', '615', '634', '639', '642', '681', '690']
 // And those whose pictures were cut on 9 Dec 2026, the day their plates came into the pack.
-const CUT_ON_9_DECEMBER = ['323', '381', '405', '410', '419', '447', '452', '459', '515', '616', '630', '633', '638', '658', '689', '702']
+const CUT_ON_9_DECEMBER = ['323', '381', '405', '410', '419', '447', '452', '459', '515', '616', '630', '633', '638', '658', '689', '702'].filter(withThePlateItHad)
 // And the files whose pictures were cut on 10 Dec 2026 and whose rows name a fault that stays in the folder's README: they are held with the
 // files found by the bird's name, their file pages are of 9 Dec 2026, and the rows the fetch table has of them are held one by
 // one in the test of the typed numbers.
@@ -17960,6 +17967,22 @@ const noRightsYearProblems = (id, plate) => {
         : [`${id}: the source states no rights, and the plate itself bears a later year (${later.join(', ')}) than the year of its ground, which the record of its scanned volume gives`]
 }
 
+// What the notes' sentence on the days of the fetch says of the better pictures that are in the pack: how many of their
+// files are of which day, a day a part, and how many are of the first day. `rows` are their rows of the fetch table.
+const betterPicturesClause = (rows, count) => {
+    if (count === 0) return ''
+    const counted = (n, one, many) => `${IN_WORDS[n]} ${n === 1 ? one : many}`
+    const days = [...new Set(rows.map(row => row.log_time_utc.slice(8, 10)))].filter(day => day !== '04').sort()
+    const parts = days.map(day => ['page', 'rendition']
+        .map(what => [rows.filter(row => row.what === what && row.log_time_utc.slice(8, 10) === day).length, what])
+        .filter(([n]) => n > 0)
+        .map(([n, what]) => `${what === 'page' ? counted(n, 'file page', 'file pages') : counted(n, 'rendition', 'renditions')} on ${Number(day)} December`)
+        .join(' and '))
+    const first = rows.filter(row => row.log_time_utc.slice(8, 10) === '04').length
+    return `; ${parts.join(', ')}, of the ${counted(count, 'better picture', 'better pictures')} that took the place of the ${count === 1 ? 'plate its card' : 'plates their cards'} had`
+        + (first ? `, whose other ${counted(first, 'file is', 'files are')} of 4 December` : '')
+}
+
 test('the numbers the READMEs and the project notes give for the pack are the records\' numbers', () => {
     const hummingbirds = Object.keys(plates).filter(id => Number(id) >= 2000).length
     const total = Object.keys(plates).length
@@ -18093,8 +18116,10 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     // The files that were found later by the bird's name, for birds that had no plate: every file of Wikimedia Commons
     // outside the first import but one, the wider scan of a plate that was in it (the American Bittern's), which is
     // held to the same rules and was cut a day later.
-    const forBirdsWithoutAPlate = foundByName.filter(id => id !== WIDER_SCAN)
-    assert.equal(forBirdsWithoutAPlate.length, foundByName.length - 1, 'the wider scan of a plate of the first import has no record of a file of Wikimedia Commons')
+    // A better picture that is in the pack was found for a bird that had a plate, as the wider scan was: it is none of these.
+    const forBirdsWithoutAPlate = foundByName.filter(id => id !== WIDER_SCAN && withThePlateItHad(id))
+    assert.equal(forBirdsWithoutAPlate.length, foundByName.length - 1 - foundByName.filter(id => BETTER_IN.includes(id)).length,
+        'the wider scan of a plate of the first import has no record of a file of Wikimedia Commons')
     // The pictures of the first nineteen of them were cut on 5 Dec 2026. The files that came after them, for plates
     // that enter the pack edited after the cut or are held back from the start, were cut on 7 Dec: no field of a
     // record holds the day of its cut, so those are named above, and a file that is added later is added to that list
@@ -18154,7 +18179,14 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     const cutOn5December = difference(forBirdsWithoutAPlate, [...CUT_ON_7_DECEMBER, ...CUT_ON_9_DECEMBER, ...CUT_ON_10_DECEMBER, ...CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT, ...EDITED_ON_11_AND_12_DECEMBER, ...CUT_ON_11_DECEMBER, ...CUT_ON_12_DECEMBER_FROM_CARD_465, ...CUT_ON_10_DECEMBER_CARDS_354_562_649, ...EDITED_ON_12_DECEMBER, ...CUT_ON_12_DECEMBER_CARD_37, ...CUT_ON_12_DECEMBER_FROM_CARD_60, ...CUT_ON_12_DECEMBER_CARDS_455, ...CUT_ON_12_DECEMBER_CARDS_610_677, ...CUT_ON_12_DECEMBER_CARDS_230_499, ...CUT_BY_12_DECEMBER_CARDS_39, ...CUT_ON_12_DECEMBER_CARDS_38, ...CUT_ON_12_DECEMBER_CARDS_250, ...CUT_ON_12_DECEMBER_CARDS_420_421_469, ...CUT_ON_12_DECEMBER_CARDS_403_407_414_427, ...CUT_ON_12_DECEMBER_CARDS_285_329_342, ...CAME_ON_13_DECEMBER, ...CUT_BY_12_DECEMBER_CARDS_208, ...CUT_BY_12_DECEMBER_CARDS_210, ...CUT_ON_12_DECEMBER_CARDS_222, ...CUT_ON_12_DECEMBER_CARDS_299_523, ...CUT_ON_12_DECEMBER_CARDS_406_674_655, ...CUT_BY_12_DECEMBER_CARDS_61, ...CUT_ON_12_DECEMBER_CARDS_372_433_628_637_640_643_661_676_686_705_2001_2007, ...CUT_BY_13_DECEMBER_CARDS_301_307_537, ...CUT_BY_14_DECEMBER_CARDS_699_697_408_458_460, ...CUT_BY_14_DECEMBER_CARDS_404, ...CUT_BY_14_DECEMBER_CARDS_2005, ...CUT_BY_14_DECEMBER_CARDS_647, ...CUT_BY_14_DECEMBER_CARDS_620, ...CUT_BY_14_DECEMBER_CARDS_481, ...CUT_BY_14_DECEMBER_CARDS_490, ...CUT_ON_15_DECEMBER_CARDS_445, ...CUT_BY_15_DECEMBER, ...CUT_ON_15_DECEMBER_CARDS_315, ...CUT_BY_12_DECEMBER_CARDS_629, ...MADE_BY_15_DECEMBER_CARD_356, ...MADE_ON_15_DECEMBER_CARD_409, ...CUT_BY_16_DECEMBER_CARDS_226, ...MADE_BY_17_DECEMBER_CARD_621, ...MADE_BY_17_DECEMBER_CARD_66, ...MADE_BY_12_DECEMBER_CARD_171, ...MADE_BY_12_DECEMBER_CARD_286, ...MADE_BY_17_DECEMBER_CARD_495, ...MADE_BY_17_DECEMBER_CARD_293, ...MADE_BY_15_DECEMBER_CARD_543, ...MADE_BY_18_DECEMBER_CARD_707, ...MADE_ON_12_DECEMBER_CARD_617])
     // The files of Wikimedia Commons, renditions and file pages, that the table has of another day than the first.
     const commonsFiles = table.filter(row => ['rendition', 'page'].includes(row.what) && /^https:\/\/(commons|upload)\.wikimedia\.org\//.test(row.address))
-    const fetchedLater = commonsFiles.filter(row => !MADE_ON_12_DECEMBER_CARD_617.includes(row.card_id) && !MADE_BY_18_DECEMBER_CARD_707.includes(row.card_id) && !MADE_BY_15_DECEMBER_CARD_543.includes(row.card_id) && !MADE_BY_17_DECEMBER_CARD_293.includes(row.card_id) && !MADE_BY_17_DECEMBER_CARD_495.includes(row.card_id) && !MADE_BY_12_DECEMBER_CARD_286.includes(row.card_id) && !MADE_BY_12_DECEMBER_CARD_171.includes(row.card_id) && !MADE_BY_17_DECEMBER_CARD_66.includes(row.card_id) && !MADE_BY_17_DECEMBER_CARD_621.includes(row.card_id) && !CUT_BY_16_DECEMBER_CARDS_226.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_629.includes(row.card_id) && (!CUT_BY_15_DECEMBER.includes(row.card_id) && !CUT_ON_15_DECEMBER_CARDS_315.includes(row.card_id) && !MADE_BY_15_DECEMBER_CARD_356.includes(row.card_id) && !MADE_ON_15_DECEMBER_CARD_409.includes(row.card_id) && !CUT_ON_15_DECEMBER_CARDS_445.includes(row.card_id) && !CUT_BY_14_DECEMBER_CARDS_490.includes(row.card_id) && (!CUT_BY_14_DECEMBER_CARDS_481.includes(row.card_id) && !CUT_BY_14_DECEMBER_CARDS_620.includes(row.card_id) && !CUT_BY_14_DECEMBER_CARDS_647.includes(row.card_id) && !CUT_BY_14_DECEMBER_CARDS_2005.includes(row.card_id) && (!CUT_BY_14_DECEMBER_CARDS_404.includes(row.card_id) && (!CUT_BY_14_DECEMBER_CARDS_699_697_408_458_460.includes(row.card_id) && !CUT_BY_13_DECEMBER_CARDS_301_307_537.includes(row.card_id) && !CUT_ON_12_DECEMBER_CARDS_372_433_628_637_640_643_661_676_686_705_2001_2007.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_61.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_406_674_655.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_299_523.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_222.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_210.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_208.includes(row.card_id) && (!CAME_ON_13_DECEMBER.includes(row.card_id) && !CUT_ON_12_DECEMBER_CARDS_285_329_342.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_403_407_414_427.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_420_421_469.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_250.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_38.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_39.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_230_499.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_610_677.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_455.includes(row.card_id) && (!CUT_ON_12_DECEMBER_FROM_CARD_60.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARD_37.includes(row.card_id) && (!CUT_ON_10_DECEMBER_CARDS_354_562_649.includes(row.card_id) && (!CUT_ON_12_DECEMBER_FROM_CARD_465.includes(row.card_id) && (!CUT_ON_11_DECEMBER.includes(row.card_id) && (!CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.includes(row.card_id) && (!row.log_time_utc.startsWith('2026-12-04T')) && !EDITED_ON_11_AND_12_DECEMBER.includes(row.card_id)))) && !EDITED_ON_12_DECEMBER.includes(row.card_id)))))))))))))))))))))))))
+    // The files of the better pictures that are in the pack (TWO_PLATES, above) are held here, each row with its day, and are
+    // left out of the rows below: a better scan of the same plate has the file page the card's plate had and a rendition of a
+    // later day, and another picture has two rows of its own.
+    const fetchedForBetterPictures = commonsFiles.filter(row => BETTER_IN.includes(row.card_id))
+    assert.deepEqual(fetchedForBetterPictures.map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`).sort(),
+        BETTER_IN.flatMap(id => TWO_PLATES[id].files).sort(),
+        'the files of the better pictures that are in the pack: these are the rows the fetch table has of them, each with its day')
+    const fetchedLater = commonsFiles.filter(row => withThePlateItHad(row.card_id) && !MADE_ON_12_DECEMBER_CARD_617.includes(row.card_id) && !MADE_BY_18_DECEMBER_CARD_707.includes(row.card_id) && !MADE_BY_15_DECEMBER_CARD_543.includes(row.card_id) && !MADE_BY_17_DECEMBER_CARD_293.includes(row.card_id) && !MADE_BY_17_DECEMBER_CARD_495.includes(row.card_id) && !MADE_BY_12_DECEMBER_CARD_286.includes(row.card_id) && !MADE_BY_12_DECEMBER_CARD_171.includes(row.card_id) && !MADE_BY_17_DECEMBER_CARD_66.includes(row.card_id) && !MADE_BY_17_DECEMBER_CARD_621.includes(row.card_id) && !CUT_BY_16_DECEMBER_CARDS_226.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_629.includes(row.card_id) && (!CUT_BY_15_DECEMBER.includes(row.card_id) && !CUT_ON_15_DECEMBER_CARDS_315.includes(row.card_id) && !MADE_BY_15_DECEMBER_CARD_356.includes(row.card_id) && !MADE_ON_15_DECEMBER_CARD_409.includes(row.card_id) && !CUT_ON_15_DECEMBER_CARDS_445.includes(row.card_id) && !CUT_BY_14_DECEMBER_CARDS_490.includes(row.card_id) && (!CUT_BY_14_DECEMBER_CARDS_481.includes(row.card_id) && !CUT_BY_14_DECEMBER_CARDS_620.includes(row.card_id) && !CUT_BY_14_DECEMBER_CARDS_647.includes(row.card_id) && !CUT_BY_14_DECEMBER_CARDS_2005.includes(row.card_id) && (!CUT_BY_14_DECEMBER_CARDS_404.includes(row.card_id) && (!CUT_BY_14_DECEMBER_CARDS_699_697_408_458_460.includes(row.card_id) && !CUT_BY_13_DECEMBER_CARDS_301_307_537.includes(row.card_id) && !CUT_ON_12_DECEMBER_CARDS_372_433_628_637_640_643_661_676_686_705_2001_2007.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_61.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_406_674_655.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_299_523.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_222.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_210.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_208.includes(row.card_id) && (!CAME_ON_13_DECEMBER.includes(row.card_id) && !CUT_ON_12_DECEMBER_CARDS_285_329_342.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_403_407_414_427.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_420_421_469.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_250.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_38.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_39.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_230_499.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_610_677.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_455.includes(row.card_id) && (!CUT_ON_12_DECEMBER_FROM_CARD_60.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARD_37.includes(row.card_id) && (!CUT_ON_10_DECEMBER_CARDS_354_562_649.includes(row.card_id) && (!CUT_ON_12_DECEMBER_FROM_CARD_465.includes(row.card_id) && (!CUT_ON_11_DECEMBER.includes(row.card_id) && (!CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.includes(row.card_id) && (!row.log_time_utc.startsWith('2026-12-04T')) && !EDITED_ON_11_AND_12_DECEMBER.includes(row.card_id)))) && !EDITED_ON_12_DECEMBER.includes(row.card_id)))))))))))))))))))))))))
     // The files of the plates whose pictures were cut by 16 Dec 2026 are held here, each row with its day, and are left out of the
     // rows above: their file pages are of 9 Dec 2026, and a rendition is of that day or of the day this list gives.
     const fetchedForCards226 = commonsFiles.filter(row => CUT_BY_16_DECEMBER_CARDS_226.includes(row.card_id))
@@ -18711,7 +18743,7 @@ test('the numbers the READMEs and the project notes give for the pack are the re
             + ', and those of the (\\w+) files? that follows? by 15 December'
             + ', and those of the (\\w+) files? that follows? by 18 December'
             + ', and those of the (\\w+) files? that follows? on 12 December\\)'),
-            [FIRST_IMPORT.length, cutOn5December.length, cutOn5December.length, CUT_ON_7_DECEMBER.length, CUT_ON_9_DECEMBER.length, CUT_ON_10_DECEMBER.length, CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.length, EDITED_ON_11_AND_12_DECEMBER.length, CUT_ON_11_DECEMBER.length, CUT_ON_12_DECEMBER_FROM_CARD_465.length, CUT_ON_10_DECEMBER_CARDS_354_562_649.length, EDITED_ON_12_DECEMBER.length, CUT_ON_12_DECEMBER_CARD_37.length, CUT_ON_12_DECEMBER_FROM_CARD_60.length, CUT_ON_12_DECEMBER_CARDS_455.length, CUT_ON_12_DECEMBER_CARDS_610_677.length, CUT_ON_12_DECEMBER_CARDS_230_499.length, CUT_BY_12_DECEMBER_CARDS_39.length, CUT_ON_12_DECEMBER_CARDS_38.length, CUT_ON_12_DECEMBER_CARDS_250.length, CUT_ON_12_DECEMBER_CARDS_420_421_469.length, CUT_ON_12_DECEMBER_CARDS_403_407_414_427.length, CUT_ON_12_DECEMBER_CARDS_285_329_342.length, CAME_ON_13_DECEMBER.length, CUT_BY_12_DECEMBER_CARDS_208.length, CUT_BY_12_DECEMBER_CARDS_210.length, CUT_ON_12_DECEMBER_CARDS_222.length, CUT_ON_12_DECEMBER_CARDS_299_523.length, CUT_ON_12_DECEMBER_CARDS_406_674_655.length, CUT_BY_12_DECEMBER_CARDS_61.length, CUT_ON_12_DECEMBER_CARDS_372_433_628_637_640_643_661_676_686_705_2001_2007.length, CUT_BY_13_DECEMBER_CARDS_301_307_537.length, CUT_BY_14_DECEMBER_CARDS_699_697_408_458_460.length, CUT_BY_14_DECEMBER_CARDS_404.length, CUT_BY_14_DECEMBER_CARDS_2005.length, CUT_BY_14_DECEMBER_CARDS_647.length, CUT_BY_14_DECEMBER_CARDS_620.length, CUT_BY_14_DECEMBER_CARDS_481.length, CUT_BY_14_DECEMBER_CARDS_490.length, CUT_ON_15_DECEMBER_CARDS_445.length, CUT_BY_15_DECEMBER.length, CUT_ON_15_DECEMBER_CARDS_315.length, CUT_BY_12_DECEMBER_CARDS_629.length, MADE_BY_15_DECEMBER_CARD_356.length, MADE_ON_15_DECEMBER_CARD_409.length, CUT_BY_16_DECEMBER_CARDS_226.length, MADE_BY_17_DECEMBER_CARD_621.length, MADE_BY_17_DECEMBER_CARD_66.length, MADE_BY_12_DECEMBER_CARD_171.length, MADE_BY_12_DECEMBER_CARD_286.length, MADE_BY_17_DECEMBER_CARD_495.length, MADE_BY_17_DECEMBER_CARD_293.length, MADE_BY_15_DECEMBER_CARD_543.length, MADE_BY_18_DECEMBER_CARD_707.length, MADE_ON_12_DECEMBER_CARD_617.length]],
+            [FIRST_IMPORT.filter(withThePlateItHad).length, cutOn5December.length, cutOn5December.length, CUT_ON_7_DECEMBER.length, CUT_ON_9_DECEMBER.length, CUT_ON_10_DECEMBER.length, CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.length, EDITED_ON_11_AND_12_DECEMBER.length, CUT_ON_11_DECEMBER.length, CUT_ON_12_DECEMBER_FROM_CARD_465.length, CUT_ON_10_DECEMBER_CARDS_354_562_649.length, EDITED_ON_12_DECEMBER.length, CUT_ON_12_DECEMBER_CARD_37.length, CUT_ON_12_DECEMBER_FROM_CARD_60.length, CUT_ON_12_DECEMBER_CARDS_455.length, CUT_ON_12_DECEMBER_CARDS_610_677.length, CUT_ON_12_DECEMBER_CARDS_230_499.length, CUT_BY_12_DECEMBER_CARDS_39.length, CUT_ON_12_DECEMBER_CARDS_38.length, CUT_ON_12_DECEMBER_CARDS_250.length, CUT_ON_12_DECEMBER_CARDS_420_421_469.length, CUT_ON_12_DECEMBER_CARDS_403_407_414_427.length, CUT_ON_12_DECEMBER_CARDS_285_329_342.length, CAME_ON_13_DECEMBER.length, CUT_BY_12_DECEMBER_CARDS_208.length, CUT_BY_12_DECEMBER_CARDS_210.length, CUT_ON_12_DECEMBER_CARDS_222.length, CUT_ON_12_DECEMBER_CARDS_299_523.length, CUT_ON_12_DECEMBER_CARDS_406_674_655.length, CUT_BY_12_DECEMBER_CARDS_61.length, CUT_ON_12_DECEMBER_CARDS_372_433_628_637_640_643_661_676_686_705_2001_2007.length, CUT_BY_13_DECEMBER_CARDS_301_307_537.length, CUT_BY_14_DECEMBER_CARDS_699_697_408_458_460.length, CUT_BY_14_DECEMBER_CARDS_404.length, CUT_BY_14_DECEMBER_CARDS_2005.length, CUT_BY_14_DECEMBER_CARDS_647.length, CUT_BY_14_DECEMBER_CARDS_620.length, CUT_BY_14_DECEMBER_CARDS_481.length, CUT_BY_14_DECEMBER_CARDS_490.length, CUT_ON_15_DECEMBER_CARDS_445.length, CUT_BY_15_DECEMBER.length, CUT_ON_15_DECEMBER_CARDS_315.length, CUT_BY_12_DECEMBER_CARDS_629.length, MADE_BY_15_DECEMBER_CARD_356.length, MADE_ON_15_DECEMBER_CARD_409.length, CUT_BY_16_DECEMBER_CARDS_226.length, MADE_BY_17_DECEMBER_CARD_621.length, MADE_BY_17_DECEMBER_CARD_66.length, MADE_BY_12_DECEMBER_CARD_171.length, MADE_BY_12_DECEMBER_CARD_286.length, MADE_BY_17_DECEMBER_CARD_495.length, MADE_BY_17_DECEMBER_CARD_293.length, MADE_BY_15_DECEMBER_CARD_543.length, MADE_BY_18_DECEMBER_CARD_707.length, MADE_ON_12_DECEMBER_CARD_617.length]],
         ['how many plates the review left out', /\((\d+) left out for good,/, [Object.keys(decisions.drop).length]],
         // A clause for each reason that holds a plate back today, in this order, and none for a reason that holds none:
         // the sentence is looked for with exactly those clauses, so one that lost its last plate, or one that is missing, fails.
@@ -18770,6 +18802,23 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         const typed = notes.match(sentence)
         assert.ok(typed, `CLAUDE.md no longer has the sentence that says ${what}`)
         assert.deepEqual(typed.slice(1).map(number), counted, `CLAUDE.md, ${what}`)
+    }
+    // The sentence on the days ends with the files of the better pictures that are in the pack, counted from their rows by
+    // their day, and with nothing of them while no better picture is in the pack.
+    const afterTheLastDay = notes.match(/of the one plate whose picture was made on 12 December([^()]*)\), each once \(/)
+    assert.ok(afterTheLastDay, 'CLAUDE.md no longer has the end of the sentence that says on which day the files of Wikimedia Commons were fetched')
+    assert.equal(afterTheLastDay[1], betterPicturesClause(fetchedForBetterPictures, BETTER_IN.length), 'CLAUDE.md, the files of the better pictures and their days')
+    {
+        // And the clause can fail, and is nothing without a better picture: made-up rows of one, two and three cards.
+        const row = (what, day) => ({ what, log_time_utc: `2026-12-${day}T10:00:00Z` })
+        assert.equal(betterPicturesClause([], 0), '')
+        assert.equal(betterPicturesClause([row('page', '04'), row('rendition', '11')], 1),
+            '; one rendition on 11 December, of the one better picture that took the place of the plate its card had, whose other one file is of 4 December')
+        assert.equal(betterPicturesClause([row('page', '04'), row('rendition', '11'), row('page', '11'), row('rendition', '11')], 2),
+            '; one file page on 11 December and two renditions on 11 December, of the two better pictures that took the place of the plates their cards had, whose other one file is of 4 December')
+        assert.equal(betterPicturesClause([row('page', '11'), row('rendition', '12'), row('page', '11'), row('rendition', '11'), row('page', '09'), row('rendition', '09')], 3),
+            '; one file page on 9 December and one rendition on 9 December, two file pages on 11 December and one rendition on 11 December, one rendition on 12 December, '
+            + 'of the three better pictures that took the place of the plates their cards had')
     }
     // The files of 5 December, and which: every other rendition and file page of Wikimedia Commons is of 4 December.
     assert.ok(commonsFiles.length > 800, 'the table no longer has the files of Wikimedia Commons')
