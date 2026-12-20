@@ -2922,7 +2922,7 @@ one line names the library the scan comes from and the source,
 whose name is the link to the scan,
 and the credit's button opens the list of every credit.
 The American Robin's credit, whose scan's page names nobody, has the source alone.
-Abbott's Booby, which has no plate, and Major Mitchell's Cockatoo, whose plate is held back, keep their silhouettes and their pages have no plate.
+Abbott's Booby, which has no plate, and the Ultramarine Grosbeak, whose plate is held back, keep their silhouettes and their pages have no plate.
 No note opens when the plates or the silhouettes are picked in the list.
 The footer says in one line what the painted birds are,
 in both languages (in German the sentence in English, as the language file has it, before a button with the German name),
@@ -3585,6 +3585,9 @@ and some of the cards on the page must be cards that carry the sign on their own
 A bird without a plate that is not on the list and a bird with a plate must have no sign on their pages:
 what holds the card there must hold the card's place and the links to the species and nothing else,
 and the card's place must be no positioned box.
+**No test needs a card that the pack may not have.**
+A pack in which every bird has a plate or carries the sign has no bird without a plate that is not on the list, so the test makes one.
+It takes the last bird that carries the sign (`TAKEN_OFF_THE_LIST` in `e2e/draw-ask.ts`) and answers the request for the site's script with a list that lacks that bird.
 **For a bird of the list that has a plate the test brings a list of its own.**
 The build holds the list in its script and has no door for another,
 so the test answers the request for the site's script with the script as it was built but for the list (`withList()`),
@@ -3592,9 +3595,10 @@ which it finds by its ids as the build wrote them,
 and it fails where it does not find the list exactly once.
 The list it writes has one bird more that has a plate,
 whose page must have no sign,
-and one bird more that has none,
-whose page must have it:
-that the second does shows that the page went by the test's list.
+and lacks the bird that the test takes off the list,
+whose page must have no sign either;
+with that bird put onto the list again its page must have the sign:
+that the same bird has no sign off the list and has it on the list shows that the page went by the test's list.
 **On a bird's page** the sign must follow the card's place and stand before the links to the species,
 the card's place must hold the card alone,
 and the sign must be a link to the card's own address with the place's name after it,

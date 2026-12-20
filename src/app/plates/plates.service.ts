@@ -262,6 +262,7 @@ export type PlateNote =
   | { kind: 'sex-and-age-not-said' }
   | { kind: 'name-tie-species-file', lettered: string, filed: string, says: string }
   | { kind: 'english-name-lettered', name: string, latin: string }
+  | { kind: 'year-by-library-record', doubted: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -1470,6 +1471,17 @@ export const NOTE_NAME_TIE_SPECIES_FILE = phrase('The plate letters this bird {l
 export const NOTE_ENGLISH_NAME_LETTERED = phrase('The plate letters this card\'s English name, {name}, and that name is what ties the plate to this card. Beside it the plate letters another Latin name, {latin}, of which one word was read with a doubt. The page of this plate gives it no name of a bird: its fields, its tags and its categories hold neither this card\'s English name nor its scientific name, and a tag that is a word for birds or one word of this card\'s English name names no one bird by itself. No page that was read gives this card\'s scientific name for the plate.')
 
 /**
+ * A year that the library's record of the volume gives, where the title page of that volume
+ * prints no year and the plate's own page gives the year with a mark of doubt (decided on 18 and
+ * 19 December 2026). The plate's ground rests on that year, so the sentence says where the year
+ * is from. `{doubted}` is the page's own words for the year, with their mark of doubt. It does
+ * not say that the plate was scanned from the volume whose record gives the year: it speaks of
+ * the volume that the plate's page names.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_YEAR_BY_LIBRARY_RECORD = phrase('The year in the credit is from the library\'s record of the volume that this plate\'s page names, and the plate\'s public-domain ground rests on it. The title page of that volume prints no year, and this plate\'s page gives the year with a mark of doubt, as {doubted}. The library\'s record does not say whether its year is that of this volume or of the whole work.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1702,6 +1714,7 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     case 'name-tie-species-file': return { text: NOTE_NAME_TIE_SPECIES_FILE, place: '{lettered}', fill: note.lettered, second: { place: '{filed}', fill: note.filed }, third: { place: '{says}', fill: note.says } }
     // eslint-disable-next-line max-len
     case 'english-name-lettered': return { text: NOTE_ENGLISH_NAME_LETTERED, place: '{name}', fill: note.name, second: { place: '{latin}', fill: note.latin } }
+    case 'year-by-library-record': return { text: NOTE_YEAR_BY_LIBRARY_RECORD, place: '{doubted}', fill: note.doubted }
     default: return null
   }
 }

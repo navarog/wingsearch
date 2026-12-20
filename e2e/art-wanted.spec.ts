@@ -5,8 +5,8 @@ import { PLACE_FRAGMENT } from '../src/app/art-wanted/draw-ask-words'
 import { paintedTexts } from './contrast'
 import { ZONE, answerOf, at, guess, openDaily, reveal, rows } from './daily'
 import {
-  BIRD, CARRYING, Card, FILE, HUMMINGBIRD, IDS, LISTED, OFF_THE_LIST, PLATES, ROWS, SECOND, SITE, WITH_PLATE, WORDS, ask, cardOf, data, face,
-  find, formOf, frames, open, placeGone, placeOpen, sign, tileOf, wrapper,
+  BIRD, CARRYING, Card, FILE, HUMMINGBIRD, IDS, LISTED, PLATES, ROWS, SECOND, SITE, TAKEN_OFF_THE_LIST, WITH_PLATE, WORDS, ask, cardOf,
+  data, face, find, formOf, frames, open, placeGone, placeOpen, sign, tileOf, wrapper,
 } from './draw-ask'
 import { test, expect, expectPath, openFilters, pressesMissed, searchBox, tiles, firstPage } from './fixtures'
 import { languageFile } from './made-up-languages'
@@ -34,7 +34,9 @@ const IN_SCRIPT = `[${IDS.join(',')}]`
 test('the cards the tests take are of their kinds, and the list has cards that carry the sign', () => {
   expect(CARRYING.length).toBeGreaterThan(0)
   expect(BIRD && SECOND, 'two birds carry the sign').toBeTruthy()
-  expect([OFF_THE_LIST.id in PLATES, LISTED.has(OFF_THE_LIST.id)]).toEqual([false, false])
+  // The bird that a test takes off the list has no plate and is on the list as the repository has it:
+  // off a made list it is a bird without a plate that is not on the list, which no pack need have.
+  expect([TAKEN_OFF_THE_LIST.id in PLATES, LISTED.has(TAKEN_OFF_THE_LIST.id)]).toEqual([false, true])
   expect([WITH_PLATE.id in PLATES, LISTED.has(WITH_PLATE.id)]).toEqual([true, false])
   // Every id of the list is a card of the build under the name the list has for it.
   for (const id of IDS) expect(ROWS.find(row => row.id === id)?.['Common name'], `card ${id}`).toBe(FILE.birds[id])
@@ -207,8 +209,12 @@ test.describe('for a visitor whose display is the historical plates', () => {
   })
 
   test('a bird without a plate that is not on the list has no sign on its page, and neither has a bird with a plate', async ({ page }) => {
-    for (const card of [OFF_THE_LIST, WITH_PLATE]) {
+    // The pack need not have a bird without a plate that is not on the list, so the test makes one: the
+    // site's script is answered with the list as it was built but for one bird that carries the sign.
+    const made = await withList(page, ids => ids.filter(id => id !== TAKEN_OFF_THE_LIST.id))
+    for (const card of [TAKEN_OFF_THE_LIST, WITH_PLATE]) {
       const tile = await find(page, card)
+      expect(made.times(), 'how often the list was found in the site\'s script').toBeGreaterThan(0)
       expect(await tileHolds(tile), card.name).toEqual(CARD_ALONE)
       const holder = await open(page, card)
       await expect(holder.locator('app-art-wanted'), `the page of ${card.name}`).toHaveCount(0)
@@ -218,16 +224,20 @@ test.describe('for a visitor whose display is the historical plates', () => {
       await expect(face(page), `the page of ${card.name}`).toHaveCSS('position', 'static')
     }
     // The bird without a plate is the silhouette it always was.
-    const tile = await find(page, OFF_THE_LIST)
+    const tile = await find(page, TAKEN_OFF_THE_LIST)
     expect(await tile.locator('.content-wrapper').evaluate((el: HTMLElement) => el.style.backgroundImage))
-      .toContain(`assets/cards/birds/${OFF_THE_LIST.id}.webp`)
+      .toContain(`assets/cards/birds/${TAKEN_OFF_THE_LIST.id}.webp`)
   })
 
   test('a bird of the list that has a plate has no sign on its page', async ({ page }) => {
     // The list is in the site's script. The test answers the request for that script with the script
-    // as it was built but for two more cards on the list: a bird that has a plate, and a bird that
-    // has none, which shows that the list the page goes by is the one the test wrote.
-    const made = await withList(page, ids => [...ids, WITH_PLATE.id, OFF_THE_LIST.id])
+    // as it was built but for two cards: a bird that has a plate, which the test puts onto the list,
+    // and a bird that has none, which it first takes off the list and then puts onto it again. That
+    // the same bird has no sign off the list and has it on the list shows that the list the page goes
+    // by is the one the test wrote.
+    let put = false
+    const made = await withList(page,
+      ids => [...ids.filter(id => id !== TAKEN_OFF_THE_LIST.id), WITH_PLATE.id, ...(put ? [TAKEN_OFF_THE_LIST.id] : [])])
 
     const plated = await find(page, WITH_PLATE)
     expect(made.times(), 'how often the list was found in the site\'s script').toBe(1)
@@ -236,10 +246,15 @@ test.describe('for a visitor whose display is the historical plates', () => {
     const holder = await open(page, WITH_PLATE)
     await expect(holder.locator('app-art-wanted a')).toHaveCount(0)
 
-    // The added bird without a plate: nothing in the list, the sign on its page.
-    expect(await tileHolds(await find(page, OFF_THE_LIST))).toEqual(CARD_ALONE)
-    await open(page, OFF_THE_LIST)
-    expect(await linkOf(sign(wrapper(page)))).toEqual(saysOf(OFF_THE_LIST))
+    // The bird without a plate, off the list the test wrote: no sign on its page.
+    await open(page, TAKEN_OFF_THE_LIST)
+    await expect(page.locator('.card-page a.art-wanted')).toHaveCount(0)
+
+    // The same bird put onto the list: nothing in the list, the sign on its page.
+    put = true
+    expect(await tileHolds(await find(page, TAKEN_OFF_THE_LIST))).toEqual(CARD_ALONE)
+    await open(page, TAKEN_OFF_THE_LIST)
+    expect(await linkOf(sign(wrapper(page)))).toEqual(saysOf(TAKEN_OFF_THE_LIST))
   })
 
   test('a bird\'s page has the sign under its card, between the card and the links to the species: a link to the place, named after the bird', async ({ page }) => {

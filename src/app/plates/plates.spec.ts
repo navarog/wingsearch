@@ -96,6 +96,7 @@ import {
   NOTE_SEX_AND_AGE_NOT_SAID,
   NOTE_NAME_TIE_SPECIES_FILE,
   NOTE_ENGLISH_NAME_LETTERED,
+  NOTE_YEAR_BY_LIBRARY_RECORD,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -3007,6 +3008,35 @@ describe('historical plates', () => {
           expect(groundFacts(noted(titled), (words: string) => words === NOTE_MAKER_BY_TITLE_WORDS ? german : words)).toEqual([german])
         })
       })
+      // The kind for a year that the library's record of the volume gives (decided on 18 and 19 December 2026).
+      describe('a year that the library\'s record of the volume gives', () => {
+        const byLibrary: PlateNote = { kind: 'year-by-library-record', doubted: '[1875?]' }
+        const told = 'The year in the credit is from the library\'s record of the volume that this plate\'s page names, and the '
+          + 'plate\'s public-domain ground rests on it. The title page of that volume prints no year, and this plate\'s page gives '
+          + 'the year with a mark of doubt, as [1875?]. The library\'s record does not say whether its year is that of this volume '
+          + 'or of the whole work.'
+
+        it('says where the year is from, that the ground rests on it, and what is not known of it, with the page\'s own words', () => {
+          expect(groundFacts(noted(byLibrary), english)).toEqual([told])
+          expect(NOTE_YEAR_BY_LIBRARY_RECORD.match(/\{\w+\}/g)).toEqual(['{doubted}'])
+          // It gives no year of its own, and does not say that the plate was scanned from the volume whose record gives the year.
+          expect(NOTE_YEAR_BY_LIBRARY_RECORD).not.toMatch(/\d{4}|scanned volume|was scanned|was printed in/i)
+          expect(NOTE_YEAR_BY_LIBRARY_RECORD).toMatch(/^The year in the credit is from the library's record of the volume that this plate's page names/)
+          expect(NOTE_YEAR_BY_LIBRARY_RECORD).toMatch(/does not say whether its year is that of this volume or of the whole work\.$/)
+        })
+
+        it('is said in a language\'s own words where the language has them, with the page\'s words in their place', () => {
+          const german = 'Das Jahr stammt aus dem Katalogeintrag der Bibliothek; die Seite der Tafel nennt es mit Vorbehalt: {doubted}.'
+          const said = (words: string) => words === NOTE_YEAR_BY_LIBRARY_RECORD ? german : words
+          expect(groundFacts(noted(byLibrary), said)).toEqual([german.replace('{doubted}', '[1875?]')])
+        })
+
+        it('is the English sentence where a translation has lost the place of the page\'s words', () => {
+          const german = 'Das Jahr stammt aus dem Katalogeintrag der Bibliothek.'
+          const said = (words: string) => words === NOTE_YEAR_BY_LIBRARY_RECORD ? german : words
+          expect(groundFacts(noted(byLibrary), said)).toEqual([told])
+        })
+      })
       // The kind for a year that the page of the scan does not give (answered on 17 December 2026).
       describe('a year that the page of the scan does not give', () => {
         const byCategory: PlateNote = { kind: 'year-by-the-works-category' }
@@ -3634,7 +3664,8 @@ describe('historical plates', () => {
           'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone',
           'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told', 'name-tie-account',
           'source-scan-licence', 'second-line-not-read', 'second-figure-not-named', 'sex-sign-not-quoted', 'file-put-back',
-          'lettering-not-quoted', 'figure-by-page-note', 'sex-and-age-not-said', 'name-tie-species-file', 'english-name-lettered']
+          'lettering-not-quoted', 'figure-by-page-note', 'sex-and-age-not-said', 'name-tie-species-file', 'english-name-lettered',
+          'year-by-library-record']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

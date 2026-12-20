@@ -10,7 +10,10 @@ import { shows } from './open-page'
 // files of the build, and how they find the sign under a card and the place the sign opens.
 //
 // No test names a bird for being on the list or for having no plate: each takes the first card of
-// its kind, so that a list that changes changes no test.
+// its kind, so that a list that changes changes no test. And no test needs a card that the pack may
+// not have: a bird without a plate that is not on the list is no card of a pack in which every bird
+// has a plate or carries the sign, so a test that needs one makes it, from a bird that carries the
+// sign, on a visit whose list lacks that bird (TAKEN_OFF_THE_LIST).
 
 export interface Card { id: number, name: string, hummingbird: boolean }
 type Row = Record<string, unknown> & { id: number }
@@ -30,8 +33,14 @@ export const CARRYING: Card[] = ROWS.filter(row => LISTED.has(row.id) && !(row.i
 export const BIRD = CARRYING.find(card => !card.hummingbird)
 export const SECOND = CARRYING.filter(card => !card.hummingbird)[1]
 export const HUMMINGBIRD = CARRYING.find(card => card.hummingbird)
-/** A bird without a plate that is not on the list, and a bird that has a plate. */
-export const OFF_THE_LIST = cardOf(ROWS.find(row => row.CardType === 'Bird' && !LISTED.has(row.id) && !(row.id in PLATES)))
+/**
+ * The bird a test takes off the list: the last bird that carries the sign. It has no plate and is on
+ * the list as the repository has it. On a visit whose list lacks it (`withList()` in
+ * art-wanted.spec.ts) it is a bird without a plate that is not on the list, which the pack itself
+ * need not have.
+ */
+export const TAKEN_OFF_THE_LIST = CARRYING.filter(card => !card.hummingbird).at(-1)
+/** A bird that has a plate and is not on the list. */
 export const WITH_PLATE = cardOf(ROWS.find(row => row.CardType === 'Bird' && !LISTED.has(row.id) && row.id in PLATES))
 /** The first bonus card, and a number that is no card's. */
 export const BONUS: Row = data('bonus.json')[0]
