@@ -11718,10 +11718,12 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     A page holds one room at every width.
     **The room is the tallest of those measures, the whole Chromium's 1162.6px, and one line of the credit to spare, 18.85px: 1182px.**
     In the column it is 132px more than the longest credit takes there in the whole Chromium.
-    Until 19 December 2026 the room of a bird's page was that credit's height in the tests' own browser alone,
+    Until 19 December 2026 the room of a bird's page was 799px, the room of the longest credit before the Grey Teal's plate came, and it is 1182px since.
+    That credit's height in the tests' own browser alone,
     1144px,
-    which the whole Chromium's credit was a line taller than in seventeen languages:
-    on a phone 320px wide what follows the Grey Teal's plate would have moved down by a line when a late credit came.
+    is a measure and was never a room that the site had:
+    the whole Chromium's credit is a line taller than it in seventeen languages,
+    and in a room of that height what follows the Grey Teal's plate would have moved down by a line on a phone 320px wide when a late credit came.
     A hummingbird's room has no line to spare and was measured in the tests' own browser alone.
     `e2e/credits-gap.spec.ts` holds the room of a bird's page with lines to spare:
     it opens the bird's credit that says the most in every language of the site on a screen 320px wide and fails where the credit leaves less than two of its lines free in the room,
