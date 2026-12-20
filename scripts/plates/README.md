@@ -11018,7 +11018,12 @@ before, by two who each said yes, as the rule above asks.
   page names no library or other holder the scan comes from, so the credit names none. The credit
   names the one the page's Author field names, and the plate stands on the ground
   `old-publication`, on that year and on the page's own statement of its term; no year of
-  anybody's death is counted. The scan shows no lettering. The page's Description gives the
+  anybody's death is counted. Two readings of the fetched scan, made apart, found no lettering on
+  it: no name, no number, no signature and no line of a maker. So the record carries the note
+  `maker-not-lettered` in its form without a role, as the record of the Red-Billed Scythebill's
+  plate (card 661) does, a plate of the same work whose page says the same, and the credit says
+  after its ground that no signature and no maker's line was found on the picture, that it names
+  the one its page names, and that that page does not say who drew it. The page's Description gives the
   card's scientific name ("« Tanagra yeni » = Tangara chilensis ( Paradise Tanager )"), which the
   record quotes under `read.name`; its file history lists one version, and the record has a
   `grade` and none of the survey's readings. The data stored in the file name a program, and the
