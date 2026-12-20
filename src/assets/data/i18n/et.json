@@ -16616,9 +16616,6 @@
     "Under its title the plate letters a second name of two words. Its second word is {word}, the second word of this card's scientific name; its first word could not be read for certain, is not the first word of this card's scientific name, and is not given.": {
       "Translated": null
     },
-    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, or where a bird cannot be taken out of its painted scene whole.": {
-      "Translated": null
-    },
     "The picture is signed {name}, and the Introduction of its book, as a machine read its scan, names {called} as the author of its plates. The name and the years in the credit are those that Wikimedia Commons, which volunteers write, gives for the painter; no page of the plate's book says that the two are one person.": {
       "Translated": null
     },
@@ -16662,6 +16659,9 @@
       "Translated": null
     },
     "The plate letters this card's English name, {name}, and that name is what ties the plate to this card. Beside it the plate letters another Latin name, {latin}, of which one word was read with a doubt. The page of this plate gives it no name of a bird: its fields, its tags and its categories hold neither this card's English name nor its scientific name, and a tag that is a word for birds or one word of this card's English name names no one bird by itself. No page that was read gives this card's scientific name for the plate.": {
+      "Translated": null
+    },
+    "A plate is held back, and its bird keeps its silhouette, where a bird cannot be taken out of its painted scene whole.": {
       "Translated": null
     }
   },
