@@ -545,6 +545,13 @@ test('no edited plate has a larger picture that a look kept out, and the README 
         ? `the look kept ${EDITED_KEPT_OUT_BY_A_LOOK.length} out (card${EDITED_KEPT_OUT_BY_A_LOOK.length > 1 ? 's' : ''} ${listed(EDITED_KEPT_OUT_BY_A_LOOK)})`
         : 'the look kept none out'
     assert.ok(notes.includes(sentence), `the README does not say: ${sentence}`)
+    // What the README then says of some of those plates, it says of that many: "Five of the <n> (cards …) were not looked
+    // at at that size", "One of the <n> (card …) is on that list" and "Three of the <n> passed both looks" each count the
+    // list as the sentence before them does.
+    const ofThem = [...notes.matchAll(/\b(?:One|Two|Three|Four|Five|Six|Seven|Eight|Nine|Ten) of the (\d+) (?:\(cards? [\d, and]+\) )?(?:were not looked at at that size|is on that list|passed both looks)/g)]
+    assert.equal(ofThem.length, 3, 'the README says of some of the plates that a look kept out how many they are of, in three sentences')
+    for (const said of ofThem)
+        assert.equal(Number(said[1]), EDITED_KEPT_OUT_BY_A_LOOK.length, `the README: "${said[0]}", and the look kept ${EDITED_KEPT_OUT_BY_A_LOOK.length} out`)
 })
 
 // An edited plate without a larger picture is of one of two kinds: a look kept its larger picture out, and

@@ -2277,6 +2277,7 @@ because it reads no scan,
 and the edit tool's check is what holds such a picture to its edit.
 The larger picture of a plate that was edited after the cut is pinned like any other, comes from the scan alone, and is in the credits.
 It names the edited plates whose larger picture a look kept out, fails on a larger picture of one of them, and holds the folder's README to the same plates.
+It holds the three sentences of the folder's README that say of how many such plates they speak to the number of those plates.
 It counts the edited plates that have no larger picture and that no look kept out,
 whose scan gives none worth its file,
 and holds the folder's README and this file to that number,
@@ -2352,9 +2353,15 @@ and is a plate the import takes by itself,
 `scripts/plates/swap-plate.py` changes a card to the plate that is kept and,
 run again,
 gives the committed files byte for byte,
-which it tries on a made-up better picture in a copy of the tree,
+the command names the other cards whose plate is put back as well,
+which it tries on two cards that are put back one after the other,
+the exchange is tried on a made-up better picture in a copy of the tree as well,
 with a kept file one byte longer,
 a kept record changed in one value,
+a kept row of the fetch table whose SHA-256 or whose address is not the one the kept record names,
+a machine on which `node` is not found,
+where the command writes nothing,
+a `node` that cannot be started and one that fails,
 a kept file named in the pack's index,
 a larger picture and a mask left in the pack that the plate there does not pin,
 and a record that the import refuses,
@@ -2380,6 +2387,7 @@ no plate the review dropped is shipped and a bird it dropped has a record only f
 the cutter asks no server for anything and mirrors nothing,
 a script that the folder's README starts by its path has its `#!` line and its executable bit,
 the numbers the folder's README and this file give for the pack are the records',
+the folder's README counts the plates of the first import as the records do and their file pages and renditions of the first day as the fetch table does,
 what the two say of the Emu's page is what the held list quotes of it,
 while a record of the file whose page says so is in the pack and held back,
 a record of the Emu's card that is of another file is asked nothing of it,
@@ -25440,11 +25448,18 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   its larger picture and its masks in `scripts/plates/replaced/`,
   which no build copies.
   **`scripts/plates/swap-plate.py <card id>` exchanges the card's two plates, and run again it puts them back byte for byte.**
-  It holds every file to its SHA-256 before it writes, runs the import and `plate-boxes.mjs`, and puts every file back where either fails.
+  It holds every file to its SHA-256 before it writes, runs the import and `plate-boxes.mjs`, and puts every file back where either fails or cannot be started.
+  It holds the card's rows of the fetch table as well, on either side: they are the rendition and the page that the record of that side names, each by its address and its SHA-256.
+  The boxes are made by `node`, and where `node` is not found the command says so and writes nothing.
+  `--check` writes nothing and says which of the card's two plates is in the pack, by the kept entry's own word, which the test holds to the typed sum of the line the card had.
   A better picture goes in by the same path, laid as the kept side first (`--lay`).
   After an exchange the command follows the typed places of the tests and the counted sentences of the guides that go with one plate or the other,
   from the card's table `scripts/plates/replaced/<id>.follows.tsv`,
   and lists each one it could not follow with the words to put there.
+  A card's table is written for that card going back alone:
+  where another card's plate is put back as well,
+  the command names that card after its list,
+  and a sentence that both cards reword is counted for the two together.
   **Nothing under `replaced` and no file of that folder is written by hand.**
   `test/plates.test.mjs` types the cards with two plates (`TWO_PLATES`: the kind of the better picture and the SHA-256 of the line the card had),
   reads from the records which of the two is in the pack,

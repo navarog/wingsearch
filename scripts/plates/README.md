@@ -1242,7 +1242,7 @@ section's.
 scripts/plates/cut-plate.py --check <folder with the fetched files> --jobs 8
 ```
 
-cuts every picture again from the file its record names and compares the bytes: the 397 of the
+cuts every picture again from the file its record names and compares the bytes: the 394 of the
 first import, every plate from a book and every plate found later, held back or not. For a plate
 that was edited afterwards it cuts the picture the edit began with, the record's `picture`.
 For a plate whose record says `scene` it also measures that no pixel it kept whole was changed,
@@ -2543,7 +2543,7 @@ picture comes back only by a change of that list, which is to say with a new loo
 was mended. A pass that its reader doubted was looked at once more by a second such reader, and a
 finding by either kept the picture out. Five of the 103 (cards 313, 402, 432, 484 and 618) were not looked at at that size: each came into the pack with a fault that its own row of the
 table of edited plates names, a larger picture shows such a fault larger, and none was made for the pack
-("The plates cut on 5, 7, 9 and 10 December 2026 that came in on the answers of 11 December 2026", below). One of the 103 (card 629) is on that list though no look kept its larger picture out: its record came into the pack with no larger picture pinned, and none was made for the pack, though by the rule its scan would give one worth its file and the look at the plate saw its edit at that size too and named nothing there that the card's picture hides ("The third plate of Cuvier's Le règne animal under its account's ShareAlike licence, a hen told by her plumage: card 629", below). Three of the 104 passed both looks and are out all the same
+("The plates cut on 5, 7, 9 and 10 December 2026 that came in on the answers of 11 December 2026", below). One of the 103 (card 629) is on that list though no look kept its larger picture out: its record came into the pack with no larger picture pinned, and none was made for the pack, though by the rule its scan would give one worth its file and the look at the plate saw its edit at that size too and named nothing there that the card's picture hides ("The third plate of Cuvier's Le règne animal under its account's ShareAlike licence, a hen told by her plumage: card 629", below). Three of the 103 passed both looks and are out all the same
 (cards 144, 357 and 434): a look named a piece of the scene, or what is left of a part of the bird
 that the cut took for paper, that stands free on white beside what shows of the bird (under the
 Wrybill's tail, a row of cream dashes where the white of the tail's edge and of the underside is
@@ -7810,10 +7810,11 @@ Internet Archive are not the survey's: they were found by a search of the Archiv
 the birds that had no plate, and cut here.
 
 The survey's picks are where the list of files comes from; its reading of the pages is not what
-the records rest on. Every one of their renditions and file pages is in `fetched.tsv` as it was
-fetched on 4 December 2026 (397 of each, since the American Bittern's plate, the Black Vulture's,
-the Crimson Topaz's, the Laughing Kookaburra's and the Emu's are taken from other files, and the record of the North Island Brown Kiwi's left the pack: "The American Bittern's wider scan", "The plates of 10 December
-2026", "The print that became the Laughing Kookaburra's plate on 13 December 2026: card 303" and "The print of 1789 that became the Emu's plate on 18 December 2026: card 286", below). Each rendition is byte for byte the file the survey cut, and the
+the records rest on. Their renditions and file pages are in `fetched.tsv` as they were
+fetched on 4 December 2026 (394 file pages
+and 392 renditions, since the American Bittern's plate, the Black Vulture's,
+the Crimson Topaz's, the Laughing Kookaburra's and the Emu's are taken from other files, the record of the North Island Brown Kiwi's left the pack, and a card whose plate gave way to a better picture has that picture's files in the table while that picture is in the pack: "The American Bittern's wider scan", "The plates of 10 December
+2026", "The print that became the Laughing Kookaburra's plate on 13 December 2026: card 303", "The print of 1789 that became the Emu's plate on 18 December 2026: card 286" and "The cards whose plate gave way to a better picture", below). Each of those renditions is byte for byte the file the survey cut, and the
 survey's cutter, which is `cut-plate.py` here, cuts the pack's exact picture from it. Each record was then brought up
 to its page as fetched: titles lost an author's name the survey had put before them, years the
 survey had worked out gave way to the page's own date, and a year of death no file page states is
@@ -10871,7 +10872,10 @@ scripts/plates/swap-plate.py <card id> --check    # writes nothing: says which p
   `tools/card-pages/replaced-plates.test.mjs` holds a build to it by the files' own bytes.
 - **What the command does.** It reads the three files beside it and the card's files on both
   sides, and holds every file to the size and the SHA-256 that its record pins before it writes
-  anything. Then it exchanges the card's line under `plates` with the kept record, the card's rows
+  anything. It holds the rows in the same way: on either side the card's own rows are the
+  rendition and the page that the record of that side names (`fetched`), each by its address and
+  its SHA-256, and no other row of the card, so a kept row that is not the kept record's is
+  refused before it could be written into the table. Then it exchanges the card's line under `plates` with the kept record, the card's rows
   of the fetch table with the kept rows (a row comes in at the place of the row it stands for; a
   page that no card owns, a person's or a species', leaves with the record that alone quotes it
   and comes back to its place), the hand review's lines, and the pictures and the masks of the
@@ -10880,8 +10884,12 @@ scripts/plates/swap-plate.py <card id> --check    # writes nothing: says which p
   Then it runs `import-plates.py` and `plate-boxes.mjs`, which write the credits, the boxes and
   the frames. Before it writes, it makes the exchange a second time on its own result, in memory,
   and goes on only where that gives the files as they are: an exchange that could not be undone to
-  the same bytes is not made. Where the import or the boxes fail, it puts every file back as it
-  found it and says so. It asks no server for anything.
+  the same bytes is not made. The boxes are made by `node`: where `node` is not found, the
+  command says so and writes nothing. Where the import or the boxes fail or cannot be started, or
+  the command is stopped while it writes, it puts every file back as it found it and says so.
+  `--check` writes nothing and says which of the card's two plates is in the pack; for that it
+  goes by the kept entry's own word (`holds`), and it is `test/plates.test.mjs` that holds the
+  word to the sum typed for the line the card had. It asks no server for anything.
 - **How a card is put back.** By that command, run once: the plate the card had is in the pack
   again, with its rows, its lines, its masks and its larger picture where it has one, and the
   better picture is kept in its place. Run again, it puts the better picture back, and the tree is
@@ -10900,8 +10908,12 @@ scripts/plates/swap-plate.py <card id> --check    # writes nothing: says which p
   line and the words to put there. Then `npm run test:data` says whether anything is left. A table
   is written for its card going back alone: where two cards were put back, a number that both
   move is right, and a sentence that both reword is listed for the second, or is left as it stands
-  where the second card's words for it are there already. The tests that count such a sentence say
-  whether it is right then; a sentence that no test counts is counted by hand.
+  where the second card's words for it are there already. The words the command gives for such a
+  sentence are those for the second card going back alone, so they are not the words for the two
+  together, and the command says so: after its list it names the other cards whose plate the card
+  had is in the pack. The tests that count such a sentence say whether it is right then; a
+  sentence that no test counts is counted by hand. Brought in again in the reverse order, the
+  cards leave every file as it was, byte for byte.
 - **What the tests hold** (`test/plates.test.mjs`). The cards with two plates are a typed list,
   `TWO_PLATES`, each with the kind of its better picture and the SHA-256 of the line the card had.
   Which plate is in the pack is read from the records and typed nowhere, so the tests hold in both
@@ -10916,9 +10928,15 @@ scripts/plates/swap-plate.py <card id> --check    # writes nothing: says which p
   the kept plate (its line, its rows, its files and its credit) and, run again, gives the committed
   files byte for byte. While another card's plate is put back, a card's table no longer fits every
   sentence that both cards move, so there the test holds the command to every file of the pack,
-  there and back, and leaves the guides' sentences to the tests that count them. The same is tried
+  there and back, and leaves the guides' sentences to the tests that count them. Two cards are put
+  back one after the other, and brought in again, the second first: of the second the command has
+  to say that the first card's plate is in the pack as well, and at the end every file is as it
+  was. The same is tried
   on a made-up better picture, with a kept file one byte
-  longer, a kept record changed in one value, a kept file named in the pack's index, a larger
+  longer, a kept record changed in one value, a kept row of the fetch table whose SHA-256 or whose
+  address is not the one the kept record names, a machine on which `node` is not found, where the
+  command writes nothing, a `node` that cannot be started and one that fails, a kept file named in
+  the pack's index, a larger
   picture and a mask left in the pack that the plate there does not pin, and a record that the
   import refuses, after which the tree is as it was found.
 - **What is not held.** The record of a better picture is not pinned by a sum of its own while it

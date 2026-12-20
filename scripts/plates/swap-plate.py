@@ -16,17 +16,20 @@ large/<id>.webp, masks/<id>.<name>.png), which no build copies.
 Run on such a card, this script exchanges the two: the card's line under "plates" with the kept
 line, the card's rows of the fetch table with the kept rows, the hand review's lines, and the
 pictures and masks of the pack with the kept files. Every file is held to its size and SHA-256
-before anything is written, and a larger picture or a mask that the plate coming in does not pin
-leaves the pack with the plate it belongs to (the import refuses a larger picture that no record
-pins). Then it runs scripts/plates/import-plates.py and scripts/plates/plate-boxes.mjs, which
+before anything is written, and so is every row: the card's own rows on either side are the
+rendition and the page that the record of that side names ("fetched"), each by its address and
+SHA-256, and no other row of the card. A larger picture or a mask that the plate coming in does
+not pin leaves the pack with the plate it belongs to (the import refuses a larger picture that no
+record pins). Then it runs scripts/plates/import-plates.py and scripts/plates/plate-boxes.mjs, which
 write the credits, the boxes and the frames. Run once it puts the plate the card had back; run
 again it puts the better picture back, and the tree is byte for byte what it was. A swap and its
 undo are this one path: a new plate goes in by being laid as the kept side (--lay) and exchanged.
 
 Before it writes, the script makes the exchange a second time on its own result, in memory, and
 goes on only where that gives the files as they are now: a swap that could not be undone to the
-same bytes is not made. Where the import or the boxes fail, every file is put back as it was
-found, and the script says so.
+same bytes is not made. The boxes are made by node: where node is not found, the script says so
+and writes nothing. Where the import or the boxes fail, or cannot be started, or the script is
+stopped while it writes, every file is put back as it was found, and the script says so.
 
 What does not follow by itself is what the tests and the guides count: a typed list of cards, a
 number in a sentence. The commit that swaps a card writes a table of those places,
@@ -46,6 +49,7 @@ import argparse
 import hashlib
 import json
 import re
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -128,6 +132,19 @@ def kept_block(lines, key):
     return starts[0], next(i for i in range(starts[0] + 1, section[1] + 1) if lines[i] in ('  }', '  },'))
 
 
+def others_put_back(lines, key):
+    """The other cards under "replaced" whose plate the card had is in the pack now, by their kept entries' own word."""
+    section = replaced_section(lines)
+    if section is None:
+        return []
+    found = []
+    for i in range(section[0] + 1, section[1] - 1):
+        card = re.fullmatch(r'  "(\d+)": \{', lines[i])
+        if card and card.group(1) != key and lines[i + 1] == f'   "holds": {json.dumps(BETTER)},':
+            found.append(card.group(1))
+    return sorted(found, key=int)
+
+
 def read_block(lines, key, block):
     """The kept entry: each field's value, and the record as the text of its line."""
     inside = lines[block[0] + 1:block[1]]
@@ -198,6 +215,26 @@ def held_to(where, key, record, files):
 
 
 # ---- the fetch table ----
+
+def rows_held_to(where, key, record, rows):
+    """What is wrong with one side's rows of the fetch table against what its record names ("fetched"). The card's own
+    rows are its rendition and its page (a leaf of a book has its book's record in the page's place, a row without a
+    card that the plates of the book share), each by its address and SHA-256, and no other row of the card."""
+    own = [row.split('\t') for row in rows if row.split('\t')[0] == key]
+    found, named = [], []
+    for what in ('rendition', 'page'):
+        if what == 'page' and (record.get('source') or {}).get('name') == 'Internet Archive':
+            continue
+        pinned = (record.get('fetched') or {}).get(what) or {}
+        named.append((what, pinned.get('address'), pinned.get('sha256')))
+        if sum(1 for row in own if len(row) == 6 and (row[1], row[2], row[5]) == named[-1]) != 1:
+            found.append(f'{where}: no row of card {key} is the {what} that its record names ("fetched.{what}"), '
+                         f'by its address and SHA-256 ({pinned.get("address")}, {pinned.get("sha256")})')
+    for row in own:
+        if len(row) != 6 or (row[1], row[2], row[5]) not in named:
+            found.append(f'{where}: a row of card {key} is none that its record names ({" ".join(row[1:3])}, SHA-256 {row[5] if len(row) > 5 else "none"})')
+    return found
+
 
 def quoted_pages(plates, decisions):
     """The addresses of the pages that a record or the hand review quotes, and of the books' records the plates rest on.
@@ -336,6 +373,8 @@ def exchange(key, texts, pack, kept):
         raise Stop(f'{RECORDS}: the kept record of card {key} is of {coming["bird"]}, and the card is {going["bird"]}')
 
     problems = held_to('the pack', key, going, pack) + held_to(KEPT, key, coming, kept)
+    problems += rows_held_to(f'{RECORDS}: "rows" of the kept entry', key, coming, [row if isinstance(row, str) else row['row'] for row in entry['rows']])
+    problems += rows_held_to(TABLE, key, going, [row for row in texts[TABLE].split('\n') if row.strip()])
     if set(entry['files']) != set(files_of(key, coming)):
         problems.append(f'{RECORDS}: "files" of the kept entry of card {key} names other files than the kept record pins')
     problems += [f'{KEPT}: {name} is not the file that "files" of the kept entry pins. It has {len(kept[name])} bytes and the SHA-256 {sha(kept[name])}'
@@ -384,12 +423,9 @@ def lay(key, texts, folder, why, when):
     for row in rows:
         if len(row.split('\t')) != 6 or row.split('\t')[0] not in (key, '-'):
             raise Stop(f'{folder / "rows.tsv"}: a row is not six cells of card {key}, or of no card ("-")')
-    for what in ('rendition', 'page'):
-        named = (record.get('fetched') or {}).get(what) or {}
-        if what == 'page' and (record.get('source') or {}).get('name') == 'Internet Archive':
-            continue    # the record of the book is a row that the plates of the book share
-        if not any(row.split('\t')[2] == named.get('address') and row.split('\t')[5] == named.get('sha256') for row in rows):
-            raise Stop(f'{folder / "rows.tsv"} has no row for the record\'s {what} ("fetched.{what}"), by its address and SHA-256')
+    problems = rows_held_to(str(folder / 'rows.tsv'), key, record, rows)
+    if problems:
+        raise Stop('\n'.join(problems))
     files = {}
     for name in files_of(key, record):
         if not (folder / name).is_file():
@@ -508,7 +544,7 @@ def import_and_boxes(root):
     if run.returncode != 0:
         return f'scripts/plates/import-plates.py does not take the tree so:\n{run.stdout}{run.stderr}'.rstrip(), ''
     counts = run.stderr.rstrip()
-    command = ['node', str(HERE / 'plate-boxes.mjs')]
+    command = [shutil.which('node') or 'node', str(HERE / 'plate-boxes.mjs')]
     if not here:
         command += ['--pictures', str(root / PACK), '--boxes', str(root / BOXES), '--frames', str(root / FRAMES)]
     run = subprocess.run(command, capture_output=True, text=True)
@@ -557,22 +593,37 @@ def main():
 
     if args.check:
         print(f'swap-plate: card {key} has {OTHER[in_the_pack]} in the pack, and {in_the_pack} is kept under "replaced" and in {KEPT}. '
-              f'Every file is the one its record pins, and an exchange gives these bytes back when it is run again. Nothing was written.')
+              f'Every file and every row of the card is the one its record pins, and an exchange gives these bytes back when it is run again. Nothing was written.')
         return
 
-    # What is written from here on is put back as it was found if the import or the boxes fail.
+    # The boxes are made by node. Where it is not found, nothing is begun.
+    if shutil.which('node') is None:
+        sys.exit('swap-plate: node is not found on the PATH, and scripts/plates/plate-boxes.mjs, which writes the boxes and the frames, '
+                 'is run by it.\nswap-plate: nothing was written; the tree is as it was found.')
+
+    # What is written from here on is put back as it was found if the import or the boxes fail or cannot be started,
+    # or if the script is stopped on the way.
     found = {name: (root / name).read_bytes() if (root / name).exists() else None for name in (*texts, *WRITTEN)}
-    for name, text in after.items():
-        write(root / name, text)
-    write_side(root, key, PACK, pack_after)
-    write_side(root, key, KEPT, kept_after)
-    problem, counts = import_and_boxes(root)
-    if problem:
+
+    def put_back():
         write_side(root, key, PACK, pack)
         write_side(root, key, KEPT, kept)
         for name, data in found.items():
             if data is not None:
                 (root / name).write_bytes(data)
+
+    try:
+        for name, text in after.items():
+            write(root / name, text)
+        write_side(root, key, PACK, pack_after)
+        write_side(root, key, KEPT, kept_after)
+        problem, counts = import_and_boxes(root)
+    except BaseException as error:
+        put_back()
+        sys.exit(f'swap-plate: the exchange of card {key} was stopped on the way ({type(error).__name__}: {error}).\n'
+                 f'swap-plate: every file was put back; the tree is as it was found.')
+    if problem:
+        put_back()
         sys.exit(f'{problem}\nswap-plate: every file was put back; the tree is as it was found.')
 
     print(f'swap-plate: card {key} has {in_the_pack} in the pack now, and {OTHER[in_the_pack]} is kept under "replaced" and in {KEPT}.')
@@ -587,6 +638,11 @@ def main():
     print(f'The typed places and counted sentences that go with {in_the_pack} ({KEPT}/{key}.follows.tsv, {len(rows)} rows):')
     print('\n'.join(said))
     print(f'swap-plate: {len(rows) - owed} place(s) are as they should be, {owed} left to follow by hand. Then: npm run test:data.')
+    others = others_put_back(read(root / RECORDS).split('\n'), key)
+    if others:
+        print(f'swap-plate: the plate the card had is in the pack for card(s) {", ".join(others)} as well. A card\'s table is written for '
+              f'that card going back alone: a number that two cards move is right, and a sentence that two cards reword is given '
+              f'above in the words for this card alone. Count such a sentence for the cards together where a data test names it.')
 
 
 if __name__ == '__main__':

@@ -2157,6 +2157,40 @@ test('every plate has its two rows in the fetch table, and the table has no row 
     assert.ok(readOnALeaf > 0, 'no note of the pack reads a line on the picture of a leaf')
 })
 
+// Two sentences of the folder's README count the plates of the first import, and each is held here to the records and
+// to the table: what the cutter's check cuts again, and which of their files the table has as they were fetched on the
+// first day. A card whose plate gave way to another picture is no plate of the first import while that picture is in
+// the pack, and a better scan of the same plate has a rendition of a later day, so the numbers follow which of a card's
+// two plates is in the pack.
+const FIRST_DAY = '2026-12-04'
+const firstImportCounts = (rows, list) => ({
+    plates: list.length,
+    pages: rows.filter(row => list.includes(row.card_id) && row.what === 'page' && row.log_time_utc.startsWith(FIRST_DAY)).length,
+    renditions: rows.filter(row => list.includes(row.card_id) && row.what === 'rendition' && row.log_time_utc.startsWith(FIRST_DAY)).length,
+})
+const firstImportSaid = text => {
+    const notes = text.replace(/\s+/g, ' ')
+    const cut = notes.match(/compares the bytes: the (\d+) of the first import, every plate from a book and every plate found later/)
+    const fetched = notes.match(/Their renditions and file pages are in `fetched\.tsv` as they were fetched on 4 December 2026 \((\d+) file pages and (\d+) renditions, since/)
+    return { plates: cut ? Number(cut[1]) : null, pages: fetched ? Number(fetched[1]) : null, renditions: fetched ? Number(fetched[2]) : null }
+}
+test('the README counts the plates of the first import as the records and the fetch table do, where it says what the cutter cuts again and which of their files are of the first day', () => {
+    const counted = firstImportCounts(table, FIRST_IMPORT)
+    assert.deepEqual(firstImportSaid(readFileSync(join(root, 'scripts/plates/README.md'), 'utf8')), counted,
+        'scripts/plates/README.md: "the <n> of the first import" where it tells of cut-plate.py --check, and "(<n> file pages and <n> renditions" where it tells of the files that were fetched on 4 December 2026')
+    assert.ok(FIRST_IMPORT.every(id => everything[id]), 'a plate of the first import has no record under "plates"')
+    // The count follows the rows and the list: a rendition of a later day is one rendition fewer, and a card that is no
+    // plate of the first import any more is one fewer of each. And the reading reads what a sentence says.
+    const ofTheFirstDay = id => ['page', 'rendition'].every(what => table.some(row => row.card_id === id && row.what === what && row.log_time_utc.startsWith(FIRST_DAY)))
+    const one = FIRST_IMPORT.find(ofTheFirstDay)
+    assert.ok(one, 'no plate of the first import has both its rows of the first day')
+    const later = table.map(row => row.card_id === one && row.what === 'rendition' ? { ...row, log_time_utc: '2026-12-11T00:00:00Z' } : row)
+    assert.deepEqual(firstImportCounts(later, FIRST_IMPORT), { ...counted, renditions: counted.renditions - 1 })
+    assert.deepEqual(firstImportCounts(table, FIRST_IMPORT.filter(id => id !== one)), { plates: counted.plates - 1, pages: counted.pages - 1, renditions: counted.renditions - 1 })
+    assert.deepEqual(firstImportSaid('It compares the bytes: the 7 of the\nfirst import, every plate from a book and every plate found later.'), { plates: 7, pages: null, renditions: null })
+    assert.deepEqual(firstImportSaid('Their renditions and file pages are in `fetched.tsv` as they were\nfetched on 4 December 2026 (7 file pages and 5 renditions, since'), { plates: null, pages: 7, renditions: 5 })
+})
+
 test('a fetch table that breaks the rule is told apart', () => {
     const anyone = ids.find(id => !fromABook(everything[id]))
     const FROM_A_BOOK = ids.find(id => fromABook(everything[id]))
@@ -2620,6 +2654,22 @@ const followsOf = (at, id) => !existsSync(join(at, KEPT_DIR, `${id}.follows.tsv`
         const [file, kind, what, better, had] = line.split('\t')
         return { file, kind, what: JSON.parse(what), better: JSON.parse(better), had: JSON.parse(had) }
     })
+// What is wrong with a kept entry's rows of the fetch table: the card's own rows among them are the rendition and the
+// page that the kept record names ("fetched"), each by its address and SHA-256, and no other row of the card. (The
+// plate of a book has its book's record in the page's place, a row without a card.) The command writes these rows into
+// the table when the plate comes back, so a row that is not the record's would give a tree that is not the one it was.
+const keptRowsProblems = (id, kept, rows) => {
+    const own = rows.map(row => (typeof row === 'string' ? row : row.row).split('\t')).filter(cells => cells[0] === id)
+    const named = ['rendition', 'page'].filter(what => !(what === 'page' && kept.source?.name === ARCHIVE))
+        .map(what => [what, kept.fetched?.[what]?.address, kept.fetched?.[what]?.sha256])
+    const is = (cells, [what, address, sum]) => cells.length === 6 && cells[1] === what && cells[2] === address && cells[5] === sum
+    return [
+        ...named.filter(pin => own.filter(cells => is(cells, pin)).length !== 1)
+            .map(([what]) => `${id}: no kept row is the ${what} that the kept record names, by its address and SHA-256`),
+        ...own.filter(cells => !named.some(pin => is(cells, pin)))
+            .map(cells => `${id}: a kept row of the card is none that the kept record names (${cells[1]} ${cells[2]}, SHA-256 ${cells[5]})`),
+    ]
+}
 // What is wrong with what a tree keeps of the cards with two plates. `at` is the tree: this repository, or a copy.
 const keptProblems = at => {
     const lines = linesOfRecords(readFileSync(join(at, 'scripts/plates/records.json'), 'utf8'))
@@ -2652,6 +2702,7 @@ const keptProblems = at => {
                 ...(kept.bird === pack.bird ? [] : [`${id}: the kept record is of another bird than the card's`]),
                 ...((entry.rows ?? []).every(row => (typeof row === 'string' ? row : row.row).split('\t').length === 6
                     && [id, '-'].includes((typeof row === 'string' ? row : row.row).split('\t')[0])) ? [] : [`${id}: a kept row is no row of the card`]),
+                ...keptRowsProblems(id, kept, entry.rows ?? []),
             ]
         }),
         ...filesUnder(join(at, KEPT_DIR)).filter(name => !pinned.has(name)).map(name => `${KEPT_DIR}/${name}: a file that no kept record pins`),
@@ -3123,6 +3174,15 @@ test('the command changes a card to the plate that is kept and back, byte for by
     const table = () => readFileSync(at('scripts/plates/fetched.tsv'), 'utf8').split('\n')
     const rowsOf = entry => entry.rows.map(row => typeof row === 'string' ? row : row.row)
     const committed = sumsOf(folder)
+    // A card's table is written for that card going back alone. So the command says which other cards have the plate they
+    // had in the pack, where one has, and nothing of it where none has. Gives those cards.
+    const saysWhoElseIsBack = (out, id) => {
+        const state = lines(), others = Object.keys(state.kept).filter(other => other !== id && other in TWO_PLATES && hadIsInThePack(other, TWO_PLATES, state))
+        if (others.length) assert.ok(out.includes(`the plate the card had is in the pack for card(s) ${others.join(', ')} as well`), `${id}: the command does not say that the plate the card had is in the pack for card(s) ${others.join(', ')} as well\n${out}`)
+        else assert.doesNotMatch(out, /is in the pack for card\(s\)/, `${id}: the command says that another card's plate is put back, and none is`)
+        return others
+    }
+    let said = ''
     // One exchange of a card, held to what was kept before it: the line, the rows, the files and the credit.
     const exchanged = async (id, typed) => {
         const before = lines(), kept = before.kept[id], record = JSON.parse(kept.record)
@@ -3133,6 +3193,7 @@ test('the command changes a card to the plate that is kept and back, byte for by
         // (c) The command brings it in.
         const there = swap(folder, id)
         assert.equal(there.status, 0, `${id}: ${there.stderr}`)
+        said = there.stdout
         assert.match(there.stdout, new RegExp(`card ${id} has ${kept.holds} in the pack now`))
         if (theTableIsCurrent(id)) assert.doesNotMatch(there.stdout, /LEFT TO FOLLOW/, `${id}: a typed place or a counted sentence that the command could not follow`)
         const after = lines()
@@ -3157,6 +3218,7 @@ test('the command changes a card to the plate that is kept and back, byte for by
         for (const id of Object.keys(theRecords.kept)) {
             const before = lines()
             const after = await exchanged(id, TWO_PLATES)
+            saysWhoElseIsBack(said, id)
             assert.notEqual(hadIsInThePack(id, TWO_PLATES, after), hadIsInThePack(id, TWO_PLATES, before), `${id}: the other of the card's two plates is in the pack`)
             for (const state of [before, after]) {
                 const inThePack = hadIsInThePack(id, TWO_PLATES, state) ? HAD : BETTER
@@ -3166,9 +3228,22 @@ test('the command changes a card to the plate that is kept and back, byte for by
             }
             const back = swap(folder, id)
             assert.equal(back.status, 0, `${id}: ${back.stderr}`)
+            saysWhoElseIsBack(back.stdout, id)
             if (theTableIsCurrent(id)) assert.doesNotMatch(back.stdout, /LEFT TO FOLLOW/, id)
             if (theTableIsCurrent(id)) assert.deepEqual(sumsOf(folder), committed, `${id}: run again, the command gives the files as they were, byte for byte`)
             else assert.deepEqual(ofThePackAlone(sumsOf(folder)), ofThePackAlone(committed), `${id}: run again, the command gives the files of the pack as they were, byte for byte`)
+        }
+
+        // Two cards put back, one after the other: of the second the command says that the first card's plate is in the pack
+        // as well. Then both return, the second first, and every file is as it was, byte for byte.
+        const [one, two] = Object.keys(theRecords.kept).filter(id => !hadIsInThePack(id))
+        if (two) {
+            for (const [id, withOne] of [[one, false], [two, true], [two, true], [one, false]]) {
+                const run = swap(folder, id)
+                assert.equal(run.status, 0, `${id}: ${run.stderr}`)
+                assert.equal(saysWhoElseIsBack(run.stdout, id).includes(one), withOne, `${id}: card ${one}`)
+            }
+            assert.deepEqual(sumsOf(folder), committed, `${one} and ${two}: put back and brought in again, the second first, the files are as they were, byte for byte`)
         }
 
         // A made-up better picture, for a card that has one plate: the card's own record without its edit and its notes
@@ -3246,6 +3321,55 @@ test('the command changes a card to the plate that is kept and back, byte for by
         assert.match(refused.stderr, /is not the file the record pins[^]*nothing was written; the tree is as it was found\./)
         writeFileSync(keptPicture, whole)
         assert.deepEqual(sumsOf(folder), start)
+
+        // Fault: a kept row of the fetch table that is not the kept record's, by one figure of its SHA-256 and by its
+        // address. The kept rows are what the command writes into the table when the plate comes in, so a wrong one would
+        // give a tree that is not the one it was: the test names the row, and the command and its check write nothing.
+        const recordsAtStart = readFileSync(at('scripts/plates/records.json'), 'utf8')
+        const keptRendition = rowsOf(lines().kept[card]).find(row => row.startsWith(`${card}\trendition\t`))
+        const cells = keptRendition.split('\t')
+        for (const [what, wrong] of [
+            ['its SHA-256', [...cells.slice(0, 5), cells[5].replace(/^./, first => first === '0' ? '1' : '0')].join('\t')],
+            ['its address', [...cells.slice(0, 2), `${cells[2]}-another`, ...cells.slice(3)].join('\t')],
+        ]) {
+            const planted = recordsAtStart.replace(JSON.stringify(keptRendition), JSON.stringify(wrong))
+            assert.notEqual(planted, recordsAtStart, what)
+            writeFileSync(at('scripts/plates/records.json'), planted)
+            assert.deepEqual(keptProblems(folder), [
+                `${card}: no kept row is the rendition that the kept record names, by its address and SHA-256`,
+                `${card}: a kept row of the card is none that the kept record names (rendition ${wrong.split('\t')[2]}, SHA-256 ${wrong.split('\t')[5]})`,
+            ], what)
+            for (const run of [swap(folder, card), swap(folder, card, '--check')]) {
+                assert.notEqual(run.status, 0, what)
+                assert.match(run.stderr, /no row of card \d+ is the rendition that its record names[^]*nothing was written; the tree is as it was found\./, what)
+            }
+            writeFileSync(at('scripts/plates/records.json'), recordsAtStart)
+        }
+        assert.deepEqual(sumsOf(folder), start)
+
+        // A machine without node: the boxes are made by node, so the command says so before it writes anything. And a
+        // node that is found and cannot be started, and a node that fails: every file is put back, and the command says so.
+        const pythonPath = python.includes('/') ? python : process.env.PATH.split(':').map(dir => join(dir, python)).find(file => existsSync(file))
+        const bin = mkdtempSync(join(tmpdir(), 'no-node-'))
+        try {
+            const swapWith = PATH => spawnSync(pythonPath, ['-B', SWAP, card, '--root', folder], { cwd: root, encoding: 'utf8', env: { ...process.env, PATH } })
+            const without = swapWith(bin)
+            assert.notEqual(without.status, 0)
+            assert.match(without.stderr, /node is not found[^]*nothing was written; the tree is as it was found\./)
+            assert.deepEqual(sumsOf(folder), start, 'without node nothing is written')
+            writeFileSync(join(bin, 'node'), '#!/nowhere/at-all\n', { mode: 0o755 })
+            const unstartable = swapWith(`${bin}:${process.env.PATH}`)
+            assert.notEqual(unstartable.status, 0)
+            assert.match(unstartable.stderr, /was stopped on the way[^]*every file was put back; the tree is as it was found\./)
+            assert.deepEqual(sumsOf(folder), start, 'a node that cannot be started leaves the tree as it was found')
+            writeFileSync(join(bin, 'node'), '#!/bin/sh\nexit 1\n', { mode: 0o755 })
+            const failing = swapWith(`${bin}:${process.env.PATH}`)
+            assert.notEqual(failing.status, 0)
+            assert.match(failing.stderr, /plate-boxes\.mjs failed[^]*every file was put back; the tree is as it was found\./)
+            assert.deepEqual(sumsOf(folder), start, 'a node that fails leaves the tree as it was found')
+        } finally {
+            rmSync(bin, { recursive: true, force: true })
+        }
 
         // Fault: a file of the kept folder named in the pack's index.
         const index = readFileSync(at('src/assets/data/extra-assets.json'), 'utf8')
