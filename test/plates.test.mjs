@@ -672,6 +672,7 @@ const TWO_PLATES = {
     153: { kind: BETTER_SCAN, had: '9028a8a500cbc64c766328c120b7cf872298671b5f68ec3574fe3a94ce6bd26e', files: ['2026-12-04: House Wren, page', '2026-12-11: House Wren, rendition'] },
     175: { kind: BETTER_SCAN, had: '3d7378b746c28818413b23c144d631e53584106d62caf8a7d4848fa44c1bb7c4', files: ['2026-12-04: Northern Cardinal, page', '2026-12-11: Northern Cardinal, rendition'] },
     362: { kind: ANOTHER_PICTURE, had: '408ea109ecb02eea798db32dc68ea2238646f0d222d91e7b97d8ddbbad245114', files: ['2026-12-11: Bearded Reedling, page', '2026-12-11: Bearded Reedling, rendition'] },
+    334: { kind: ANOTHER_PICTURE, had: 'f964065d1ce5bb9a68153f9223752d883216595c7ebcca182688a0f2ba75e32c', files: ['2026-12-11: Regent Bowerbird, page', '2026-12-11: Regent Bowerbird, rendition'] },
 }
 const HAD = 'the plate the card had'
 const BETTER = 'the better picture'

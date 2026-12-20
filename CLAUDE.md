@@ -11508,7 +11508,7 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     The plate is at its widest, 400px, in a window of about 432 to 859px (a large phone, a phone held sideways, a small tablet), and there it is two thirds more.
     The card's own picture, on the page and in the list, is the card component's and is drawn as before.
   - **A screen with more device pixels than CSS pixels is given a larger picture**,
-    where the plate has one (580 of the 718; see "The larger picture" under "The historical plates"):
+    where the plate has one (581 of the 718; see "The larger picture" under "The historical plates"):
     `assets/cards/birds-plates/large/<id>.webp`,
     the bird's box alone,
     with up to twice the pixels a phone 390px wide draws of the bird.
@@ -19450,7 +19450,7 @@ The asset pack `plates`: "Historical plates", the last option of the public site
 18.9 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
 a plate for 718 of the 747 bird and hummingbird cards (96.1%).
-580 of the 718 plates have a larger picture for a card's page as well,
+581 of the 718 plates have a larger picture for a card's page as well,
 in `assets/cards/birds-plates/large/<id>.webp`,
 40.8 MB,
 which no list names and only that page asks for ("The larger picture" below).
@@ -19523,7 +19523,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `assets/data/plates.json` (278 kB, 28 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
-  artist · work · year (51 of the 718 show no work,
+  artist · work · year (50 of the 718 show no work,
   all of them files of Wikimedia Commons:
   one is shown only where the record quotes a fetched page for the title,
   and the pack makes no title out of a page's citation of a book or a journal,
@@ -19766,7 +19766,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   A plate is never flipped: the bird faces as it was drawn, on an edited plate and on one whose painted scene was left out too.
   Which way a plate faces is only known from the survey's automatic reading (`plateFaces` in `scripts/plates/records.json`),
   which nobody checked by hand:
-  it calls 119 of the 395 plates it read opposite to the printed card and 121 unclear,
+  it calls 119 of the 394 plates it read opposite to the printed card and 120 unclear,
   the survey itself calls these calls noisy,
   and a look at 56 plates found at least 4 read the wrong way,
   in both directions.
@@ -19943,7 +19943,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   a plate whose page states a licence that asks for credit,
   and whose record has none,
   is refused ("A licence that asks for credit" below).
-  396 of the plates from Wikimedia Commons that have a record were picked by the plate survey (a separate folder, not in this repository);
+  395 of the plates from Wikimedia Commons that have a record were picked by the plate survey (a separate folder, not in this repository);
   what was kept of its first import (the bird, the file, the picture and the survey's notes of every plate) is held by a hash in the test.
   The other 169 were found later by the bird's name,
   on the pages of the categories Commons keeps under the card's scientific name and its older names,
@@ -20701,11 +20701,11 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   from a file that has at most 355 pixels for it,
   on a screen with two or three device pixels to a CSS pixel.
   So a plate can have a second file, `src/assets/cards/birds-plates/large/<id>.webp`, which the page's plate draws on such a screen (see "A bird's page") and nothing else ever asks for.
-  580 of the 718 plates have a larger picture: 580 from the scan's own pixels and none enlarged by an upscaler.
-  138 keep the card's picture:
+  581 of the 718 plates have a larger picture: 581 from the scan's own pixels and none enlarged by an upscaler.
+  137 keep the card's picture:
   9 whose scans have hardly more of the bird than the card's picture,
   and of which an enlarged picture did not pass what is below,
-  and 122 that were edited after the cut and have no larger picture of their edit.
+  and 121 that were edited after the cut and have no larger picture of their edit.
   One had a larger picture that was taken out of the pack again when it was looked at (card 174:
   the folder's README,
   "The larger pictures that were looked at after their plates came in on the answer of 12 December 2026: cards 151, 174 and 220").
@@ -20746,9 +20746,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     `plate_style.py check` makes every one again byte for byte, and with `--green` it measures the picture's colours and its opacity at its own size against the scan's.
     The import holds the file to its entry and refuses an upscaler's name on it; it reads no scan, so it cannot tell whether the pinned picture is the edit's.
     `cut-plate.py --check` cuts no such picture and fails on an entry that pins the cutter's own cut-out.
-    222 of the 344 plates that were edited after the cut have the larger picture of their edit.
+    222 of the 343 plates that were edited after the cut have the larger picture of their edit.
     18 have a scan that gives none worth its file.
-    **Each of the other 326 was looked at before it came in**,
+    **Each of the other 325 was looked at before it came in**,
     because a larger picture shows a fault of a mask's edge two to three times as large as the card does:
     as a phone with three device pixels draws it,
     on white and on a dark ground,
@@ -20762,7 +20762,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     after they had come in (the folder's README, "The larger pictures that were looked at after their plates came in on the answer of 12 December 2026: cards 151, 174 and 220").
     One with a fault that shows on white at that size is not in the pack,
     also where the card's picture has the same fault smaller:
-    the look kept 104 out,
+    the look kept 103 out,
     and their pages draw the card's picture on every screen.
     A piece of the scene,
     or what is left of a part of the bird that the cut took for paper,
@@ -21330,10 +21330,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   of the one plate whose picture was made by 18 December;
   one file page on 12 December and one rendition on 12 December,
   of the one plate whose picture was made on 12 December;
-  one file page on 11 December and three renditions on 11 December,
-  of the three better pictures that took the place of the plates their cards had,
+  two file pages on 11 December and four renditions on 11 December,
+  of the four better pictures that took the place of the plates their cards had,
   whose other two files are of 4 December),
-  each once (the pictures of the first 394 were cut on 3 December from an earlier fetch of the same bytes,
+  each once (the pictures of the first 393 were cut on 3 December from an earlier fetch of the same bytes,
   which the folder's README says and each record's hashes hold;
   those of the first 20 files found later were cut on 5 December from the files of the table,
   the American Bittern's,
@@ -25103,9 +25103,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   files of Wikimedia Commons,
   whose bird stands in a vignette of ground,
   water and sky that the survey's cutter kept (the American Oystercatcher, the Common Kingfisher, the Snowy Owl).
-  199 plates of that kind have had their scene taken away since (the American White Pelican's,
+  198 plates of that kind have had their scene taken away since (the American White Pelican's,
   the Anhinga's and the American Bittern's first,
-  and fifty-six more that the table of the folder's README names,
+  and fifty-five more that the table of the folder's README names,
   the House Sparrow's,
   the Common Kingfisher's,
   the Common Snipe's,
