@@ -4695,7 +4695,16 @@ changed so that its plate letters another name and its page gives the card's sci
 which passes with the title and the name,
 the species under which the page files the plate and what the species file says of the card's scientific name in its credit,
 by the species file of the tree,
-and is refused with a species file that has no line for the card,
+also with the taken name alone as the category,
+with another bracket after that name and with the note's own category quoted once under `read.name`,
+and is refused with a category of a wider group that holds the taken name as a whole name among other words,
+with a category of a part of the species,
+with a category that has words before the taken name,
+after its bracket or in a second bracket,
+with a second category quoted under `read.name`,
+of another bird or the note's own a second time,
+with one category there that is the note's but for one letter,
+with a species file that has no line for the card,
 with a line that is not the line the note has,
 with a line that takes another species than the page's category,
 with a category of another species than the line takes or one that has the taken name only as the beginning of a longer word,
@@ -25005,7 +25014,29 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   a reason without such words,
   or with such words for more than one name,
   gives none.
-  The tie holds where the quoted category holds that scientific name as a whole name, and only then.
+  The tie holds where the quoted category is that species' own, and only then.
+  **The kind has two edges** (answered on 19 December 2026), because its sentence speaks of the page's ONE category of a bird and the import took two records of which that is not true.
+  The quoted category's words are the scientific name of the species that the line takes for the card and,
+  beside that name,
+  at most what stands in round brackets after it:
+  a category that holds the name among other words,
+  as a category of a wider group or of a part of the species does,
+  is refused,
+  in words that say so.
+  And the record quotes ONE category of the page under `read.name`,
+  the one that the note quotes,
+  letter for letter,
+  or none there:
+  a second entry of the category's field there is refused,
+  and so is one entry whose words are not the note's.
+  The one record of the kind has no such entry there and is taken as before.
+  **The import does not ask for the note, and that stays**: a record of such a plate without the note is taken by the import, and the test of a plate found by the bird's name asks for it.
+  The neighbouring kinds that tie a name by a category of the page stand the same way (measured on 20 December 2026):
+  the import takes a record without the note `name-tie-category`,
+  and the test of a file that only a category ties asks for it;
+  and it takes a record without the note `name-tie-page-name` whose page's name pages of categories tie,
+  and the same test of a plate found by the bird's name asks for it.
+  The import does not know which files were found by the bird's name, which is that test's list, so no refusal for a missing note was built.
   The credit is given the title and the name as one,
   the species under which the page files the plate,
   and the sentences of the line's reason that hold the card's scientific name;
@@ -25025,7 +25056,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and then the kinds for a tie by the page's own words hold;
   the line is read from the tree,
   and its card is held to the record's bird;
-  a sentence that says that the lettered name is the card's bird is looked for in every field of the note beyond its form and in `species` beyond its three values.
+  a sentence that says that the lettered name is the card's bird is looked for in every field of the note beyond its form and in `species` beyond its three values;
+  that the quoted category is the species' own is read in the words of the note's one quote of the category's field;
+  and that the record quotes ONE category of the page is read in the entries of `read.name` that are of the page and whose field is the category's.
   The import also refuses the note on a leaf of a book,
   where the species file has no line for the card,
   where the line takes another species than the page's category or does not say in those words which species it takes,

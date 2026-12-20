@@ -13399,6 +13399,9 @@ test('a note of a file whose data name a program quotes the page\'s field of oth
 // title, each as two readers read it, quotes the page's description and that one category, and holds the three
 // values of the card's line of the species file, which the import reads from the tree itself. Shown on a file of the
 // pack whose card that file has such a line for, changed, with the tree's own file and with files of the test's own.
+// The kind has two edges (answered on 19 December 2026). The quoted category is the species' own: the name of the
+// species that the line takes for the card and, beside it, at most what stands in round brackets after it. And the
+// record quotes ONE category of the page under "read.name", the one that the note quotes, letter for letter, or none.
 test('a note says that the page\'s one category of a bird and the site\'s own species file tie the name the plate letters', needsPython, async () => {
     const KIND = 'name-tie-species-file'
     const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
@@ -13429,6 +13432,19 @@ test('a note says that the page\'s one category of a bird and the site\'s own sp
     assert.deepEqual(took.written.credits[id].notes, [{ kind: KIND, lettered: 'Example Bird, Avis exemplaris', filed: taken, says: saidBySpeciesFile(everything[id]) }])
     assert.deepEqual(noteCredit(note, everything[id]), took.written.credits[id].notes[0])
     assert.ok(took.written.credits[id].notes[0].says.includes(scientific) && line.reason.includes(took.written.credits[id].notes[0].says))
+    // At its two edges it passes as well: with the taken name alone as the category, with another bracket after the
+    // name, and with the note's own category quoted once under "read.name", letter for letter.
+    const ownCategory = { field: 'category', words: `${taken} (illustrations)` }
+    const atTheEdges = [
+        ['the taken name alone as the category', given => { given.quotes[1].words = taken }],
+        ['another bracket after the taken name', given => { given.quotes[1].words = `${taken} (John James Audubon)` }],
+        ['the note\'s own category under "read.name", once and letter for letter', (given, plate) => { plate.read.name.push(structuredClone(ownCategory)) }],
+    ]
+    const tookAtTheEdges = await Promise.all(atTheEdges.map(([, change]) => onAFile(change)))
+    atTheEdges.forEach(([what], at) => {
+        assert.equal(tookAtTheEdges[at].code, 0, `${what}: ${tookAtTheEdges[at].stderr}`)
+        assert.deepEqual(tookAtTheEdges[at].written.credits[id].notes, took.written.credits[id].notes, what)
+    })
     const refused = async list => {
         const runs = await Promise.all(list.map(([, change, , species]) => onAFile(change, species)))
         list.forEach(([what, , message], at) => {
@@ -13439,7 +13455,25 @@ test('a note says that the page\'s one category of a bird and the site\'s own sp
     // A species file of the test's own: the tree's, with the card's line changed.
     const withLine = change => { const file = structuredClone(speciesFile); change(file); return file }
     const notTheLines = say('"species", the three values of the card\'s line of the site\'s own species file \\(\'card\', \'code\', \'reason\'\\) and nothing else, each letter for letter')
+    const notTheSpeciesOwn = say(`the page's category, '.+', holds other words than the name of the species that the card's line of the species file takes, ${taken}, and what stands in round brackets after that name`)
+    const notTheOneCategory = say(`"read\\.name" quotes of the file's own page the categor(?:y|ies) '.+', and this note quotes '${taken} \\(illustrations\\)': the record quotes ONE category of the page there`)
     await refused([
+        // And the rule can fail at its two edges. The quoted category is the species' own: a category of a wider group
+        // that holds the taken name as a whole name among other words is not, nor is a category of a part of the
+        // species, nor one with words before the name, after its bracket or in a second bracket.
+        ['a category of a wider group that holds the taken name as a whole name among other words', given => { given.quotes[1].words = `Parulidae other than ${taken}` },
+            say(`the page's category, 'Parulidae other than ${taken}', holds other words than the name of the species that the card's line of the species file takes, ${taken}, and what stands in round brackets after that name: a category of a wider group, or of a part of the species, is not the category of that one bird, and the tie holds where the page files the plate under the species' own category, and only then`)],
+        ['a category of a part of the species', given => { given.quotes[1].words = `${taken} exemplaris` }, notTheSpeciesOwn],
+        ['a category with words before the taken name', given => { given.quotes[1].words = `Illustrations of ${taken}` }, notTheSpeciesOwn],
+        ['a category with words after the bracket', given => { given.quotes[1].words = `${taken} (illustrations) by a made-up painter` }, notTheSpeciesOwn],
+        ['a category with a second bracket', given => { given.quotes[1].words = `${taken} (illustrations) (1827)` }, notTheSpeciesOwn],
+        // The record quotes ONE category of the page under "read.name", the one that the note quotes, letter for letter.
+        ['a second category, of another bird, quoted under "read.name"', (given, plate) => { plate.read.name.push({ field: 'category', words: 'Avis aliena (illustrations)' }) },
+            say(`"read\\.name" quotes of the file's own page the category 'Avis aliena \\(illustrations\\)', and this note quotes '${taken} \\(illustrations\\)': the record quotes ONE category of the page there, the one that this note quotes, letter for letter, or none: the credit's sentence speaks of the page's one category of a bird`)],
+        ['the note\'s own category and a second one under "read.name"', (given, plate) => { plate.read.name.push(structuredClone(ownCategory), { field: 'category', words: 'Avis aliena (illustrations)' }) }, notTheOneCategory],
+        ['the note\'s own category under "read.name" twice', (given, plate) => { plate.read.name.push(structuredClone(ownCategory), structuredClone(ownCategory)) }, notTheOneCategory],
+        ['one category under "read.name" that is the note\'s but for one letter', (given, plate) => { plate.read.name.push({ field: 'category', words: `${taken} (Illustrations)` }) }, notTheOneCategory],
+        ['a second category under "read.name" whose field is written with a capital', (given, plate) => { plate.read.name.push({ field: 'Category', words: 'Avis aliena (illustrations)' }) }, notTheOneCategory],
         // The species file: a line for the card, whose three values are the note's, and which takes the species of the page's category.
         ['a species file without a line for the card', asThePackHasIt,
             say(`the site's own species file has no line under the key of the card's scientific name, ${scientific}: the note is for a card whose bird that file names`),

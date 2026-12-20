@@ -11358,15 +11358,25 @@ def name_tie_species_file_problems(record, note, kinds):
     ("readings", "titleReadings") and as the record quotes it as read on the plate ("read.name", "on": "plate").
     "quotes" are two, of the file's own page: its description and its one category of a bird. "species" holds the
     three values of the card's line of the species file (SPECIES_VALUES), letter for letter as the tree's file has
-    them under the key of the card's scientific name. The tie holds where the quoted category holds, as a whole name,
-    the scientific name of the species that the line takes for the card (species_taken()), and only then.
+    them under the key of the card's scientific name. The tie holds where the quoted category is the species' own:
+    its words are the scientific name of the species that the line takes for the card (species_taken()) and, beside
+    that name, at most what stands in round brackets after it, and only then (the two edges of the kind, answered on
+    19 December 2026). A category of a wider group, or of a part of the species, that holds that name among other
+    words is not the category of that one bird.
 
     What each refusal reads. That the page gives the card's scientific name is looked for where a record keeps what
     its page says of the bird's name: in every entry of "read.name" that is of the page (a "field", and neither "on"
-    nor "in"), a category among them, and in the note's own quotes. The line of the species file is read from the
-    tree, under the record's "scientific", and its card is held to the record's "bird". A sentence that says that
-    the lettered name is the card's bird is looked for in every field of the note beyond its form, and in "species"
-    beyond its three values.
+    nor "in"), a category among them, and in the note's own quotes. That the record quotes ONE category of the page
+    is looked for in the entries of "read.name" that are of the page and whose field is the category's (CATEGORY_FIELD,
+    in small or in capital letters, and neither "on" nor "in"): each is the category that the note quotes, letter for
+    letter, and there is at most one; a record that has none there quotes the page's category in the note alone. The
+    line of the species file is read from the tree, under the record's "scientific", and its card is held to the
+    record's "bird". A sentence that says that the lettered name is the card's bird is looked for in every field of
+    the note beyond its form, and in "species" beyond its three values.
+
+    A record that lacks the note is not refused for that: the import asks for no note of a kind that ties a name by a
+    category of the page, and the pack's test of a plate found by the bird's name asks for this one as it asks for
+    its neighbours.
 
     The credit is given the title and the name as one ("lettered"), the species under which the page files the plate
     ("filed") and what the line says of the card's scientific name ("says"): the import reads the last two from the
@@ -11399,6 +11409,8 @@ def name_tie_species_file_problems(record, note, kinds):
     quotes = [] if unquoted else note_quotes(note)
     of_the_page = [text(entry.get('words')) for entry in read_name if text(entry.get('field')) and 'in' not in entry and 'on' not in entry]
     categories = [quote for quote in quotes if text(quote.get('field')) == CATEGORY_FIELD]
+    # the categories of the page that the record quotes for the bird's name
+    filed = [entry.get('words') for entry in read_name if text(entry.get('field')).lower() == CATEGORY_FIELD and 'in' not in entry and 'on' not in entry]
     line, species = species_line(scientific) if scientific else None, note.get('species')
     if unquoted or not scientific:
         pass
@@ -11412,6 +11424,11 @@ def name_tie_species_file_problems(record, note, kinds):
     elif len(categories) != 1 or len(quotes) != 2 or not any(DESCRIPTION_FIELD.search(text(quote['field'])) for quote in quotes):
         found.append(f'"notes" ({kind}): the note quotes the page\'s description ("field": "Description") and its one category of a bird '
                      f'("field": "{CATEGORY_FIELD}"), and nothing else of the page')
+    elif len(filed) > 1 or any(words != categories[0]['words'] for words in filed):
+        found.append(f'"notes" ({kind}): "read.name" quotes of the file\'s own page the {"category" if len(filed) == 1 else "categories"} '
+                     f'{", ".join(repr(words) for words in filed)}, and this note quotes {categories[0]["words"]!r}: the record quotes ONE '
+                     f'category of the page there, the one that this note quotes, letter for letter, or none: the credit\'s sentence '
+                     f'speaks of the page\'s one category of a bird')
     elif line is None:
         found.append(f'"notes" ({kind}): the site\'s own species file has no line under the key of the card\'s scientific name, '
                      f'{scientific}: the note is for a card whose bird that file names')
@@ -11431,6 +11448,11 @@ def name_tie_species_file_problems(record, note, kinds):
         found.append(f'"notes" ({kind}): the page\'s category, {categories[0]["words"]!r}, names another species than the card\'s line '
                      f'of the species file, which takes {species_taken(line)}: the tie holds where the page files the plate under the '
                      f'species that the file takes for the card, and only then')
+    elif not re.fullmatch(re.escape(species_taken(line)) + r'(?: \([^()]+\))?', categories[0]['words'].strip(), re.I):
+        found.append(f'"notes" ({kind}): the page\'s category, {categories[0]["words"]!r}, holds other words than the name of the species '
+                     f'that the card\'s line of the species file takes, {species_taken(line)}, and what stands in round brackets after '
+                     f'that name: a category of a wider group, or of a part of the species, is not the category of that one bird, and '
+                     f'the tie holds where the page files the plate under the species\' own category, and only then')
     elif not species_says(line, scientific):
         found.append(f'"notes" ({kind}): no sentence of the reason of the card\'s line of the species file holds the card\'s scientific '
                      f'name, {scientific}: the credit\'s sentence gives what the species file says of that name')
