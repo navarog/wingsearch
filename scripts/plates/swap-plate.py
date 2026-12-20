@@ -29,7 +29,8 @@ Before it writes, the script makes the exchange a second time on its own result,
 goes on only where that gives the files as they are now: a swap that could not be undone to the
 same bytes is not made. The boxes are made by node: where node is not found, the script says so
 and writes nothing. Where the import or the boxes fail, or cannot be started, or the script is
-stopped while it writes, every file is put back as it was found, and the script says so.
+stopped from the keyboard while it writes, every file is put back as it was found, and the script
+says so. A signal that ends the script at once is not caught: what it had written by then stays.
 
 What does not follow by itself is what the tests and the guides count: a typed list of cards, a
 number in a sentence. The commit that swaps a card writes a table of those places,
@@ -602,7 +603,7 @@ def main():
                  'is run by it.\nswap-plate: nothing was written; the tree is as it was found.')
 
     # What is written from here on is put back as it was found if the import or the boxes fail or cannot be started,
-    # or if the script is stopped on the way.
+    # or if the script is stopped from the keyboard on the way. A signal that ends it at once is not caught.
     found = {name: (root / name).read_bytes() if (root / name).exists() else None for name in (*texts, *WRITTEN)}
 
     def put_back():

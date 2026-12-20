@@ -10874,7 +10874,8 @@ scripts/plates/swap-plate.py <card id> --check    # writes nothing: says which p
   sides, and holds every file to the size and the SHA-256 that its record pins before it writes
   anything. It holds the rows in the same way: on either side the card's own rows are the
   rendition and the page that the record of that side names (`fetched`), each by its address and
-  its SHA-256, and no other row of the card, so a kept row that is not the kept record's is
+  its SHA-256, and no other row of the card (a leaf of a book has its rendition alone: the record
+  of its book is a row without a card), so a kept row that is not the kept record's is
   refused before it could be written into the table. Then it exchanges the card's line under `plates` with the kept record, the card's rows
   of the fetch table with the kept rows (a row comes in at the place of the row it stands for; a
   page that no card owns, a person's or a species', leaves with the record that alone quotes it
@@ -10886,7 +10887,9 @@ scripts/plates/swap-plate.py <card id> --check    # writes nothing: says which p
   and goes on only where that gives the files as they are: an exchange that could not be undone to
   the same bytes is not made. The boxes are made by `node`: where `node` is not found, the
   command says so and writes nothing. Where the import or the boxes fail or cannot be started, or
-  the command is stopped while it writes, it puts every file back as it found it and says so.
+  the command is stopped from the keyboard while it writes, it puts every file back as it found it
+  and says so. A signal that ends the command at once (`kill`) is not caught: what it had written
+  by then stays, and `git status` shows it.
   `--check` writes nothing and says which of the card's two plates is in the pack; for that it
   goes by the kept entry's own word (`holds`), and it is `test/plates.test.mjs` that holds the
   word to the sum typed for the line the card had. It asks no server for anything.
@@ -10914,7 +10917,8 @@ scripts/plates/swap-plate.py <card id> --check    # writes nothing: says which p
   had is in the pack. The tests that count such a sentence say whether it is right then; a
   sentence that no test counts is counted by hand. Where every better picture was in the pack at
   the start, two cards that are put back and brought in again, the second first, leave every file
-  as it was, byte for byte.
+  as it was, byte for byte: the test does so with the first two cards of the list, and no other
+  pair was tried.
 - **What the tests hold** (`test/plates.test.mjs`). The cards with two plates are a typed list,
   `TWO_PLATES`, each with the kind of its better picture and the SHA-256 of the line the card had.
   Which plate is in the pack is read from the records and typed nowhere, so the tests hold in both
