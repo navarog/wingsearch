@@ -44,7 +44,7 @@ times are in it. The pictures themselves were cut a day earlier, by the plate su
 fetch of the same renditions; every rendition in the table is byte for byte the file its picture
 was cut from ("Where the first 403 plates come from", below). So the table says what each file was
 when it was fetched on 4 December, not that this was the only time anyone asked for it.
-That is the 395 records that are still of the first import's 403. Twenty more are of files that
+That is the 394 records that are still of the first import's 403. Twenty more are of files that
 were found later, by the bird's name ("The plates found by the bird's name", below): their file
 pages and renditions were fetched in the same way on 4 December 2026, one rendition on 5 December,
 each once, and their pictures were cut here on 5 December from those very files. Seven more files
@@ -2469,8 +2469,8 @@ has, and the plate looked soft beside the text. So a plate can have a second fil
 `src/assets/cards/birds-plates/large/<id>.webp`, which only a card's page asks for, and only on a
 screen with one and a half device pixels to a CSS pixel or more.
 
-582 of the 718 plates have a larger picture: 582 from the scan's own pixels and none
-enlarged by an upscaler. 136 keep the card's picture: 9 because the scan has hardly more of the
+583 of the 718 plates have a larger picture: 583 from the scan's own pixels and none
+enlarged by an upscaler. 135 keep the card's picture: 8 because the scan has hardly more of the
 bird than the card's picture shows, and an enlarged picture of it did not pass the checks below,
 and 120 that were edited after the cut and have no larger picture of their edit
 (222 of the 342 plates that were edited after the cut have the larger picture of their edit: "An
@@ -2480,7 +2480,7 @@ larger pictures that were looked at after their plates came in on the answer of 
 cards 151, 174 and 220", below).
 The other 6 came into the pack after the larger pictures were made and have none yet (cards
 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-Together the larger pictures are 40.8 MB (the card's pictures are 18.9 MB); the mean is 70 kB and
+Together the larger pictures are 40.9 MB (the card's pictures are 18.9 MB); the mean is 70 kB and
 the largest 220 kB. A visitor is sent one only on the page of its bird.
 
 **What the file is.** The bird's box alone: the cut-out `cut-plate.py` makes for the card, from the
@@ -2561,9 +2561,9 @@ wider (`WORTH`, 1.25) than the bird is in the card's picture.
 `test/plates-large.test.mjs` failed above that. The qualities were chosen for 40 MB when the pack was
 weighed and stay as they are; the bound is 45 MB since 17 December 2026 (answered on that day), and the
 test fails above that. Written at quality 80, as the card's pictures are,
-the 456 larger pictures that the scans' own pixels gave when this was weighed are 50.6 MB (twenty-one
+the 456 larger pictures that the scans' own pixels gave when this was weighed are 50.6 MB (twenty-two
 plates came later, one hundred and seventeen were edited and lost theirs, two hundred and twenty-two edited plates
-have the larger picture of their edit, and the pack has 582). Two ways lead under 40, fewer pixels or
+have the larger picture of their edit, and the pack has 583). Two ways lead under 40, fewer pixels or
 a lower quality, and at about the same bytes the lower quality is closer to the scan on a phone's
 screen. That was measured on the 23 plates whose scan has at least one and a half times the box:
 each file was drawn at the size a phone 390 wide draws it, at two and at three device pixels to a
@@ -2592,14 +2592,14 @@ colour than the card's picture is.
 
 45 and 70 is the pair that was taken, because it leaves room for later plates and for pictures an
 upscaler enlarges (below; sixteen such pictures, which the pack had for a time, added 1.1 MB);
-the pairs under 40 MB differ by little. With the twenty-one plates that came later, without the cutter's
+the pairs under 40 MB differ by little. With the twenty-two plates that came later, without the cutter's
 pictures of the one hundred and seventeen that were edited after the cut, and with the two hundred and twenty-two larger
-pictures of edited plates, the pack's larger pictures are 40.8 MB. At these qualities no picture of the 456 is
+pictures of edited plates, the pack's larger pictures are 40.9 MB. At these qualities no picture of the 456 is
 farther from the scan in brightness than the card's picture is, and the 27 that are farther in
 colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
 is the second row: 7.22 where the pack has 7.80, and at two device pixels 4.95 where it has 5.71.
 
-**When the 45 MB are full.** A larger picture is about 70 kB, so the pack has room for about sixty more.
+**When the 45 MB are full.** A larger picture is about 70 kB, so the pack has room for about fifty-nine more.
 A plate needs no larger picture: without one its page draws the card's picture, as every page did
 before. So when a new plate's larger picture would take the pack past 45 MB, leave it out (no
 `--large`, no `large` in the record) until the bound is raised or the qualities are lowered for
@@ -11024,6 +11024,40 @@ before, by two who each said yes, as the rule above asks.
   the card had is kept whole, with its picture and its two masks, and
   `scripts/plates/swap-plate.py 658` brings it back, with its row of the table of the plates that
   were edited.
+- **The Crimson-Bellied Tragopan (card 454): another picture.** The record is of another file of
+  Wikimedia Commons, "Tragopan temminckii Hardwicke.jpg"; the plate the card had is a file of the
+  first import. The file page and the rendition of 1,920 pixels were fetched on 11 December 2026,
+  each once and by its own address. The page's Author field names Thomas Hardwicke, with his years,
+  and nobody who drew the plate; its Source field gives the work and the volume, "Illustrations of
+  Indian Zoology - volume 1", and its Date field a span, "between 1830 and 1832". The print itself
+  letters who made it, in two small lines under the picture: at the left "Drawn & lith. by
+  Waterhouse Hawkins." and at the right "Printed by Engelmann & Co.". Two readings of the fetched
+  scan, made apart, give the same letters; the letters are about 6 pixels high there, and each
+  reading is not sure of some of them, which the record says letter by letter in the note of its
+  quote (in the name, one reading doubts the i and the n of the last word and the other the o and
+  the u of the first word and the i of the last). **The credit names the lettered name**,
+  Waterhouse Hawkins, as the plate writes it, and not the author of the book: the record of the
+  Great Indian Bustard's plate (card 395), a leaf of the same volume, quotes the same two lines.
+  **The plate stands on the ground `artist`**, whose line under the plate says that the artist
+  died more than 100 years ago and names the one who drew the plate with the year. That year, 1894,
+  is quoted under `read.died` from the page Wikimedia Commons has for the person,
+  `Creator:Benjamin_Waterhouse_Hawkins`, a row of the fetch table that card 395's record quotes
+  too: its heading is "Benjamin Waterhouse Hawkins (1807–1894)", and it lists "Waterhouse Hawkins"
+  among that person's other names. That the lettered name is the person of that page rests on that
+  list of names and on nothing else. No ground that rests on the plate's year was taken: the page
+  gives a span and no year of the plate, and its statement of the term is of the one its Author
+  field names. The print letters no name of a bird and no title; the page's Description gives the
+  card's scientific name, which the record quotes under `read.name`. The page names no library or
+  other holder the scan comes from, so the credit names none. The record is held to the rules of
+  a file found later ("The plates found by the bird's name", above): its file history lists one
+  version, and it has a `grade` and none of the survey's readings. The data stored in the file
+  name a program, and the page says nothing of a change: the record carries no note for that, and
+  a look at the scan for a sign of a change found none. The cut is from a box that ends the scan
+  above the two small lines (`cut.box`), and nothing was done after the cut. The larger picture of
+  the card's page is 644 by 668 pixels of the scan's own, where the plate the card had has none:
+  its scan has hardly more of the bird than the card's picture. The plate the card had is kept
+  whole, with its picture, and `scripts/plates/swap-plate.py 454` brings it back: the card is a
+  card of the first import again then.
 
 ## The hand review
 

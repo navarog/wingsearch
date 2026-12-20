@@ -275,7 +275,7 @@ card_id	what	address	log_time_utc	bytes	sha256
 450	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Birds_of_Asia_-_by_John_Gould_%28Plate_58%29_%287046375263%29.jpg/960px-Birds_of_Asia_-_by_John_Gould_%28Plate_58%29_%287046375263%29.jpg	2026-12-04T13:09:53Z	229799	27b9e09c2b383370fd681d7eb7f55399e0be015509c0d480673f0e3b42524933
 451	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/BloodPheasantGouldRichter.jpg/960px-BloodPheasantGouldRichter.jpg	2026-12-04T13:09:59Z	220400	85355d381869de17ba689eca34675bac7b27efe3f29e91559c52b7536c966519
 453	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/BirdsAsiaJohnGoVIIGoul_0088.jpg/960px-BirdsAsiaJohnGoVIIGoul_0088.jpg	2026-12-04T13:10:04Z	220173	1064446b0f977e8cad7fc8c1a4023e44a397cc356a3b5c8f20492761ee19e0ab
-454	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/TemmincksTragopanGould.jpg/500px-TemmincksTragopanGould.jpg	2026-12-04T13:10:09Z	54628	4451ca29b118fb09ab37bcd0bb2c75cf63bcabb77ba51f05e9c31a647522ffd4
+454	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Tragopan_temminckii_Hardwicke.jpg/1920px-Tragopan_temminckii_Hardwicke.jpg	2026-12-11T12:07:21Z	712852	0b90fab437c5867b6985e0d5183c0cd930cf9385e7e5e41757a56e3874dc7ca3
 461	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/GouldBirdsEuropeISpotted_Eagle.jpg/960px-GouldBirdsEuropeISpotted_Eagle.jpg	2026-12-04T13:10:14Z	213877	904a3f857fda22d89a9b62a12f7a9131fc0359e9cde72cea2e172dc24c20d059
 463	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/MuscipetaParadisiGould.jpg/960px-MuscipetaParadisiGould.jpg	2026-12-04T13:10:20Z	296551	62442a571e6e201027d94bcab5b66dad25d9290ce43c528f2c32b872efee9f9e
 464	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/BirdsAsiaJohnGoVIGoul_0212.jpg/960px-BirdsAsiaJohnGoVIGoul_0212.jpg	2026-12-04T13:10:25Z	93900	5f9eff46317377c88165f000c733ed53f53277a6d9b057f82f131cda6ec89032
@@ -673,7 +673,7 @@ card_id	what	address	log_time_utc	bytes	sha256
 450	page	https://commons.wikimedia.org/wiki/File:Birds_of_Asia_-_by_John_Gould_(Plate_58)_(7046375263).jpg	2026-12-04T13:44:51Z	136658	15928d9241ea8632933339cbc7cb9ae5b69efb581b9f6fe931ddabe5e846914d
 451	page	https://commons.wikimedia.org/wiki/File:BloodPheasantGouldRichter.jpg	2026-12-04T13:44:57Z	93307	d3558097ee3e9d780105c735cd3f61014e6823c72b87cf8d62ddf775f1e5660f
 453	page	https://commons.wikimedia.org/wiki/File:BirdsAsiaJohnGoVIIGoul_0088.jpg	2026-12-04T13:45:02Z	116925	0017b9d04176e3f00ac59852ab7809cfd195bd2603df97f90d948438686dfa31
-454	page	https://commons.wikimedia.org/wiki/File:TemmincksTragopanGould.jpg	2026-12-04T13:45:08Z	85985	b80e0e3f5fcdb4b03b4fc1fc506473b69d2d04323812d58de02612bc0a6bea02
+454	page	https://commons.wikimedia.org/wiki/File:Tragopan_temminckii_Hardwicke.jpg	2026-12-11T11:42:53Z	85905	8d7138eb91dbd1e885f1b9816727c0d9140ddd871cab8e59d5b0be3b4ec71f07
 461	page	https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeISpotted_Eagle.jpg	2026-12-04T13:45:13Z	85517	18d4fd8e651f3c3ef90ba81483d01c7a5d4b0127aa73142ee36d48ad7d480d6c
 463	page	https://commons.wikimedia.org/wiki/File:MuscipetaParadisiGould.jpg	2026-12-04T13:45:18Z	72201	0f776991dae720725efb53fc6a62e4ca9235c0ace102e1f36cbd848ba32aa10e
 464	page	https://commons.wikimedia.org/wiki/File:BirdsAsiaJohnGoVIGoul_0212.jpg	2026-12-04T13:45:24Z	110255	45010a827a72aadf0dac7cec3fe4bcfcc0f9c6eb42edc252f8ccdafdef45e3e5
