@@ -20,6 +20,8 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 | `plate-boxes.mjs` | measures where the bird is in every picture and writes the two files a card's page frames its plate with. `--check` writes nothing |
 | `webp-alpha.mjs` | reads which pixels of a WebP picture are drawn, from the file's own bytes; `plate-boxes.mjs` measures with it |
 | `decisions.json` | `held`: the plates that have a record and are held back, each with the reason. `scenes`: the plates from books whose bird stands in a painted scene, each with what became of it. And the hand review of the plates the plate survey proposed: which were left out and why, which credits the survey had wrong, who each scan's Artist field names; under `again`, the birds it left out that have a plate from another scan |
+| `swap-plate.py` | exchanges the two plates of a card that got a better picture: the plate that is kept comes into the pack and the pack's plate is kept, and run again it puts them back ("A better picture in a plate's place, and the way back" below). `--check` writes nothing |
+| `replaced/` | the other plate of each such card: its picture, its larger picture and its masks, which no build copies, and the table of the typed places that follow an exchange: [replaced/README.md](replaced/README.md) |
 | `strings.json` | the interface strings of the feature, with a note for translators on each |
 | `add-strings.py` | adds those strings to the translation workbooks |
 
@@ -7787,6 +7789,10 @@ on a plate that is in the pack and on one that is held back.
 A plate that will never be shown is another matter: its record and picture go, and `drop` in
 `decisions.json` says why.
 
+A plate that gave way to a better picture of its bird is a third matter: it is not held back and
+not dropped, it is kept whole beside the pack, and one command brings it back ("A better picture
+in a plate's place, and the way back", below).
+
 Do not edit a credit in `plates.json` by hand. `test/plates.test.mjs` (`npm run test:data`) holds
 the pictures, `records.json`, `fetched.tsv`, `plates.json`, `extra-assets.json` and
 `decisions.json` to each other, in both directions, with the hash of every picture; it runs the
@@ -10842,6 +10848,85 @@ whole. The record of card 4 is of that file now.
   `edit` begins with a `recut` ("The edit", above).
 - The plate left the list of the first import in `test/plates.test.mjs`, and the hash over that
   list was renewed for this card alone.
+
+## A better picture in a plate's place, and the way back
+
+A card that has a plate can get a better picture: a better scan of the same plate, or another
+picture of the bird (asked on 9 December 2026). A plate gives way only where the two pictures were
+looked at side by side and each of the two who looked said yes, and the plate the card had is
+kept, so that the exchange can be undone (answered on 10 December 2026). So such a card has two
+plates. One is in the pack, and is a plate like any other. The other is kept whole, outside the
+pack, and one command exchanges the two:
+
+```sh
+scripts/plates/swap-plate.py <card id>            # the kept plate comes into the pack, and the pack's plate is kept
+scripts/plates/swap-plate.py <card id> --check    # writes nothing: says which plate is where, and holds every file to its sum
+```
+
+- **What is kept, and where.** `replaced` in `records.json` has an entry for the card: which of
+  the two plates it holds (`holds`: "the plate the card had", or "the better picture" once the
+  plate the card had is back), why the plate the card had gave way and on which day (`why`,
+  `when`), the kept plate's record, byte for byte the line it is under `plates` while it is in the
+  pack (`record`), its rows of `fetched.tsv` (`rows`), the lines of `decisions.json` that go with
+  it (`decisions`: the card's lines under `credit`, `species`, `also` and `regrade`), and the size
+  and the SHA-256 of its picture, of its larger picture and of each of its masks (`files`). The
+  files themselves are in `replaced/`: `<id>.webp`, `large/<id>.webp` and `masks/<id>.<name>.png`.
+  The import reads `plates` alone, so a kept plate is no plate of the pack: it has no credit and
+  no place in the index. No build copies a file from `scripts/`, and the service worker's lists
+  name the site's own folders, so no kept file is sent to a visitor; `test/plates.test.mjs` holds
+  the build's lists, the pack's index and the credits to that, and
+  `tools/card-pages/replaced-plates.test.mjs` holds a build to it by the files' own bytes.
+- **What the command does.** It reads the three files beside it and the card's files on both
+  sides, and holds every file to the size and the SHA-256 that its record pins before it writes
+  anything. Then it exchanges the card's line under `plates` with the kept record, the card's rows
+  of the fetch table with the kept rows (a row comes in at the place of the row it stands for; a
+  page that no card owns, a person's or a species', leaves with the record that alone quotes it
+  and comes back to its place), the hand review's lines, and the pictures and the masks of the
+  pack with the kept files. A larger picture or a mask that the plate coming in does not pin
+  leaves the pack with its own plate: the import refuses a larger picture that no record pins.
+  Then it runs `import-plates.py` and `plate-boxes.mjs`, which write the credits, the boxes and
+  the frames. Before it writes, it makes the exchange a second time on its own result, in memory,
+  and goes on only where that gives the files as they are: an exchange that could not be undone to
+  the same bytes is not made. Where the import or the boxes fail, it puts every file back as it
+  found it and says so. It asks no server for anything.
+- **How a card is put back.** By that command, run once: the plate the card had is in the pack
+  again, with its rows, its lines, its masks and its larger picture where it has one, and the
+  better picture is kept in its place. Run again, it puts the better picture back, and the tree is
+  byte for byte what it was. A better picture goes in by the same path: its record, its rows and
+  its files are laid as the kept side (`--lay <folder> --why "<one sentence>" --when <day>`,
+  where the folder holds `record.json`, `rows.tsv`, `<id>.webp` and, where the record pins them,
+  `large/<id>.webp` and `masks/`), and the command exchanges the two. Nothing under `replaced` and
+  no file of `replaced/` is written by hand.
+- **What then follows.** The tests type lists of cards and the guides count plates in sentences,
+  and those go with one plate or the other. The commit that brings a better picture in writes the
+  card's table of them, `replaced/<id>.follows.tsv`: a row a place, with its file, what it counts,
+  and how it reads with the better picture and with the plate the card had
+  ([replaced/README.md](replaced/README.md) has the table's form). After the exchange the command
+  follows every row that it can follow for certain, which is every row while the card's other
+  places are as the table has them, and it lists each row it could not follow with its file, its
+  line and the words to put there. Then `npm run test:data` says whether anything is left. A table
+  is written for its card going back alone: where two cards were put back, a number that both
+  move is right, and a sentence that both reword is listed for the second.
+- **What the tests hold** (`test/plates.test.mjs`). The cards with two plates are a typed list,
+  `TWO_PLATES`, each with the kind of its better picture and the SHA-256 of the line the card had.
+  Which plate is in the pack is read from the records and typed nowhere, so the tests hold in both
+  states: the line of that SHA-256 stands under `plates` or is the kept record, and a value changed
+  in it fails. A card whose better picture is a better scan of the same plate stays a card of the
+  first import. A card whose better picture is another picture is no card of the first import
+  while that picture is in the pack, and is held as a file found later by the bird's name is; with
+  the plate it had back, it is one again. Either way the first import's hash and numbers are
+  proved with the plate the card had in its place. For every card under `replaced` the kept files
+  are the files the kept record pins, the import takes the kept plate by itself, from the kept
+  folder, and writes its picture, and the command, run on a copy of the tree, changes the card to
+  the kept plate (its line, its rows, its files and its credit) and, run again, gives the committed
+  files byte for byte. The same is tried on a made-up better picture, with a kept file one byte
+  longer, a kept record changed in one value, a kept file named in the pack's index, a larger
+  picture and a mask left in the pack that the plate there does not pin, and a record that the
+  import refuses, after which the tree is as it was found.
+- **What is not held.** The record of a better picture is not pinned by a sum of its own while it
+  is the kept one: the import's rules hold it then, and nothing else does. And the command carries
+  no row of the list of painted scenes (`scenes` in `decisions.json`) and no line under `held`:
+  it stops at a card that has either.
 
 ## The hand review
 

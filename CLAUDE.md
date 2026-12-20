@@ -2344,6 +2344,21 @@ which it tries on a planted leaf,
 a plate whose book's record says only that no copyright issue is known stands on years that were read,
 a name that a plate's book gives its bird and that was first given to another bird is in the credit and is quoted where it is given and where another text says whose it was,
 a plate that is held back has a reason and no picture,
+a plate that gave way to a better picture is kept whole under `replaced` in the records,
+with its files in `scripts/plates/replaced/`,
+is no file of the pack's index,
+of its credits or of a build's lists,
+and is a plate the import takes by itself,
+`scripts/plates/swap-plate.py` changes a card to the plate that is kept and,
+run again,
+gives the committed files byte for byte,
+which it tries on a made-up better picture in a copy of the tree,
+with a kept file one byte longer,
+a kept record changed in one value,
+a kept file named in the pack's index,
+a larger picture and a mask left in the pack that the plate there does not pin,
+and a record that the import refuses,
+after which the tree is as it was found,
 a file of Wikimedia Commons whose name carries the Biodiversity Heritage Library's number of its page names that library as where its scan comes from or is held back,
 which it tries on planted faults,
 a plate whose painted scene was left out says so in its record and in its credit,
@@ -2357,6 +2372,8 @@ where no painted scene waits,
 the first row of the search that is in is made to wait,
 a painted scene whose cut waits is not in the pack and a record of its leaf is held back,
 what was kept of the first import is unchanged,
+also with the plate a card had from the first import kept and a better picture in its place,
+which it tries on a made-up better picture of each kind,
 a plate of the first import that left the pack and left no record has its file named in brackets in the card's line under `drop`,
 no line under `held` or under `again` and no credit,
 no plate the review dropped is shipped and a bird it dropped has a record only for another scan that the review names,
@@ -4889,6 +4906,13 @@ holds the build to serving the list of the picture files that are offered under 
 to every file the list names being a file of the build,
 to the list's rows being the pictures of the plates whose credit names an offered licence,
 and to a service worker that fetches the list for nobody ahead of time.
+`tools/card-pages/replaced-plates.test.mjs`,
+part of `npm run test:pages` as well,
+holds a build to holding no plate that is kept for a card with two plates (see "A card can have two plates" under "The historical plates"):
+no file of the build has the bytes of a file of `scripts/plates/replaced/`,
+whatever its name,
+and no path and no list of the build names that folder,
+which it tries first on a build of its own making.
 
 `test/plate-style.test.mjs` holds the plates that were edited after the cut (see "A plate can be edited after the cut" under "The historical plates").
 Without the scans it holds what can be held from the files of the repository:
@@ -25401,6 +25425,27 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   which were.
   The others are the plain cut and their credits say nothing of an edit, which is why the list of credits speaks of a scene or a background that was taken away only where a credit says so.
   On the site a bird whose plate is held back is a bird without a plate.
+- **A card can have two plates** (asked on 9 December 2026, answered on 10 December 2026).
+  Where a better picture took the place of the plate a card had,
+  the plate the card had is kept whole:
+  its record under `replaced` in `scripts/plates/records.json`,
+  byte for byte the line it was,
+  with its rows of the fetch table and the hand review's lines that went with it,
+  and its picture,
+  its larger picture and its masks in `scripts/plates/replaced/`,
+  which no build copies.
+  **`scripts/plates/swap-plate.py <card id>` exchanges the card's two plates, and run again it puts them back byte for byte.**
+  It holds every file to its SHA-256 before it writes, runs the import and `plate-boxes.mjs`, and puts every file back where either fails.
+  A better picture goes in by the same path, laid as the kept side first (`--lay`).
+  After an exchange the command follows the typed places of the tests and the counted sentences of the guides that go with one plate or the other,
+  from the card's table `scripts/plates/replaced/<id>.follows.tsv`,
+  and lists each one it could not follow with the words to put there.
+  **Nothing under `replaced` and no file of that folder is written by hand.**
+  `test/plates.test.mjs` types the cards with two plates (`TWO_PLATES`: the kind of the better picture and the SHA-256 of the line the card had),
+  reads from the records which of the two is in the pack,
+  and so holds in both states.
+  A better scan of the same plate stays a card of the first import; another picture is no card of the first import while it is in the pack and is held as a file found later by the bird's name is.
+  The folder's README has the whole of it, under "A better picture in a plate's place, and the way back".
 - **A plate can be edited after the cut**,
   so that the plates sit in one picture style:
   the whole bird,
