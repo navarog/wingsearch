@@ -4790,6 +4790,42 @@ and it holds the check of the fetch table to taking the form for a record that p
 It runs `check-fetched.py` on its made-up file page with such a note:
 which passes where the made-up page holds neither name of the card,
 and is refused where the page holds the card's scientific name or its English name.
+It runs the import on the kind for a year that the library's record of the volume gives,
+on a file of the pack on the ground `old-publication`,
+changed so that its own page gives its year in square brackets with a question mark and its record quotes the year from the record of a made-up item at the Internet Archive:
+which passes with the page's words for the year in its credit and with the year and the ground the record has without the note,
+also with each other mark of doubt,
+and is refused without the note,
+in words that name it,
+also where it quotes the year alone out of a date field that gives it in doubt,
+but not where its plate is held back,
+where its page gives the year plain or where no other page gives the year;
+and the note is refused on the ground of the artist,
+on the ground of a maker's waiver and on a record that claims no ground,
+on a record whose date is a span of years,
+with a third quote,
+with one quote,
+with the library's year quoted from the plate's own page or from the page of another file,
+with nothing quoted,
+with words of either page that the record does not quote under `read.date`,
+with the record of another item than the record quotes,
+on a record that quotes neither page,
+with a page's quote without a mark of doubt,
+with "circa" in the mark's place or without the record's year,
+with a library's quote with a question mark after the year,
+with square brackets round it or without the record's year,
+with one reading,
+with three,
+with none or with an empty one,
+with a reading that holds a year in figures or in Roman figures,
+with points between their parts too,
+with a reading that does not say that no year stands in the print,
+beside each of the six other notes on a year,
+with a date that says that the year is not known,
+twice in a record,
+and with a year,
+a sentence on the volume or the volume typed into it;
+and it holds the kind for a year that the page gives with the day and the hour of the file's own data to refusing this note beside its own.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -25094,6 +25130,71 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_ENGLISH_NAME_LETTERED` in `plates.service.ts`).
   No plate came in with the kind itself.
   The Brazilian Teal's plate (card 617) carries the note since 19 December 2026, which came into the pack with it.
+  **One kind that was decided on 18 and 19 December 2026 is for a year that the library's record of the volume gives, where the plate's own page gives it in doubt.**
+  `year-by-library-record`:
+  the ground of a record rests on its year;
+  the date field of the plate's own page gives that year with a mark of doubt,
+  a question mark after the year,
+  square brackets round it,
+  or both;
+  the title page of the volume that the page names prints no year;
+  and the year without a mark of doubt is the one in the library's record of that volume,
+  which does not say whether it is the year of this volume or of the whole work;
+  without a note the credit of such a record showed the year with no word on where it is from;
+  the note has two quotes,
+  each letter for letter an entry of the record's `read.date`:
+  the words of the date field of the plate's own page,
+  which hold the record's year with a mark of doubt,
+  and the words of the library's record,
+  by its address,
+  which hold the record's year and no mark of doubt;
+  and it has what each of two readers made of the title page of the volume (`readings`),
+  each reading made apart,
+  each of which says that no year,
+  or no figure,
+  stands in the print and neither of which holds a year;
+  the credit is given the page's words for the year (`doubted`),
+  which the import reads from the quote of the page's date field,
+  and its sentence says that the year in the credit is from the library's record of the volume that the plate's page names,
+  that the plate's public-domain ground rests on it,
+  that the title page of that volume prints no year,
+  that the plate's page gives the year with a mark of doubt,
+  in the page's words,
+  and that the library's record does not say whether its year is that of this volume or of the whole work.
+  It says "the volume that this plate's page names" and nowhere "the scanned volume": no fetched file says in so many words that the plate was scanned from the item whose record gives the year.
+  **The ground of such a record rests on a year which the library's record gives and the plate's own page gives in doubt, and the credit says so.**
+  The note gives no ground and changes no word of a ground's rule: the import took such a record's ground before the kind was there, and holds it by the ground's own rules.
+  **The import asks for the note**:
+  a record whose ground rests on the year,
+  whose `read.date` quotes the year from another page than the plate's own and whose own page's date field,
+  as `read.date` quotes it or as `pageSays.date` has it,
+  gives that year with a mark of doubt is refused without the note,
+  in words that name it,
+  but where its plate is held back,
+  which may be held for the lack of it.
+  The import refuses the note on a record whose ground does not rest on the year,
+  on a record whose date is not one year,
+  with more or fewer quotes than those two,
+  with the library's year quoted from the plate's own page or from a page that is no record of an item at the Internet Archive,
+  with a quote that is no entry of `read.date`,
+  letter for letter,
+  with words of the page's date field that do not hold the record's year or give it with no mark of doubt,
+  with words of the library's record that do not hold the record's year or give it with a mark of doubt,
+  with fewer or more than two readings,
+  with a reading that holds a year,
+  in figures or as a Roman number,
+  with a reading that does not say that no year,
+  or no figure,
+  stands in the print,
+  beside another note on a year,
+  and with anything else typed into it.
+  The kind is itself a note on a year, so each kind that refuses a note on a year beside its own refuses this one.
+  **The picture of the title page is no row of the fetch table,
+  and the pack does not have its file**:
+  that the title page prints no year rests on the two readings,
+  as they were written down when the leaf was read.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_YEAR_BY_LIBRARY_RECORD` in `plates.service.ts`).
+  No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,
@@ -25598,17 +25699,17 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   1875.
   The plate's own page gives that year in square brackets with a question mark;
   a credit of that record would show it without that mark,
-  and the pack has no kind of note that tells a visitor where such a year is from.
+  and until 20 December 2026 the pack had no kind of note that tells a visitor where such a year is from.
   So the plate is held back to be looked at again,
   by a line of its own under `held`,
   since 19 December 2026:
   its record stands as it is,
   its picture and its larger picture are out of the pack,
   and the bird carries the sign that asks for hand-made art (see "The sign that asks for hand-made art").
-  A kind of note for a year that is read from the library's record of the scanned volume,
+  The kind of note for a year that the library's record of the volume gives,
   where the plate's own page gives the year with a mark of doubt,
-  is a later change of the rules,
-  which then brings the plate.
+  is of that day (`year-by-library-record`):
+  the plate stays held back until its record carries the note.
   `test/plates.test.mjs` still holds a record of card 631 to that,
   by name:
   one that names the people of its page's Author field,

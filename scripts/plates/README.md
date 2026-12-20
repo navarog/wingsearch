@@ -3235,6 +3235,15 @@ the one who wrote the book first and that one after. The credit names the one wh
 names for the drawings, and says so (`maker-by-title-words`). The note for a picture on which no
 maker's line was found is not bent to such a page: it says that the credit names what its page
 gives that one as, and this page's author field gives two names.
+*A year that the library's record of the volume gives* (decided on 18 and 19 December 2026). A
+record whose ground rests on its year, where the date field of the plate's own page gives that
+year with a mark of doubt, the title page of the volume that the page names prints no year, and
+the year without a mark of doubt is the one in the library's record of that volume, which does
+not say whether it is the year of this volume or of the whole work. The ground of such a record
+rests on a year which the library's record gives and the plate's own page gives in doubt, and
+the credit says so (`year-by-library-record`). The note gives no ground: the import took such a
+record's ground before the note was there, and holds it by the ground's own rules. **The import
+asks for the note**: such a record is refused without it, but where its plate is held back.
 *A year that the page of the scan does not give* (answered on 17 December 2026). A file whose
 page has an empty date field and stands in a category for files whose date is missing. The year
 in the credit is the book's: the page of the book's category at Wikimedia Commons gives it as
@@ -3439,6 +3448,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `sex-and-age-not-said` | a file of Wikimedia Commons of which nothing lettered on the scan and nothing that was read on its page says the sex or the age of the bird drawn | what each of two readers found lettered on the scan, in plain words and with no letter (`readings`); `quotes` of the plate's own page, each with its field and none a category: the page's words that name the card's bird, as the record quotes them under `read.name` | "Nothing lettered on the scan and nothing that was read on the page of this plate says the sex or the age of the bird drawn." |
 | `name-tie-species-file` | a file of Wikimedia Commons whose plate letters another name than its card's and whose page gives the card's scientific name nowhere: the page files the plate under one category of a bird, of the species that the site's own species file (`scripts/species/overrides.json`) takes for the card | the lettered name and the title, each as the plate spells it (`name`, `title`), with two readings of each (`readings`, `titleReadings`), each held by both readings and quoted by the record as read on the plate; two `quotes` of the file's own page, its `Description` and its one `category` of a bird; the three values of the card's line of the species file (`species`: `card`, `code`, `reason`), letter for letter as the tree's file has them under the key of the card's scientific name. The import reads that line from the tree itself: the quoted category holds, as a whole name, the scientific name of the species that the line takes for the card, which is the one name its reason gives in the words "so <a species' English name> (<its scientific name>)" | the title and the name the plate letters, as one (`lettered`), the species under which the page files the plate (`filed`) and what the species file says of the card's scientific name, in its own words (`says`): "The plate letters this bird {lettered}. The page of this plate files it under {filed}, which the site's own species file takes for this card's bird. Against that tie: this card's scientific name stands nowhere on that page; of that name the species file says “{says}”; and one category alone ties the lettered name to that species, a category of a wiki that volunteers write." |
 | `english-name-lettered` | a file of Wikimedia Commons whose plate letters the card's own English name, alike and for certain in two readings, and beside it another Latin name of which one word was read with a doubt, on a page that names no bird, in no field and in no category; no page that was read gives the card's scientific name for the plate | the English name as the plate letters it (`name`), which is the card's English name letter for letter, the case of its letters aside, and the whole of one line that the record quotes as read on the plate, with two readings of it (`readings`), each the name itself and without a mark of a doubt; the other Latin name (`latin`), the whole of one line that the record quotes as read on the plate and no name of the card, with two readings of it (`latinReadings`), alike, and the one word of it that was read with a doubt (`doubted`). The note quotes no page. The record's `read.name` has no entry of the file's own page, and no entry of a fetched page that gives the card's scientific name but for the page Wikispecies has for that name. `printedName`, where the record has it, is the other Latin name, and the credit leaves it out | the English name and the other Latin name (`name`, `latin`): "The plate letters this card's English name, {name}, and that name is what ties the plate to this card. Beside it the plate letters another Latin name, {latin}, of which one word was read with a doubt. The page of this plate gives it no name of a bird: its fields, its tags and its categories hold neither this card's English name nor its scientific name, and a tag that is a word for birds or one word of this card's English name names no one bird by itself. No page that was read gives this card's scientific name for the plate." |
+| `year-by-library-record` | a record whose ground rests on its year, where the library's record of the volume that the plate's page names gives that year plain, the title page of that volume prints no year and the plate's own page gives the year with a mark of doubt (a question mark after the year, square brackets round it, or both): the ground of such a record rests on a year which the library's record gives and the plate's own page gives in doubt, and the credit says so. The import asks for the note: such a record is refused without it, but where its plate is held back | the record's own two entries under `read.date`, each letter for letter (`quotes`): the words of the date field of the plate's own page, which hold the record's year with a mark of doubt, and the words of the library's record, by its address, which hold the year and no mark of doubt; and what each of two readers made of the title page of the volume (`readings`), each of which says that no year, or no figure, stands in the print and neither of which holds a year | the page's words for the year, read from the quote of its date field (`doubted`): "The year in the credit is from the library's record of the volume that this plate's page names, and the plate's public-domain ground rests on it. The title page of that volume prints no year, and this plate's page gives the year with a mark of doubt, as {doubted}. The library's record does not say whether its year is that of this volume or of the whole work." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -4509,7 +4519,7 @@ nowhere else; it gives no day and no hour. **The note is allowed only on a groun
 on the year** (`artist`, `cc0`) or on a licence alone, as the note for a page's two years is: no
 ground is carried on such a year. The import refuses the note on any other ground, beside another
 note on a year (`year-not-known`, `year-of-the-work`, `two-years-on-page`, `year-in-a-span`,
-`year-plate-or-volume`), where the words of the
+`year-plate-or-volume`, `year-by-library-record`), where the words of the
 date field hold no day and hour beside the year or another year than the record's date, where they
 are not the words the record quotes, where the row is none that gives when the data were made,
 where the day, the month, the hour or the minute of the two quotes differ, and with anything else
@@ -4789,7 +4799,7 @@ refuses the note with one reading, with nothing quoted, with words of another pa
 words of the date field or without words for the work, with words that the record does not quote
 under `read.date` or `read.work`, on a record whose date is not the one year of the date field,
 beside a note on a year (`year-not-known`, `year-of-the-work`, `two-years-on-page`,
-`year-with-file-time`, `year-in-a-span`, `year-plate-or-volume`: the year is not in doubt here),
+`year-with-file-time`, `year-in-a-span`, `year-plate-or-volume`, `year-by-library-record`: the year is not in doubt here),
 twice in a record, and
 with anything else in it, a part of the work or a typed sentence among it. The two sentences are
 rows of the translators' sheets that no language has translated. No plate came in with the kind
@@ -4840,7 +4850,7 @@ words the record quotes from that field; where the other quoted words do not hol
 credit shows; where `who` is no name of the credit's first line, or `read.died` has no entry for
 that one with that year and those words; with a quote of another page, or with one quote;
 beside another note on a year (`year-not-known`, `year-of-the-work`, `two-years-on-page`,
-`year-with-file-time`, `year-plate-or-volume`); and with anything else in it. `check-fetched.py` finds the quoted words
+`year-with-file-time`, `year-plate-or-volume`, `year-by-library-record`); and with anything else in it. `check-fetched.py` finds the quoted words
 on the fetched page. **The kind is allowed and never asked for**: other plates of the pack have a
 date that says "before" a year, no test asks the note of them, and none of them has it. The
 sentence is a row of the translators' sheets that no language has translated. No plate came in
@@ -4877,7 +4887,8 @@ of the print at all. **The note is allowed only on a ground that does not rest o
 that it is the plate's carries no ground. The import also refuses the note without the page's
 word for the volume, with a volume's word that holds a year, without the words of the date
 field, with words of another page, beside another note on a year (`year-not-known`,
-`year-of-the-work`, `two-years-on-page`, `year-with-file-time`, `year-in-a-span`), and with
+`year-of-the-work`, `two-years-on-page`, `year-with-file-time`, `year-in-a-span`,
+`year-by-library-record`), and with
 anything else in it, a sentence on when the plate was printed
 among it. That the page says nowhere else what the year is the year of is for whoever writes the
 record: the import reads no page, so a second field that says in other words, without the note's
@@ -5165,6 +5176,89 @@ figure is that one's own drawing**: the title says it of the book's drawings, an
 it of this figure alone. **The year of death that such a record's ground counts is read as for
 any plate**, on the page of the person, which the record quotes under `read.died`. No plate
 came in with the kind itself, and the rule is shown on a file of the pack, changed.
+### A year that the library's record of the volume gives
+
+**`year-by-library-record`** (decided on 18 and 19 December 2026) is for a record whose ground
+rests on its year, where that year is given plain by one page alone: the library's record of
+the volume that the plate's page names. The date field of the plate's own page gives the year
+with a mark of doubt, and the title page of the volume prints no year. Without the note the
+credit of such a record showed the year with no word on where it is from. The record quotes
+both pages under `read.date`, and the note quotes those two entries, letter for letter, with
+what each of two readers made of the title page:
+
+```json
+"notes": [{ "kind": "year-by-library-record",
+            "quotes": [{ "field": "Date", "words": "[1875?]" },
+                       { "in": "https://archive.org/metadata/madeupbookofbirds02…", "words": "\"date\":\"1875\"" }],
+            "readings": ["FIGURES: none that is sure. In print there is no figure anywhere on the leaf …",
+                         "FIGURES: none. No figure 0 to 9 stands in the print, and there is no stamp …"] }]
+```
+
+**The ground of such a record rests on a year which the library's record gives and the plate's
+own page gives in doubt, and the credit says so.** The note gives no ground and changes no word
+of a ground's rule: the import took such a record's ground before the kind was there, by the
+ground's own rules, and holds it by them still.
+
+**A mark of doubt** is a question mark after the year, square brackets round it, or both
+("1875?", "[1875]", "[1875?]"). A word such as "circa" is no such mark, and a year in brackets
+that hold a span ("[1731-1743]") is no year in doubt by this rule.
+
+The first quote is of the date field of the plate's own page (`field`): its words hold the
+record's year, with a mark of doubt. The second is of the library's record of the volume, by
+its address (`in`: the record of an item at the Internet Archive): its words hold the record's
+year and no mark of doubt. Each is an entry of the record's `read.date`, by its `field` or its
+`in` and by its `words`; an entry's own `note` is not compared. The two readings are what each
+of two readers made of the title page of the volume, each reading made apart: each says that no
+year, or no figure, stands in the print, and neither holds a year, in figures (four figures
+that begin 15 to 20) or as a Roman number in capitals of three letters or more that begins as
+such a year begins (MD, MCM or MM), with or without points between its parts.
+
+The import refuses the note on a record whose ground does not rest on the year (`artist`,
+`cc0`, or a licence alone); on a record whose date is not one year; with more or fewer quotes
+than those two, with the library's year quoted from the plate's own page or from a page that is
+no record of an item at the Internet Archive; with a quote that is no entry of `read.date`,
+letter for letter; with words of the page's date field that do not hold the record's year or
+give it with no mark of doubt; with words of the library's record that do not hold the record's
+year or give it with a mark of doubt; with fewer or more than two readings, a reading that
+holds a year, or a reading that does not say that no year, or no figure, stands in the print;
+beside another note on a year (`year-not-known`, `year-of-the-work`, `two-years-on-page`,
+`year-with-file-time`, `year-in-a-span`, `year-plate-or-volume`), or with a date that says that
+the year is not known; and with a year, a sentence on the volume or anything else typed into
+it. The kind is itself a note on a year, so the kinds that refuse another note on a year beside
+their own refuse this one: `year-of-the-work` in its form for a year of which the record does
+not say what it is the year of, `year-in-a-span`, `year-with-file-time`, `year-plate-or-volume`,
+`part-of-work-not-named`, `date-of-the-album` and `year-by-the-works-category`.
+
+**The import asks for the note.** A record whose ground rests on the year, whose `read.date`
+quotes the year from another page than the plate's own (`in`) and whose own page's date field
+gives that year with a mark of doubt is refused without the note, in words that name it. What
+that field says is read in both places where a record keeps it: the entry of `read.date` that
+quotes the field, and `pageSays.date`, so that a record which quotes the year alone out of a
+field that gives it in doubt is asked too. A plate that is held back is not asked: it may be held for the lack of the
+note, as it may be held for the licence its page states.
+
+The credit is given the page's words for the year (`doubted`), which the import reads from the
+quote of the page's date field, and its sentence says that the year in the credit is from the
+library's record of the volume that the plate's page names, that the plate's public-domain
+ground rests on it, that the title page of that volume prints no year, that the plate's page
+gives the year with a mark of doubt, in the page's words, and that the library's record does
+not say whether its year is that of this volume or of the whole work. **It says "the volume that
+this plate's page names" and nowhere "the scanned volume"**: no fetched file says in so many
+words that the plate was scanned from the item whose record gives the year. That the page names
+the volume, and that the library's record is of a volume of that title and number, is read on
+the two fetched files, each a row of the fetch table; the note quotes neither for it. **The
+picture of the title page is no row of the fetch table, and the pack does not have its file**:
+that the title page prints no year rests on the two readings, as they were written down when
+the leaf was read, and on nothing that a check of the pack can hold against a file.
+
+Three kinds of the pack stand near, and none says this without bending a word.
+`year-of-the-work`, in its form for a year of which the record does not say what it is the year
+of, is for a leaf of a book on the ground of a print by 1849, quotes the record of the plate's
+own book and its words that the work was issued in parts, and says nothing of a title page or
+of a mark of doubt. `year-plate-or-volume` stands only on a ground that does not rest on the
+year, and says that the date is the one its page gives. `two-years-on-page` is for a page that
+gives two different years, on a ground that does not rest on the year. No plate came in with
+the kind itself, and the rule is shown on a file of the pack, changed.
 ### A year that the page of the scan does not give
 
 **`year-by-the-works-category`** (answered on 17 December 2026) is for a file of Wikimedia
@@ -8759,7 +8853,7 @@ out.
 
 ### The plates that were edited on 11 and 12 December 2026
 
-Eight more plates were made on 11 December and 12 December 2026 for birds that had none: all from files of Wikimedia Commons that the search by the bird's name had found ("How they were found", above). Each went through the three steps of "The edit", above: eight were edited after the cut. Seven of them are in the pack, and the other one has its record and is held back to be looked at again ("Holding a plate back, and bringing it back", above). The Great Potoo's (card 631) was first held back for its maker, until 19 December 2026: its file's page gives two men in its Author field, Alfred Brehm and Thomas Rymer Jones, the page's title of the book says that the book is from the text of Dr. Brehm, and the print letters nobody as its maker. So nothing that was read says who drew the plate, and the ground its record had then, which rests on the artist's year, counted Alfred Brehm's. Since that day its record names nobody ("artist not named", with the lettering that two readings of the scan give alike quoted as read on the plate) and stands on the ground `old-publication`, with the year that the record of the volume's item at the Internet Archive gives in its date field, 1875; that record is a row of the fetch table, of 17 December 2026. The plate's own page gives the year in square brackets with a question mark, the record of the item does not say whether its date is the date of this volume or of the whole work, and the year in which the plate was printed was not read: the record's note under `read.date` says each. A credit of that record would show the year without a mark of doubt, and the pack has no kind of note that tells a visitor where such a year is from. So the plate is held back to be looked at again by a line of its own under `held`, since 19 December 2026: its record stands as it is, its picture and its larger picture are out of the pack, and the bird keeps its silhouette, with the sign that asks for hand-made art on its page. What this section tells of that plate is how it was made. The Spotted Nothura's (card 684) was held back in the same way until 16 December 2026: its sheet is a strip with two figures, and the picture it had then showed the left one, under which "major" and a second word are written by hand; the word of the card's species name, "maculosa", is written under the right figure and in the name at the mount's foot. Its picture was made again, from the right figure, and the plate is in the pack since that day ("The picture that was made again from the right one of a strip's two figures: card 684", below). The Strange-Tailed Tyrant's (card 687) was held back in the same way until 15 December 2026: in the picture it had then the pale band along the lower edge of the folded wing and the upper end of the pale feather under the tail were see-through inside the bird's outline, where the cutter took the pale feathers for paper. Its picture was made again, and the plate is in the pack since that day ("The picture that was made again so that the pale parts of the bird are solid: card 687", below).
+Eight more plates were made on 11 December and 12 December 2026 for birds that had none: all from files of Wikimedia Commons that the search by the bird's name had found ("How they were found", above). Each went through the three steps of "The edit", above: eight were edited after the cut. Seven of them are in the pack, and the other one has its record and is held back to be looked at again ("Holding a plate back, and bringing it back", above). The Great Potoo's (card 631) was first held back for its maker, until 19 December 2026: its file's page gives two men in its Author field, Alfred Brehm and Thomas Rymer Jones, the page's title of the book says that the book is from the text of Dr. Brehm, and the print letters nobody as its maker. So nothing that was read says who drew the plate, and the ground its record had then, which rests on the artist's year, counted Alfred Brehm's. Since that day its record names nobody ("artist not named", with the lettering that two readings of the scan give alike quoted as read on the plate) and stands on the ground `old-publication`, with the year that the record of the volume's item at the Internet Archive gives in its date field, 1875; that record is a row of the fetch table, of 17 December 2026. The plate's own page gives the year in square brackets with a question mark, the record of the item does not say whether its date is the date of this volume or of the whole work, and the year in which the plate was printed was not read: the record's note under `read.date` says each. A credit of that record would show the year without a mark of doubt, and until 20 December 2026 the pack had no kind of note that tells a visitor where such a year is from (`year-by-library-record` is that kind: "A year that the library's record of the volume gives", above). So the plate is held back to be looked at again by a line of its own under `held`, since 19 December 2026, until its record carries the note: its record stands as it is, its picture and its larger picture are out of the pack, and the bird keeps its silhouette, with the sign that asks for hand-made art on its page. What this section tells of that plate is how it was made. The Spotted Nothura's (card 684) was held back in the same way until 16 December 2026: its sheet is a strip with two figures, and the picture it had then showed the left one, under which "major" and a second word are written by hand; the word of the card's species name, "maculosa", is written under the right figure and in the name at the mount's foot. Its picture was made again, from the right figure, and the plate is in the pack since that day ("The picture that was made again from the right one of a strip's two figures: card 684", below). The Strange-Tailed Tyrant's (card 687) was held back in the same way until 15 December 2026: in the picture it had then the pale band along the lower edge of the folded wing and the upper end of the pale feather under the tail were see-through inside the bird's outline, where the cutter took the pale feathers for paper. Its picture was made again, and the plate is in the pack since that day ("The picture that was made again so that the pale parts of the bird are solid: card 687", below).
 
 **The files of Wikimedia Commons.** Their renditions are in `fetched.tsv` as they were fetched on 4 December 2026, each once, but for the Great Potoo's and the Ruddy Ground Dove's, fetched on 5 December 2026 and the Spotted Nothura's, fetched on 11 December 2026. Two of them are 1920 pixels wide, the widest the pack pins, because the bird is a small figure on a mounted sheet (the Ruddy Ground Dove's and the Spotted Nothura's). Their file pages are in `fetched.tsv` as they were fetched on 11 December 2026, each once: it is that day's page a record quotes, and the licence boxes, the table of the file's embedded data, the categories, the artist, the date and the file history were read on it. Each file has one version, the upload its page lists. Each record quotes under `read.name` the words of its page that give the card's scientific name: the collection's "New Latin name", a line of the page's description, or the category the page files the print under. What the print itself is lettered with was read on the scan, which no script reads: it was read twice, and a piece of lettering stands in quotation marks below only where both readings give it letter for letter. The pictures the records pin were cut on 11 December 2026 by `cut-plate.py` with the cutter's own numbers or, for the Horsfield's Bronze-Cuckoo's, the Ruddy Ground Dove's, the Southern Lapwing's, the Spotted Nothura's and the Stork-Billed Kingfisher's, with the settings the record names under `cut`; where a plate was edited after the cut, its picture was made by `plate_style.py`, on 11 December (the Great Potoo's and the Horsfield's Bronze-Cuckoo's) or on 12 December (the Ruddy Ground Dove's, the Southern Lapwing's, the Spotted Nothura's, the Stork-Billed Kingfisher's, the Strange-Tailed Tyrant's and the Tropical Royal Flycatcher's). The Spotted Nothura's picture, its cut and its edit, was made again on 15 December 2026, from the right figure of its strip ("The picture that was made again from the right one of a strip's two figures: card 684", below). Beside them the table has, for these plates, species rows: the pages a record quotes for a person's years or for a name of the bird.
 

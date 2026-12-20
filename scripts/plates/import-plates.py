@@ -2714,9 +2714,21 @@ NAME_TIE_SPECIES_FILE = 'name-tie-species-file'
 # for the plate; it never says that the other Latin name is the card's bird, which bird it means or how old it is.
 # The credit of such a record leaves "printedName" out: the note's own sentence gives the other Latin name.
 ENGLISH_NAME_LETTERED = 'english-name-lettered'
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE, SEX_BY_BOOK_ENTRY, RECORD_RIGHTS_FIELDS, AUTHOR_NO_MAKER, ENGLISH_NAME_TIES, COLOURIST_NOT_TOLD, NAME_TIE_ACCOUNT, SOURCE_SCAN_LICENCE, SECOND_LINE_NOT_READ, SECOND_FIGURE_NOT_NAMED, SEX_SIGN_NOT_QUOTED, FILE_PUT_BACK, LETTERING_NOT_QUOTED, FIGURE_BY_PAGE_NOTE, SEX_AND_AGE_NOT_SAID, NAME_TIE_SPECIES_FILE, ENGLISH_NAME_LETTERED)
+# A year that the library's record of the volume gives, where the title page of that volume prints no year and the
+# plate's own page gives the year with a mark of doubt (decided on 18 and 19 December 2026). The record quotes its
+# date twice: from the date field of the plate's own page, which gives the year with a mark of doubt, and from the
+# library's record of the volume that this page names, which gives it plain. The ground of such a record rests on
+# that year, so its credit says where the year is from, that the title page of the volume prints none, that the
+# plate's own page gives it in doubt, and that the library's record does not say whether its year is that of this
+# volume or of the whole work. The note gives no ground: the record's ground is held by its own rules, as without it.
+# The kinds for a year of a work quote the plate's own page for a year that it gives plain, and the kind for a year
+# of which a page does not say whether it is the plate's or its volume's stands only on a ground that does not rest
+# on the year. The kind is a note on a year (NOTES_ON_A_YEAR), and the import asks for it (library_year_wanted()).
+YEAR_BY_LIBRARY_RECORD = 'year-by-library-record'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE, SEX_BY_BOOK_ENTRY, RECORD_RIGHTS_FIELDS, AUTHOR_NO_MAKER, ENGLISH_NAME_TIES, COLOURIST_NOT_TOLD, NAME_TIE_ACCOUNT, SOURCE_SCAN_LICENCE, SECOND_LINE_NOT_READ, SECOND_FIGURE_NOT_NAMED, SEX_SIGN_NOT_QUOTED, FILE_PUT_BACK, LETTERING_NOT_QUOTED, FIGURE_BY_PAGE_NOTE, SEX_AND_AGE_NOT_SAID, NAME_TIE_SPECIES_FILE, ENGLISH_NAME_LETTERED, YEAR_BY_LIBRARY_RECORD)
 # The kinds of note on a year: a record has the first alone, and the last three stand beside none of the others.
-NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN, YEAR_PLATE_OR_VOLUME)
+NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN, YEAR_PLATE_OR_VOLUME,
+                   YEAR_BY_LIBRARY_RECORD)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
 WIKISPECIES = 'https://species.wikimedia.org/wiki/'
 # The field under which a record quotes a category of a file's page at Wikimedia Commons.
@@ -11567,6 +11579,140 @@ def english_name_lettered_problems(record, note, kinds):
                      f'is quoted, and no sentence that says that the other Latin name is the card\'s bird, which bird it means or how old '
                      f'it is, is typed into a note')
     return found
+# A year as a title page prints one in Roman figures: capitals that begin as a year from 1500 on begins (MD, MCM or
+# MM), three letters or more, read with the points that an old print sets between its parts left out.
+A_ROMAN_YEAR = re.compile(r'\b(?=[MDCLXVI]{3,}\b)M(?:D|CM|M)[CLXVI]*\b')
+# The words in which a reading of a title page says that it prints no year: that no year, or no figure, stands in the
+# print.
+NO_YEAR_IN_PRINT = re.compile(r'\bno (?:year|figure)\b|\b(?:years?|figures?)\b[^.]{0,40}\b(?:none|not printed)\b', re.IGNORECASE)
+
+
+def doubted_year(words, year):
+    """Whether words give a year with a mark of doubt: a question mark after the year, square brackets round it, or
+    both. A word such as "circa" is no such mark."""
+    return re.search(rf'\[\s*{year}\s*\??\s*\]|(?<!\d){year}\s*\[?\s*\?', text(words)) is not None
+
+
+def holds_a_year(words):
+    """Whether words hold a year: four figures that begin 15 to 20 (A_QUOTED_YEAR), or a Roman number in capitals that
+    begins as such a year begins (A_ROMAN_YEAR)."""
+    words = text(words)
+    return A_QUOTED_YEAR.search(words) is not None or A_ROMAN_YEAR.search(re.sub(r'(?<=[MDCLXVI])\.\s?(?=[MDCLXVI])', '', words)) is not None
+
+
+def doubted_words(note):
+    """The words in which the plate's own page gives the year with a mark of doubt, as the credit shows them: those of
+    the note's quote of that page's date field (YEAR_BY_LIBRARY_RECORD)."""
+    return next((quote['words'].strip() for quote in note_quotes(note) if in_the_date_field(quote)), '')
+
+
+def library_year_problems(record, note, kinds):
+    """A note on a year that the library's record of the volume gives, where the title page of that volume prints no
+    year and the plate's own page gives the year with a mark of doubt (YEAR_BY_LIBRARY_RECORD, decided on 18 and 19
+    December 2026).
+
+    The note has two quotes ("quotes"), each letter for letter an entry of the record's "read.date": the words of the
+    date field of the plate's own page ("field"), which hold the record's year with a mark of doubt (doubted_year()),
+    and the words of the library's record of the volume, by its address ("in"), which hold the record's year and no
+    mark of doubt. And it has what each of two readers made of the title page of that volume ("readings"), each
+    reading made apart: each says that no year, or no figure, stands in the print (NO_YEAR_IN_PRINT), and neither
+    holds a year (holds_a_year()).
+
+    The ground of such a record rests on the year (rests_on_the_year()), and the note is what says so in the credit,
+    with where the year is from. It gives no ground: the record's ground is held by its own rules, as without the
+    note. The credit is given the page's words for the year ("doubted"), which notes_credit() reads from the quote of
+    the page's date field (doubted_words()).
+
+    What the refusals read, each field by its name: the ground under "ground"; the year under "date"; of the entries
+    of "read.date" their "field", their "in" and their "words" (an entry's own "note" is not compared, and an entry
+    that was read on the plate is none of them); the note's "quotes" and "readings"; and the kinds of the record's
+    other notes (NOTES_ON_A_YEAR, which this kind joins), with a "date" that says that the year is not known."""
+    kind, found = YEAR_BY_LIBRARY_RECORD, []
+    date, one_year = text(record.get('date')), re.fullmatch(r'\d{4}', text(record.get('date'))) is not None
+    if not rests_on_the_year(record):
+        ground = f'the ground "{record["ground"]}" does not' if record.get('ground') is not None else 'a record under a licence alone has no ground'
+        found.append(f'"notes" ({kind}): the note says that the plate\'s public-domain ground rests on the year, and {ground}: the note is '
+                     f'for a record on a ground that rests on its year')
+    if not one_year:
+        found.append(f'"notes" ({kind}): "date" is {date!r}: the note is for a credit that shows one year, the year the library\'s record '
+                     f'gives')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    if not unquoted and one_year:
+        quotes = note_quotes(note)
+        read = (record.get('read') or {}).get('date')
+        where = lambda entry: (text(entry.get('field')), text(entry.get('in')), text(entry.get('words')))
+        entries = [where(entry) for entry in read if isinstance(entry, dict) and entry.get('on') is None] if isinstance(read, list) else []
+        own = [quote for quote in quotes if in_the_date_field(quote)]
+        other = [quote for quote in quotes if text(quote.get('in')).startswith(RECORD_OF_A_SCAN)]
+        years_in = lambda words: re.findall(r'(?<!\d)\d{4}(?!\d)', words)
+        if len(quotes) != 2 or len(own) != 1 or len(other) != 1:
+            stray = next((quote for quote in quotes if quote not in own and quote not in other), None)
+            what = (f'{text(stray.get("in")) or "the field " + repr(text(stray.get("field")))} is neither' if stray is not None
+                    else f'the note has {len(own)} of the first and {len(other)} of the second')
+            found.append(f'"notes" ({kind}): two quotes, and no more: the words of the date field of the plate\'s own page ("field": '
+                         f'"Date") and the words of the library\'s record of the volume, by its address ("in": {RECORD_OF_A_SCAN}<item>); '
+                         f'{what}')
+        elif any(where(quote) not in entries for quote in (own[0], other[0])):
+            unread = next(quote for quote in (own[0], other[0]) if where(quote) not in entries)
+            found.append(f'"notes" ({kind}): each quote is an entry of the record\'s "read.date", letter for letter (its "field" or its '
+                         f'"in", and its "words"): {unread["words"]!r} is none')
+        elif date not in years_in(own[0]['words']):
+            found.append(f'"notes" ({kind}): the words quoted from the date field of the plate\'s own page ({own[0]["words"]!r}) do not '
+                         f'hold {date}, the record\'s year')
+        elif not doubted_year(own[0]['words'], date):
+            found.append(f'"notes" ({kind}): the words quoted from the date field of the plate\'s own page ({own[0]["words"]!r}) give '
+                         f'{date} with no mark of doubt (a question mark after the year, square brackets round it, or both): the note is '
+                         f'for a year that the plate\'s own page gives in doubt')
+        elif date not in years_in(other[0]['words']):
+            found.append(f'"notes" ({kind}): the words quoted from the library\'s record ({other[0]["words"]!r}) do not hold {date}, the '
+                         f'record\'s year')
+        elif doubted_year(other[0]['words'], date):
+            found.append(f'"notes" ({kind}): the words quoted from the library\'s record ({other[0]["words"]!r}) give {date} with a mark '
+                         f'of doubt: the note is for a year that the library\'s record gives plain')
+    readings = note.get('readings')
+    if not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
+        found.append(f'"notes" ({kind}): "readings", what each of two readers made of the title page of the volume, each reading made '
+                     f'apart: two, no fewer and no more')
+    elif any(holds_a_year(reading) for reading in readings):
+        said = next(reading for reading in readings if holds_a_year(reading))
+        found.append(f'"notes" ({kind}): a reading holds a year ({said[:80]!r}): the note says that the title page of the volume prints '
+                     f'no year')
+    elif not all(NO_YEAR_IN_PRINT.search(reading) for reading in readings):
+        said = next(reading for reading in readings if not NO_YEAR_IN_PRINT.search(reading))
+        found.append(f'"notes" ({kind}): a reading does not say that no year, or no figure, stands in the print ({said[:80]!r}): the '
+                     f'note says that the title page of the volume prints no year, by both readings')
+    beside = [said for said in NOTES_ON_A_YEAR if said != kind and said in kinds]
+    if beside or date == YEAR_NOT_KNOWN:
+        found.append(f'"notes" ({kind}): the record also says of its year what the note "{beside[0] if beside else YEAR_NOT_KNOWN_NOTE}" '
+                     f'says: one note says what is known of the year and what is not')
+    if set(note) - {'kind', 'quotes', 'readings'}:
+        found.append(f'"notes" ({kind}): the kind, "quotes" and "readings", and nothing else: no year and no sentence on the volume is '
+                     f'typed into the note')
+    return found
+
+
+def library_year_wanted(record, held=False):
+    """The import asks for the note on a year that the library's record gives (YEAR_BY_LIBRARY_RECORD): a record whose
+    ground rests on the year (rests_on_the_year()), whose "read.date" quotes the year from another page than the
+    plate's own ("in") and whose own page's date field gives that year with a mark of doubt (doubted_year()) is
+    refused without the note. What that field says is read in both places where a record keeps it: the entry of
+    "read.date" that quotes it, and "pageSays.date". A plate that is held back may be held for the lack of the note,
+    and is not asked."""
+    if held or not rests_on_the_year(record) or note_of(record, YEAR_BY_LIBRARY_RECORD) is not None:
+        return []
+    read = (record.get('read') or {}).get('date')
+    entries = [entry for entry in read if isinstance(entry, dict)] if isinstance(read, list) else []
+    said = [text(entry.get('words')) for entry in entries if in_the_date_field(entry)] + [text((record.get('pageSays') or {}).get('date'))]
+    for year in years_of(record.get('date')):
+        doubted = [words for words in said if doubted_year(words, year)]
+        elsewhere = [entry for entry in entries if text(entry.get('in')) and year in text(entry.get('words'))]
+        if doubted and elsewhere:
+            return [f'"notes": the ground "{record["ground"]}" rests on the year of the plate, the date field of the plate\'s own page '
+                    f'gives {year} with a mark of doubt ({doubted[0]!r}, "read.date" or "pageSays.date") and "read.date" quotes that '
+                    f'year from another page ({text(elsewhere[0].get("in"))}): such a record says so in a note '
+                    f'("{YEAR_BY_LIBRARY_RECORD}"), or its plate is held back ("held" in decisions.json)']
+    return []
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -12011,6 +12157,9 @@ def notes_problems(record):
         elif kind == ENGLISH_NAME_LETTERED:
             # The card's English name and the other Latin name as the plate letters them, on a page that names no bird.
             found += english_name_lettered_problems(record, note, kinds)
+        elif kind == YEAR_BY_LIBRARY_RECORD:
+            # The two entries of the record's "read.date", the page's with its mark of doubt and the library's record's without one, and the two readings of the title page.
+            found += library_year_problems(record, note, kinds)
         elif kind == YEAR_PLATE_OR_VOLUME:
             # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
             found += year_plate_or_volume_problems(record, note, kinds)
@@ -12170,7 +12319,9 @@ def notes_credit(record):
     An artist's line that is the page's name for whoever drew an album's unsigned sheets has nothing to give: its
     sentence has no place, and names nobody. Neither has a date that is the span of years of an album: its sentence
     gives no year. A file's data that are quoted from the file itself, where its page shows no table of them, give the
-    words by which they name the program, and no rows."""
+    words by which they name the program, and no rows. A year that the library's record of the volume gives, where
+    the plate's own page gives it in doubt, gives the page's own words for the year, read from the note's quote of
+    the page's date field."""
     given = {ANOTHER_BIRD: 'bird', SCAN_CUTS_FIGURE: 'part', MAKER_UNSURE: 'role', MAKER_LINE_UNREAD: 'role', NAME_TIE_OLDER: 'older',
              MAKER_NOT_LETTERED: 'role', YEAR_OF_THE_WORK: 'of', TWO_YEARS_ON_PAGE: 'other', **{kind: 'name' for kind in NAME_TIES},
              **{kind: 'name' for kind in NAME_TIES_BY_ANOTHER_PAGE}, NAME_TIE_BOOK_OTHER_FILE: 'name', AGE_FROM_PLUMAGE: 'age',
@@ -12228,6 +12379,8 @@ def notes_credit(record):
               **(species_file_credit(record, note) if note['kind'] == NAME_TIE_SPECIES_FILE else {}),
               # the card's English name as the plate letters it, and the other Latin name that the plate letters beside it
               **({'name': text(note.get('name')), 'latin': text(note.get('latin'))} if note['kind'] == ENGLISH_NAME_LETTERED else {}),
+              # the words in which the plate's own page gives the year with a mark of doubt, read from the note's quote of that page's date field
+              **({'doubted': doubted_words(note)} if note['kind'] == YEAR_BY_LIBRARY_RECORD else {}),
               # the other bird that the older name was also used for, where the note of a name tied in two steps has one
               **({'another': note['another'].strip()} if note['kind'] == NAME_TIE_OLDER and text(note.get('another')) else {}),
               # whose line of the print could not be read, beside a line that was read: the credit says so, and names no page
@@ -12362,8 +12515,9 @@ def confirmed_on_years_read(record):
 def record_problems(key, record, cards, picture, held=False, scene=None):
     """Everything that keeps this plate out, as sentences that name the field. `picture` is the file's bytes or None.
 
-    A plate that is held back is checked like any other, but for its picture, which must not be there, and
-    for the licence its page states, which may be why it is held."""
+    A plate that is held back is checked like any other, but for its picture, which must not be there, for the
+    licence its page states, which may be why it is held, and for the note on a year that the library's record
+    gives, the lack of which may be why it is held too."""
     found = []
     if not re.fullmatch(r'[1-9]\d*', key):
         found.append('the key is not a card id')
@@ -12436,6 +12590,9 @@ def record_problems(key, record, cards, picture, held=False, scene=None):
     found += embedded_problems(record)
     found += shows_problems(record)
     found += notes_problems(record)
+    # A record whose ground rests on a year that its own page gives in doubt and another page gives says so in a note
+    # (decided on 18 and 19 December 2026); a plate that is held back may be held for the lack of it.
+    found += library_year_wanted(record, held)
     found += maker_problems(record)
 
     also = record.get('also')
