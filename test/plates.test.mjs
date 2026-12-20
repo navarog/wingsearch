@@ -673,6 +673,7 @@ const TWO_PLATES = {
     175: { kind: BETTER_SCAN, had: '3d7378b746c28818413b23c144d631e53584106d62caf8a7d4848fa44c1bb7c4', files: ['2026-12-04: Northern Cardinal, page', '2026-12-11: Northern Cardinal, rendition'] },
     362: { kind: ANOTHER_PICTURE, had: '408ea109ecb02eea798db32dc68ea2238646f0d222d91e7b97d8ddbbad245114', files: ['2026-12-11: Bearded Reedling, page', '2026-12-11: Bearded Reedling, rendition'] },
     334: { kind: ANOTHER_PICTURE, had: 'f964065d1ce5bb9a68153f9223752d883216595c7ebcca182688a0f2ba75e32c', files: ['2026-12-11: Regent Bowerbird, page', '2026-12-11: Regent Bowerbird, rendition'] },
+    658: { kind: ANOTHER_PICTURE, had: 'b30f59c5f8f62e96da530fa019d1529a93b0effb6dd98552df24583335e292d5', files: ['2026-12-04: Paradise Tanager, page', '2026-12-11: Paradise Tanager, rendition'] },
 }
 const HAD = 'the plate the card had'
 const BETTER = 'the better picture'
@@ -18825,10 +18826,19 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     }
     // The files of 5 December, and which: every other rendition and file page of Wikimedia Commons is of 4 December.
     assert.ok(commonsFiles.length > 800, 'the table no longer has the files of Wikimedia Commons')
-    assert.deepEqual([...fetchedOn5, ...fetchedForThe9th].map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`).sort(),
-        ['2026-12-05: Amazon Kingfisher, rendition', '2026-12-05: American Bittern, page', '2026-12-05: American Bittern, rendition', '2026-12-05: Red Avadavat, rendition',
-            '2026-12-09: Brahminy Starling, page', '2026-12-09: Brazilian Merganser, page', '2026-12-09: Eurasian Coot, page', '2026-12-09: Great Eared Nightjar, page', '2026-12-09: Great Kiskadee, page', '2026-12-09: Greater Rhea, page', '2026-12-09: Inca Tern, page', '2026-12-09: Italian Sparrow, page', '2026-12-09: Large-Billed Crow, page', '2026-12-09: Olive-Backed Sunbird, page', '2026-12-09: Paradise Tanager, page', '2026-12-09: Pheasant Coucal, page', '2026-12-09: Red-Vented Bulbul, page', '2026-12-09: Sunbittern, page', '2026-12-09: Wattled Jacana, page', '2026-12-09: Zebra Dove, page'],
-        'CLAUDE.md names the files of Wikimedia Commons that were not fetched on 4 December: these are the ones the table has')
+    // The list as it was typed. A card whose better picture is in the pack has the rows of the plate it had under
+    // "replaced" (TWO_PLATES, above) and not in the table: the line this list has of such a plate is held to the rows
+    // that are kept for it, each with its day, and to the table again once that plate is back.
+    const NOT_OF_4_DECEMBER = ['2026-12-05: Amazon Kingfisher, rendition', '2026-12-05: American Bittern, page', '2026-12-05: American Bittern, rendition', '2026-12-05: Red Avadavat, rendition',
+            '2026-12-09: Brahminy Starling, page', '2026-12-09: Brazilian Merganser, page', '2026-12-09: Eurasian Coot, page', '2026-12-09: Great Eared Nightjar, page', '2026-12-09: Great Kiskadee, page', '2026-12-09: Greater Rhea, page', '2026-12-09: Inca Tern, page', '2026-12-09: Italian Sparrow, page', '2026-12-09: Large-Billed Crow, page', '2026-12-09: Olive-Backed Sunbird, page', '2026-12-09: Paradise Tanager, page', '2026-12-09: Pheasant Coucal, page', '2026-12-09: Red-Vented Bulbul, page', '2026-12-09: Sunbittern, page', '2026-12-09: Wattled Jacana, page', '2026-12-09: Zebra Dove, page']
+    const keptOfTheList = BETTER_IN.flatMap(id => theRecords.kept[id].rows.map(row => (typeof row === 'string' ? row : row.row).split('\t'))
+        .filter(([card, what]) => card === id && ['rendition', 'page'].includes(what))
+        .map(([, what, , time]) => `${time.slice(0, 10)}: ${plateTheCardHad(id).bird}, ${what}`))
+        .filter(line => NOT_OF_4_DECEMBER.includes(line))
+    assert.deepEqual([...[...fetchedOn5, ...fetchedForThe9th].map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`), ...keptOfTheList].sort(),
+        NOT_OF_4_DECEMBER,
+        'CLAUDE.md names the files of Wikimedia Commons that were not fetched on 4 December: these are the ones the table has, or the rows kept for a plate that gave way to a better picture')
+    assert.deepEqual(keptOfTheList.filter((line, at) => keptOfTheList.indexOf(line) !== at), [], 'a line of the list that two kept plates have')
     // "One plate of the pack has the first", and which: the notes name each plate whose source states no rights by its
     // card. Such a plate is allowed where its ground rests on a year that was read and quoted, never on one that somebody
     // typed: the year of the ground is quoted from the plate itself, or (answered on 13 December 2026) from a field of the
