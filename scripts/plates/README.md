@@ -10899,7 +10899,9 @@ scripts/plates/swap-plate.py <card id> --check    # writes nothing: says which p
   places are as the table has them, and it lists each row it could not follow with its file, its
   line and the words to put there. Then `npm run test:data` says whether anything is left. A table
   is written for its card going back alone: where two cards were put back, a number that both
-  move is right, and a sentence that both reword is listed for the second.
+  move is right, and a sentence that both reword is listed for the second, or is left as it stands
+  where the second card's words for it are there already. The tests that count such a sentence say
+  whether it is right then; a sentence that no test counts is counted by hand.
 - **What the tests hold** (`test/plates.test.mjs`). The cards with two plates are a typed list,
   `TWO_PLATES`, each with the kind of its better picture and the SHA-256 of the line the card had.
   Which plate is in the pack is read from the records and typed nowhere, so the tests hold in both
@@ -10912,7 +10914,10 @@ scripts/plates/swap-plate.py <card id> --check    # writes nothing: says which p
   are the files the kept record pins, the import takes the kept plate by itself, from the kept
   folder, and writes its picture, and the command, run on a copy of the tree, changes the card to
   the kept plate (its line, its rows, its files and its credit) and, run again, gives the committed
-  files byte for byte. The same is tried on a made-up better picture, with a kept file one byte
+  files byte for byte. While another card's plate is put back, a card's table no longer fits every
+  sentence that both cards move, so there the test holds the command to every file of the pack,
+  there and back, and leaves the guides' sentences to the tests that count them. The same is tried
+  on a made-up better picture, with a kept file one byte
   longer, a kept record changed in one value, a kept file named in the pack's index, a larger
   picture and a mask left in the pack that the plate there does not pin, and a record that the
   import refuses, after which the tree is as it was found.

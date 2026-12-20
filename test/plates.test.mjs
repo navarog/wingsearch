@@ -2672,8 +2672,8 @@ test('a plate that gave way to a better picture is kept whole, with its files, a
     // (a) The kept files are the files the kept records pin, and the pack holds nothing of a kept plate.
     assert.deepEqual(keptProblems(root), [])
     assert.deepEqual(twoPlatesProblems(TWO_PLATES, theRecords), [])
-    // The kept plate of every card of the list is the other of its two, and in the committed tree it is the plate the card had.
-    for (const id of Object.keys(TWO_PLATES)) assert.equal(theRecords.kept[id].holds, HAD, `${id}: the tree is committed with the better picture in the pack`)
+    // The kept plate of every card of the list is the other of its two, and its entry says which of the two it holds.
+    for (const id of Object.keys(TWO_PLATES)) assert.equal(theRecords.kept[id].holds, hadIsInThePack(id) ? BETTER : HAD, `${id}: the kept entry says which of the card's two plates it holds`)
     // Each has its table of what follows an exchange, and the table names files of the repository.
     for (const id of Object.keys(theRecords.kept)) {
         const rows = followsOf(root, id)
@@ -3106,6 +3106,14 @@ const copyOfTheTree = () => {
     return folder
 }
 const sumsOf = folder => Object.fromEntries(filesUnder(folder).filter(name => !name.startsWith('lay/')).sort().map(name => [name, sha256(readFileSync(join(folder, name)))]))
+// A card's table of what follows an exchange is written for that card going back alone. So the command follows every
+// row of it for certain while every other card with two plates has its better picture in the pack, as the tree is
+// committed. With another card's plate put back, a sentence that both cards reword is one the command lists, with the
+// words to put there, or takes as it stands, and the tests of the counted sentences hold what is then written: there
+// the command is held to every file of the pack, there and back, and not to the files that the tables name.
+const theTableIsCurrent = id => Object.keys(TWO_PLATES).every(other => other === id || !hadIsInThePack(other))
+const namedByATable = new Set(Object.keys(theRecords.kept).flatMap(id => followsOf(root, id).map(row => row.file)))
+const ofThePackAlone = sums => Object.fromEntries(Object.entries(sums).filter(([name]) => !namedByATable.has(name)))
 const swap = (at, id, ...more) => spawnSync(python, ['-B', SWAP, id, '--root', at, ...more], { cwd: root, encoding: 'utf8' })
 
 test('the command changes a card to the plate that is kept and back, byte for byte, and the kept plate is one the import takes', needsPython, async () => {
@@ -3126,7 +3134,7 @@ test('the command changes a card to the plate that is kept and back, byte for by
         const there = swap(folder, id)
         assert.equal(there.status, 0, `${id}: ${there.stderr}`)
         assert.match(there.stdout, new RegExp(`card ${id} has ${kept.holds} in the pack now`))
-        assert.doesNotMatch(there.stdout, /LEFT TO FOLLOW/, `${id}: a typed place or a counted sentence that the command could not follow`)
+        if (theTableIsCurrent(id)) assert.doesNotMatch(there.stdout, /LEFT TO FOLLOW/, `${id}: a typed place or a counted sentence that the command could not follow`)
         const after = lines()
         assert.equal(after.plates[id], kept.record, `${id}: the card's line is the kept record, byte for byte`)
         assert.equal(after.kept[id].record, before.plates[id], `${id}: the line the card had under "plates" is kept, byte for byte`)
@@ -3143,18 +3151,24 @@ test('the command changes a card to the plate that is kept and back, byte for by
         return after
     }
     try {
-        // Every card that has two plates: to the plate the card had, where (e) the list of the first import is the first
-        // import's with every plate in the pack, and back to the committed files.
+        // Every card that has two plates: to the other of its two plates, whichever of them the tree has in the pack, and
+        // back to the files as they were. (e) With either plate in the pack the list of the first import is the first
+        // import's, and with the plate the card had in the pack a card of that list has the first import's line.
         for (const id of Object.keys(theRecords.kept)) {
+            const before = lines()
             const after = await exchanged(id, TWO_PLATES)
-            assert.ok(hadIsInThePack(id, TWO_PLATES, after), `${id}: the plate the card had is in the pack`)
-            const first = firstImportOf(TWO_PLATES, after).map(([card, plate]) => [card, firstImportLine(plate)])
-            assert.equal(sha256(onePerLine(first)), FIRST_IMPORT_KEPT_SHA256, `${id}: the list of the first import, with the plate the card had back`)
-            if (FIRST_IMPORT_LIST.includes(id)) assert.deepEqual(first.find(([card]) => card === id)[1], firstImportLine(JSON.parse(after.plates[id])), id)
+            assert.notEqual(hadIsInThePack(id, TWO_PLATES, after), hadIsInThePack(id, TWO_PLATES, before), `${id}: the other of the card's two plates is in the pack`)
+            for (const state of [before, after]) {
+                const inThePack = hadIsInThePack(id, TWO_PLATES, state) ? HAD : BETTER
+                const first = firstImportOf(TWO_PLATES, state).map(([card, plate]) => [card, firstImportLine(plate)])
+                assert.equal(sha256(onePerLine(first)), FIRST_IMPORT_KEPT_SHA256, `${id}: the list of the first import, with ${inThePack} in the pack`)
+                if (FIRST_IMPORT_LIST.includes(id) && inThePack === HAD) assert.deepEqual(first.find(([card]) => card === id)[1], firstImportLine(JSON.parse(state.plates[id])), id)
+            }
             const back = swap(folder, id)
             assert.equal(back.status, 0, `${id}: ${back.stderr}`)
-            assert.doesNotMatch(back.stdout, /LEFT TO FOLLOW/, id)
-            assert.deepEqual(sumsOf(folder), committed, `${id}: run again, the command gives the committed files byte for byte`)
+            if (theTableIsCurrent(id)) assert.doesNotMatch(back.stdout, /LEFT TO FOLLOW/, id)
+            if (theTableIsCurrent(id)) assert.deepEqual(sumsOf(folder), committed, `${id}: run again, the command gives the files as they were, byte for byte`)
+            else assert.deepEqual(ofThePackAlone(sumsOf(folder)), ofThePackAlone(committed), `${id}: run again, the command gives the files of the pack as they were, byte for byte`)
         }
 
         // A made-up better picture, for a card that has one plate: the card's own record without its edit and its notes
