@@ -11730,6 +11730,12 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     one for the line that a visitor's browser was measured to set more than the tests' own,
     and one to spare.
     **A plate import that brings a longer credit measures it in both browsers**, and that test is red until the room has its line again.
+    **That test has a limit**: it finds the credit that says the most by the letters of its entry in the file of credits, its addresses left out (`mostFirst()`), and not by its height on the page.
+    A credit that is taller on the page and shorter in that file is not opened by it:
+    such a credit is held by the older test of the room,
+    in `e2e/bird-side.spec.ts`,
+    to half a pixel in the tests' own browser,
+    and by the rule that a plate import measures a longer credit in both browsers.
     The Grey Teal's plate is a file of Wikimedia Commons on the ground of the two years,
     whose line says both years,
     it was edited after the cut,
