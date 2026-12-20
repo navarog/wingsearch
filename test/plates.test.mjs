@@ -3235,7 +3235,9 @@ test('the command changes a card to the plate that is kept and back, byte for by
         }
 
         // Two cards put back, one after the other: of the second the command says that the first card's plate is in the pack
-        // as well. Then both return, the second first, and every file is as it was, byte for byte.
+        // as well. Then both return, the second first. Where every better picture was in the pack at the start, every
+        // file is then as it was, byte for byte. Where the plate another card had is in the pack, the files of the pack
+        // are: a sentence that the cards reword together is one that no card's table has.
         const [one, two] = Object.keys(theRecords.kept).filter(id => !hadIsInThePack(id))
         if (two) {
             for (const [id, withOne] of [[one, false], [two, true], [two, true], [one, false]]) {
@@ -3243,7 +3245,8 @@ test('the command changes a card to the plate that is kept and back, byte for by
                 assert.equal(run.status, 0, `${id}: ${run.stderr}`)
                 assert.equal(saysWhoElseIsBack(run.stdout, id).includes(one), withOne, `${id}: card ${one}`)
             }
-            assert.deepEqual(sumsOf(folder), committed, `${one} and ${two}: put back and brought in again, the second first, the files are as they were, byte for byte`)
+            if (Object.keys(theRecords.kept).every(id => !hadIsInThePack(id))) assert.deepEqual(sumsOf(folder), committed, `${one} and ${two}: put back and brought in again, the second first, the files are as they were, byte for byte`)
+            else assert.deepEqual(ofThePackAlone(sumsOf(folder)), ofThePackAlone(committed), `${one} and ${two}: put back and brought in again, the second first, the files of the pack are as they were, byte for byte`)
         }
 
         // A made-up better picture, for a card that has one plate: the card's own record without its edit and its notes

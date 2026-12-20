@@ -10912,8 +10912,9 @@ scripts/plates/swap-plate.py <card id> --check    # writes nothing: says which p
   sentence are those for the second card going back alone, so they are not the words for the two
   together, and the command says so: after its list it names the other cards whose plate the card
   had is in the pack. The tests that count such a sentence say whether it is right then; a
-  sentence that no test counts is counted by hand. Brought in again in the reverse order, the
-  cards leave every file as it was, byte for byte.
+  sentence that no test counts is counted by hand. Where every better picture was in the pack at
+  the start, two cards that are put back and brought in again, the second first, leave every file
+  as it was, byte for byte.
 - **What the tests hold** (`test/plates.test.mjs`). The cards with two plates are a typed list,
   `TWO_PLATES`, each with the kind of its better picture and the SHA-256 of the line the card had.
   Which plate is in the pack is read from the records and typed nowhere, so the tests hold in both
@@ -10931,7 +10932,8 @@ scripts/plates/swap-plate.py <card id> --check    # writes nothing: says which p
   there and back, and leaves the guides' sentences to the tests that count them. Two cards are put
   back one after the other, and brought in again, the second first: of the second the command has
   to say that the first card's plate is in the pack as well, and at the end every file is as it
-  was. The same is tried
+  was, or, where the plate another card had was in the pack at the start, every file of the pack.
+  The same is tried
   on a made-up better picture, with a kept file one byte
   longer, a kept record changed in one value, a kept row of the fetch table whose SHA-256 or whose
   address is not the one the kept record names, a machine on which `node` is not found, where the
