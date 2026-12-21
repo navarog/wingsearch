@@ -159,6 +159,16 @@ A note on a maker whom the drawing's own signature names where the page names no
 is the page of the one the credit names: the fetched page of that person is read for the name of the
 credit that has the signature's word, and a page that does not have it is named.
 
+A page can name an account or a collection through which its version of the picture came, beside the
+artist (decided on 20 December 2026). The words under which a page does so are typed once, below
+(POSTER_WORDS), each as a page prints it. Where the text of a record's own page holds one of them, the
+record names the holder the scan comes from ("scan.by") or carries the note that says, in the record
+alone, that the page names a poster whom the credit does not name ("poster-not-named"), and a record
+with neither is named here with the words its page holds. Such a note on a page that holds none of
+the words, and such a note beside a holder, are named as well; the words a note quotes are looked up
+on its page like every quote. A plate that is held back is read and asked nothing. What this cannot
+see is a page that names a holder in words which are not on the list.
+
 Words that a record quotes from the plate itself ("on": "plate": the line that names who drew it,
 the name under the bird) are printed in the picture and in no text. This script counts them and
 does not read them; they are for a reader with the picture at hand.
@@ -188,6 +198,33 @@ THE_HOLDER_SPEAKS = 'i,thecopyrightholderofthiswork'
 MAKER_WORDS = ('del', 'delt', 'delin', 'delineavit', 'pinx', 'pinxt', 'pinxit', 'lith', 'lithog', 'sc', 'sculp', 'sculps',
                'sculpsit', 'fec', 'fecit', 'dir', 'direx', 'direxit', 'imp', 'impr', 'exc', 'excud', 'ad', 'nat', 'viv',
                'et', 'and', 'in', 'lap', 'lapidem', 'on', 'stone', 'by', 'from', 'nature')
+# The words under which a file's page names an account or a collection through which this version of the picture
+# came (decided on 20 December 2026), each as a page prints it, up to the name. They are typed here once, and whatever
+# else needs them reads them from this line. Beside each: on how many of the 615 pages of records that the survey of
+# 20 December 2026 read it stands, and how many of those records name a holder ("scan.by").
+#   'posted to Flickr by'                 51 pages, 51 with a holder: the sentence of the review of an upload from Flickr
+#   'Version on Flickr'                    2 pages,  0 with a holder: inside the Author field, before the name of an account
+#   'Flickr user ID'                      50 pages, 50 with a holder: a line of the page's structured data, 48 of them
+#                                         beside the review's sentence and 2 without it
+#   'All following user names refer to'    3 pages,  0 with a holder: the head of the upload log of a file that was
+#                                         moved to Wikimedia Commons from another wiki, which names that wiki (the
+#                                         log is of the versions that stood there: an earlier one than today's file
+#                                         where the file was uploaded again since)
+# 58 pages hold one of the four, and 53 of their records named a holder when the words were typed: no phrase is typed
+# that asked anything of a record which names its holder. Of the five other records, four carry the note since then
+# and one names a holder, by another field of its page. What a page says of who moved a file to Wikimedia Commons, in
+# a bot's sentence, in a hidden category or in its file history, is not on the list: that names the account that put
+# the file where it is, which every page of a file has.
+POSTER_WORDS = ('posted to Flickr by', 'Version on Flickr', 'Flickr user ID', 'All following user names refer to')
+# The field of a file's page in which each of those phrases stands, in the phrases' order: the review of an upload
+# from Flickr, the Author field, the page's structured data, and the upload log of another wiki. A note of the record
+# alone names the field of its phrase by these words and by no others (the import holds that), so that nothing
+# else, the name of an account least of all, can be typed in that place. This script finds a quote by its words, as
+# it finds every quote, and does not read in which field of the page they stand.
+POSTER_FIELDS = ('Flickr review', 'Author', 'Structured data', 'Original upload log')
+# The kind of the note that says, in the record alone, that a page names a poster whom the credit does not name, as
+# the import has it.
+POSTER_NOT_NAMED = 'poster-not-named'
 
 
 def page_words(raw):
@@ -1304,6 +1341,41 @@ def main():
                             f'to say, or it is the account that put the file there ("licence.holder"), and the import holds the record '
                             f'to that only where those words are quoted ({address})')
 
+    # A page that names an account or a collection through which its version of the picture came (POSTER_WORDS,
+    # decided on 20 December 2026): the record names a holder or carries the note that says so in the record alone.
+    # A plate that is held back is read and asked nothing.
+    posters = posters_named = posters_noted = 0
+    for key, record in records.items():
+        address = record['fetched']['page']['address']
+        if key in held or address not in by_address:
+            continue
+        if address not in words_of:
+            words_of[address] = squash(page_words(by_address[address].read_bytes()))
+        printed = [words for words in POSTER_WORDS if squash(words) in words_of[address]]
+        named = bool((record.get('scan') or {}).get('by'))
+        noted = any(isinstance(note, dict) and note.get('kind') == POSTER_NOT_NAMED for note in record.get('notes') or [])
+        if noted and not printed:
+            problems.append(f'{key} notes ({POSTER_NOT_NAMED}): the fetched page holds none of the words under which a page names '
+                            f'an account or a collection through which its version of the picture came '
+                            f'({", ".join(repr(words) for words in POSTER_WORDS)}): the note says that the page names a poster '
+                            f'({address})')
+        if noted and named:
+            problems.append(f'{key} notes ({POSTER_NOT_NAMED}): the record names the holder its scan comes from ("scan.by"), and the '
+                            f'note says that the page names a poster whom the credit does not name: a record has one of the two '
+                            f'({address})')
+        if not printed:
+            continue
+        posters += 1
+        posters_named += named
+        posters_noted += noted and not named
+        if not named and not noted:
+            problems.append(f'{key}: the fetched page holds {" and ".join(repr(words) for words in printed)}, the words under which a '
+                            f'page names an account or a collection through which this version of the picture came, and the '
+                            f'record neither names a holder ("scan.by", with the page\'s words under "read.scanBy") nor carries '
+                            f'the note that says so in the record alone ("{POSTER_NOT_NAMED}", with why the credit does not name '
+                            f'it): a holder where the page itself says that the account is an institution\'s, the note where it '
+                            f'does not ({address})')
+
     if problems:
         sys.exit('\n'.join(problems) + f'\n{len(problems)} problem(s).')
     print(f'{len(table)} files are there with the size and SHA-256 of their rows; '
@@ -1334,7 +1406,10 @@ def main():
           + (f' {one_entry} texts that notes quote for the sex of a specimen figured hold the lettered name once.' if one_entry else '')
           + (f' {nowhere} texts of a volume that notes quote for a plate tied by its card\'s English name hold the card\'s scientific name nowhere.' if nowhere else '')
           + (f' {nowhere_on_pages} pages of plates whose name the site\'s own species file ties hold the card\'s scientific name nowhere.' if nowhere_on_pages else '')
-          + (f' {named_by_no_page} pages of plates that the English name they letter ties hold neither name of the card.' if named_by_no_page else ''))
+          + (f' {named_by_no_page} pages of plates that the English name they letter ties hold neither name of the card.' if named_by_no_page else '')
+          + (f' {posters} pages name an account or a collection through which their version of the picture came: the records of '
+             f'{posters_named} name a holder, and those of {posters_noted} say in a note of the record alone that the credit names '
+             f'none.' if posters else ''))
 
 
 if __name__ == '__main__':

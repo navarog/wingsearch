@@ -4889,6 +4889,10 @@ with three,
 with none or with an empty one,
 with a reading that holds a year in figures or in Roman figures,
 with points between their parts too,
+with a Roman year in small letters,
+with white space or a point and white space between its letters,
+or with a year in figures broken by one space,
+each in the first reading and in the second,
 with a reading that does not say that no year stands in the print,
 beside each of the six other notes on a year,
 with a date that says that the year is not known,
@@ -4896,6 +4900,85 @@ twice in a record,
 and with a year,
 a sentence on the volume or the volume typed into it;
 and it holds the kind for a year that the page gives with the day and the hour of the file's own data to refusing this note beside its own.
+It holds what is no year to being taken in either reading:
+a volume's number in Roman figures,
+after the word for a volume and alone,
+in capitals and in small letters,
+one measure in millimetres ("260 mm high") and one run of line numbers ("Lines 9 10 and 11").
+It pins what holds no year and is refused all the same,
+each as it is:
+the letters of two degrees after a name,
+a measure in millimetres times another,
+the letters of a measure before a Roman one,
+two page numbers side by side and a price in two pairs of figures.
+And it pins what the refusal does not see,
+each as it is:
+a year in words,
+words that say that a year stands in the print without spelling it,
+two readings in the same words,
+and the record of another item than the volume which the plate's page names.
+It holds a record that quotes the year of its credit from the name of a category of its page alone to a note on a year (see "The historical plates"),
+over the pack's records and on records of its own,
+and runs the import on such a record of the pack:
+which passes as it lies,
+is refused without its note,
+also with the year quoted from a second category or from another page beside the category,
+and with the category quoted under another name of its field,
+and is not asked with the year quoted from the Date field of its page too,
+with the year read on the plate itself,
+or where its plate is held back.
+It holds a record that quotes the words under which a page names an account or a collection through which its version of the picture came to naming a holder or to carrying the note of the record alone that says that the credit names none (see "The historical plates"),
+by the records' quotes and with no page,
+and tries that rule on records of its own:
+one that quotes the words of an upload's review under `read.licence`,
+names no holder and has no note,
+the words kept under `pageSays`,
+the same with a holder,
+with the note and held back,
+the note beside a holder,
+and the note twice.
+It runs the import on that note,
+on a record of the pack that carries it:
+which passes as it lies,
+without the note,
+with `a-person` as its reason,
+with each typed phrase with a colon after it and without one,
+each under the field that is typed for it,
+and with a quote for a second place,
+and is refused beside a holder,
+with a word after the phrase or before it,
+with the phrase in other capitals,
+with words that are no typed phrase,
+with a reason that is neither value or with none,
+twice,
+with a name typed into the note or into a quote,
+with a quote of another page or without its field,
+with a quote under another field of the page than is typed for its words,
+under the field of another phrase or under its field in other capitals,
+with a name typed into the field's place,
+which the refusal does not say back,
+with nothing quoted,
+and under a kind that is neither a credit's nor of the record alone.
+It holds the folder's README to one table of the kinds of note:
+a row for every kind of a credit,
+in the import's order,
+and after them a row for each kind of the record alone,
+which it tries on the table with an empty line before its last row.
+It holds a kind of the record alone to being no kind of a credit:
+the import types such kinds in one list,
+leaves a note of such a kind out of what it writes for the credit,
+the site's service,
+the credits file and the pack's strings do not name one,
+and no credit has a note of a kind that the site cannot say.
+It runs `check-fetched.py` on a folder it makes with a made-up file page for such a record:
+which passes where the page names a poster and the record carries the note,
+or names a holder in the note's place,
+and is refused with neither,
+for each typed phrase alone and for two on one page,
+with the note beside a holder,
+and with the note on a page that holds none of the words;
+a page that names no poster is asked nothing,
+and neither is a plate that is held back.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -19767,7 +19850,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and `test/plate-style.test.mjs` to the ones about the edited plates.
   - **Where the scan comes from.**
     Where the page of a scan names the library,
-    museum or other holder the scan comes from (`scan` in `plates.json`, 438 of the 720),
+    museum or other holder the scan comes from (`scan` in `plates.json`, 439 of the 720),
     the line reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons";
     where it names nobody,
     "Source: Wikimedia Commons".
@@ -19789,6 +19872,58 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     The Common Pauraque's record (card 621) is of such a file: it named no library until 18 December 2026, and its plate was held back until then.
     It names that library now, with the page's words for it, a category of the page and the page's Credit field.
     A file of another library's scans is not known by its name, and whether its record names the library is for whoever writes the record.
+    **The check that reads the fetched pages holds the other half since 20 December 2026** (decided on that day).
+    A page can name, beside the artist, an account or a collection through which this version of the picture came.
+    The upload log of another wiki names who put a version of the file there:
+    where the file was uploaded again since,
+    that is an earlier version than the one the pack's picture is cut from (the Forest Owlet's page lists three versions, and its log is of the first).
+    The words under which a page does so are typed once,
+    in `scripts/plates/check-fetched.py` (`POSTER_WORDS`),
+    each as a page prints it up to the name:
+    "posted to Flickr by",
+    "Version on Flickr",
+    "Flickr user ID" and "All following user names refer to",
+    the head of the upload log of a file that was moved to Wikimedia Commons from another wiki.
+    Whatever else needs the words reads them from that line: the import, for the form of the note below, and the tests.
+    Beside the phrases that script types the field of a page in which each stands (`POSTER_FIELDS`, in the phrases' order): `Flickr review`, `Author`, `Structured data` and `Original upload log`.
+    Where the text of a record's own page holds one of them,
+    the record names a holder (`scan.by`) or carries the note `poster-not-named`,
+    and the check names a record that has neither,
+    with the words its page holds.
+    The credit names the holder where the page itself says that the account is an institution's:
+    the account's own name holds a word for a library,
+    a museum,
+    an archive,
+    a university or the collections of one of them,
+    spelled out in full,
+    or another field or a category of the same page names such an institution as where the picture is from or is kept.
+    Letters that stand for an institution do not count, a name that says "collections" with no word for whose they are does not say so, and nothing off the page counts.
+    Where the page does not say so, the record's note says why the credit names nobody: `not-said`, or `a-person` where the page gives the account as a person's.
+    The note quotes the typed words as the page prints them up to the name,
+    each with at most a colon after it and under the field that is typed for it,
+    letter for letter,
+    and **the name of an account stands nowhere**:
+    not in a record and not in a text of the repository.
+    The import holds the name of a quote's field as it holds its words, and its refusal does not say back what was typed in the field's place.
+    Where on a page the words stand is read by nothing: the check finds a quote by its words, as it finds every quote of the pack.
+    **It is the one kind of note that no credit has.**
+    The import leaves a kind of the record alone (`NOTES_OF_THE_RECORD_ALONE`) out of what it writes into `plates.json`,
+    so the site has no sentence,
+    no string and no type for it,
+    and the credit of such a record is to the letter what it is without the note.
+    The records of four plates carry the note (`poster-not-named` in `records.json`, 4 of the 720), each with `not-said`.
+    They are Major Mitchell's Cockatoo's (card 309) and the Red-Winged Parrot's (card 333),
+    whose pages name one account in their Author field under "Version on Flickr",
+    and the Forest Owlet's (card 388) and the Squirrel Cuckoo's (card 686),
+    whose pages carry the upload log of another wiki.
+    The Superb Lyrebird's page (card 348) carries such a log too,
+    and the entry of its file history for the current version says "higher res scan from Biodiversity Heritage Library":
+    its record names that library since then,
+    and its credit reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons".
+    The check refuses the note on a page that holds none of the words and the note beside a holder, and asks nothing of a plate that is held back.
+    The import holds the note's form and does not ask for the note, because it reads no page.
+    `test/plates.test.mjs` holds, with no page at hand, that a record which quotes one of the typed phrases under `read` or `pageSays` names a holder or carries the note.
+    **What none of them can see is a page that names a holder in words which are not on the list.**
   - **On a phone** the plate and its credit come after everything the card says (the last part of the page, but for a page with the bird side),
     as wide as the page less its margins (358px on a 390px screen, 288px on a 320px one).
     `e2e/plates.spec.ts` opens the longest credits in Polish,
@@ -22162,6 +22297,25 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_YEAR_OF_THE_WORK_NOT_SAID` in `plates.service.ts`).
   No plate came in with the form itself.
   The Rufescent Tiger-Heron's plate (card 669) carries a note of this form since 18 December 2026, which came into the pack with it.
+  **The import asks for a note on a year where a record quotes its year from the name of a category of its page alone** (decided on 20 December 2026).
+  The name of a category tells under which work, and under which year of that work, a page is filed, and not that the plate itself was printed in that year.
+  A record whose `read.date` quotes the year that its credit shows from a category of its own page,
+  and from no other field of that page,
+  carries a note on a year (`NOTES_ON_A_YEAR`),
+  of whichever kind is true of its page,
+  and the import refuses it without one (`category_year_wanted()`).
+  A quote is a category's by the name of its field: the pack's own name for it, `category`, or any other name with that word in it (`names_a_category()`).
+  A record that quotes the year from another field of its page too, or as read on the plate itself, is not asked, and neither is a plate that is held back.
+  Two plates of the pack are such, both of Edward Lear's *Illustrations of the Family of Psittacidae, or Parrots*: Major Mitchell's Cockatoo's (card 309) and the Red-Winged Parrot's (card 333).
+  The page of each is filed under the category "Illustrations of the Family of Psittacidae, or Parrots (1832) by Edward Lear",
+  and no field of either page gives a year for the plate itself:
+  the Date field of each gives a day of 2008,
+  which is the file's.
+  Each record carries the note `year-of-the-work` for the whole work, with that category quoted as `read.date` quotes it.
+  Each credit shows 1832 and says that the date is that of the whole work the plate is from, as its page gives it, and that when the plate itself was printed was not read.
+  Until then the first credit showed the year with no word on whose it is, and the second showed "before 1888", the year of the artist's death, where the year stands.
+  No kind was built for it, and no line of the kind's form, of its sentence or of its strings changed.
+  The ground of both records is `artist`, which rests on no year.
   `two-years-on-page`:
   the page gives two years,
   one in its date field,
@@ -25393,14 +25547,49 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   with words of the page's date field that do not hold the record's year or give it with no mark of doubt,
   with words of the library's record that do not hold the record's year or give it with a mark of doubt,
   with fewer or more than two readings,
-  with a reading that holds a year,
-  in figures or as a Roman number,
+  with a reading that holds a year (`holds_a_year()`),
   with a reading that does not say that no year,
   or no figure,
   stands in the print,
   beside another note on a year,
   and with anything else typed into it.
   The kind is itself a note on a year, so each kind that refuses a note on a year beside its own refuses this one.
+  **What the refusal of a reading that holds a year reads is wider on three sides, and four things that it does not see are named** (decided on 20 December 2026).
+  It reads four figures that begin 15 to 20, also with one space between the second figure and the third.
+  And it reads a Roman number,
+  in capitals or in small letters,
+  that begins as such a year begins:
+  MD or MM and one or more of the letters C,
+  L,
+  X,
+  V and I,
+  or MCM and none or more of them,
+  with or without a point (with or without white space round it) or white space between two of its letters,
+  and nothing else there.
+  Until then it read the Roman number in capitals alone, with a point and at most one white space between two of its letters, and the four figures unbroken.
+  Each is read on the side of refusing: a reading that the pattern takes for a year and that holds none is worded again.
+  Four such readings are known,
+  and the test pins each as refused:
+  the letters of two degrees after a name ("M.D. LL.D."),
+  a measure in millimetres times another ("210 mm x 297 mm", whose letters "mm x" begin as a Roman year begins),
+  the letters "mm.
+  I.", and two numbers of two figures side by side with one space, of which the first is 15 to 20 ("pages 15 20", "20 00").
+  A Roman numeral that does not begin so, a volume's number for one, is no year.
+  A year in words is not read: a title page can print one in any language.
+  A reading that says in its own words that a year stands in the print,
+  without spelling it,
+  is not refused for that:
+  the refusal reads a year,
+  and not what a reading says of one,
+  and the words in which a reading says that no year is printed are held as before (`NO_YEAR_IN_PRINT`).
+  Two readings in the same words are taken:
+  two readers who copy the same lines of a title page write the same words,
+  so the import cannot tell two readings from one that was written twice,
+  and that each was made apart rests on the papers of the change that made them.
+  No code ties the item whose record the note quotes to the volume which the plate's page names:
+  the note's sentence says "the volume that this plate's page names",
+  and what ties the two is told in the papers of the change that brought the card.
+  The Great Potoo's record (card 631) was not touched, and the import says of it, and of every other record, what it said before.
   **The picture of the title page is no row of the fetch table,
   and the pack does not have its file**:
   that the title page prints no year rests on the two readings,
