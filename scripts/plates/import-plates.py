@@ -79,7 +79,14 @@ sheet letters none, the words are a fetched page's, and the credit has a sentenc
 
 A credit says what is not known (answered on 12 December 2026). A record can hold notes ("notes", a
 list): each has its kind and what the kind rests on, and credit() writes each into the plate's entry
-of plates.json, where the site has one sentence for it. The kinds are NOTE_KINDS: the plate's own
+of plates.json, where the site has one sentence for it, but for a kind of the record alone
+(NOTES_OF_THE_RECORD_ALONE, decided on 20 December 2026), which says what a page names and the credit
+does not: such a note stays in the record, plates.json has nothing of it and the site no sentence
+for it. One kind is such a kind: the plate's own page names an account or a collection through which
+this version of the picture came, and the credit does not name it ("poster-not-named": the words
+under which the page names it, each with its field and never with the name, and why the credit does
+not name it, "not-said" where the page does not say whose the account is and "a-person" where it
+gives it as a person's; never beside a holder under "scan.by"). The kinds of a credit are NOTE_KINDS: the plate's own
 page says that it shows another bird than the card's ("another-bird", with the page's words); the
 scan ends before the figure does ("scan-cuts-figure", with a measure: the figure's box touches the
 scan's edge); the plate shows the female alone and neither the sheet nor a fetched page says so, so
@@ -2726,6 +2733,22 @@ ENGLISH_NAME_LETTERED = 'english-name-lettered'
 # on the year. The kind is a note on a year (NOTES_ON_A_YEAR), and the import asks for it (library_year_wanted()).
 YEAR_BY_LIBRARY_RECORD = 'year-by-library-record'
 NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE, SEX_BY_BOOK_ENTRY, RECORD_RIGHTS_FIELDS, AUTHOR_NO_MAKER, ENGLISH_NAME_TIES, COLOURIST_NOT_TOLD, NAME_TIE_ACCOUNT, SOURCE_SCAN_LICENCE, SECOND_LINE_NOT_READ, SECOND_FIGURE_NOT_NAMED, SEX_SIGN_NOT_QUOTED, FILE_PUT_BACK, LETTERING_NOT_QUOTED, FIGURE_BY_PAGE_NOTE, SEX_AND_AGE_NOT_SAID, NAME_TIE_SPECIES_FILE, ENGLISH_NAME_LETTERED, YEAR_BY_LIBRARY_RECORD)
+# A poster whom a page names and the credit does not (decided on 20 December 2026). The page of a file can name,
+# beside the artist, an account or a collection through which this version of the picture came. Where the page itself
+# says that the account is an institution's, the credit names it as the holder the scan comes from ("scan.by"). Where
+# it does not, the record says so in a note of this kind: the words under which the page names the account, each with
+# its field, as the page prints them up to the name, and why the credit does not name it. The name of the account
+# stands nowhere. The note is of the record alone: no credit has it and the site has no sentence for it.
+POSTER_NOT_NAMED = 'poster-not-named'
+# The kinds that are of the record alone: what a page names and the credit does not. credit() leaves a note of such
+# a kind out of what it writes (notes_credit()), so plates.json holds none and the site needs no word for one.
+NOTES_OF_THE_RECORD_ALONE = (POSTER_NOT_NAMED,)
+# Why a credit does not name a poster whom its page names: the page does not say whose the account is, or it gives
+# the account as a person's.
+POSTER_WHY = ('not-said', 'a-person')
+# The words under which a page names such an account are typed once, in the script that reads the fetched pages,
+# and are read from there: the line of that script that begins "POSTER_WORDS = (".
+POSTER_WORDS_FILE = REPO / 'scripts/plates/check-fetched.py'
 # The kinds of note on a year: a record has the first alone, and the last three stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN, YEAR_PLATE_OR_VOLUME,
                    YEAR_BY_LIBRARY_RECORD)
@@ -11735,6 +11758,52 @@ def library_year_wanted(record, held=False):
                     f'year from another page ({text(elsewhere[0].get("in"))}): such a record says so in a note '
                     f'("{YEAR_BY_LIBRARY_RECORD}"), or its plate is held back ("held" in decisions.json)']
     return []
+
+
+def poster_words():
+    """The words under which a page names an account or a collection through which its version of the picture came,
+    as the script that reads the fetched pages types them (POSTER_WORDS_FILE): none where that line is not found."""
+    typed = re.search(r'^POSTER_WORDS = \(([^)]*)\)$', POSTER_WORDS_FILE.read_text(encoding='utf8'), re.M)
+    return tuple(re.findall(r"'([^']*)'", typed.group(1))) if typed else ()
+
+
+def poster_not_named_problems(record, note):
+    """A note that says, in the record alone, that the page names a poster whom the credit does not name
+    (POSTER_NOT_NAMED, decided on 20 December 2026).
+
+    The note has its kind, "quotes" and "why", and nothing else. Each quote has the field of the plate's own page and,
+    as its words, one of the typed phrases with at most a colon after it, letter for letter: the phrase as the page
+    prints it up to the name, so that no name can come in with it. "why" is one of POSTER_WHY. The note never stands
+    beside a holder ("scan.by"): a record names the holder or says why the credit names none."""
+    kind, found, typed = note['kind'], [], poster_words()
+    quotes = note.get('quotes')
+    if not (isinstance(quotes, list) and quotes and all(isinstance(quote, dict) for quote in quotes)):
+        found.append(f'"notes" ({kind}): "quotes", one for each place of the plate\'s own page that names an account or a collection '
+                     f'through which this version of the picture came, each with its "field" and its "words"')
+    else:
+        for quote in quotes:
+            words = quote.get('words')
+            if set(quote) != {'field', 'words'} or not text(quote.get('field')):
+                found.append(f'"notes" ({kind}): a quote has the "field" of the plate\'s own page and its "words", and nothing else: no '
+                             f'other page ("in"), nothing read on the plate ("on") and no name')
+            elif not any(words in (phrase, phrase + ':') for phrase in typed):
+                found.append(f'"notes" ({kind}): the words quoted are {words!r}: they are one of the phrases under which a page names '
+                             f'such an account ({", ".join(repr(phrase) for phrase in typed) or "none is typed"}), with at most a colon '
+                             f'after it, letter for letter: the phrase as the page prints it up to the name and no word more, so '
+                             f'that the name of the account stands nowhere')
+    if note.get('why') not in POSTER_WHY:
+        found.append(f'"notes" ({kind}): "why" is {note.get("why")!r}: why the credit does not name the poster, one of '
+                     f'{" and ".join(repr(why) for why in POSTER_WHY)} (the page does not say whose the account is, or it gives the '
+                     f'account as a person\'s)')
+    scan = record.get('scan')
+    if isinstance(scan, dict) and text(scan.get('by')):
+        found.append(f'"notes" ({kind}): the record names the holder its scan comes from ("scan.by": {scan["by"]!r}), and the note says '
+                     f'that the page names a poster whom the credit does not name: a record has one of the two')
+    if set(note) - {'kind', 'quotes', 'why'}:
+        found.append(f'"notes" ({kind}): the kind, "quotes" and "why", and nothing else: the name of the account stands nowhere')
+    return found
+
+
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -11746,15 +11815,19 @@ def notes_problems(record):
     if not (isinstance(notes, list) and notes and all(isinstance(note, dict) for note in notes)):
         return ['"notes": a list of notes, each with its "kind" and what the kind rests on; leave the field out for a record without one']
     kinds = [note.get('kind') for note in notes]
-    unknown = [kind for kind in kinds if kind not in NOTE_KINDS]
+    unknown = [kind for kind in kinds if kind not in NOTE_KINDS + NOTES_OF_THE_RECORD_ALONE]
     if unknown:
-        return [f'"notes": {unknown[0]!r} is no kind of note the site has a sentence for ({", ".join(NOTE_KINDS)})']
+        return [f'"notes": {unknown[0]!r} is no kind of note the site has a sentence for ({", ".join(NOTE_KINDS)}), and no kind '
+                f'of the record alone ({", ".join(NOTES_OF_THE_RECORD_ALONE)})']
     if len(set(kinds)) != len(kinds):
         return ['"notes": one note of a kind']
     found = []
     for note in notes:
         kind = note['kind']
-        if kind == ANOTHER_BIRD:
+        if kind == POSTER_NOT_NAMED:
+            # Of the record alone: the typed words under which the page names a poster, and why the credit does not name it.
+            found += poster_not_named_problems(record, note)
+        elif kind == ANOTHER_BIRD:
             # The page's own words on which bird the plate shows, and the piece of them the credit gives.
             found += quotes_problems(kind, note)
             bird = text(note.get('bird'))
@@ -12289,7 +12362,8 @@ def year_field_problems(record):
 def notes_credit(record):
     """What the credit says of the record's notes: each kind, with the one thing of the note the site's sentence gives.
 
-    Every note of the record is here, in the record's order, so that the site says each. The year that is not known
+    Every note of the record is here, in the record's order, so that the site says each, but for a note of the record
+    alone (NOTES_OF_THE_RECORD_ALONE), which is not here. The year that is not known
     stands where the year stands ("year": "year not known"), and its note has nothing more to give. The sheet that
     letters a male and a female has nothing to give either: its sentence has no place. Neither has the picture of a
     painting that was taken from a later publication. A maker whom the print letters and the credit does not name
@@ -12504,7 +12578,9 @@ def notes_credit(record):
               **({**({'number': note['number'].strip()} if 'number' in note else {}),
                   'book': note['book'].strip(), **({'older': note['older'].strip()} if text(note.get('older')) else {})}
                  if note['kind'] == NAME_TIE_BOOK_OTHER_FILE else {})}
-             for note in notes_of(record)]
+             # (decided on 20 December 2026) but for a note of the record alone, which says what a page names and the
+             # credit does not: plates.json has nothing of it
+             for note in notes_of(record) if note.get('kind') not in NOTES_OF_THE_RECORD_ALONE]
     # (answered on 16 December 2026) A note on a file's data that quotes the file itself quotes no row of a table,
     # so its credit has the words of the file's own data and no rows.
     notes = [{name: value for name, value in entry.items() if name != 'rows' or 'file' not in entry} for entry in notes]

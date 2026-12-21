@@ -4860,6 +4860,48 @@ twice in a record,
 and with a year,
 a sentence on the volume or the volume typed into it;
 and it holds the kind for a year that the page gives with the day and the hour of the file's own data to refusing this note beside its own.
+It holds a record that quotes the words under which a page names an account or a collection through which its version of the picture came to naming a holder or to carrying the note of the record alone that says that the credit names none (see "The historical plates"),
+by the records' quotes and with no page,
+and tries that rule on records of its own:
+one that quotes the words of an upload's review under `read.licence`,
+names no holder and has no note,
+the words kept under `pageSays`,
+the same with a holder,
+with the note and held back,
+the note beside a holder,
+and the note twice.
+It runs the import on that note,
+on a record of the pack that carries it:
+which passes as it lies,
+without the note,
+with `a-person` as its reason,
+with each typed phrase with a colon after it and without one,
+and with a quote for a second place,
+and is refused beside a holder,
+with a word after the phrase or before it,
+with the phrase in other capitals,
+with words that are no typed phrase,
+with a reason that is neither value or with none,
+twice,
+with a name typed into the note or into a quote,
+with a quote of another page or without its field,
+with nothing quoted,
+and under a kind that is neither a credit's nor of the record alone.
+It holds a kind of the record alone to being no kind of a credit:
+the import types such kinds in one list,
+leaves a note of such a kind out of what it writes for the credit,
+the site's service,
+the credits file and the pack's strings do not name one,
+and no credit has a note of a kind that the site cannot say.
+It runs `check-fetched.py` on a folder it makes with a made-up file page for such a record:
+which passes where the page names a poster and the record carries the note,
+or names a holder in the note's place,
+and is refused with neither,
+for each typed phrase alone and for two on one page,
+with the note beside a holder,
+and with the note on a page that holds none of the words;
+a page that names no poster is asked nothing,
+and neither is a plate that is held back.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -19634,7 +19676,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and `test/plate-style.test.mjs` to the ones about the edited plates.
   - **Where the scan comes from.**
     Where the page of a scan names the library,
-    museum or other holder the scan comes from (`scan` in `plates.json`, 438 of the 720),
+    museum or other holder the scan comes from (`scan` in `plates.json`, 439 of the 720),
     the line reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons";
     where it names nobody,
     "Source: Wikimedia Commons".
@@ -19656,6 +19698,51 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     The Common Pauraque's record (card 621) is of such a file: it named no library until 18 December 2026, and its plate was held back until then.
     It names that library now, with the page's words for it, a category of the page and the page's Credit field.
     A file of another library's scans is not known by its name, and whether its record names the library is for whoever writes the record.
+    **The check that reads the fetched pages holds the other half since 20 December 2026** (decided on that day).
+    A page can name, beside the artist, an account or a collection through which this version of the picture came.
+    The words under which a page does so are typed once,
+    in `scripts/plates/check-fetched.py` (`POSTER_WORDS`),
+    each as a page prints it up to the name:
+    "posted to Flickr by",
+    "Version on Flickr",
+    "Flickr user ID" and "All following user names refer to",
+    the head of the upload log of a file that was moved to Wikimedia Commons from another wiki.
+    Whatever else needs the words reads them from that line: the import, for the form of the note below, and the tests.
+    Where the text of a record's own page holds one of them,
+    the record names a holder (`scan.by`) or carries the note `poster-not-named`,
+    and the check names a record that has neither,
+    with the words its page holds.
+    The credit names the holder where the page itself says that the account is an institution's:
+    the account's own name holds a word for a library,
+    a museum,
+    an archive,
+    a university or the collections of one of them,
+    spelled out in full,
+    or another field or a category of the same page names such an institution as where the picture is from or is kept.
+    Letters that stand for an institution do not count, a name that says "collections" with no word for whose they are does not say so, and nothing off the page counts.
+    Where the page does not say so, the record's note says why the credit names nobody: `not-said`, or `a-person` where the page gives the account as a person's.
+    The note quotes the typed words as the page prints them up to the name,
+    each with its field and with at most a colon after it,
+    and **the name of an account stands nowhere**:
+    not in a record and not in a text of the repository.
+    **It is the one kind of note that no credit has.**
+    The import leaves a kind of the record alone (`NOTES_OF_THE_RECORD_ALONE`) out of what it writes into `plates.json`,
+    so the site has no sentence,
+    no string and no type for it,
+    and the credit of such a record is to the letter what it is without the note.
+    The records of four plates carry the note (`poster-not-named` in `records.json`, 4 of the 720), each with `not-said`.
+    They are Major Mitchell's Cockatoo's (card 309) and the Red-Winged Parrot's (card 333),
+    whose pages name one account in their Author field under "Version on Flickr",
+    and the Forest Owlet's (card 388) and the Squirrel Cuckoo's (card 686),
+    whose pages carry the upload log of another wiki.
+    The Superb Lyrebird's page (card 348) carries such a log too,
+    and the entry of its file history for the current version says "higher res scan from Biodiversity Heritage Library":
+    its record names that library since then,
+    and its credit reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons".
+    The check refuses the note on a page that holds none of the words and the note beside a holder, and asks nothing of a plate that is held back.
+    The import holds the note's form and does not ask for the note, because it reads no page.
+    `test/plates.test.mjs` holds, with no page at hand, that a record which quotes one of the typed phrases under `read` or `pageSays` names a holder or carries the note.
+    **What none of them can see is a page that names a holder in words which are not on the list.**
   - **On a phone** the plate and its credit come after everything the card says (the last part of the page, but for a page with the bird side),
     as wide as the page less its margins (358px on a 390px screen, 288px on a 320px one).
     `e2e/plates.spec.ts` opens the longest credits in Polish,

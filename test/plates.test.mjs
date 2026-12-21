@@ -286,6 +286,13 @@ const TIES_BY_ANOTHER_PAGE = { 'name-tie-page-name': ['species', 'category'], 'n
     'name-tie-figure-number': ['book', 'species'] }
 const tiedByAnotherPage = plate => notesOf(plate).find(note => note.kind in TIES_BY_ANOTHER_PAGE)
 const notesOf = plate => Array.isArray(plate.notes) ? plate.notes : []
+// A kind of the record alone (decided on 20 December 2026): what a page names and the credit does not. A note of such
+// a kind is in the record and in no credit: the import leaves it out of what it writes for the credit, the site has
+// no type, no sentence and no string for it, and plates.json holds none. One kind is such a kind: the page of a file
+// names an account or a collection through which this version of the picture came, and the credit does not name it.
+const NOTES_OF_THE_RECORD_ALONE = ['poster-not-named']
+// The notes of a record that its credit has: every note but those of the record alone.
+const creditNotesOf = plate => notesOf(plate).filter(note => !NOTES_OF_THE_RECORD_ALONE.includes(note.kind))
 // The card of a race whose print letters an older name of its species (answered on 14 December 2026): the record's
 // note for the card of a race, in its second form, gives that name ("older") and quotes the page Wikispecies has for
 // the SPECIES, which lists it. No fetched page gives the race. So for a record that carries that note the tests that
@@ -504,7 +511,7 @@ const creditOf = plate => ({
     ...(plate.printedName === undefined || noteOf(plate, 'english-name-lettered') ? {} : { printedName: plate.printedName }),
     // Where the female was told by her plumage, the note's sentence says that the plate shows her and how that was read.
     ...(plate.shows === undefined || letteredFemale(plate) || noteOf(plate, 'sex-from-plumage') ? {} : { shows: plate.shows }),
-    ...(notesOf(plate).length === 0 ? {} : { notes: notesOf(plate).map(note => noteCredit(note, plate)) }),
+    ...(creditNotesOf(plate).length === 0 ? {} : { notes: creditNotesOf(plate).map(note => noteCredit(note, plate)) }),
     ...(plate.licence === undefined ? {} : { licence: licenceOf(plate) }),
     ...(plate.also === undefined ? {} : { also: plate.also }),
     ...(plate.scene === undefined ? {} : { scene: plate.scene }),
@@ -3453,6 +3460,10 @@ test('the import can ask no server for anything, and names no file but the recor
         // of it the import reads one line, the line of the card of a record whose note says that this file ties the
         // name its plate letters.
         'scripts/species/overrides.json',
+        // The script that reads the fetched pages (decided on 20 December 2026): of it the import reads one line, the
+        // typed words under which a page names an account or a collection through which its version of the picture
+        // came, to hold the form of the note that says so in the record alone. It runs nothing of it.
+        'scripts/plates/check-fetched.py',
     ].sort())
 })
 
@@ -5970,6 +5981,22 @@ test('a note of a credit has one form for every kind: its kind and what the kind
     const source = read(script), service = read('src/app/plates/plates.service.ts')
     const kindsOfTheImport = source.match(/^NOTE_KINDS = \(([^)]*)\)$/m)?.[1].split(', ').map(name => source.match(new RegExp(`^${name} = '([^']+)'`, 'm'))?.[1])
     assert.deepEqual(kindsOfTheImport, NOTE_KINDS, 'scripts/plates/import-plates.py: the kinds of note')
+    // "And the credit says each", but for a kind of the record alone (decided on 20 December 2026), which says what a
+    // page names and the credit does not. The import types such kinds in ONE list, which is this test's; none of them
+    // is a kind of a credit; the import leaves a note of such a kind out where it writes a credit's notes; the site
+    // has no type, no sentence and no string for one; and no credit of plates.json has one.
+    const ofTheRecordAlone = source.match(/^NOTES_OF_THE_RECORD_ALONE = \(([^)]*)\)$/m)?.[1].split(',').map(name => name.trim()).filter(Boolean)
+        .map(name => source.match(new RegExp(`^${name} = '([^']+)'`, 'm'))?.[1])
+    assert.deepEqual(ofTheRecordAlone, NOTES_OF_THE_RECORD_ALONE, 'scripts/plates/import-plates.py: the kinds of the record alone')
+    assert.ok(source.includes('for note in notes_of(record) if note.get(\'kind\') not in NOTES_OF_THE_RECORD_ALONE]'),
+        'the import does not leave a note of the record alone out of what it writes for the credit')
+    for (const kind of NOTES_OF_THE_RECORD_ALONE) {
+        assert.ok(!NOTE_KINDS.includes(kind) && !(kind in NOTE_SENTENCES), `${kind}: a kind of the record alone is no kind of a credit`)
+        for (const file of ['src/app/plates/plates.service.ts', 'src/assets/data/plates.json', 'scripts/plates/strings.json'])
+            assert.ok(!read(file).includes(kind), `${file} names ${kind}, a kind of the record alone: the site has no word for it`)
+        assert.ok(Object.values(everything).some(plate => noteOf(plate, kind)), `${kind}: no record of the pack has such a note`)
+    }
+    assert.ok(Object.values(manifest).every(credit => (credit.notes ?? []).every(note => NOTE_KINDS.includes(note.kind))), 'a credit has a note of a kind the site cannot say')
     const typed = service.match(/export type PlateNote =\n((?: {2}\| \{[^\n]*\n)+)/)?.[1]
     assert.deepEqual([...typed.matchAll(/kind: '([^']+)'/g)].map(([, kind]) => kind), NOTE_KINDS, 'src/app/plates/plates.service.ts: the kinds of a credit\'s note')
     assert.deepEqual(Object.keys(NOTE_SENTENCES), NOTE_KINDS.filter(kind => kind !== 'year-not-known'))
@@ -6446,9 +6473,10 @@ test('a note of a credit has one form for every kind: its kind and what the kind
     assert.deepEqual(olderTieProblems(tiedSo, { 9001: { bird: 'A Made-Up Bird', why: 'The file\'s page gives an older name, which a list of names has.' } }), refusedSo)
     assert.deepEqual(olderTieProblems(tiedSo, { 9001: { bird: 'A Made-Up Bird', why: 'That the older name is a name of the card\'s bird rests on Wikispecies.' } }), [])
     // The pack's own records: every note of a plate of the pack is in its credit ("the credits the site shows are what
-    // the records give", above, holds the whole credit), and no record has a note of a kind the site cannot say.
+    // the records give", above, holds the whole credit), but for a note of the record alone, and no record has a note
+    // of a kind that is neither a kind the site can say nor a kind of the record alone.
     for (const [id, plate] of Object.entries(everything))
-        for (const note of notesOf(plate)) assert.ok(NOTE_KINDS.includes(note.kind), `${id}: a note of the kind ${note.kind}`)
+        for (const note of notesOf(plate)) assert.ok([...NOTE_KINDS, ...NOTES_OF_THE_RECORD_ALONE].includes(note.kind), `${id}: a note of the kind ${note.kind}`)
 })
 
 // How a name is tied, where the plate letters another name than the card's (answered on 12 December 2026). The record
@@ -18303,6 +18331,212 @@ const noRightsYearProblems = (id, plate) => {
         : [`${id}: the source states no rights, and the plate itself bears a later year (${later.join(', ')}) than the year of its ground, which the record of its scanned volume gives`]
 }
 
+// ---- A poster whom a page names and the credit does not (decided on 20 December 2026) ------------------------------
+//
+// The page of a file can name, beside the artist, an account or a collection through which this version of the
+// picture came. The words under which a page does so are typed once, in check-fetched.py (POSTER_WORDS), each as a
+// page prints it up to the name, and whatever else needs them reads them from that line: the import, for the form of
+// the note below, and these tests. Where the page itself says that the account is an institution's, the credit names
+// it as the holder the scan comes from ("scan.by", with the page's words under "read.scanBy"). Where it does not, the
+// record says so in a note of the record alone ("poster-not-named"): the typed words as the page prints them up to the
+// name, each with its field, and why the credit does not name the account ("not-said": the page does not say whose it
+// is; "a-person": the page gives it as a person's). The name of an account stands nowhere, and the credit of such a
+// record is to the letter what it is without the note.
+// Who holds what. check-fetched.py, which has the pages, asks every record that is not held back for a holder or the
+// note where the text of its own page has such words, and refuses the note on a page that has none and beside a
+// holder (the third test here runs it on a folder of its own; the test that runs it on the fetched files runs it on
+// the pack). The import, which has the records alone, holds the note's form (the second test). And the first test
+// holds what the records themselves show, with no page at hand.
+const posterWords = () => [...read('scripts/plates/check-fetched.py').match(/^POSTER_WORDS = \(([^)]*)\)$/m)[1].matchAll(/'([^']*)'/g)].map(([, words]) => words)
+const POSTER_NOT_NAMED = NOTES_OF_THE_RECORD_ALONE[0]
+// Every passage that a record quotes under "read", and what it keeps under "pageSays", as text.
+const quotedOrKept = plate => [...Object.values(plate.read ?? {}).flat().map(entry => entry?.words), JSON.stringify(plate.pageSays ?? {})]
+    .filter(words => typeof words === 'string')
+const posterProblems = (records, heldBack, typed) => Object.entries(records).flatMap(([id, plate]) => {
+    if (id in heldBack) return []
+    const quoted = typed.filter(words => quotedOrKept(plate).some(passage => passage.includes(words)))
+    const named = Boolean(plate.scan?.by), noted = notesOf(plate).filter(note => note.kind === POSTER_NOT_NAMED).length
+    return [
+        ...(quoted.length > 0 && !named && noted === 0
+            ? [`${id}: the record quotes ${quoted.map(words => `"${words}"`).join(' and ')}, names no holder ("scan.by") and has no note "${POSTER_NOT_NAMED}"`] : []),
+        ...(named && noted > 0 ? [`${id}: the note "${POSTER_NOT_NAMED}" stands beside a holder ("scan.by")`] : []),
+        ...(noted > 1 ? [`${id}: the note "${POSTER_NOT_NAMED}" stands ${noted} times`] : []),
+    ]
+})
+test('a record that quotes the words under which a page names a poster names a holder, or says in a note of the record alone that the credit names none', () => {
+    const typed = posterWords()
+    // The two phrases the rule began with, each as a page prints it; a phrase is plain words, with no name and no
+    // mark after it, and none is a part of another.
+    assert.deepEqual(typed.slice(0, 2), ['posted to Flickr by', 'Version on Flickr'])
+    for (const words of typed) assert.match(words, /^[A-Za-z]+(?: [A-Za-z]+)+$/, `"${words}": a typed phrase is plain words`)
+    assert.ok(typed.every(words => typed.every(other => other === words || !other.includes(words))), 'a typed phrase is a part of another')
+    // This reads the records' quotes and no page. What a page says that no record quotes is held by check-fetched.py
+    // alone, wherever the fetched files are.
+    assert.deepEqual(posterProblems(everything, held, typed), [])
+    // The notes of the pack: each quotes typed words alone, with at most a colon after them, and says why in one of
+    // two words; the record of each names no holder. (The import holds the same of every record it reads.)
+    const noted = Object.entries(everything).filter(([, plate]) => noteOf(plate, POSTER_NOT_NAMED))
+    assert.ok(noted.length > 0, 'no record of the pack has the note')
+    for (const [id, plate] of noted) {
+        const note = noteOf(plate, POSTER_NOT_NAMED)
+        assert.deepEqual(Object.keys(note), ['kind', 'quotes', 'why'], id)
+        for (const quote of note.quotes) {
+            assert.deepEqual(Object.keys(quote), ['field', 'words'], id)
+            assert.ok(typed.some(words => quote.words === words || quote.words === `${words}:`), `${id}: the note quotes "${quote.words}"`)
+        }
+        assert.ok(['not-said', 'a-person'].includes(note.why), `${id}: why`)
+        assert.equal(plate.scan.by, undefined, `${id}: the note beside a holder`)
+    }
+    // And the rule can fail, on records of the test's own: one that quotes the words of an upload's review under
+    // "read.licence", names no holder and has no note; the same with a holder, with the note, and held back; the
+    // words kept under "pageSays"; the note beside a holder; and the note twice.
+    const review = { field: 'Flickr review', words: 'This image was originally posted to Flickr by a made-up account at a made-up address.' }
+    const note = { kind: POSTER_NOT_NAMED, quotes: [{ field: 'Flickr review', words: 'posted to Flickr by' }], why: 'not-said' }
+    const quoting = { bird: 'A Made-Up Bird', scan: { page: 'a made-up page' }, read: { licence: [review] }, pageSays: {} }
+    const refused = ['9001: the record quotes "posted to Flickr by", names no holder ("scan.by") and has no note "poster-not-named"']
+    assert.deepEqual(posterProblems({ 9001: quoting }, {}, typed), refused)
+    assert.deepEqual(posterProblems({ 9001: { ...quoting, read: {}, pageSays: { source: review.words } } }, {}, typed), refused)
+    assert.deepEqual(posterProblems({ 9001: { ...quoting, scan: { ...quoting.scan, by: 'A Made-Up Library' } } }, {}, typed), [])
+    assert.deepEqual(posterProblems({ 9001: { ...quoting, notes: [note] } }, {}, typed), [])
+    assert.deepEqual(posterProblems({ 9001: quoting }, { 9001: { bird: 'A Made-Up Bird', why: 'The plate is to be looked at again.' } }, typed), [])
+    assert.deepEqual(posterProblems({ 9001: { ...quoting, scan: { ...quoting.scan, by: 'A Made-Up Library' }, notes: [note] } }, {}, typed),
+        ['9001: the note "poster-not-named" stands beside a holder ("scan.by")'])
+    assert.deepEqual(posterProblems({ 9001: { ...quoting, notes: [note, note] } }, {}, typed), ['9001: the note "poster-not-named" stands 2 times'])
+    // A record that quotes none of the words is asked nothing.
+    assert.deepEqual(posterProblems({ 9001: { ...quoting, read: { licence: [{ field: 'Licensing', words: 'Public domain' }] } } }, {}, typed), [])
+})
+
+test('the note of a poster whom the credit does not name has one form: the typed words, why, and never the name', needsPython, async () => {
+    const typed = posterWords()
+    // A record of the pack that carries the note and no other, of a file whose page lists one version.
+    const id = Object.keys(plates).find(key => notesOf(plates[key]).length === 1 && noteOf(plates[key], POSTER_NOT_NAMED) && plates[key].pageSays.versions === undefined)
+    assert.ok(id, 'no plate of the pack carries the note alone')
+    const tried = change => { const plate = structuredClone(everything[id]); change(plate, plate.notes[0]); return runImport({ [id]: plate }) }
+    // As it lies it passes, and so does it without the note: the import has the records alone and reads no page, so
+    // that a page names a poster is for check-fetched.py to ask.
+    const lying = await tried(() => {})
+    assert.equal(lying.code, 0, lying.stderr)
+    assert.equal((await tried(plate => { delete plate.notes })).code, 0)
+    // The credit of the record is what it is without the note: no note in it.
+    assert.equal(manifest[id].notes, undefined, `${id}: its credit has notes`)
+    // With "a-person" as why, with a colon after the words and without one, and with a quote for a second place.
+    assert.equal((await tried((plate, note) => { note.why = 'a-person' })).code, 0)
+    for (const words of typed) {
+        assert.equal((await tried((plate, note) => { note.quotes = [{ field: 'Author', words }] })).code, 0, words)
+        assert.equal((await tried((plate, note) => { note.quotes = [{ field: 'Author', words: `${words}:` }] })).code, 0, `${words}:`)
+    }
+    assert.equal((await tried((plate, note) => { note.quotes.push({ field: 'Source', words: typed[0] }) })).code, 0)
+    // And the rule can fail.
+    const refused = [
+        ['the note beside a holder', plate => { plate.scan.by = 'A Made-Up Library'; plate.read.scanBy = [{ field: 'Source', words: 'From A Made-Up Library' }] },
+            /"notes" \(poster-not-named\): the record names the holder its scan comes from \("scan\.by": 'A Made-Up Library'\), and the note says that the page names a poster whom the credit does not name: a record has one of the two/],
+        ['a quote with a word after the phrase', (plate, note) => { note.quotes[0].words = `${typed[1]}: someone` },
+            /"notes" \(poster-not-named\): the words quoted are 'Version on Flickr: someone': they are one of the phrases under which a page names such an account \('posted to Flickr by', 'Version on Flickr', .*\), with at most a colon after it, letter for letter: the phrase as the page prints it up to the name and no word more, so that the name of the account stands nowhere/],
+        ['a quote with a word before the phrase', (plate, note) => { note.quotes[0].words = `the ${typed[1]}` }, /"notes" \(poster-not-named\): the words quoted are 'the Version on Flickr'/],
+        ['a phrase in other capitals', (plate, note) => { note.quotes[0].words = typed[1].toLowerCase() }, /"notes" \(poster-not-named\): the words quoted are 'version on flickr'/],
+        ['words that are no typed phrase', (plate, note) => { note.quotes[0].words = 'Collection of' }, /"notes" \(poster-not-named\): the words quoted are 'Collection of'/],
+        ['a why that is neither value', (plate, note) => { note.why = 'an-institution' },
+            /"notes" \(poster-not-named\): "why" is 'an-institution': why the credit does not name the poster, one of 'not-said' and 'a-person'/],
+        ['no why', (plate, note) => { delete note.why }, /"notes" \(poster-not-named\): "why" is None/],
+        ['the note twice', (plate, note) => { plate.notes.push(structuredClone(note)) }, /"notes": one note of a kind/],
+        ['a name typed into the note', (plate, note) => { note.name = 'A Made-Up Account' }, /"notes" \(poster-not-named\): the kind, "quotes" and "why", and nothing else: the name of the account stands nowhere/],
+        ['a name typed into a quote', (plate, note) => { note.quotes[0].name = 'A Made-Up Account' }, /"notes" \(poster-not-named\): a quote has the "field" of the plate's own page and its "words", and nothing else/],
+        ['a quote of another page', (plate, note) => { note.quotes[0] = { in: 'https://commons.wikimedia.org/wiki/File:Another_file.jpg', words: typed[0] } }, /"notes" \(poster-not-named\): a quote has the "field" of the plate's own page and its "words", and nothing else/],
+        ['a quote without its field', (plate, note) => { delete note.quotes[0].field }, /"notes" \(poster-not-named\): a quote has the "field" of the plate's own page and its "words", and nothing else/],
+        ['nothing quoted', (plate, note) => { note.quotes = [] }, /"notes" \(poster-not-named\): "quotes", one for each place of the plate's own page that names an account or a collection/],
+        ['a kind that is neither of a credit nor of the record alone', (plate, note) => { note.kind = 'poster-named' },
+            /"notes": 'poster-named' is no kind of note the site has a sentence for \(another-bird, .*\), and no kind of the record alone \(poster-not-named\)/],
+    ]
+    const runs = await Promise.all(refused.map(([, change]) => tried(change)))
+    refused.forEach(([what, , message], at) => {
+        assert.notEqual(runs[at].code, 0, `${what}: the import took it`)
+        assert.match(runs[at].stderr, message, what)
+    })
+})
+
+test('a page that names a poster: the check asks its record for a holder or the note, and refuses the note on a page that names none and beside a holder', needsPython, () => {
+    const folder = mkdtempSync(join(tmpdir(), 'plates-poster-'))
+    try {
+        const typed = posterWords()
+        // A record of the pack that carries the note and no other, of a file whose page lists one version, with a page
+        // of the test's own: what the record quotes of its own page, and the words under which a page names a poster.
+        const id = Object.keys(plates).find(key => notesOf(plates[key]).length === 1 && noteOf(plates[key], POSTER_NOT_NAMED) && plates[key].pageSays.versions === undefined)
+        assert.ok(id, 'no plate of the pack carries the note alone')
+        const plate = structuredClone(everything[id])
+        plate.read = Object.fromEntries(Object.entries(plate.read).map(([name, entries]) => [name, entries.filter(entry => !entry.in && !entry.on)]))
+        const quoted = Object.values(plate.read).flat().map(entry => entry.words)
+        const escaped = words => words.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        const filePage = (...more) => Buffer.from(`<!DOCTYPE html><html><body><p>${[...quoted, ...more].map(escaped).join('</p><p>')}</p>`
+            + '<h2 id="filehistory">File history</h2><table class="wikitable filehistory"><tr><th></th><th>Date/Time</th></tr>'
+            + '<tr><td>current</td><td>12:00, 9 May 2013</td></tr></table></body></html>')
+        const named = words => `${words} A Made-Up Account`
+        const rendition = Buffer.from('the rendition of a file, for this test')
+        mkdirSync(join(folder, 'files'))
+        writeFileSync(join(folder, 'files/rendition'), rendition)
+        const check = (page, change = () => {}, heldBack = {}) => {
+            writeFileSync(join(folder, 'files/page'), page)
+            const changed = structuredClone(plate)
+            changed.fetched.page.sha256 = sha256(page)
+            changed.fetched.rendition.sha256 = sha256(rendition)
+            change(changed)
+            const row = (what, file, data) => [id, what, changed.fetched[file].address, '2026-12-05T00:00:00Z', data.length, sha256(data)].join('\t')
+            writeFileSync(join(folder, 'fetched.tsv'), ['card_id\twhat\taddress\tlog_time_utc\tbytes\tsha256',
+                row('rendition', 'rendition', rendition), row('page', 'page', page), ''].join('\n'))
+            writeFileSync(join(folder, 'records.json'), JSON.stringify({ plates: { [id]: changed } }))
+            writeFileSync(join(folder, 'decisions.json'), JSON.stringify({ held: heldBack }))
+            return spawnSync(python, ['scripts/plates/check-fetched.py', join(folder, 'files'), '--records', join(folder, 'records.json'),
+                '--decisions', join(folder, 'decisions.json'), '--table', join(folder, 'fetched.tsv')], { cwd: root, encoding: 'utf8' })
+        }
+        const words = noteOf(plate, POSTER_NOT_NAMED).quotes[0].words, phrase = typed.find(some => words.startsWith(some))
+        const counted = (pages, holders, notes) => new RegExp(` ${pages} pages name an account or a collection through which their version of the picture came: the records of `
+            + `${holders} name a holder, and those of ${notes} say in a note of the record alone that the credit names none\\.$`, 'm')
+        const withoutTheNote = changed => { delete changed.notes }
+        const withAHolder = changed => { changed.scan.by = 'A Made-Up Library'; changed.read.scanBy = [{ field: 'Source', words: 'From A Made-Up Library' }] }
+
+        // The page names a poster and the record carries the note: it passes, and the page was counted.
+        const noted = check(filePage(named(words)))
+        assert.equal(noted.status, 0, noted.stderr)
+        assert.match(noted.stdout, counted(1, 0, 1))
+        // Neither a holder nor the note: refused, by the card, with the words the page holds.
+        const neither = check(filePage(named(words)), withoutTheNote)
+        assert.notEqual(neither.status, 0, 'a page that names a poster went unnoticed')
+        assert.match(neither.stderr, new RegExp(`^${id}: the fetched page holds '${phrase}', the words under which a page names an account or a collection through which this version `
+            + 'of the picture came, and the record neither names a holder \\("scan\\.by", with the page\'s words under "read\\.scanBy"\\) nor carries the note that says so in the record '
+            + 'alone \\("poster-not-named", with why the credit does not name it\\): a holder where the page itself says that the account is an institution\'s, the note where it '
+            + 'does not \\(.*\\)\\n1 problem\\(s\\)\\.\\n$'))
+        // Each typed phrase is asked for alone, and two on one page are both named.
+        for (const some of typed)
+            assert.match(check(filePage(named(some)), withoutTheNote).stderr, new RegExp(`^${id}: the fetched page holds '${some}', the words under which a page names an account`), some)
+        assert.match(check(filePage(named(typed[0]), named(typed[1])), withoutTheNote).stderr, new RegExp(`^${id}: the fetched page holds '${typed[0]}' and '${typed[1]}', the words`))
+        // A holder in the note's place: it passes, and the page is counted with the records that name one.
+        const held = check(filePage(named(words), 'From A Made-Up Library'), changed => { withoutTheNote(changed); withAHolder(changed) })
+        assert.equal(held.status, 0, held.stderr)
+        assert.match(held.stdout, counted(1, 1, 0))
+        // The note beside a holder: refused.
+        const both = check(filePage(named(words), 'From A Made-Up Library'), withAHolder)
+        assert.notEqual(both.status, 0, 'the note beside a holder went unnoticed')
+        assert.match(both.stderr, new RegExp(`^${id} notes \\(poster-not-named\\): the record names the holder its scan comes from \\("scan\\.by"\\), and the note says that the page names `
+            + 'a poster whom the credit does not name: a record has one of the two \\(.*\\)\\n1 problem\\(s\\)\\.\\n$'))
+        // The note on a page that holds no such words: refused twice, for the quote that is not there and for the note.
+        const nowhere = check(filePage())
+        assert.notEqual(nowhere.status, 0, 'the note on a page that names no poster went unnoticed')
+        assert.match(nowhere.stderr, new RegExp(`^${id} notes \\(poster-not-named\\): the page does not say '${words}' `, 'm'))
+        assert.match(nowhere.stderr, new RegExp(`^${id} notes \\(poster-not-named\\): the fetched page holds none of the words under which a page names an account or a collection through `
+            + 'which its version of the picture came \\(.*\\): the note says that the page names a poster \\(.*\\)$', 'm'))
+        assert.match(nowhere.stderr, /\n2 problem\(s\)\.\n$/)
+        // A page that names no poster, and a record without the note: nothing is asked, and nothing is counted.
+        const plain = check(filePage(), withoutTheNote)
+        assert.equal(plain.status, 0, plain.stderr)
+        assert.doesNotMatch(plain.stdout, /pages name an account or a collection/)
+        // A plate that is held back is read and asked nothing.
+        const heldBack = check(filePage(named(words)), withoutTheNote, { [id]: { bird: plate.bird, why: 'The plate is to be looked at again.' } })
+        assert.equal(heldBack.status, 0, heldBack.stderr)
+        assert.doesNotMatch(heldBack.stdout, /pages name an account or a collection/)
+    } finally {
+        rmSync(folder, { recursive: true, force: true })
+    }
+})
+
 // What the notes' sentence on the days of the fetch says of the better pictures that are in the pack: how many of their
 // files are of which day, a day a part, and how many are of the first day. `rows` are their rows of the fetch table.
 const betterPicturesClause = (rows, count) => {
@@ -18327,13 +18561,18 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     const licensed = Object.values(manifest).filter(credit => credit.licence)
     const under = title => licensed.filter(credit => titleOf(credit.licence) === title).length
     const underShareAlike = licensed.filter(credit => credit.licence.name === 'CC BY-SA').length
-    const said = readme.match(/The pack holds (\d+) plates: (\d+) birds and (\d+) hummingbirds; (\d+) are files of Wikimedia Commons and (\d+) are leaves of books at the Internet Archive\. The scans of (\d+) of them are under a licence that asks for credit, (\d+) under CC BY 2\.0 and (\d+) under a ShareAlike licence, and their credits name it\. (\d+) picture files of the pack are offered under a ShareAlike licence\. (\d+) of the leaves were cut with their painted scene left out, and their credits say that they were edited\. (\d+) more have a record and are held back: ([^.]*)\. (\d+) credits name who the scan comes from\./)
+    const said = readme.match(/The pack holds (\d+) plates: (\d+) birds and (\d+) hummingbirds; (\d+) are files of Wikimedia Commons and (\d+) are leaves of books at the Internet Archive\. The scans of (\d+) of them are under a licence that asks for credit, (\d+) under CC BY 2\.0 and (\d+) under a ShareAlike licence, and their credits name it\. (\d+) picture files of the pack are offered under a ShareAlike licence\. (\d+) of the leaves were cut with their painted scene left out, and their credits say that they were edited\. (\d+) more have a record and are held back: ([^.]*)\. (\d+) credits name who the scan comes from\. The records of (\d+) more plates say, in a note of the record alone, that their page names a poster whom the credit does not name\./)
     assert.ok(said, 'scripts/plates/README.md no longer has the paragraph with the pack\'s numbers')
     const from = source => Object.values(plates).filter(plate => plate.source.name === source).length
-    assert.deepEqual([...said.slice(1, 12), said[13]].map(Number), [
+    // (decided on 20 December 2026) And how many records say, in a note of the record alone, that their page names a
+    // poster whom the credit does not name: the plates of the pack whose record carries that note, none of which
+    // names who its scan comes from.
+    const posterNotNamed = Object.values(plates).filter(plate => noteOf(plate, POSTER_NOT_NAMED))
+    assert.ok(posterNotNamed.every(plate => plate.scan.by === undefined), 'a record with the note that names who its scan comes from')
+    assert.deepEqual([...said.slice(1, 12), said[13], said[14]].map(Number), [
         total, total - hummingbirds, hummingbirds, from(COMMONS), from(ARCHIVE),
         licensed.length, under('CC BY 2.0'), underShareAlike, shareAlikeFiles(plates).length, scenesLeftOut.length, Object.keys(held).length,
-        Object.values(manifest).filter(credit => credit.scan).length,
+        Object.values(manifest).filter(credit => credit.scan).length, posterNotNamed.length,
     ], 'scripts/plates/README.md')
     // Why they are held back: a clause for each reason that holds a plate back today, with its number, and none for a
     // reason that holds none. The clauses' numbers are every held plate.
@@ -18910,6 +19149,8 @@ test('the numbers the READMEs and the project notes give for the pack are the re
             [credits.filter(credit => !credit.work).length, total]],
         ['how many credits name who the scan comes from', /\(`scan` in `plates\.json`, (\d+) of the (\d+)\)/,
             [credits.filter(credit => credit.scan).length, total]],
+        ['how many records say that their page names a poster whom the credit does not name', /\(`poster-not-named` in `records\.json`, (\d+) of the (\d+)\)/,
+            [Object.values(plates).filter(plate => noteOf(plate, POSTER_NOT_NAMED)).length, total]],
         ['which way the survey read the plates', /it calls (\d+) of the (\d+) plates it read opposite to the printed card and (\d+) unclear,/, [
             readings.filter(plate => side(plate.plateFaces) && side(plate.printedFaces) && side(plate.plateFaces) !== side(plate.printedFaces)).length,
             readings.length,
