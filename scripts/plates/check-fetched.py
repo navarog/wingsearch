@@ -207,13 +207,21 @@ MAKER_WORDS = ('del', 'delt', 'delin', 'delineavit', 'pinx', 'pinxt', 'pinxit', 
 #   'Flickr user ID'                      50 pages, 50 with a holder: a line of the page's structured data, 48 of them
 #                                         beside the review's sentence and 2 without it
 #   'All following user names refer to'    3 pages,  0 with a holder: the head of the upload log of a file that was
-#                                         moved to Wikimedia Commons from another wiki, which names that wiki
+#                                         moved to Wikimedia Commons from another wiki, which names that wiki (the
+#                                         log is of the versions that stood there: an earlier one than today's file
+#                                         where the file was uploaded again since)
 # 58 pages hold one of the four, and 53 of their records named a holder when the words were typed: no phrase is typed
 # that asked anything of a record which names its holder. Of the five other records, four carry the note since then
 # and one names a holder, by another field of its page. What a page says of who moved a file to Wikimedia Commons, in
 # a bot's sentence, in a hidden category or in its file history, is not on the list: that names the account that put
 # the file where it is, which every page of a file has.
 POSTER_WORDS = ('posted to Flickr by', 'Version on Flickr', 'Flickr user ID', 'All following user names refer to')
+# The field of a file's page in which each of those phrases stands, in the phrases' order: the review of an upload
+# from Flickr, the Author field, the page's structured data, and the upload log of another wiki. A note of the record
+# alone names the field of its phrase by these words and by no others (the import holds that), so that nothing
+# else, the name of an account least of all, can be typed in that place. This script finds a quote by its words, as
+# it finds every quote, and does not read in which field of the page they stand.
+POSTER_FIELDS = ('Flickr review', 'Author', 'Structured data', 'Original upload log')
 # The kind of the note that says, in the record alone, that a page names a poster whom the credit does not name, as
 # the import has it.
 POSTER_NOT_NAMED = 'poster-not-named'

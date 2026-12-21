@@ -5975,6 +5975,33 @@ const NOTE_NAME_TIE_BOOK_UNDER = 'The plate letters this bird {name}. The list o
 // spelling by the list goes there (answered on 15 December 2026).
 const NOTE_NAME_TIE_BOOK_LIST_SPELLED = 'The plate letters this bird {name}. Its own book gives {earlier} as the bird\'s earlier name, and Wikispecies, which volunteers write, lists {listed} for this card\'s bird; the book spells the name\'s second word otherwise than the list does, by one letter, and the two are taken for one word. Neither the plate nor its book has this card\'s scientific name.'
 
+// The guide's table of the kinds of note is ONE table: a row for every kind of a credit, in the import's order, and
+// after them a row for each kind of the record alone. A row that stands after an empty line is outside the table, and a
+// page that draws the Markdown shows it as a line of text with bars. A kind's second form may have a row of its own after it.
+const KINDS_TABLE_HEAD = '| Kind | What it says of the plate | What it rests on | What the credit says |'
+const kindsTable = text => {
+    const lines = text.split('\n'), at = lines.indexOf(KINDS_TABLE_HEAD)
+    if (at < 0) return null
+    let end = at + 1
+    while (lines[end + 1]?.startsWith('|')) end += 1
+    return lines.slice(at + 2, end + 1).map(line => line.match(/^\| `([a-z0-9-]+)`(?: \||, )/)?.[1] ?? null)
+}
+test('the folder\'s README has one table of the kinds of note, with a row for every kind of a credit and of the record alone', () => {
+    const guide = read('scripts/plates/README.md')
+    const rows = kindsTable(guide)
+    assert.ok(rows, 'the table of the kinds is not found by the line that heads it')
+    assert.deepEqual(rows.filter(kind => kind === null), [], 'a line of the table names no kind')
+    assert.deepEqual([...new Set(rows)], [...NOTE_KINDS, ...NOTES_OF_THE_RECORD_ALONE])
+    // And the rule can fail: the table as it stood, with an empty line before the row of the kind of the record alone,
+    // ends before that row; and a table without a kind's row lacks the kind.
+    const row = `\n| \`${NOTES_OF_THE_RECORD_ALONE[0]}\` |`
+    assert.equal(guide.split(row).length, 2, 'the row of the kind of the record alone')
+    assert.deepEqual([...new Set(kindsTable(guide.replace(row, `\n${row}`)))], NOTE_KINDS)
+    const last = `\n| \`${NOTE_KINDS.at(-1)}\` |`
+    assert.ok(!kindsTable(guide.replace(last, '\n| `no-such-kind` |')).includes(NOTE_KINDS.at(-1)))
+    assert.equal(kindsTable('no table here'), null)
+})
+
 test('a note of a credit has one form for every kind: its kind and what the kind rests on, and the credit says each', needsPython, async () => {
     // The kinds are the import's, and the site knows each: the type of a credit's note has them all, and every kind
     // but the year's has a sentence, which is a string of the pack with the place of what the note gives.
@@ -14903,9 +14930,21 @@ test('a note says that the year is the library\'s record\'s, that the title page
         ['a Roman year with a space, a point and a space between its parts', 'The foot of the leaf prints M . DCCC . LXXV .'],
         ['a year in figures broken by one space', 'The foot of the leaf prints 18 75.'],
     ]
+    // What holds no year and is refused all the same, pinned as it is: the refusal reads on the side of refusing, and a
+    // reading that it takes for a year is worded again. The letters of two degrees after a name; a measure in
+    // millimetres times another, whose letters "mm x" begin as a Roman year begins; the letters of a measure before a
+    // Roman one; and two numbers of two figures side by side with one space, of which the first is 15 to 20.
+    const noYearRefused = [
+        ['the letters of two degrees after a name', 'The author is John Example, M.D. LL.D.'],
+        ['a measure in millimetres times another', 'The leaf is 210 mm x 297 mm.'],
+        ['the letters of a measure before a Roman one', 'A rule of 4 mm. I. stands under the title.'],
+        ['two page numbers side by side', 'See pages 15 20 and 31.'],
+        ['a price in two pairs of figures', 'Priced 20 00.'],
+    ]
     // What is no year is taken, in either reading, as it was before the wider reading: a Roman numeral that is a
-    // volume's number, after the word for a volume and alone, in capitals and in small letters, a measure in
-    // millimetres, and two line numbers side by side.
+    // volume's number, after the word for a volume and alone, in capitals and in small letters; one measure in
+    // millimetres ("260 mm high"); and one run of line numbers ("Lines 9 10 and 11"). Not every measure and not every
+    // pair of numbers is taken: the list above pins those that are refused.
     const noYear = await Promise.all(['Line 11 reads VOL. II.', 'The volume\'s number, XII, stands alone in line 11.', 'Line 11 reads vol. ii., and the leaf is 260 mm high.',
         'Lines 9 10 and 11 are in capitals.']
         .flatMap(words => [0, 1].map(which => onAFile(given => { given.readings[which] += ` ${words}` }))))
@@ -14974,6 +15013,9 @@ test('a note says that the year is the library\'s record\'s, that the title page
         // small letters; one with white space, or with a point and white space round it, between its parts; and a year
         // in figures with one space between the second figure and the third.
         ...[0, 1].flatMap(which => widerYears.map(([what, words]) => [`a reading that holds ${what}, in the ${['first', 'second'][which]} reading`,
+            given => { given.readings[which] += ` ${words}` }, say(`a reading holds a year \\('${['FIGURES: none that is sure\\.', 'FIGURES: none\\. No figure'][which]}`)])),
+        // And what holds no year and is taken for one, each planted in either reading.
+        ...[0, 1].flatMap(which => noYearRefused.map(([what, words]) => [`a reading that holds no year and is taken for one (${what}), in the ${['first', 'second'][which]} reading`,
             given => { given.readings[which] += ` ${words}` }, say(`a reading holds a year \\('${['FIGURES: none that is sure\\.', 'FIGURES: none\\. No figure'][which]}`)])),
         ['a reading that does not say that no year stands in the print', given => { given.readings[1] = 'The leaf is a title page, and its imprint names a place and a firm.' },
             say('a reading does not say that no year, or no figure, stands in the print \\(\'The leaf is a title page, and its imprint names a place and a firm\\.\'\\): the note says that the title page of the volume prints no year, by both readings')],
@@ -18384,7 +18426,7 @@ const notesOnAYear = () => {
 // The entries of "read.date" that hold a year the credit shows and are of the plate's own page or read on the plate.
 const yearFromACategoryAlone = plate => (String(plate.date ?? '').match(/\d{4}/g) ?? []).some(year => {
     const holding = (plate.read?.date ?? []).filter(entry => String(entry.words ?? '').includes(year) && entry.in === undefined)
-    return holding.length > 0 && holding.every(entry => entry.on === undefined && String(entry.field ?? '').toLowerCase() === 'category')
+    return holding.length > 0 && holding.every(entry => entry.on === undefined && String(entry.field ?? '').toLowerCase().includes('categor'))
 })
 const categoryYearProblems = (records, heldBack, kinds) => Object.entries(records).flatMap(([id, plate]) =>
     !(id in heldBack) && yearFromACategoryAlone(plate) && !notesOf(plate).some(note => kinds.includes(note.kind))
@@ -18437,6 +18479,10 @@ test('a record that quotes its year from the name of a category of its page alon
         plate => { plate.read.date.push({ in: 'https://commons.wikimedia.org/wiki/File:Another_file.jpg', words: year }) },
     ].map(change => tried(change)))
     stillAsked.forEach(run => assert.match(run.stderr, /"read\.date" quotes the year \d{4}, which the credit shows, from the name of a category/))
+    // A category under another name of its field is asked the same: the rule knows the field by the word in its name.
+    const otherNames = await Promise.all(['categories', 'Category', 'hidden category']
+        .map(name => tried(plate => { plate.read.date.forEach(entry => { if (entry.field === 'category') entry.field = name }) })))
+    otherNames.forEach(run => assert.match(run.stderr, /"read\.date" quotes the year \d{4}, which the credit shows, from the name of a category/))
     // And the rule can fail, on records of the test's own: a year from a category alone with no note; the same with a
     // note on a year, held back, with the year from the Date field too and with the year read on the plate.
     const category = { field: 'category', words: 'A Made-Up Book of Birds (1851) by Ann Example' }
@@ -18445,6 +18491,8 @@ test('a record that quotes its year from the name of a category of its page alon
     assert.deepEqual(categoryYearProblems({ 9001: quoting }, {}, kinds), refused)
     assert.deepEqual(categoryYearProblems({ 9001: { ...quoting, read: { date: [category, { in: 'another page', words: '1851' }] } } }, {}, kinds), refused)
     assert.deepEqual(categoryYearProblems({ 9001: { ...quoting, notes: [{ kind: 'poster-not-named' }] } }, {}, kinds), refused)
+    for (const name of ['categories', 'Category', 'hidden category'])
+        assert.deepEqual(categoryYearProblems({ 9001: { ...quoting, read: { date: [{ ...category, field: name }] } } }, {}, kinds), refused, name)
     assert.deepEqual(categoryYearProblems({ 9001: { ...quoting, notes: [{ kind: 'year-of-the-work' }] } }, {}, kinds), [])
     assert.deepEqual(categoryYearProblems({ 9001: quoting }, { 9001: { why: 'The plate is to be looked at again.' } }, kinds), [])
     assert.deepEqual(categoryYearProblems({ 9001: { ...quoting, read: { date: [category, { field: 'Date', words: '1851' }] } } }, {}, kinds), [])
@@ -18460,15 +18508,19 @@ test('a record that quotes its year from the name of a category of its page alon
 // the note below, and these tests. Where the page itself says that the account is an institution's, the credit names
 // it as the holder the scan comes from ("scan.by", with the page's words under "read.scanBy"). Where it does not, the
 // record says so in a note of the record alone ("poster-not-named"): the typed words as the page prints them up to the
-// name, each with its field, and why the credit does not name the account ("not-said": the page does not say whose it
+// name, each under the field that is typed for it (POSTER_FIELDS, beside the phrases), and why the credit does not name the account ("not-said": the page does not say whose it
 // is; "a-person": the page gives it as a person's). The name of an account stands nowhere, and the credit of such a
 // record is to the letter what it is without the note.
 // Who holds what. check-fetched.py, which has the pages, asks every record that is not held back for a holder or the
 // note where the text of its own page has such words, and refuses the note on a page that has none and beside a
 // holder (the third test here runs it on a folder of its own; the test that runs it on the fetched files runs it on
-// the pack). The import, which has the records alone, holds the note's form (the second test). And the first test
+// the pack). The import, which has the records alone, holds the note's form (the second test): the words and the
+// name of their field, each against what is typed; where on a page the words stand is read by nothing. And the first test
 // holds what the records themselves show, with no page at hand.
 const posterWords = () => [...read('scripts/plates/check-fetched.py').match(/^POSTER_WORDS = \(([^)]*)\)$/m)[1].matchAll(/'([^']*)'/g)].map(([, words]) => words)
+// The field of a page in which each phrase stands, typed beside the phrases, in their order: a note names the field of
+// its phrase by those words and by no others.
+const posterFields = () => [...read('scripts/plates/check-fetched.py').match(/^POSTER_FIELDS = \(([^)]*)\)$/m)[1].matchAll(/'([^']*)'/g)].map(([, field]) => field)
 const POSTER_NOT_NAMED = NOTES_OF_THE_RECORD_ALONE[0]
 // Every passage that a record quotes under "read", and what it keeps under "pageSays", as text.
 const quotedOrKept = plate => [...Object.values(plate.read ?? {}).flat().map(entry => entry?.words), JSON.stringify(plate.pageSays ?? {})]
@@ -18491,6 +18543,10 @@ test('a record that quotes the words under which a page names a poster names a h
     assert.deepEqual(typed.slice(0, 2), ['posted to Flickr by', 'Version on Flickr'])
     for (const words of typed) assert.match(words, /^[A-Za-z]+(?: [A-Za-z]+)+$/, `"${words}": a typed phrase is plain words`)
     assert.ok(typed.every(words => typed.every(other => other === words || !other.includes(words))), 'a typed phrase is a part of another')
+    // A field for each phrase, in the phrases' order; a field's name is plain words too.
+    const fields = posterFields()
+    assert.equal(fields.length, typed.length, 'a typed phrase has no field, or a field no phrase')
+    for (const field of fields) assert.match(field, /^[A-Za-z]+(?: [A-Za-z]+)*$/, `"${field}": a typed field is plain words`)
     // This reads the records' quotes and no page. What a page says that no record quotes is held by check-fetched.py
     // alone, wherever the fetched files are.
     assert.deepEqual(posterProblems(everything, held, typed), [])
@@ -18504,6 +18560,8 @@ test('a record that quotes the words under which a page names a poster names a h
         for (const quote of note.quotes) {
             assert.deepEqual(Object.keys(quote), ['field', 'words'], id)
             assert.ok(typed.some(words => quote.words === words || quote.words === `${words}:`), `${id}: the note quotes "${quote.words}"`)
+            // And it names the field that is typed for its phrase, letter for letter.
+            assert.equal(quote.field, fields[typed.findIndex(words => quote.words === words || quote.words === `${words}:`)], `${id}: the field of "${quote.words}"`)
         }
         assert.ok(['not-said', 'a-person'].includes(note.why), `${id}: why`)
         assert.equal(plate.scan.by, undefined, `${id}: the note beside a holder`)
@@ -18550,11 +18608,14 @@ test('the note of a poster whom the credit does not name has one form: the typed
     assert.ok(!(manifest[id].notes ?? []).some(note => note.kind === POSTER_NOT_NAMED), `${id}: its credit has the note`)
     // With "a-person" as why, with a colon after the words and without one, and with a quote for a second place.
     assert.equal((await tried((plate, note) => { note.why = 'a-person' })).code, 0)
-    for (const words of typed) {
-        assert.equal((await tried((plate, note) => { note.quotes = [{ field: 'Author', words }] })).code, 0, words)
-        assert.equal((await tried((plate, note) => { note.quotes = [{ field: 'Author', words: `${words}:` }] })).code, 0, `${words}:`)
+    // Each phrase with the field that is typed for it.
+    const fields = posterFields()
+    for (const [at, words] of typed.entries()) {
+        assert.equal((await tried((plate, note) => { note.quotes = [{ field: fields[at], words }] })).code, 0, words)
+        assert.equal((await tried((plate, note) => { note.quotes = [{ field: fields[at], words: `${words}:` }] })).code, 0, `${words}:`)
     }
-    assert.equal((await tried((plate, note) => { note.quotes.push({ field: 'Source', words: typed[0] }) })).code, 0)
+    const second = typed.findIndex(words => !noteOf(everything[id], POSTER_NOT_NAMED).quotes.some(quote => quote.words.startsWith(words)))
+    assert.equal((await tried((plate, note) => { note.quotes.push({ field: fields[second], words: typed[second] }) })).code, 0)
     // And the rule can fail.
     const refused = [
         ['the note beside a holder', plate => { plate.scan.by = 'A Made-Up Library'; plate.read.scanBy = [{ field: 'Source', words: 'From A Made-Up Library' }] },
@@ -18570,6 +18631,15 @@ test('the note of a poster whom the credit does not name has one form: the typed
         ['the note twice', (plate, note) => { plate.notes.push(structuredClone(note)) }, /"notes": one note of a kind/],
         ['a name typed into the note', (plate, note) => { note.name = 'A Made-Up Account' }, /"notes" \(poster-not-named\): the kind, "quotes" and "why", and nothing else: the name of the account stands nowhere/],
         ['a name typed into a quote', (plate, note) => { note.quotes[0].name = 'A Made-Up Account' }, /"notes" \(poster-not-named\): a quote has the "field" of the plate's own page and its "words", and nothing else/],
+        // The field's name is held as the words are: the field typed for the phrase, and nothing else in that place.
+        ['a quote under another field of the page than is typed for its words', (plate, note) => { note.quotes[0].field = 'Source' },
+            /"notes" \(poster-not-named\): the "field" of the quote of '[A-Za-z ]+' is not the field that is typed for those words \('[A-Za-z ]+'; the fields are typed beside the phrases, in their order: 'Flickr review', 'Author', 'Structured data', 'Original upload log'\): a quote names the field of its phrase by those words and by no others, letter for letter/],
+        ['a phrase under the field of another phrase', (plate, note) => { const at = typed.findIndex(words => note.quotes[0].words.startsWith(words)); note.quotes[0].field = fields[(at + 1) % fields.length] },
+            /"notes" \(poster-not-named\): the "field" of the quote of '[A-Za-z ]+' is not the field that is typed for those words/],
+        ['the field in other capitals', (plate, note) => { note.quotes[0].field = note.quotes[0].field.toLowerCase() },
+            /"notes" \(poster-not-named\): the "field" of the quote of '[A-Za-z ]+' is not the field that is typed for those words/],
+        ['a name typed into the field\'s place', (plate, note) => { note.quotes[0].field = 'A Made-Up Account' },
+            /"notes" \(poster-not-named\): the "field" of the quote of '[A-Za-z ]+' is not the field that is typed for those words/],
         ['a quote of another page', (plate, note) => { note.quotes[0] = { in: 'https://commons.wikimedia.org/wiki/File:Another_file.jpg', words: typed[0] } }, /"notes" \(poster-not-named\): a quote has the "field" of the plate's own page and its "words", and nothing else/],
         ['a quote without its field', (plate, note) => { delete note.quotes[0].field }, /"notes" \(poster-not-named\): a quote has the "field" of the plate's own page and its "words", and nothing else/],
         ['nothing quoted', (plate, note) => { note.quotes = [] }, /"notes" \(poster-not-named\): "quotes", one for each place of the plate's own page that names an account or a collection/],
@@ -18581,6 +18651,8 @@ test('the note of a poster whom the credit does not name has one form: the typed
         assert.notEqual(runs[at].code, 0, `${what}: the import took it`)
         assert.match(runs[at].stderr, message, what)
     })
+    // What was typed in a field's place is not said back: the refusal names the field that is typed, and no other.
+    runs.forEach((run, at) => { if (/the "field" of the quote/.test(run.stderr)) assert.doesNotMatch(run.stderr, /A Made-Up Account|'Source'|'author'/, refused[at][0]) })
 })
 
 test('a page that names a poster: the check asks its record for a holder or the note, and refuses the note on a page that names none and beside a holder', needsPython, () => {

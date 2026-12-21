@@ -3458,7 +3458,6 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `name-tie-species-file` | a file of Wikimedia Commons whose plate letters another name than its card's and whose page gives the card's scientific name nowhere: the page files the plate under one category of a bird, of the species that the site's own species file (`scripts/species/overrides.json`) takes for the card | the lettered name and the title, each as the plate spells it (`name`, `title`), with two readings of each (`readings`, `titleReadings`), each held by both readings and quoted by the record as read on the plate; two `quotes` of the file's own page, its `Description` and its one `category` of a bird; the three values of the card's line of the species file (`species`: `card`, `code`, `reason`), letter for letter as the tree's file has them under the key of the card's scientific name. The import reads that line from the tree itself: the quoted category is the species' own, its words the scientific name of the species that the line takes for the card (the one name its reason gives in the words "so <a species' English name> (<its scientific name>)") and, beside that name, at most what stands in round brackets after it; and a category of the page that the record quotes under `read.name` is that one, letter for letter, once | the title and the name the plate letters, as one (`lettered`), the species under which the page files the plate (`filed`) and what the species file says of the card's scientific name, in its own words (`says`): "The plate letters this bird {lettered}. The page of this plate files it under {filed}, which the site's own species file takes for this card's bird. Against that tie: this card's scientific name stands nowhere on that page; of that name the species file says “{says}”; and one category alone ties the lettered name to that species, a category of a wiki that volunteers write." |
 | `english-name-lettered` | a file of Wikimedia Commons whose plate letters the card's own English name, alike and for certain in two readings, and beside it another Latin name of which one word was read with a doubt, on a page that names no bird, in no field and in no category; no page that was read gives the card's scientific name for the plate | the English name as the plate letters it (`name`), which is the card's English name letter for letter, the case of its letters aside, and the whole of one line that the record quotes as read on the plate, with two readings of it (`readings`), each the name itself and without a mark of a doubt; the other Latin name (`latin`), the whole of one line that the record quotes as read on the plate and no name of the card, with two readings of it (`latinReadings`), alike, and the one word of it that was read with a doubt (`doubted`). The note quotes no page. The record's `read.name` has no entry of the file's own page, and no entry of a fetched page that gives the card's scientific name but for the page Wikispecies has for that name. `printedName`, where the record has it, is the other Latin name, and the credit leaves it out | the English name and the other Latin name (`name`, `latin`): "The plate letters this card's English name, {name}, and that name is what ties the plate to this card. Beside it the plate letters another Latin name, {latin}, of which one word was read with a doubt. The page of this plate gives it no name of a bird: its fields, its tags and its categories hold neither this card's English name nor its scientific name, and a tag that is a word for birds or one word of this card's English name names no one bird by itself. No page that was read gives this card's scientific name for the plate." |
 | `year-by-library-record` | a record whose ground rests on its year, where the library's record of the volume that the plate's page names gives that year plain, the title page of that volume prints no year and the plate's own page gives the year with a mark of doubt (a question mark after the year, square brackets round it, or both): the ground of such a record rests on a year which the library's record gives and the plate's own page gives in doubt, and the credit says so. The import asks for the note: such a record is refused without it, but where its plate is held back | the record's own two entries under `read.date`, each letter for letter (`quotes`): the words of the date field of the plate's own page, which hold the record's year with a mark of doubt, and the words of the library's record, by its address, which hold the year and no mark of doubt; and what each of two readers made of the title page of the volume (`readings`), each of which says that no year, or no figure, stands in the print and neither of which holds a year: four figures that begin 15 to 20, also with one space between the second and the third, or a Roman number, in capitals or in small letters, that begins as such a year begins (MD or MM and one or more of C, L, X, V and I, or MCM and none or more of them), with or without a point or white space between two of its letters. Not seen: A year in words is not read: a title page can print one in any language. A reading that says in its own words that a year stands in the print, without spelling it, is not refused for that: the refusal reads a year, and not what a reading says of one, and the words in which a reading says that no year is printed are held as before (`NO_YEAR_IN_PRINT`). Two readings in the same words are taken: two readers who copy the same lines of a title page write the same words, so the import cannot tell two readings from one that was written twice, and that each was made apart rests on the papers of the change that made them. No code ties the item whose record the note quotes to the volume which the plate's page names: the note's sentence says "the volume that this plate's page names", and what ties the two is told in the papers of the change that brought the card. | the page's words for the year, read from the quote of its date field (`doubted`): "The year in the credit is from the library's record of the volume that this plate's page names, and the plate's public-domain ground rests on it. The title page of that volume prints no year, and this plate's page gives the year with a mark of doubt, as {doubted}. The library's record does not say whether its year is that of this volume or of the whole work." |
-
 | `poster-not-named` | **of the record alone**: its own page names, beside the artist, an account or a collection through which this version of the picture came, and the page does not say that the account is an institution's, so the credit does not name it | the words under which the page names it, each with its field (`quotes`), as the page prints them up to the name: one of the phrases that `check-fetched.py` types (`POSTER_WORDS`), with at most a colon after it; and why the credit does not name it (`why`: `not-said`, or `a-person` where the page gives the account as a person's); never the name; never beside `scan.by` | nothing: the note is in the record and in no credit, and the credit is to the letter what it is without the note |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
@@ -4423,7 +4422,10 @@ made-up records and on one of the pack's files of Wikimedia Commons on that grou
 is filed; it does not tell that the plate itself was printed in that year. **The import asks
 for a note on a year of a record whose `read.date` quotes the year that its credit shows from a
 category of its own page and from no other field of that page, and refuses the record without
-one** (`category_year_wanted()`). The note is of whichever kind is true of the page. A record
+one** (`category_year_wanted()`). A quote is a category's by the name of its field: the pack's
+own name for it, `category`, or any other name with that word in it ("categories", "hidden
+category"; `names_a_category()`), so that a category quoted under another name of its field is
+asked the same. The note is of whichever kind is true of the page. A record
 that quotes the year from another field of its page too, or as read on the plate itself, is not
 asked, and neither is a plate that is held back.
 
@@ -5261,9 +5263,14 @@ such a year begins: MD or MM and one or more of the letters C, L, X, V and I, or
 more of them, with or without a point (with or without white space round it) or white space
 between two of its letters, and nothing else there ("M.DCCC.LXXV.", "M DCCC LXXV",
 "mdccclxxv"). Each is read on the side of refusing: a reading that the pattern takes for a year
-and that holds none is worded again (the letters of two degrees that a title page sets after a
-name with points and no comma, "M.D. LL.D.", are taken for one). A Roman numeral that does not
-begin so, a volume's number for one ("VOL. II.", "XII"), is no year.
+and that holds none is worded again. Four such readings are known, and the test pins each as
+refused: the letters of two degrees that a title page sets after a name with points and no
+comma ("M.D. LL.D."); a measure in millimetres times another ("210 mm x 297 mm": the letters
+"mm x" begin as a Roman year begins); the letters "mm. I."; and two numbers of two figures side
+by side with one space, of which the first is 15 to 20 ("pages 15 20", "20 00"). A measure
+alone ("260 mm high"), a run of line numbers that begins lower ("Lines 9 10 and 11") and a
+Roman numeral that does not begin as a year does, a volume's number for one ("VOL. II.",
+"XII"), are no year.
 
 **What it does not see**, each named here and not built, because a test could only guess:
 
@@ -6512,18 +6519,25 @@ what it writes for the credit, the site has no sentence, no string and no type f
 credit of a record that carries it is to the letter what it is without the note.
 
 The page of a file can name, beside the artist, an account or a collection through which this
-version of the picture came. **The words under which a page does so are typed once**, in
+version of the picture came. The upload log of another wiki names who put a version of the file
+there: where the file was uploaded again since, that is an earlier version than the one the
+pack's picture is cut from (the Forest Owlet's page lists three versions, and its log is of the
+first; the Squirrel Cuckoo's lists one). **The words under which a page does so are typed once**, in
 `check-fetched.py` (`POSTER_WORDS`), each as a page prints it up to the name, and whatever else
 needs them reads them from that line: the import, for the form below, and the tests. Beside
 each, how many pages the survey of 20 December 2026 found it on, and how many of their records
 named a holder then:
 
-| The words | Where a page has them | Pages | Records that named a holder |
-|---|---|---|---|
-| "posted to Flickr by" | the sentence of the review of an upload from Flickr | 51 | 51 |
-| "Version on Flickr" | inside the Author field, before the name of an account | 2 | 0 |
-| "Flickr user ID" | a line of the page's structured data | 50 | 50 |
-| "All following user names refer to" | the head of the upload log of a file that was moved to Wikimedia Commons from another wiki, which names that wiki | 3 | 0 |
+| The words | Where a page has them | The field, as a note names it | Pages | Records that named a holder |
+|---|---|---|---|---|
+| "posted to Flickr by" | the sentence of the review of an upload from Flickr | `Flickr review` | 51 | 51 |
+| "Version on Flickr" | inside the Author field, before the name of an account | `Author` | 2 | 0 |
+| "Flickr user ID" | a line of the page's structured data | `Structured data` | 50 | 50 |
+| "All following user names refer to" | the head of the upload log of a file that was moved to Wikimedia Commons from another wiki, which names that wiki | `Original upload log` | 3 | 0 |
+
+**The field of each phrase is typed beside the phrases** (`POSTER_FIELDS` in `check-fetched.py`,
+in the phrases' order), and a note names the field of its phrase by those words and by no
+others.
 
 The survey read the own page of 615 of the 722 records, shown or held. The pages of the other
 107 were not among the fetched files it had, and their records are asked nothing until their
@@ -6549,9 +6563,9 @@ it does not, the record carries the note:
             "why": "not-said" }]
 ```
 
-`quotes` has one entry for each place of the page that holds such words: its `field`, and as
-`words` the typed phrase as the page prints it up to the name, with at most a colon after it
-and no word more. `why` is one of two values: `not-said` (the page does not say whose the
+`quotes` has one entry for each place of the page that holds such words: as `words` the typed
+phrase as the page prints it up to the name, with at most a colon after it and no word more,
+and as `field` the field that is typed for that phrase, letter for letter. `why` is one of two values: `not-said` (the page does not say whose the
 account is) or `a-person` (the page gives it as a person's: a person's name and nothing else,
 or words that say so). **The name of the account stands nowhere**: not in the record and not in
 any text of the repository.
@@ -6562,9 +6576,13 @@ record that has neither, with the words its page holds. It refuses the note on a
 holds none of the words and the note beside a holder, and finds the words the note quotes on
 the page, like every quote. A plate that is held back is read and asked nothing. The import,
 which has the records alone, holds the note's form: the kind, `quotes` and `why`, and nothing
-else; each quote with its `field` and one of the typed phrases, letter for letter, with at most
-a colon after it; `why` one of the two values; never beside `scan.by`; never twice. It does not
-ask for the note: it reads no page. `test/plates.test.mjs` holds, with no page at hand, that a
+else; each quote with one of the typed phrases, letter for letter, with at most a colon after
+it, under the field that is typed for that phrase, letter for letter too; `why` one of the two
+values; never beside `scan.by`; never twice. A quote under another field, or with anything else
+in the field's place, is refused, and the refusal does not say back what was typed there. It
+does not ask for the note: it reads no page. **Where on a page the words stand is read by
+nothing:** the check finds the words of a quote on the page, as it finds every quote of the
+pack, and not in which field. `test/plates.test.mjs` holds, with no page at hand, that a
 record which quotes a typed phrase anywhere under `read` or `pageSays` names a holder or
 carries the note. **What none of the three can see is a page that names a holder in words
 which are not on the list.**
