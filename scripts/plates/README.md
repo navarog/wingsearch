@@ -20,6 +20,8 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 | `plate-boxes.mjs` | measures where the bird is in every picture and writes the two files a card's page frames its plate with. `--check` writes nothing |
 | `webp-alpha.mjs` | reads which pixels of a WebP picture are drawn, from the file's own bytes; `plate-boxes.mjs` measures with it |
 | `decisions.json` | `held`: the plates that have a record and are held back, each with the reason. `scenes`: the plates from books whose bird stands in a painted scene, each with what became of it. And the hand review of the plates the plate survey proposed: which were left out and why, which credits the survey had wrong, who each scan's Artist field names; under `again`, the birds it left out that have a plate from another scan |
+| `swap-plate.py` | exchanges the two plates of a card that got a better picture: the plate that is kept comes into the pack and the pack's plate is kept, and run again it puts them back ("A better picture in a plate's place, and the way back" below). `--check` writes nothing |
+| `replaced/` | the other plate of each such card: its picture, its larger picture and its masks, which no build copies, and the table of the typed places that follow an exchange: [replaced/README.md](replaced/README.md) |
 | `strings.json` | the interface strings of the feature, with a note for translators on each |
 | `add-strings.py` | adds those strings to the translation workbooks |
 
@@ -42,7 +44,7 @@ times are in it. The pictures themselves were cut a day earlier, by the plate su
 fetch of the same renditions; every rendition in the table is byte for byte the file its picture
 was cut from ("Where the first 403 plates come from", below). So the table says what each file was
 when it was fetched on 4 December, not that this was the only time anyone asked for it.
-That is the 396 records that are still of the first import's 403. Twenty more are of files that
+That is the 393 records that are still of the first import's 403. Twenty more are of files that
 were found later, by the bird's name ("The plates found by the bird's name", below): their file
 pages and renditions were fetched in the same way on 4 December 2026, one rendition on 5 December,
 each once, and their pictures were cut here on 5 December from those very files. Seven more files
@@ -376,10 +378,10 @@ The ground says what must be true. The record says where that was read.
 
 | `ground` | what must be true | plates | what the record has to hold |
 |---|---|---|---|
-| `artist` | those who drew the plate died more than 100 years ago, and so did everyone else the record has a year of death for | 532 | `evidence.last` and `evidence.died`: who died last of those the credit names as having drawn the plate, and the year, 1925 or earlier, which the credit's line about the ground prints (below). `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death, for everyone the credit names and everyone else the source names as an artist |
+| `artist` | those who drew the plate died more than 100 years ago, and so did everyone else the record has a year of death for | 530 | `evidence.last` and `evidence.died`: who died last of those the credit names as having drawn the plate, and the year, 1925 or earlier, which the credit's line about the ground prints (below). `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death, for everyone the credit names and everyone else the source names as an artist |
 | `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | 25 | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `us-before-1929` | the plate was published in the United States before 1929 | 58 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first). ONE more case (answered on 15 December 2026): a file of Wikimedia Commons whose page says of rights only that no copyright restrictions are known, with the note `no-known-restrictions`, which quotes the year and the place from the record of the volume the file's page names (below) |
-| `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 61 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
+| `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 63 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `printed-by-1849` | the plate was in print by 1849, so its artist cannot have died after 1955, which is more than 70 years ago | 25 | a `date` that is one year, 1849 or earlier, quoted from the volume (its record or its title page) or, where a volume binds the numbers of several years, from the plate's own line and the foot of its text, or, for a file of Wikimedia Commons, from the date field of its page or, with the note `year-of-the-work`, from the words in which its page gives the year of the volume or the edition the plate is of, and the same year in `evidence.latest` |
 | `cc0` | whoever made the picture gave up their rights in it with CC0 1.0 | 0 | `evidence.maker`: who made the picture, one of the names the credit gives as its artist; `pageSays.licence`: the page's statement of CC0; `read.cc0`: the page's words that state CC0 1.0, with its version or the address of its text; no `licence`, and no `scan.by` |
 | `died-by-1955` | everyone who painted or drew the plate died in 1955 or earlier, and so did everyone else the record has a year of death for, and the plate was published before 1929 | 14 | `evidence.last` and `evidence.died`: who died last of those the credit names as having painted or drawn the plate, and the year, 1955 or earlier; `evidence.names`, as for `artist`; a `date` that is a year, or a span of years, whose latest year is before 1929, and the same year in `evidence.latest`; `read.died` and
@@ -1240,7 +1242,7 @@ section's.
 scripts/plates/cut-plate.py --check <folder with the fetched files> --jobs 8
 ```
 
-cuts every picture again from the file its record names and compares the bytes: the 396 of the
+cuts every picture again from the file its record names and compares the bytes: the 393 of the
 first import, every plate from a book and every plate found later, held back or not. For a plate
 that was edited afterwards it cuts the picture the edit began with, the record's `picture`.
 For a plate whose record says `scene` it also measures that no pixel it kept whole was changed,
@@ -1335,9 +1337,9 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   sky, which the survey's cutter kept with the bird: the American Oystercatcher (card 9), the
   Common Kingfisher (84), the House Sparrow (152), the Common Cuckoo (81), the Snowy Owl (224),
   the Wrybill (357) and the Malleefowl (310) are seven of at least 22 that were counted before
-  any plate was edited. 201 plates of that kind have had their scene taken away since (the
+  any plate was edited. 198 plates of that kind have had their scene taken away since (the
   first were the American White Pelican, card 12, which was kept whole as a rectangle with its
-  border, the Anhinga, 14, and the American Bittern, 4: "The edit", below; and fifty-seven more,
+  border, the Anhinga, 14, and the American Bittern, 4: "The edit", below; and fifty-five more,
   which the table of "The plates that were edited" names, and says "background removed" for each:
   the Australasian Shoveler, 265, the Common Chaffinch, 79,
   the Desert Wheatear, 380, the Northern Pintail, 486, the Northern Shoveler, 181, the Red
@@ -1345,12 +1347,12 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   White-Throated Kingfisher, 444; the Common Cuckoo and the Malleefowl,
   two of the seven named here; the Eurasian Tree Sparrow (117), the Eurasian Hoopoe (383),
   the Rock Pigeon (422), the Indian Paradise Flycatcher (463), the Rock Ptarmigan (492), the
-  Eurasian Skylark (551) and the Willow Warbler (572); the Bearded Reedling (362), the
+  Eurasian Skylark (551) and the Willow Warbler (572); the
   Bobolink (47), the Common Starling (92), the European Golden Plover (553), the Forest Owlet
   (388), the Pūkeko (327), the Rosy Starling (425) and the White Stork (242); the Common
   Swift (93), the Common
   Teal (375), the Crested Tit (507), the European Greenfinch (554), the House Sparrow (152),
-  which is one of the seven named above, the Regent Bowerbird (334), the Scarlet Macaw (675),
+  which is one of the seven named above, the Scarlet Macaw (675),
   the South Island Saddleback (539), the Taiwan Blue-Magpie (471), the Twite (438) and the
   White-Throated Dipper (248); the Common Kingfisher (84) of the seven; the Common Snipe's (504)
   and the Black Swan's (274); the Snowy Owl's (224), the Wrybill's (357) and the American
@@ -1366,10 +1368,10 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   Jabiru (639), the Red-Crowned Crane (418), the Southern Rough-Winged Swallow (681) and the
   Sungrebe (690), and the Boat-Billed Heron (615), the Least Seedsnipe (642), the Magenta Petrel
   (528), the Mute Swan (173), the Philippine Eagle (413) and the Sandwich Tern (564), and the
-  Amazon Kingfisher (599); and sixteen more files found by the bird's name, which came into the pack on
+  Amazon Kingfisher (599); and fifteen more files found by the bird's name, which came into the pack on
   9 December 2026 ("The plates that came on 9 December 2026", below), each a row of that table too:
-  the Brahminy Starling (452), the Brazilian Merganser (616), the Eurasian Coot (381), the Great Eared Nightjar (459), the Great Kiskadee (630), the Greater Rhea (633), the Inca Tern (638), the Italian Sparrow (515), the Large-Billed Crow (405), the Olive-Backed Sunbird (410), the Paradise Tanager (658), the Pheasant Coucal (323), the Red-Vented Bulbul (419), the Sunbittern (689), the Wattled Jacana (702) and the Zebra Dove (447);
-  twelve of these sixteen had no painted scene either and are counted for their credits' words: what
+  the Brahminy Starling (452), the Brazilian Merganser (616), the Eurasian Coot (381), the Great Eared Nightjar (459), the Great Kiskadee (630), the Greater Rhea (633), the Inca Tern (638), the Italian Sparrow (515), the Large-Billed Crow (405), the Olive-Backed Sunbird (410), the Pheasant Coucal (323), the Red-Vented Bulbul (419), the Sunbittern (689), the Wattled Jacana (702) and the Zebra Dove (447);
+  eleven of these fifteen had no painted scene either and are counted for their credits' words: what
   was taken away there is told in each row of the table;
   and eight files that came on 10 December 2026 ("The plates of 10
   December 2026", below), each a row of that table as well: the Bali Starling (448), the Iberian
@@ -1633,7 +1635,7 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   and one more file of Wikimedia Commons, whose picture was made by
   12 December 2026 ("The print of 1832 that became Major Mitchell's Cockatoo's plate on 20 December 2026: card 309", below), a row of that table too:
   Major Mitchell's Cockatoo (309), which had no painted scene either; six
-  of the eighty-two others
+  of the eighty others
   had no painted scene and are counted for their credits'
   words: the Red-Crowned Crane, which stood on bare paper, the Least
   Seedsnipe, whose mound is the cutter's own cut, the Common Merganser, the Griffon Vulture and
@@ -1641,8 +1643,8 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   for each of which the same operation brought back the white of the bird that the cut had taken for
   paper, and the Purple Martin, beside which it took away the end of a word of the plate's
   lettering). All seven of the seven named here are among them now. Whether the
-  fifty of the first import that are not among the
-  seven, and the first three, were among the 22 was not written down; the fourteen found later, the sixteen of
+  forty-eight of the first import that are not among the
+  seven, and the first three, were among the 22 was not written down; the fourteen found later, the fifteen of
   9 December, the eight of 10 December, the seven more of that day,
   the five told under "The plates that were edited on 11 and 12 December 2026" and
   the one told under "The plate that was edited on 12 December 2026: card 321" were not of that import.
@@ -1920,7 +1922,6 @@ masks:
 | Muscovy Duck (651) | the sheet is a mount with a large print in a yellow frame line and a small engraving pasted over the frame's upper corner, and the cut kept the frame, part of that engraving, a stain of the page and bare paper between the legs, and took the white wing patch's drawing and most of the pale bill for paper: the frame is taken off, the duck is kept by its own mask with the bank it stands on, which brings the wing patch and the bill back, and the bank fades where the frame cut it straight, at the bottom, the right and the left | frame removed, background removed, edges softened |
 | Nicobar Pigeon (465) | the plain cut kept the print's ruled yellow frame with pieces of the lettering round it, and it lost the white of the tail and the pale cere at the bill's base with the paper, so that the tail showed as loose grey strokes and an empty notch parted the upper mandible from the forehead: a box just inside the frame leaves the frame and the lettering out, the white tail and the base of the bill with its cere stand by the bird's own mask, two specks and a pale patch of the page that the cut kept beside the upper foot are taken out with the paper round them, and the branch, which the frame cut straight, fades out at the bottom; no painted background was there to take away | frame removed, background removed, edges softened |
 | Olive-Backed Sunbird (410) | the cut kept the grey wash behind the birds as a cloud with a ragged rim and a wasp beside the bamboo, and it took the male's white outer tail feathers for paper: the wash and the wasp are taken away, the two birds and the bamboo they sit on kept by their own masks, and the bird's own mask stands over the male's tail and over his tongue; pale leaves drawn in the wash's grey went with the wash | background removed |
-| Paradise Tanager (658) | the sheet is a mount with two prints, and the cut showed both, the large print of the card's bird and a clipping of a second figure pasted over its upper left, its stump cut straight, and it kept the scan's paper between the legs and stains under the belly: the cut is made again with a box that holds the large print's bird on its sawn branch alone, and the paper and the stains are taken away in a small part round the legs by the bird's and the branch's own masks | recut, background removed |
 | Peaceful Dove (321) | the cut ended in a flat line through the crown of the bird behind, kept the end of the printed figure numbers where it touches the barred tail, and had taken the white throats of both birds, the pale breast of the bird behind and the white belly of the bird in front for paper: the print is cut again with its top set higher, and the two birds' own masks and the perch's stand in the cut's place, so that the pale parts are whole and the paper between the two tails, where the numbers stood, is clear | recut, background removed |
 | Peregrine Falcon (186) | the cut kept the painted sky, the tree behind the branch and the distant shore as a block of scene behind the two falcons, and its window cut the tip of the front bird's outer wing feather: the plate is cut again with the whole scan as the page, so that both outer wing tips are whole, and the scene is taken away in four regions that leave the points of two wing feathers to the cutter's own cut, which leaves the two birds on the bare branch they stand on and clears the sky, the paper, the foliage and the dark bough in the gaps between the legs, between the two birds and between the birds and the branch; the hairline point of the front bird's lowest claw goes with the scene (under 2 px on the card), and a dot of paper stays inside the hook of the back bird's hind claw | recut, background removed |
 | Pheasant Coucal (323) | the cut kept a wedge of the scan's paper closed in by the tail, the left leg and the branch, which showed as a cream triangle on the card's paper: the wedge is taken away in a small part round it by the bird's and the branch's own masks, and the rest of the cut stands as it was | background removed |
@@ -2076,7 +2077,6 @@ masks:
 | Rock Pigeon (422) | the cut kept ragged pieces of the painted scene left of the two birds, streaks of a pink sky and a block of sea beside the rock: they are taken away, and both birds stay on the rock they stand on | background removed |
 | Rock Ptarmigan (492) | a grey wash of mountains and a stretch of land wider than the birds stood behind the two birds, and the cut had taken the white bird's body for paper, drawing and all: the scene is taken away, both birds stand as their mask outlines them, so the white bird shows as the scan has it, and a soft patch of ground is kept under the feet | background removed, edges softened |
 | Willow Warbler (572) | a painted scene filled the block behind the bird, a stippled wash of far foliage with a lichened stump in it and ragged pieces of a yellow sky, and the cut had taken the white throat, breast and belly for paper: the scene is taken away, also where its stipple shows between two leaves, the bird stays on its oak twig with the leaves that grow from it, and its throat, breast and belly show as the scan has them; the white under the tail's base and three bristles at the bill are not in the picture | background removed |
-| Bearded Reedling (362) | the plate was kept as a block of painted reeds, water and a mud bank behind two birds on a hanging twig: the scene is taken away, both birds stay whole on the twig with its branch and leaves, and the female's white breast is back in the scan's own colour | background removed |
 | Bobolink (47) | the plate was kept as a block of painted meadow wash behind the bird on its grass stalk, with a bite of the cream back taken for paper: the wash is taken away, the bird stays whole on the stalk it holds and the cream of its back comes back from the scan | background removed |
 | Common Starling (92) | the plate was kept as a block of painted scene with a sky, a far town, a bridge and plants round the starling: the scene is taken away, the bird stays whole on its branch with the trunk, the dead twigs and the spray of leaves that grow from it | background removed |
 | European Golden Plover (553) | the plate was kept as a block of painted sky, dunes and grass with the sheet's printed fraction at its right edge: the scene and the fraction are taken away, the plover stays whole on a soft patch of earth under its feet, and its white band comes back from the scan | background removed, edges softened |
@@ -2089,7 +2089,6 @@ masks:
 | Crested Tit (507) | the painted yellow sky, the fir trees and the hillside behind the bird were taken away; the bird and the oak branch it grips stay with the branch's leaves, and the white cheek and breast that the cut had taken for paper stand again as the bird's own outline has them | background removed |
 | European Greenfinch (554) | the pale yellow wash and the stippled shade round the leaves were taken away, with the faint sprigs drawn in them; the bird, the cut stem it stands on and the leaves, twigs and husk round it stay | background removed |
 | House Sparrow (152) | the painted yard behind the bird, with its houses, gate, trees and wall, was taken away; the bird stays whole, with a soft patch of the ground under its feet | background removed, edges softened |
-| Regent Bowerbird (334) | the painted sky and far trees behind the two birds, with the artist's signature in them, were taken away; the birds stay on their branches with the leaves and fruits that grow from them, and the picture was cut again from the whole scan, so that the outermost leaf and a twig at the right, which the first cut had clipped, are whole | recut, background removed |
 | Scarlet Macaw (675) | the painted wash, the far foliage, the vine with its leaves and the second limb below the bird were taken away; the bird and the forked bough it stands on stay, with the one turn of the vine that is drawn across the bough | background removed |
 | South Island Saddleback (539) | the painted grey wash behind the two birds was taken away; both birds stay with the branch they stand on, its twig, stub and knob, the vine's stem under the adult's foot and all the vine's leaves; the vine's hair-thin stems between the leaves and its loop between the two birds went with the wash | background removed |
 | Taiwan Blue-Magpie (471) | the painted hill, shrubs and three small far birds behind the tail were taken away, and the scan paper closed in between the branch and its leaves; the bird and the branch it sits on stay, and the white end of the tail and its last white band, which the cut had taken for paper, are back from the scan | background removed |
@@ -2474,18 +2473,18 @@ has, and the plate looked soft beside the text. So a plate can have a second fil
 `src/assets/cards/birds-plates/large/<id>.webp`, which only a card's page asks for, and only on a
 screen with one and a half device pixels to a CSS pixel or more.
 
-582 of the 720 plates have a larger picture: 582 from the scan's own pixels and none
-enlarged by an upscaler. 138 keep the card's picture: 9 because the scan has hardly more of the
+585 of the 720 plates have a larger picture: 585 from the scan's own pixels and none
+enlarged by an upscaler. 135 keep the card's picture: 8 because the scan has hardly more of the
 bird than the card's picture shows, and an enlarged picture of it did not pass the checks below,
-and 122 that were edited after the cut and have no larger picture of their edit
-(225 of the 347 plates that were edited after the cut have the larger picture of their edit: "An
+and 120 that were edited after the cut and have no larger picture of their edit
+(224 of the 344 plates that were edited after the cut have the larger picture of their edit: "An
 edited plate has the larger picture of its edit", below).
 One had a larger picture that was taken out of the pack again when it was looked at (card 174: "The
 larger pictures that were looked at after their plates came in on the answer of 12 December 2026:
 cards 151, 174 and 220", below).
 The other 6 came into the pack after the larger pictures were made and have none yet (cards
 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-Together the larger pictures are 40.8 MB (the card's pictures are 19.0 MB); the mean is 70 kB and
+Together the larger pictures are 41.0 MB (the card's pictures are 18.9 MB); the mean is 70 kB and
 the largest 220 kB. A visitor is sent one only on the page of its bird.
 
 **What the file is.** The bird's box alone: the cut-out `cut-plate.py` makes for the card, from the
@@ -2527,9 +2526,9 @@ the card off.) Its size is the pack's
 rule, as for every plate (`PAGE_BOX`, a scale of 1 at the most, `WORTH`), and its quality is
 `quality()`'s. The record pins it under `large`, beside the `edit` and not in it.
 
-Of the 347 plates that were edited, 18 have a scan that gives no larger picture worth its file (cards
-157, 219, 254, 310, 321, 448, 480, 492, 496, 523, 562, 574, 617, 658, 668, 684, 706 and 2007), and they keep the card's picture. A larger picture shows a
-fault of a mask's edge two to three times as large as the card does, so **each of the other 329 was
+Of the 344 plates that were edited, 17 have a scan that gives no larger picture worth its file (cards
+157, 219, 254, 310, 321, 448, 480, 492, 496, 523, 562, 574, 617, 668, 684, 706 and 2007), and they keep the card's picture. A larger picture shows a
+fault of a mask's edge two to three times as large as the card does, so **each of the other 327 was
 looked at before it came into the pack**, by a reader who had not made it (a fresh run of a language
 model that was given the pictures and the questions and nothing else): the larger picture as a phone
 with three device pixels to a CSS pixel draws it, on the frame's white and on a dark ground, beside
@@ -2541,19 +2540,14 @@ see-through crack, paper of the scan left in a gap, or anything else the card's 
 show. Two of them (cards 151 and 220) were looked at so on 12 December 2026, the day they came in,
 after they had come in ("The larger pictures that were looked at after their plates came in on the
 answer of 12 December 2026: cards 151, 174 and 220", below). A picture with a fault that shows on white at that size is not in the pack, also where the
-card's picture has the same fault smaller, which is the usual case: the look kept 104 out (cards 2,
-4, 12, 14, 30, 32, 33, 34, 40, 47, 49, 64, 77, 79, 81, 83, 89, 92, 93, 96, 132, 136, 141, 144, 146,
-148, 161, 167, 172, 173, 179, 188, 192, 194, 199, 201, 203, 205, 206, 239, 242, 245, 248, 255, 271,
-277, 282, 292, 308, 313, 334, 337, 347, 348, 357, 359, 369, 371, 373, 380, 383, 393, 402, 413, 418,
-422, 425, 426, 428, 432, 434, 444, 453, 463, 466, 471, 473, 484, 487, 488, 497, 507, 539, 546, 551,
-553, 564, 567, 580, 582, 592, 599, 615, 618, 629, 634, 642, 667, 675, 681, 2010, 2015, 2032 and 2036). Their pages draw the card's picture on
+card's picture has the same fault smaller, which is the usual case: the look kept 103 out (cards 2, 4, 12, 14, 30, 32, 33, 34, 40, 47, 49, 64, 77, 79, 81, 83, 89, 92, 93, 96, 132, 136, 141, 144, 146, 148, 161, 167, 172, 173, 179, 188, 192, 194, 199, 201, 203, 205, 206, 239, 242, 245, 248, 255, 271, 277, 282, 292, 308, 313, 337, 347, 348, 357, 359, 369, 371, 373, 380, 383, 393, 402, 413, 418, 422, 425, 426, 428, 432, 434, 444, 453, 463, 466, 471, 473, 484, 487, 488, 497, 507, 539, 546, 551, 553, 564, 567, 580, 582, 592, 599, 615, 618, 629, 634, 642, 667, 675, 681, 2010, 2015, 2032 and 2036). Their pages draw the card's picture on
 every screen, as they did. No mask, no operation and no prompt was changed for a larger picture.
 `test/plates-large.test.mjs` names those plates and fails on a larger picture of one of them: such a
 picture comes back only by a change of that list, which is to say with a new look, after its edit
 was mended. A pass that its reader doubted was looked at once more by a second such reader, and a
-finding by either kept the picture out. Five of the 104 (cards 313, 402, 432, 484 and 618) were not looked at at that size: each came into the pack with a fault that its own row of the
+finding by either kept the picture out. Five of the 103 (cards 313, 402, 432, 484 and 618) were not looked at at that size: each came into the pack with a fault that its own row of the
 table of edited plates names, a larger picture shows such a fault larger, and none was made for the pack
-("The plates cut on 5, 7, 9 and 10 December 2026 that came in on the answers of 11 December 2026", below). One of the 104 (card 629) is on that list though no look kept its larger picture out: its record came into the pack with no larger picture pinned, and none was made for the pack, though by the rule its scan would give one worth its file and the look at the plate saw its edit at that size too and named nothing there that the card's picture hides ("The third plate of Cuvier's Le règne animal under its account's ShareAlike licence, a hen told by her plumage: card 629", below). Three of the 104 passed both looks and are out all the same
+("The plates cut on 5, 7, 9 and 10 December 2026 that came in on the answers of 11 December 2026", below). One of the 103 (card 629) is on that list though no look kept its larger picture out: its record came into the pack with no larger picture pinned, and none was made for the pack, though by the rule its scan would give one worth its file and the look at the plate saw its edit at that size too and named nothing there that the card's picture hides ("The third plate of Cuvier's Le règne animal under its account's ShareAlike licence, a hen told by her plumage: card 629", below). Three of the 103 passed both looks and are out all the same
 (cards 144, 357 and 434): a look named a piece of the scene, or what is left of a part of the bird
 that the cut took for paper, that stands free on white beside what shows of the bird (under the
 Wrybill's tail, a row of cream dashes where the white of the tail's edge and of the underside is
@@ -2571,9 +2565,9 @@ wider (`WORTH`, 1.25) than the bird is in the card's picture.
 `test/plates-large.test.mjs` failed above that. The qualities were chosen for 40 MB when the pack was
 weighed and stay as they are; the bound is 45 MB since 17 December 2026 (answered on that day), and the
 test fails above that. Written at quality 80, as the card's pictures are,
-the 456 larger pictures that the scans' own pixels gave when this was weighed are 50.6 MB (eighteen
-plates came later, one hundred and seventeen were edited and lost theirs, two hundred and twenty-five edited plates
-have the larger picture of their edit, and the pack has 582). Two ways lead under 40, fewer pixels or
+the 456 larger pictures that the scans' own pixels gave when this was weighed are 50.6 MB (twenty-two
+plates came later, one hundred and seventeen were edited and lost theirs, two hundred and twenty-four edited plates
+have the larger picture of their edit, and the pack has 585). Two ways lead under 40, fewer pixels or
 a lower quality, and at about the same bytes the lower quality is closer to the scan on a phone's
 screen. That was measured on the 23 plates whose scan has at least one and a half times the box:
 each file was drawn at the size a phone 390 wide draws it, at two and at three device pixels to a
@@ -2602,14 +2596,14 @@ colour than the card's picture is.
 
 45 and 70 is the pair that was taken, because it leaves room for later plates and for pictures an
 upscaler enlarges (below; sixteen such pictures, which the pack had for a time, added 1.1 MB);
-the pairs under 40 MB differ by little. With the eighteen plates that came later, without the cutter's
-pictures of the one hundred and seventeen that were edited after the cut, and with the two hundred and twenty-five larger
-pictures of edited plates, the pack's larger pictures are 40.8 MB. At these qualities no picture of the 456 is
+the pairs under 40 MB differ by little. With the twenty-two plates that came later, without the cutter's
+pictures of the one hundred and seventeen that were edited after the cut, and with the two hundred and twenty-four larger
+pictures of edited plates, the pack's larger pictures are 41.0 MB. At these qualities no picture of the 456 is
 farther from the scan in brightness than the card's picture is, and the 27 that are farther in
 colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
 is the second row: 7.22 where the pack has 7.80, and at two device pixels 4.95 where it has 5.71.
 
-**When the 45 MB are full.** A larger picture is about 70 kB, so the pack has room for about fifty-nine more.
+**When the 45 MB are full.** A larger picture is about 70 kB, so the pack has room for about fifty-seven more.
 A plate needs no larger picture: without one its page draws the card's picture, as every page did
 before. So when a new plate's larger picture would take the pack past 45 MB, leave it out (no
 `--large`, no `large` in the record) until the bound is raised or the qualities are lowered for
@@ -7915,6 +7909,10 @@ on a plate that is in the pack and on one that is held back.
 A plate that will never be shown is another matter: its record and picture go, and `drop` in
 `decisions.json` says why.
 
+A plate that gave way to a better picture of its bird is a third matter: it is not held back and
+not dropped, it is kept whole beside the pack, and one command brings it back ("A better picture
+in a plate's place, and the way back", below).
+
 Do not edit a credit in `plates.json` by hand. `test/plates.test.mjs` (`npm run test:data`) holds
 the pictures, `records.json`, `fetched.tsv`, `plates.json`, `extra-assets.json` and
 `decisions.json` to each other, in both directions, with the hash of every picture; it runs the
@@ -7940,10 +7938,11 @@ Internet Archive are not the survey's: they were found by a search of the Archiv
 the birds that had no plate, and cut here.
 
 The survey's picks are where the list of files comes from; its reading of the pages is not what
-the records rest on. Every one of their renditions and file pages is in `fetched.tsv` as it was
-fetched on 4 December 2026 (396 of each, since the American Bittern's plate, the Black Vulture's,
-the Crimson Topaz's, the Laughing Kookaburra's, the Emu's and Major Mitchell's Cockatoo's are taken from other files, and the record of the North Island Brown Kiwi's left the pack: "The American Bittern's wider scan", "The plates of 10 December
-2026", "The print that became the Laughing Kookaburra's plate on 13 December 2026: card 303", "The print of 1789 that became the Emu's plate on 18 December 2026: card 286" and "The print of 1832 that became Major Mitchell's Cockatoo's plate on 20 December 2026: card 309", below). Each rendition is byte for byte the file the survey cut, and the
+the records rest on. Their renditions and file pages are in `fetched.tsv` as they were
+fetched on 4 December 2026 (393 file pages
+and 391 renditions, since the American Bittern's plate, the Black Vulture's,
+the Crimson Topaz's, the Laughing Kookaburra's, the Emu's and Major Mitchell's Cockatoo's are taken from other files, the record of the North Island Brown Kiwi's left the pack, and a card whose plate gave way to a better picture has that picture's files in the table while that picture is in the pack: "The American Bittern's wider scan", "The plates of 10 December
+2026", "The print that became the Laughing Kookaburra's plate on 13 December 2026: card 303", "The print of 1789 that became the Emu's plate on 18 December 2026: card 286", "The print of 1832 that became Major Mitchell's Cockatoo's plate on 20 December 2026: card 309" and "The cards whose plate gave way to a better picture", below). Each of those renditions is byte for byte the file the survey cut, and the
 survey's cutter, which is `cut-plate.py` here, cuts the pack's exact picture from it. Each record was then brought up
 to its page as fetched: titles lost an author's name the survey had put before them, years the
 survey had worked out gave way to the page's own date, and a year of death no file page states is
@@ -8163,7 +8162,9 @@ the Southern Rough-Winged Swallow's (card 681),
 the Sungrebe's (card 690)
 and the Amazon Kingfisher's (card 599).
 Sixteen more files that the same search found came into the pack on 9 December 2026 through an edit
-after the cut and are told below ("The plates that came on 9 December 2026"):
+after the cut and are told below ("The plates that came on 9 December 2026"). One of them, the Paradise
+Tanager's, gave way to a better picture and is kept for its card ("The cards whose plate gave way to a
+better picture", below); the fifteen that are in the pack with their edit are
 the Brahminy Starling's (card 452),
 the Brazilian Merganser's (card 616),
 the Eurasian Coot's (card 381),
@@ -8174,7 +8175,6 @@ the Inca Tern's (card 638),
 the Italian Sparrow's (card 515),
 the Large-Billed Crow's (card 405),
 the Olive-Backed Sunbird's (card 410),
-the Paradise Tanager's (card 658),
 the Pheasant Coucal's (card 323),
 the Red-Vented Bulbul's (card 419),
 the Sunbittern's (card 689),
@@ -10986,6 +10986,256 @@ whole. The record of card 4 is of that file now.
   `edit` begins with a `recut` ("The edit", above).
 - The plate left the list of the first import in `test/plates.test.mjs`, and the hash over that
   list was renewed for this card alone.
+
+## A better picture in a plate's place, and the way back
+
+A card that has a plate can get a better picture: a better scan of the same plate, or another
+picture of the bird (asked on 9 December 2026). A plate gives way only where the two pictures were
+looked at side by side and each of the two who looked said yes, and the plate the card had is
+kept, so that the exchange can be undone (answered on 10 December 2026). So such a card has two
+plates. One is in the pack, and is a plate like any other. The other is kept whole, outside the
+pack, and one command exchanges the two:
+
+```sh
+scripts/plates/swap-plate.py <card id>            # the kept plate comes into the pack, and the pack's plate is kept
+scripts/plates/swap-plate.py <card id> --check    # writes nothing: says which plate is where, and holds every file to its sum
+```
+
+- **What is kept, and where.** `replaced` in `records.json` has an entry for the card: which of
+  the two plates it holds (`holds`: "the plate the card had", or "the better picture" once the
+  plate the card had is back), why the plate the card had gave way and on which day (`why`,
+  `when`), the kept plate's record, byte for byte the line it is under `plates` while it is in the
+  pack (`record`), its rows of `fetched.tsv` (`rows`), the lines of `decisions.json` that go with
+  it (`decisions`: the card's lines under `credit`, `species`, `also` and `regrade`), and the size
+  and the SHA-256 of its picture, of its larger picture and of each of its masks (`files`). The
+  files themselves are in `replaced/`: `<id>.webp`, `large/<id>.webp` and `masks/<id>.<name>.png`.
+  The import reads `plates` alone, so a kept plate is no plate of the pack: it has no credit and
+  no place in the index. No build copies a file from `scripts/`, and the service worker's lists
+  name the site's own folders, so no kept file is sent to a visitor; `test/plates.test.mjs` holds
+  the build's lists, the pack's index and the credits to that, and
+  `tools/card-pages/replaced-plates.test.mjs` holds a build to it by the files' own bytes.
+- **What the command does.** It reads the three files beside it and the card's files on both
+  sides, and holds every file to the size and the SHA-256 that its record pins before it writes
+  anything. It holds the rows in the same way: on either side the card's own rows are the
+  rendition and the page that the record of that side names (`fetched`), each by its address and
+  its SHA-256, and no other row of the card (a leaf of a book has its rendition alone: the record
+  of its book is a row without a card), so a kept row that is not the kept record's is
+  refused before it could be written into the table. Then it exchanges the card's line under `plates` with the kept record, the card's rows
+  of the fetch table with the kept rows (a row comes in at the place of the row it stands for; a
+  page that no card owns, a person's or a species', leaves with the record that alone quotes it
+  and comes back to its place), the hand review's lines, and the pictures and the masks of the
+  pack with the kept files. A larger picture or a mask that the plate coming in does not pin
+  leaves the pack with its own plate: the import refuses a larger picture that no record pins.
+  Then it runs `import-plates.py` and `plate-boxes.mjs`, which write the credits, the boxes and
+  the frames. Before it writes, it makes the exchange a second time on its own result, in memory,
+  and goes on only where that gives the files as they are: an exchange that could not be undone to
+  the same bytes is not made. The boxes are made by `node`: where `node` is not found, the
+  command says so and writes nothing. Where the import or the boxes fail or cannot be started, or
+  the command is stopped from the keyboard while it writes, it puts every file back as it found it
+  and says so. A signal that ends the command at once (`kill`) is not caught: what it had written
+  by then stays, and `git status` shows it.
+  `--check` writes nothing and says which of the card's two plates is in the pack; for that it
+  goes by the kept entry's own word (`holds`), and it is `test/plates.test.mjs` that holds the
+  word to the sum typed for the line the card had. It asks no server for anything.
+- **How a card is put back.** By that command, run once: the plate the card had is in the pack
+  again, with its rows, its lines, its masks and its larger picture where it has one, and the
+  better picture is kept in its place. Run again, it puts the better picture back, and the tree is
+  byte for byte what it was. A better picture goes in by the same path: its record, its rows and
+  its files are laid as the kept side (`--lay <folder> --why "<one sentence>" --when <day>`,
+  where the folder holds `record.json`, `rows.tsv`, `<id>.webp` and, where the record pins them,
+  `large/<id>.webp` and `masks/`), and the command exchanges the two. Nothing under `replaced` and
+  no file of `replaced/` is written by hand.
+- **What then follows.** The tests type lists of cards and the guides count plates in sentences,
+  and those go with one plate or the other. The commit that brings a better picture in writes the
+  card's table of them, `replaced/<id>.follows.tsv`: a row a place, with its file, what it counts,
+  and how it reads with the better picture and with the plate the card had
+  ([replaced/README.md](replaced/README.md) has the table's form). After the exchange the command
+  follows every row that it can follow for certain, which is every row while the card's other
+  places are as the table has them, and it lists each row it could not follow with its file, its
+  line and the words to put there. Then `npm run test:data` says whether anything is left. A table
+  is written for its card going back alone: where two cards were put back, a number that both
+  move is right, and a sentence that both reword is listed for the second, or is left as it stands
+  where the second card's words for it are there already. The words the command gives for such a
+  sentence are those for the second card going back alone, so they are not the words for the two
+  together, and the command says so: after its list it names the other cards whose plate the card
+  had is in the pack. The tests that count such a sentence say whether it is right then; a
+  sentence that no test counts is counted by hand. Where every better picture was in the pack at
+  the start, two cards that are put back and brought in again, the second first, leave every file
+  as it was, byte for byte: the test does so with the first two cards of the list, and no other
+  pair was tried.
+- **What the tests hold** (`test/plates.test.mjs`). The cards with two plates are a typed list,
+  `TWO_PLATES`, each with the kind of its better picture and the SHA-256 of the line the card had.
+  Which plate is in the pack is read from the records and typed nowhere, so the tests hold in both
+  states: the line of that SHA-256 stands under `plates` or is the kept record, and a value changed
+  in it fails. A card whose better picture is a better scan of the same plate stays a card of the
+  first import. A card whose better picture is another picture is no card of the first import
+  while that picture is in the pack, and is held as a file found later by the bird's name is; with
+  the plate it had back, it is one again. Either way the first import's hash and numbers are
+  proved with the plate the card had in its place. For every card under `replaced` the kept files
+  are the files the kept record pins, the import takes the kept plate by itself, from the kept
+  folder, and writes its picture, and the command, run on a copy of the tree, changes the card to
+  the kept plate (its line, its rows, its files and its credit) and, run again, gives the committed
+  files byte for byte. While another card's plate is put back, a card's table no longer fits every
+  sentence that both cards move, so there the test holds the command to every file of the pack,
+  there and back, and leaves the guides' sentences to the tests that count them. Two cards are put
+  back one after the other, and brought in again, the second first: of the second the command has
+  to say that the first card's plate is in the pack as well, and at the end every file is as it
+  was, or, where the plate another card had was in the pack at the start, every file of the pack.
+  The same is tried
+  on a made-up better picture, with a kept file one byte
+  longer, a kept record changed in one value, a kept row of the fetch table whose SHA-256 or whose
+  address is not the one the kept record names, a machine on which `node` is not found, where the
+  command writes nothing, a `node` that cannot be started and one that fails, a kept file named in
+  the pack's index, a larger
+  picture and a mask left in the pack that the plate there does not pin, and a record that the
+  import refuses, after which the tree is as it was found.
+- **What is not held.** The record of a better picture is not pinned by a sum of its own while it
+  is the kept one: the import's rules hold it then, and nothing else does. And the command carries
+  no row of the list of painted scenes (`scenes` in `decisions.json`) and no line under `held`:
+  it stops at a card that has either.
+
+### The cards whose plate gave way to a better picture
+
+Which cards get a better picture was answered on 11 December 2026. Each is told here once its
+better picture is in the pack, in the order in which they came in: which file its record is of
+now, when its two files were fetched, whose words its credit has, what was done after the cut, and
+how the plate the card had comes back. The two pictures of each were looked at side by side
+before, by two who each said yes, as the rule above asks.
+
+- **The House Wren (card 153): a better scan of the same plate.** The record is of the same file
+  of Wikimedia Commons as before, "179 Wood Wren.jpg", fetched 1,920 pixels wide where the plate
+  the card had was cut from the rendition of 960 pixels. The file page is the row it was, fetched
+  on 4 December 2026, and the wider rendition was fetched on 11 December 2026, once and by its own
+  address. The credit is that page's, word for word what it was: the record differs from the line
+  the card had in the rendition's address and sum, in the picture and in the larger picture, and
+  in nothing else. The cut has no settings, and nothing was done after the cut: the plate has no
+  `edit`, as the plate the card had has none. The bird is 780 by 1,127 pixels in the wider scan
+  where it was 384 by 547, so the larger picture of the card's page is 644 by 930 pixels of the
+  scan's own, where it was 384 by 547. The plate the card had is kept whole, with its picture and
+  its larger picture, and `scripts/plates/swap-plate.py 153` brings it back.
+- **The Northern Cardinal (card 175): a better scan of the same plate.** The record is of the same
+  file of Wikimedia Commons as before, "159 Cardinal Grosbeak.jpg", fetched 1,920 pixels wide where
+  the plate the card had was cut from the rendition of 960 pixels. The file page is the row it was,
+  fetched on 4 December 2026, and the wider rendition was fetched on 11 December 2026, once and by
+  its own address. The credit is that page's, word for word what it was: the record differs from
+  the line the card had in the rendition's address and sum, in the picture and in the larger
+  picture, and in nothing else. The cut has no settings, and nothing was done after the cut: the
+  plate has no `edit`, as the plate the card had has none. The two birds are 757 by 946 pixels in
+  the wider scan where they were 378 by 473, so the larger picture of the card's page is 644 by 805
+  pixels, where it was 378 by 473. The plate the card had is kept whole, with its picture and its
+  larger picture, and `scripts/plates/swap-plate.py 175` brings it back.
+- **The Bearded Reedling (card 362): another picture.** The record is of another file of Wikimedia
+  Commons, "Aegithalus biarmicus - 1825-1834 - Print - Iconographia Zoologica - Special Collections
+  University of Amsterdam - UBA01 IZ16100191.tif", a print on a mount; the plate the card had is a
+  file of the first import. The file page and the rendition of 1,920 pixels were fetched on 11
+  December 2026, each once and by its own address. The credit is the new page's: its Artist field
+  names Paul Louis Oudart (1796–1860) and Godefroy Engelmann the Elder (1788–1839), each in a box
+  with life dates, the work is the collection its Notes field names, Iconographia Zoologica, the
+  date is the page's ("between 1825 and 1834"), and the scan is of the Special Collections of the
+  University of Amsterdam, by the page's category. The plate stands on the ground `artist`. The
+  caption printed under the picture is "La Mésange moustache, Parus biarmicus.", as two readings
+  of the scan give it alike. The page's fields give the sheet the old name "Aegithalus biarmicus",
+  which is also written by hand on the mount, and the new name "Panurus biarmicus", which is the
+  card's: the record quotes the field "New Latin name" and the page's category under `read.name`,
+  and the credit says which name the plate letters (a note `name-tie-page`), as the credits of
+  other prints of that collection do. The record is held to the rules of a file found later ("The
+  plates found by the bird's name", above): its file history lists one version, and it has a
+  `grade` and none of the survey's readings. The data stored in the file name a program, and the
+  page says nothing of a change: the record carries no note for that, as most records of that
+  collection carry none, and a look at the scan for a sign of a change found none. The cut is
+  from a box inside the mount (`cut.box`), and nothing was done after the cut: the plate has no
+  `edit`, where the plate the card had was edited. The larger picture of the card's page is 644 by
+  907 pixels of the scan's own. The plate the card had is kept whole, with its picture, its larger
+  picture and its two masks, and `scripts/plates/swap-plate.py 362` brings it back: the card is a
+  card of the first import again then, and its row of the table of the plates that were edited
+  comes back with it.
+- **The Regent Bowerbird (card 334): another picture.** The record is of another file of Wikimedia
+  Commons, "Sericulus melinus - 1824-1839 - Print - Iconographia Zoologica - Special Collections
+  University of Amsterdam - UBA01 IZ16400211.tif", a print on a mount; the plate the card had is a
+  file of the first import. The file page and the rendition of 1,920 pixels were fetched on 11
+  December 2026, each once and by its own address. The credit is the new page's: the page has no
+  artist or author field and the print has no printed line, so the credit says "artist not named",
+  the work is the collection its Notes field names, Iconographia Zoologica, the date is the page's
+  ("between 1824 and 1839"), and the scan is of the Special Collections of the University of
+  Amsterdam, by the page's category. The plate stands on the ground `old-publication`, on the last
+  year of that span and on the page's own statement of its term. The print itself letters no name
+  of a bird. On the mount, under the print, a name is written by hand, "Sericulus mellinus Lth.",
+  as two readings of the scan give it alike, each with two l in the second word; the page's field
+  "Old Latin name" has that name with one l, "Sericulus melinus", and its field "New Latin name"
+  gives the card's scientific name, "Sericulus chrysocephalus". The record quotes both fields and
+  the page's category under `read.name`, with the mount's written name as it was read, and the
+  sheet's lettering under `read.artist`, as the records of other sheets of that collection whose
+  credit names nobody do. The record is held to the rules of a file found later ("The plates
+  found by the bird's name", above): its file history lists one version, and it has a `grade` and
+  none of the survey's readings. The data stored in the file name a program, and the page says
+  nothing of a change: the record carries no note for that, as most records of that collection
+  carry none, and a look at the scan for a sign of a change found none. The cut is from a box
+  inside the mount (`cut.box`), and nothing was done after the cut: the plate has no `edit`, where
+  the plate the card had was edited. The larger picture of the card's page is 644 by 670 pixels of
+  the scan's own, where the plate the card had has none: a look had kept the larger picture of its
+  edit out. The plate the card had is kept whole, with its picture and its two masks, and
+  `scripts/plates/swap-plate.py 334` brings it back: the card is a card of the first import again
+  then, and its row of the table of the plates that were edited comes back with it.
+- **The Paradise Tanager (card 658): another picture.** The record is of another file of Wikimedia
+  Commons, "Tangara chilensis 1847.jpg"; the plate the card had is a print of the collection
+  Iconographia Zoologica that was found by the bird's name and came into the pack on 9 December
+  2026. The file page was fetched on 4 December 2026 and the rendition of 1,280 pixels on 11
+  December 2026, each once and by its own address. The credit is the new page's: its Author field
+  says "in Alcide Dessalines d'Orbigny" and names nobody who drew the plate, its Source field
+  gives the work, "Voyage dans l'Amérique méridionale", and its Date field the year, 1847; the
+  page names no library or other holder the scan comes from, so the credit names none. The credit
+  names the one the page's Author field names, and the plate stands on the ground
+  `old-publication`, on that year and on the page's own statement of its term; no year of
+  anybody's death is counted. Two readings of the fetched scan, made apart, found no lettering on
+  it: no name, no number, no signature and no line of a maker. So the record carries the note
+  `maker-not-lettered` in its form without a role, as the record of the Red-Billed Scythebill's
+  plate (card 661) does, a plate of the same work whose page says the same, and the credit says
+  after its ground that no signature and no maker's line was found on the picture, that it names
+  the one its page names, and that that page does not say who drew it. The page's Description gives the
+  card's scientific name ("« Tanagra yeni » = Tangara chilensis ( Paradise Tanager )"), which the
+  record quotes under `read.name`; its file history lists one version, and the record has a
+  `grade` and none of the survey's readings. The data stored in the file name a program, and the
+  page says nothing of a change: the record carries no note for that, and a look at the scan for
+  a sign of a change found none. The cut has no settings, and nothing was done after the cut: the
+  plate has no `edit`, where the plate the card had was edited. The larger picture of the card's
+  page is 644 by 486 pixels of the scan's own, where the plate the card had has none. The plate
+  the card had is kept whole, with its picture and its two masks, and
+  `scripts/plates/swap-plate.py 658` brings it back, with its row of the table of the plates that
+  were edited.
+- **The Crimson-Bellied Tragopan (card 454): another picture.** The record is of another file of
+  Wikimedia Commons, "Tragopan temminckii Hardwicke.jpg"; the plate the card had is a file of the
+  first import. The file page and the rendition of 1,920 pixels were fetched on 11 December 2026,
+  each once and by its own address. The page's Author field names Thomas Hardwicke, with his years,
+  and nobody who drew the plate; its Source field gives the work and the volume, "Illustrations of
+  Indian Zoology - volume 1", and its Date field a span, "between 1830 and 1832". The print itself
+  letters who made it, in two small lines under the picture: at the left "Drawn & lith. by
+  Waterhouse Hawkins." and at the right "Printed by Engelmann & Co.". Two readings of the fetched
+  scan, made apart, give the same letters; the letters are about 6 pixels high there, and each
+  reading is not sure of some of them, which the record says letter by letter in the note of its
+  quote (in the name, one reading doubts the i and the n of the last word and the other the o and
+  the u of the first word and the i of the last). **The credit names the lettered name**,
+  Waterhouse Hawkins, as the plate writes it, and not the author of the book: the record of the
+  Great Indian Bustard's plate (card 395), a leaf of the same volume, quotes the same two lines.
+  **The plate stands on the ground `artist`**, whose line under the plate says that the artist
+  died more than 100 years ago and names the one who drew the plate with the year. That year, 1894,
+  is quoted under `read.died` from the page Wikimedia Commons has for the person,
+  `Creator:Benjamin_Waterhouse_Hawkins`, a row of the fetch table that card 395's record quotes
+  too: its heading is "Benjamin Waterhouse Hawkins (1807–1894)", and it lists "Waterhouse Hawkins"
+  among that person's other names. That the lettered name is the person of that page rests on that
+  list of names and on nothing else. No ground that rests on the plate's year was taken: the page
+  gives a span and no year of the plate, and its statement of the term is of the one its Author
+  field names. The print letters no name of a bird and no title; the page's Description gives the
+  card's scientific name, which the record quotes under `read.name`. The page names no library or
+  other holder the scan comes from, so the credit names none. The record is held to the rules of
+  a file found later ("The plates found by the bird's name", above): its file history lists one
+  version, and it has a `grade` and none of the survey's readings. The data stored in the file
+  name a program, and the page says nothing of a change: the record carries no note for that, and
+  a look at the scan for a sign of a change found none. The cut is from a box that ends the scan
+  above the two small lines (`cut.box`), and nothing was done after the cut. The larger picture of
+  the card's page is 644 by 668 pixels of the scan's own, where the plate the card had has none:
+  its scan has hardly more of the bird than the card's picture. The plate the card had is kept
+  whole, with its picture, and `scripts/plates/swap-plate.py 454` brings it back: the card is a
+  card of the first import again then.
 
 ## The hand review
 

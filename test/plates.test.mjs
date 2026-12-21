@@ -30,9 +30,9 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { execFile, spawnSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
-import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs'
+import { appendFileSync, copyFileSync, cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
-import { join } from 'node:path'
+import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import {
     MADE_UP_1955_CREDIT, MADE_UP_1955_RECORD, MADE_UP_CREDIT, MADE_UP_FACTS_CREDIT, MADE_UP_FACTS_RECORD, MADE_UP_ID, MADE_UP_RECORD, flatPicture,
@@ -654,7 +654,98 @@ test('a credit under a licence names one the site owner allowed, the address of 
 // A plate of this list that was edited after the cut (the Asian Koel's frame, a painted background) is
 // still the survey's file and the survey's cut: "picture" is that cut, and the edit is beside it.
 const GROUNDS = ['artist', 'before-1870', 'us-before-1929', 'old-publication', 'printed-by-1849', 'cc0', 'died-by-1955', 'made-by-1849']
-const FIRST_IMPORT = `3 6 7 8 9 10 11 12 13 14 15 17 18 21 22 23 24 25 26 27 28 29 30 31 33 34 35 36 40 41 42 43 44 45 46 47 48 49 50
+// A card can have two plates (asked on 9 December 2026, answered on 10 December 2026): a better picture took the place
+// of the plate the card had, and the plate the card had is kept whole under "replaced" in the records' file, with its
+// files in scripts/plates/replaced/, so that scripts/plates/swap-plate.py <id> can exchange the two, there and back.
+// Such a card is in one of two states, and every test of this file holds in both. TWO_PLATES is the typed place: for
+// each such card the kind of its better picture, the SHA-256 of the line the card had under "plates" on the day it
+// gave way, and the two rows the fetch table has of its better picture, each with its day. Which of the two plates is in the pack is read from the records and typed nowhere: the line of that
+// SHA-256 stands under "plates" or is the kept record, and the other plate is the other of the two.
+//
+// A better picture is of one of two kinds. A better scan of the same plate is the same file of Wikimedia Commons,
+// fetched larger and cut anew: the card stays a card of the first import, and of what the first import's list holds of
+// a plate only the picture's size and its sum are other. Another picture is another file: while it is in the pack the
+// card is no card of the first import (FIRST_IMPORT, below, is the typed list less such cards) and is held as every
+// file that was found later by the bird's name is held; with the plate the card had back, it is a card of the first
+// import again. Either way the first import's hash and numbers are proved with the plate the card had in its place.
+const BETTER_SCAN = 'a better scan of the same plate'
+const ANOTHER_PICTURE = 'another picture'
+const TWO_PLATES = {
+    153: { kind: BETTER_SCAN, had: '9028a8a500cbc64c766328c120b7cf872298671b5f68ec3574fe3a94ce6bd26e', files: ['2026-12-04: House Wren, page', '2026-12-11: House Wren, rendition'] },
+    175: { kind: BETTER_SCAN, had: '3d7378b746c28818413b23c144d631e53584106d62caf8a7d4848fa44c1bb7c4', files: ['2026-12-04: Northern Cardinal, page', '2026-12-11: Northern Cardinal, rendition'] },
+    362: { kind: ANOTHER_PICTURE, had: '408ea109ecb02eea798db32dc68ea2238646f0d222d91e7b97d8ddbbad245114', files: ['2026-12-11: Bearded Reedling, page', '2026-12-11: Bearded Reedling, rendition'] },
+    334: { kind: ANOTHER_PICTURE, had: 'f964065d1ce5bb9a68153f9223752d883216595c7ebcca182688a0f2ba75e32c', files: ['2026-12-11: Regent Bowerbird, page', '2026-12-11: Regent Bowerbird, rendition'] },
+    658: { kind: ANOTHER_PICTURE, had: 'b30f59c5f8f62e96da530fa019d1529a93b0effb6dd98552df24583335e292d5', files: ['2026-12-04: Paradise Tanager, page', '2026-12-11: Paradise Tanager, rendition'] },
+    454: { kind: ANOTHER_PICTURE, had: '2021871a640557eacb2ef475f772e5c1a37213afd55e5cc7692dff25d06653b8', files: ['2026-12-11: Crimson-Bellied Tragopan, page', '2026-12-11: Crimson-Bellied Tragopan, rendition'] },
+}
+const HAD = 'the plate the card had'
+const BETTER = 'the better picture'
+
+// The lines of a records' file: under "plates" a plate a line, and under "replaced" a kept entry a field a line, with
+// the kept record as the text of its line.
+const linesOfRecords = text => {
+    const lines = { plates: {}, kept: {} }
+    let id
+    for (const line of text.split('\n')) {
+        const plate = /^ "(\d+)": (\{.*\}),?$/.exec(line)
+        if (plate) lines.plates[plate[1]] = plate[2]
+        const opens = /^ {2}"(\d+)": \{$/.exec(line)
+        if (opens) lines.kept[id = opens[1]] = {}
+        const field = /^ {3}"(\w+)": (.*?),?$/.exec(line)
+        if (field && id) lines.kept[id][field[1]] = field[1] === 'record' ? field[2] : JSON.parse(field[2])
+    }
+    return lines
+}
+const theRecords = linesOfRecords(readFileSync(join(root, 'scripts/plates/records.json'), 'utf8'))
+// What the first import's list holds of a plate.
+const firstImportLine = plate => ({
+    bird: plate.bird,
+    scientific: plate.scientific,
+    file: plate.scan.file,
+    page: plate.source.page,
+    original: plate.scan.original,
+    grade: plate.grade,
+    speciesCheck: plate.speciesCheck,
+    plateFaces: plate.plateFaces,
+    printedFaces: plate.printedFaces,
+    bytes: plate.picture.bytes,
+    sha256: plate.picture.sha256,
+})
+// Whether the plate the card had is the one in the pack, and its record, wherever it is. `typed` is TWO_PLATES and
+// `lines` the lines of the records' file (other ones where the rule is tried on a made-up card).
+const hadIsInThePack = (id, typed = TWO_PLATES, lines = theRecords) => sha256(lines.plates[id] ?? '') === typed[id].had
+const plateTheCardHad = (id, typed = TWO_PLATES, lines = theRecords) =>
+    JSON.parse(hadIsInThePack(id, typed, lines) ? lines.plates[id] : lines.kept[id]?.record ?? 'null')
+// What is wrong with the cards that have two plates.
+const twoPlatesProblems = (typed, lines) => [
+    ...Object.keys(lines.kept).filter(id => !(id in typed))
+        .map(id => `${id}: a plate is kept for the card under "replaced", and the card is not on the list of the cards with two plates (TWO_PLATES)`),
+    ...Object.entries(typed).flatMap(([id, { kind, had }]) => {
+        if (![BETTER_SCAN, ANOTHER_PICTURE].includes(kind)) return [`${id}: "${kind}" is no kind of a better picture`]
+        if (!(id in lines.plates)) return [`${id}: a card with two plates has no record under "plates"`]
+        if (!(id in lines.kept)) return [`${id}: a card with two plates has no plate kept under "replaced"`]
+        const inThePack = sha256(lines.plates[id]) === had, kept = sha256(lines.kept[id].record ?? '') === had
+        if (inThePack === kept) {
+            return [`${id}: ${inThePack ? 'both the card\'s line under "plates" and its kept record are' : 'neither the card\'s line under "plates" nor its kept record is'} `
+                + `the line the card had (SHA-256 ${had}): a value of a record was changed, or the two are one plate`]
+        }
+        const holds = inThePack ? BETTER : HAD
+        const was = firstImportLine(JSON.parse(inThePack ? lines.plates[id] : lines.kept[id].record))
+        const better = firstImportLine(JSON.parse(inThePack ? lines.kept[id].record : lines.plates[id]))
+        const differ = Object.keys(was).filter(field => !['bytes', 'sha256'].includes(field) && JSON.stringify(was[field]) !== JSON.stringify(better[field]))
+        return [
+            ...(lines.kept[id].holds === holds ? [] : [`${id}: the kept entry says that it holds ${lines.kept[id].holds}, and it holds ${holds}`]),
+            ...(better.bird === was.bird ? [] : [`${id}: the card's two plates are of two birds`]),
+            ...(better.sha256 !== was.sha256 ? [] : [`${id}: the better picture is the picture the card had`]),
+            ...(kind !== ANOTHER_PICTURE || better.file !== was.file ? [] : [`${id}: another picture, and it is of the file the card had (${was.file})`]),
+            ...(kind !== BETTER_SCAN || differ.length === 0 ? []
+                : [`${id}: a better scan of the same plate, and it differs from the plate the card had in more than its picture: ${differ.join(', ')}`]),
+        ]
+    }),
+]
+// The list as it was typed: the plates of the first import that have a record, each with the plate the survey picked or,
+// where a better picture took its place, with that plate kept.
+const FIRST_IMPORT_LIST = `3 6 7 8 9 10 11 12 13 14 15 17 18 21 22 23 24 25 26 27 28 29 30 31 33 34 35 36 40 41 42 43 44 45 46 47 48 49 50
 51 53 54 56 58 59 62 63 64 67 69 72 73 75 76 77 78 79 80 81 83 84 86 87 88 89 90 91 92 93 94 95 96 97 100 101 102 103
 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 120 121 122 123 128 129 130 131 132 133 134 136 137 141
 144 145 146 148 149 150 152 153 155 157 161 162 163 166 167 169 172 175 176 178 179 180 181 182 183 184 185 186 188
@@ -668,6 +759,16 @@ const FIRST_IMPORT = `3 6 7 8 9 10 11 12 13 14 15 17 18 21 22 23 24 25 26 27 28 
 563 565 566 570 572 573 574 577 579 580 581 585 586 591 593 594 595 597 601 614 624 648 663 675 692 703 2000 2002 2003
 2004 2006 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026 2027 2028
 2029 2030 2031 2033 2034 2035 2036 2037 2038 2039`.split(/\s+/)
+// The plates of the first import as the pack has them now: the typed list, less the cards whose plate is another picture
+// while that picture is in the pack.
+const FIRST_IMPORT = FIRST_IMPORT_LIST.filter(id => !(TWO_PLATES[id]?.kind === ANOTHER_PICTURE && !hadIsInThePack(id)))
+// The cards whose better picture is in the pack now. A typed list of plates further down that names such a card is
+// read without it while the better picture is in the pack: the plate that the list tells of is the kept one then.
+const BETTER_IN = Object.keys(TWO_PLATES).filter(id => !hadIsInThePack(id))
+const withThePlateItHad = id => !BETTER_IN.includes(id)
+// The typed list with the plate each card had from the first import: the record of the pack, or the plate the card had.
+const firstImportOf = (typed = TWO_PLATES, lines = theRecords) =>
+    FIRST_IMPORT_LIST.map(id => [id, id in typed ? plateTheCardHad(id, typed, lines) : JSON.parse(lines.plates[id] ?? 'null')])
 const FIRST_IMPORT_KEPT_SHA256 = '28f9ab77d9d78c616f026268ded8f439d349d0c2e716b8a3b184747f869d8c64'
 const FIRST_IMPORT_COUNTS = { plates: 396, good: 161, usable: 235, bytes: 12442152 }
 // The plates that left the list, each as the first import had it and with the plate it stood after, and the hash and
@@ -816,21 +917,12 @@ const leftTheFirstImportProblems = ({ id, kept: had }, pack) => {
 }
 
 test('the plates of the first import are the files and the pictures the first import had, in the pack or held back', () => {
-    assert.deepEqual(difference(FIRST_IMPORT, Object.keys(everything)), [], 'a plate of the first import has no record')
-    const first = FIRST_IMPORT.map(id => [id, everything[id]])
-    const kept = first.map(([id, plate]) => [id, {
-        bird: plate.bird,
-        scientific: plate.scientific,
-        file: plate.scan.file,
-        page: plate.source.page,
-        original: plate.scan.original,
-        grade: plate.grade,
-        speciesCheck: plate.speciesCheck,
-        plateFaces: plate.plateFaces,
-        printedFaces: plate.printedFaces,
-        bytes: plate.picture.bytes,
-        sha256: plate.picture.sha256,
-    }])
+    assert.deepEqual(difference(FIRST_IMPORT_LIST, Object.keys(everything)), [], 'a plate of the first import has no record')
+    // A card with two plates is in one of its two states, and in either the list is read with the plate the card had.
+    assert.deepEqual(twoPlatesProblems(TWO_PLATES, theRecords), [])
+    for (const id of FIRST_IMPORT_LIST.filter(id => !(id in TWO_PLATES))) assert.deepEqual(JSON.parse(theRecords.plates[id]), everything[id], id)
+    const first = firstImportOf()
+    const kept = first.map(([id, plate]) => [id, firstImportLine(plate)])
     assert.equal(sha256(onePerLine(kept)), FIRST_IMPORT_KEPT_SHA256, 'the file, the picture, the grade or the reading of a plate of the first import')
     assert.deepEqual([...new Set(first.map(([, plate]) => plate.source.name))], ['Wikimedia Commons'])
     assert.deepEqual({
@@ -841,11 +933,16 @@ test('the plates of the first import are the files and the pictures the first im
     }, FIRST_IMPORT_COUNTS)
     // For a file on Wikimedia Commons the file page is both the source's page and the scan's.
     for (const [id, plate] of first) assert.equal(plate.scan.page, plate.source.page, id)
+    // And so for the record that is in the pack, where that is a better picture.
+    for (const id of FIRST_IMPORT_LIST) {
+        assert.equal(everything[id].source.name, COMMONS, id)
+        assert.equal(everything[id].scan.page, everything[id].source.page, id)
+    }
 
     // The hash was renewed for the plates that left alone: with the former line of each back in its place, the list
     // is the first import's 403 again, hash and numbers. Another plate changed along with them would fail here.
     const left = LEFT_THE_FIRST_IMPORT
-    const pack = { firstImport: FIRST_IMPORT, records: everything, drop: decisions.drop, held, again, credits: manifest }
+    const pack = { firstImport: FIRST_IMPORT_LIST, records: everything, drop: decisions.drop, held, again, credits: manifest }
     assert.deepEqual(left.flatMap(plate => leftTheFirstImportProblems(plate, pack)), [],
         'a plate that left the list still has a record, or left the pack with no record and with its file named under "drop"')
     const before = kept.flatMap(line => [line, ...left.filter(plate => plate.after === line[0]).map(plate => [plate.id, plate.kept])])
@@ -861,6 +958,14 @@ test('the plates of the first import are the files and the pictures the first im
     for (const { id, kept: had } of left.filter(plate => plate.id in everything)) {
         assert.notEqual(everything[id].scan.file, had.file, id)
         assert.notEqual(everything[id].picture.sha256, had.sha256, id)
+    }
+    // A card whose plate is another picture is the same while that picture is in the pack: its record is of another file,
+    // and it is no card of the list the tests go by (twoPlatesProblems holds the two records to each other, above).
+    for (const id of FIRST_IMPORT_LIST.filter(id => TWO_PLATES[id]?.kind === ANOTHER_PICTURE && !hadIsInThePack(id))) {
+        const had = firstImportLine(plateTheCardHad(id))
+        assert.notEqual(everything[id].scan.file, had.file, id)
+        assert.notEqual(everything[id].picture.sha256, had.sha256, id)
+        assert.ok(!FIRST_IMPORT.includes(id), id)
     }
 
     // And the rule can fail. A made-up plate that left the list and the pack: no record, its file named in brackets
@@ -894,6 +999,62 @@ test('the plates of the first import are the files and the pictures the first im
         [`${FIRST_IMPORT[0]}: on the list of the first import and on the list of the plates that left it`])
     // and a plate that left for another print is held as before: with a record of its own it passes, whatever the other lists say
     assert.deepEqual(leftTheFirstImportProblems(madeUp, { ...pack, records: { ...everything, [madeUp.id]: everything[FIRST_IMPORT[0]] } }), [])
+
+    // And the place for a card with two plates can fail. Two made-up better pictures of a plate of the list, one of each
+    // kind: the same file with another picture, and another file. Each in both states: the better picture in the pack and
+    // the plate the card had kept, and the other way round.
+    const card = FIRST_IMPORT_LIST.find(id => !(id in TWO_PLATES) && !everything[id].edit)
+    const hadLine = theRecords.plates[card]
+    const had = JSON.parse(hadLine)
+    const line = plate => dump(plate)
+    assert.equal(line(had), hadLine, 'a line of the records is written as this test writes one')
+    const betterScan = line({ ...had, picture: { bytes: had.picture.bytes + 1, sha256: 'a made-up sum' } })
+    const anotherPicture = line({
+        ...had,
+        source: { ...had.source, page: `${had.source.page}_(another_print)` },
+        scan: { ...had.scan, file: 'Another made-up print.jpg', page: `${had.source.page}_(another_print)`, original: `${had.scan.original}?another` },
+        picture: { bytes: had.picture.bytes + 1, sha256: 'a made-up sum' },
+    })
+    const betterIn = better => ({ plates: { ...theRecords.plates, [card]: better }, kept: { ...theRecords.kept, [card]: { holds: HAD, record: hadLine } } })
+    const hadIn = better => ({ plates: theRecords.plates, kept: { ...theRecords.kept, [card]: { holds: BETTER, record: better } } })
+    const keptAs = (lines, entry) => ({ ...lines, kept: { ...lines.kept, [card]: entry } })
+    const hashOf = (typed, lines) => sha256(onePerLine(firstImportOf(typed, lines).map(([id, plate]) => [id, firstImportLine(plate)])))
+    for (const [kind, better] of [[BETTER_SCAN, betterScan], [ANOTHER_PICTURE, anotherPicture]]) {
+        const typed = { ...TWO_PLATES, [card]: { kind, had: sha256(hadLine) } }
+        for (const lines of [betterIn(better), hadIn(better)]) {
+            assert.deepEqual(twoPlatesProblems(typed, lines), [], kind)
+            assert.equal(hashOf(typed, lines), FIRST_IMPORT_KEPT_SHA256, `${kind}: with the plate the card had in its place the list is the first import's`)
+        }
+        assert.ok(!hadIsInThePack(card, typed, betterIn(better)) && hadIsInThePack(card, typed, hadIn(better)), kind)
+        // the better picture read in the place of the plate the card had is another list
+        assert.notEqual(sha256(onePerLine(FIRST_IMPORT_LIST.map(id => [id, firstImportLine(JSON.parse(betterIn(better).plates[id]))]))), FIRST_IMPORT_KEPT_SHA256, kind)
+        // a kept record whose line was changed in one value: neither line is the line the card had
+        const changed = hadLine.replace(`"grade": "${had.grade}"`, `"grade": "${had.grade === 'good' ? 'usable' : 'good'}"`)
+        assert.notEqual(changed, hadLine)
+        assert.deepEqual(twoPlatesProblems(typed, keptAs(betterIn(better), { holds: HAD, record: changed })),
+            [`${card}: neither the card's line under "plates" nor its kept record is the line the card had (SHA-256 ${sha256(hadLine)}): a value of a record was changed, or the two are one plate`])
+        // and with the changed line's own sum typed in its place the first import's hash is another
+        assert.notEqual(hashOf({ ...TWO_PLATES, [card]: { kind, had: sha256(changed) } }, keptAs(betterIn(better), { holds: HAD, record: changed })), FIRST_IMPORT_KEPT_SHA256)
+        // a kept entry that says the wrong plate
+        assert.deepEqual(twoPlatesProblems(typed, keptAs(betterIn(better), { holds: BETTER, record: hadLine })),
+            [`${card}: the kept entry says that it holds ${BETTER}, and it holds ${HAD}`])
+        assert.deepEqual(twoPlatesProblems(typed, keptAs(hadIn(better), { holds: HAD, record: better })),
+            [`${card}: the kept entry says that it holds ${HAD}, and it holds ${BETTER}`])
+        // the plate the card had on both sides, and a card without a kept plate
+        assert.match(twoPlatesProblems(typed, keptAs(theRecords, { holds: BETTER, record: hadLine })).join('\n'), /both the card's line under "plates" and its kept record are the line the card had/)
+        assert.deepEqual(twoPlatesProblems(typed, theRecords), [`${card}: a card with two plates has no plate kept under "replaced"`])
+        // a plate that is kept for a card that is not on the list
+        assert.deepEqual(twoPlatesProblems(TWO_PLATES, betterIn(better)),
+            [`${card}: a plate is kept for the card under "replaced", and the card is not on the list of the cards with two plates (TWO_PLATES)`])
+    }
+    // each kind is held to what it says: a better scan is the same file, another picture is another
+    assert.deepEqual(twoPlatesProblems({ ...TWO_PLATES, [card]: { kind: BETTER_SCAN, had: sha256(hadLine) } }, betterIn(anotherPicture)),
+        [`${card}: a better scan of the same plate, and it differs from the plate the card had in more than its picture: file, page, original`])
+    assert.deepEqual(twoPlatesProblems({ ...TWO_PLATES, [card]: { kind: ANOTHER_PICTURE, had: sha256(hadLine) } }, betterIn(betterScan)),
+        [`${card}: another picture, and it is of the file the card had (${had.scan.file})`])
+    assert.deepEqual(twoPlatesProblems({ ...TWO_PLATES, [card]: { kind: ANOTHER_PICTURE, had: sha256(hadLine) } }, betterIn(line({ ...JSON.parse(anotherPicture), picture: had.picture }))),
+        [`${card}: the better picture is the picture the card had`])
+    assert.deepEqual(twoPlatesProblems({ ...TWO_PLATES, [card]: { kind: 'a third kind', had: sha256(hadLine) } }, betterIn(betterScan)), [`${card}: "a third kind" is no kind of a better picture`])
 })
 
 // ---- The plates found by the bird's name ----------------------------------------------------------
@@ -1020,7 +1181,7 @@ const olderNameProblems = (id, plate, ofThePage, line, entries) => {
 // American Bittern's wider scan on 6 Dec): the test of the typed numbers holds the project notes to it.
 const CUT_ON_7_DECEMBER = ['173', '326', '413', '418', '443', '528', '546', '564', '599', '615', '634', '639', '642', '681', '690']
 // And those whose pictures were cut on 9 Dec 2026, the day their plates came into the pack.
-const CUT_ON_9_DECEMBER = ['323', '381', '405', '410', '419', '447', '452', '459', '515', '616', '630', '633', '638', '658', '689', '702']
+const CUT_ON_9_DECEMBER = ['323', '381', '405', '410', '419', '447', '452', '459', '515', '616', '630', '633', '638', '658', '689', '702'].filter(withThePlateItHad)
 // And the files whose pictures were cut on 10 Dec 2026 and whose rows name a fault that stays in the folder's README: they are held with the
 // files found by the bird's name, their file pages are of 9 Dec 2026, and the rows the fetch table has of them are held one by
 // one in the test of the typed numbers.
@@ -2016,6 +2177,40 @@ test('every plate has its two rows in the fetch table, and the table has no row 
     assert.ok(readOnALeaf > 0, 'no note of the pack reads a line on the picture of a leaf')
 })
 
+// Two sentences of the folder's README count the plates of the first import, and each is held here to the records and
+// to the table: what the cutter's check cuts again, and which of their files the table has as they were fetched on the
+// first day. A card whose plate gave way to another picture is no plate of the first import while that picture is in
+// the pack, and a better scan of the same plate has a rendition of a later day, so the numbers follow which of a card's
+// two plates is in the pack.
+const FIRST_DAY = '2026-12-04'
+const firstImportCounts = (rows, list) => ({
+    plates: list.length,
+    pages: rows.filter(row => list.includes(row.card_id) && row.what === 'page' && row.log_time_utc.startsWith(FIRST_DAY)).length,
+    renditions: rows.filter(row => list.includes(row.card_id) && row.what === 'rendition' && row.log_time_utc.startsWith(FIRST_DAY)).length,
+})
+const firstImportSaid = text => {
+    const notes = text.replace(/\s+/g, ' ')
+    const cut = notes.match(/compares the bytes: the (\d+) of the first import, every plate from a book and every plate found later/)
+    const fetched = notes.match(/Their renditions and file pages are in `fetched\.tsv` as they were fetched on 4 December 2026 \((\d+) file pages and (\d+) renditions, since/)
+    return { plates: cut ? Number(cut[1]) : null, pages: fetched ? Number(fetched[1]) : null, renditions: fetched ? Number(fetched[2]) : null }
+}
+test('the README counts the plates of the first import as the records and the fetch table do, where it says what the cutter cuts again and which of their files are of the first day', () => {
+    const counted = firstImportCounts(table, FIRST_IMPORT)
+    assert.deepEqual(firstImportSaid(readFileSync(join(root, 'scripts/plates/README.md'), 'utf8')), counted,
+        'scripts/plates/README.md: "the <n> of the first import" where it tells of cut-plate.py --check, and "(<n> file pages and <n> renditions" where it tells of the files that were fetched on 4 December 2026')
+    assert.ok(FIRST_IMPORT.every(id => everything[id]), 'a plate of the first import has no record under "plates"')
+    // The count follows the rows and the list: a rendition of a later day is one rendition fewer, and a card that is no
+    // plate of the first import any more is one fewer of each. And the reading reads what a sentence says.
+    const ofTheFirstDay = id => ['page', 'rendition'].every(what => table.some(row => row.card_id === id && row.what === what && row.log_time_utc.startsWith(FIRST_DAY)))
+    const one = FIRST_IMPORT.find(ofTheFirstDay)
+    assert.ok(one, 'no plate of the first import has both its rows of the first day')
+    const later = table.map(row => row.card_id === one && row.what === 'rendition' ? { ...row, log_time_utc: '2026-12-11T00:00:00Z' } : row)
+    assert.deepEqual(firstImportCounts(later, FIRST_IMPORT), { ...counted, renditions: counted.renditions - 1 })
+    assert.deepEqual(firstImportCounts(table, FIRST_IMPORT.filter(id => id !== one)), { plates: counted.plates - 1, pages: counted.pages - 1, renditions: counted.renditions - 1 })
+    assert.deepEqual(firstImportSaid('It compares the bytes: the 7 of the\nfirst import, every plate from a book and every plate found later.'), { plates: 7, pages: null, renditions: null })
+    assert.deepEqual(firstImportSaid('Their renditions and file pages are in `fetched.tsv` as they were\nfetched on 4 December 2026 (7 file pages and 5 renditions, since'), { plates: null, pages: 7, renditions: 5 })
+})
+
 test('a fetch table that breaks the rule is told apart', () => {
     const anyone = ids.find(id => !fromABook(everything[id]))
     const FROM_A_BOOK = ids.find(id => fromABook(everything[id]))
@@ -2445,6 +2640,129 @@ test('a plate that is held back has a record and a reason, and no picture, credi
     }
 })
 
+// ---- The cards with two plates: the plate that is kept, and the way back ---------------------------
+//
+// Where a better picture took the place of the plate a card had, the other plate of the card is kept whole (TWO_PLATES,
+// above): its record under "replaced" in the records' file, with its rows of the fetch table and the hand review's lines
+// that go with it, and its picture, its larger picture and its masks in scripts/plates/replaced/. One command,
+// scripts/plates/swap-plate.py <id>, exchanges the card's two plates, and run again it gives the tree back byte for byte.
+// Two tests hold that: the one below, that what is kept is whole and is no file of the site, and one further down, with
+// the tests that run the import, that the kept plate is one the import takes and that the command leads there and back.
+// The second is tried on a made-up better picture too, laid in a copy of the tree, so that it holds something while no
+// card has two plates, and so that what the two tests read is seen to fail.
+const KEPT_DIR = 'scripts/plates/replaced'
+const MASKS_DIR = 'scripts/plates/style/masks'
+const PACK_DIR = 'src/assets/cards/birds-plates'
+const SWAP = 'scripts/plates/swap-plate.py'
+// What the command reads and writes of a tree.
+const SWAP_FILES = ['scripts/plates/records.json', 'scripts/plates/fetched.tsv', 'scripts/plates/decisions.json', 'src/assets/data/plates.json',
+    'src/assets/data/plate-boxes.json', 'src/assets/data/extra-assets.json', 'src/app/page-plate/plate-frames.json']
+const SWAP_FOLDERS = [KEPT_DIR, MASKS_DIR, PACK_DIR]
+// The lists a visitor's browser is handed of the pack: none of them names a file that is kept.
+const PACK_LISTS = ['src/assets/data/extra-assets.json', 'src/assets/data/plates.json', `${PACK_DIR}/${SHARE_ALIKE_LIST}`]
+const filesUnder = (dir, under = '') => !existsSync(join(dir, under)) ? [] : readdirSync(join(dir, under), { withFileTypes: true })
+    .flatMap(entry => entry.isDirectory() ? filesUnder(dir, `${under}${entry.name}/`) : [`${under}${entry.name}`])
+// The files a record pins, by their names in the kept folder: the picture, the larger picture and the masks.
+const filesOfARecord = (id, plate) => ({
+    [`${id}.webp`]: fileOf(plate),
+    ...(plate.large ? { [`large/${id}.webp`]: { bytes: plate.large.bytes, sha256: plate.large.sha256 } } : {}),
+    ...Object.fromEntries(Object.values(plate.edit?.masks ?? {}).map(mask => [`masks/${mask.file}`, { sha256: mask.sha256 }])),
+})
+// The rows of a card's table of what follows an exchange (scripts/plates/replaced/<id>.follows.tsv).
+const followsOf = (at, id) => !existsSync(join(at, KEPT_DIR, `${id}.follows.tsv`)) ? []
+    : readFileSync(join(at, KEPT_DIR, `${id}.follows.tsv`), 'utf8').trimEnd().split('\n').slice(1).map(line => {
+        const [file, kind, what, better, had] = line.split('\t')
+        return { file, kind, what: JSON.parse(what), better: JSON.parse(better), had: JSON.parse(had) }
+    })
+// What is wrong with a kept entry's rows of the fetch table: the card's own rows among them are the rendition and the
+// page that the kept record names ("fetched"), each by its address and SHA-256, and no other row of the card. (The
+// plate of a book has its book's record in the page's place, a row without a card.) The command writes these rows into
+// the table when the plate comes back, so a row that is not the record's would give a tree that is not the one it was.
+const keptRowsProblems = (id, kept, rows) => {
+    const own = rows.map(row => (typeof row === 'string' ? row : row.row).split('\t')).filter(cells => cells[0] === id)
+    const named = ['rendition', 'page'].filter(what => !(what === 'page' && kept.source?.name === ARCHIVE))
+        .map(what => [what, kept.fetched?.[what]?.address, kept.fetched?.[what]?.sha256])
+    const is = (cells, [what, address, sum]) => cells.length === 6 && cells[1] === what && cells[2] === address && cells[5] === sum
+    return [
+        ...named.filter(pin => own.filter(cells => is(cells, pin)).length !== 1)
+            .map(([what]) => `${id}: no kept row is the ${what} that the kept record names, by its address and SHA-256`),
+        ...own.filter(cells => !named.some(pin => is(cells, pin)))
+            .map(cells => `${id}: a kept row of the card is none that the kept record names (${cells[1]} ${cells[2]}, SHA-256 ${cells[5]})`),
+    ]
+}
+// What is wrong with what a tree keeps of the cards with two plates. `at` is the tree: this repository, or a copy.
+const keptProblems = at => {
+    const lines = linesOfRecords(readFileSync(join(at, 'scripts/plates/records.json'), 'utf8'))
+    const pinned = new Set(['README.md'])
+    const inThePack = name => join(at, name.startsWith('masks/') ? join(MASKS_DIR, name.slice('masks/'.length)) : join(PACK_DIR, name))
+    return [
+        ...Object.entries(lines.kept).flatMap(([id, entry]) => {
+            const kept = JSON.parse(entry.record ?? 'null'), pack = JSON.parse(lines.plates[id] ?? 'null')
+            if (!kept || !pack) return [`${id}: the kept entry has no record, or the card has none under "plates"`]
+            const names = filesOfARecord(id, kept), packNames = filesOfARecord(id, pack)
+            Object.keys(names).forEach(name => pinned.add(name))
+            pinned.add(`${id}.follows.tsv`)
+            const ofTheCard = [`large/${id}.webp`, ...filesUnder(join(at, MASKS_DIR)).filter(name => name.startsWith(`${id}.`)).map(name => `masks/${name}`)]
+            return [
+                ...(JSON.stringify(Object.keys(entry.files ?? {}).sort()) === JSON.stringify(Object.keys(names).sort()) ? []
+                    : [`${id}: "files" of the kept entry does not name the files that the kept record pins`]),
+                ...Object.entries(names).flatMap(([name, pin]) => {
+                    if (!existsSync(join(at, KEPT_DIR, name))) return [`${KEPT_DIR}/${name}: the kept record of card ${id} pins the file, and it is not there`]
+                    const data = readFileSync(join(at, KEPT_DIR, name))
+                    const is = { bytes: data.length, sha256: sha256(data) }
+                    return (pin.bytes ?? is.bytes) === is.bytes && pin.sha256 === is.sha256 && JSON.stringify(entry.files?.[name]) === JSON.stringify(is) ? []
+                        : [`${KEPT_DIR}/${name}: not the file that the kept record of card ${id} pins: it has ${is.bytes} bytes and the SHA-256 ${is.sha256}`]
+                }),
+                // Of the card's larger picture and masks the pack holds what the plate in the pack pins, and nothing of the other plate.
+                ...ofTheCard.filter(name => existsSync(inThePack(name)) && !(name in packNames)).map(name => name.startsWith('large/')
+                    ? `${PACK_DIR}/${name}: a larger picture of card ${id} is in the pack, and the plate that is in the pack pins none`
+                    : `${MASKS_DIR}/${name.slice('masks/'.length)}: a mask of card ${id} that the plate in the pack does not pin`),
+                ...(typeof entry.why === 'string' && entry.why.trim().length > 20 ? [] : [`${id}: the kept entry does not say why the plate the card had gave way`]),
+                ...(/^\d{4}-\d{2}-\d{2}$/.test(entry.when ?? '') ? [] : [`${id}: the kept entry does not say on which day the plate the card had gave way`]),
+                ...(kept.bird === pack.bird ? [] : [`${id}: the kept record is of another bird than the card's`]),
+                ...((entry.rows ?? []).every(row => (typeof row === 'string' ? row : row.row).split('\t').length === 6
+                    && [id, '-'].includes((typeof row === 'string' ? row : row.row).split('\t')[0])) ? [] : [`${id}: a kept row is no row of the card`]),
+                ...keptRowsProblems(id, kept, entry.rows ?? []),
+            ]
+        }),
+        ...filesUnder(join(at, KEPT_DIR)).filter(name => !pinned.has(name)).map(name => `${KEPT_DIR}/${name}: a file that no kept record pins`),
+        ...PACK_LISTS.filter(name => existsSync(join(at, name)) && /replaced/.test(readFileSync(join(at, name), 'utf8')))
+            .map(name => `${name}: names a file of ${KEPT_DIR}, and no file that is kept is a file of the pack`),
+    ]
+}
+
+test('a plate that gave way to a better picture is kept whole, with its files, and no file of it is a file of the pack or of a build', () => {
+    assert.deepEqual(Object.keys(record), ['about', 'fields', 'survey', 'plates', 'replaced'])
+    assert.ok(record.replaced.about.includes(SWAP), 'the key says what it is and names the command')
+    assert.deepEqual(Object.keys(theRecords.kept).sort(numeric), Object.keys(record.replaced).filter(id => id !== 'about').sort(numeric),
+        'a kept entry is written a field a line')
+    for (const [id, entry] of Object.entries(theRecords.kept)) {
+        assert.deepEqual(Object.keys(entry), ['holds', 'why', 'when', 'record', 'rows', 'decisions', 'files'], id)
+        assert.deepEqual({ ...entry, record: JSON.parse(entry.record) }, record.replaced[id], id)
+    }
+    // (a) The kept files are the files the kept records pin, and the pack holds nothing of a kept plate.
+    assert.deepEqual(keptProblems(root), [])
+    assert.deepEqual(twoPlatesProblems(TWO_PLATES, theRecords), [])
+    // The kept plate of every card of the list is the other of its two, and its entry says which of the two it holds.
+    for (const id of Object.keys(TWO_PLATES)) assert.equal(theRecords.kept[id].holds, hadIsInThePack(id) ? BETTER : HAD, `${id}: the kept entry says which of the card's two plates it holds`)
+    // Each has its table of what follows an exchange, and the table names files of the repository.
+    for (const id of Object.keys(theRecords.kept)) {
+        const rows = followsOf(root, id)
+        assert.ok(rows.length > 0, `${KEPT_DIR}/${id}.follows.tsv: the card has no table of the typed places and counted sentences that follow an exchange`)
+        for (const row of rows) {
+            assert.ok(existsSync(join(root, row.file)), `${id}: ${row.file} is no file of the repository`)
+            assert.ok(['words', 'number'].includes(row.kind) && row.what.trim(), `${id}: ${row.file}`)
+        }
+    }
+    // (d) No build copies a file from outside src/, and the service worker's lists name the site's own folders.
+    const copied = JSON.stringify(Object.values(json('angular.json').projects).map(project => project.architect.build))
+    assert.doesNotMatch(copied, /scripts\/plates|plates\/replaced/)
+    const inputs = [...copied.matchAll(/"input":"([^"]*)"/g)].map(match => match[1])
+    assert.ok(inputs.length > 0 && inputs.every(input => input === 'src' || input.startsWith('src/')), `the build copies from ${inputs.join(', ')}`)
+    assert.doesNotMatch(readFileSync(join(root, 'ngsw-config.json'), 'utf8'), /scripts|replaced/)
+    assert.ok(!filesUnder(join(root, 'src')).some(name => /(^|\/)replaced\//.test(name)), 'no folder of src is a folder of kept plates')
+})
+
 // A page may name more people than the one who drew the plate: an engraver, a lithographer or the
 // book's author. Every name has to be accounted for, and the import holds a record to that by what
 // the record says of itself ("one", "linked", "review"). Where the record says the hand review
@@ -2839,6 +3157,275 @@ test('the import passes the committed record and pictures, and would write the c
     const check = spawnSync(python, [script, '--check'], { cwd: root, encoding: 'utf8' })
     assert.equal(check.status, 0, check.stderr)
     assert.match(check.stderr, new RegExp(`^${ids.length} plates pass: .*; ${Object.keys(held).length} held back$`, 'm'))
+})
+
+// ---- The cards with two plates: the command, there and back ----------------------------------------
+//
+// The second of the two tests of a card's two plates (the first stands beside the test of the plates that are held
+// back, with what both read of a tree): it runs the import and the command, so it stands here, with the tests that
+// run the import.
+// A copy of what the command reads and writes, in a folder of the test's own, with the files that the cards' tables of
+// what follows name.
+const copyOfTheTree = () => {
+    const folder = mkdtempSync(join(tmpdir(), 'two-plates-'))
+    const follow = Object.keys(theRecords.kept).flatMap(id => followsOf(root, id).map(row => row.file))
+    for (const name of new Set([...SWAP_FILES, ...follow])) {
+        mkdirSync(dirname(join(folder, name)), { recursive: true })
+        copyFileSync(join(root, name), join(folder, name))
+    }
+    for (const name of SWAP_FOLDERS) cpSync(join(root, name), join(folder, name), { recursive: true })
+    return folder
+}
+const sumsOf = folder => Object.fromEntries(filesUnder(folder).filter(name => !name.startsWith('lay/')).sort().map(name => [name, sha256(readFileSync(join(folder, name)))]))
+// A card's table of what follows an exchange is written for that card going back alone. So the command follows every
+// row of it for certain while every other card with two plates has its better picture in the pack, as the tree is
+// committed. With another card's plate put back, a sentence that both cards reword is one the command lists, with the
+// words to put there, or takes as it stands, and the tests of the counted sentences hold what is then written: there
+// the command is held to every file of the pack, there and back, and not to the files that the tables name.
+const theTableIsCurrent = id => Object.keys(TWO_PLATES).every(other => other === id || !hadIsInThePack(other))
+const namedByATable = new Set(Object.keys(theRecords.kept).flatMap(id => followsOf(root, id).map(row => row.file)))
+const ofThePackAlone = sums => Object.fromEntries(Object.entries(sums).filter(([name]) => !namedByATable.has(name)))
+const swap = (at, id, ...more) => spawnSync(python, ['-B', SWAP, id, '--root', at, ...more], { cwd: root, encoding: 'utf8' })
+
+test('the command changes a card to the plate that is kept and back, byte for byte, and the kept plate is one the import takes', needsPython, async () => {
+    const folder = copyOfTheTree()
+    const at = name => join(folder, name)
+    const lines = () => linesOfRecords(readFileSync(at('scripts/plates/records.json'), 'utf8'))
+    const table = () => readFileSync(at('scripts/plates/fetched.tsv'), 'utf8').split('\n')
+    const rowsOf = entry => entry.rows.map(row => typeof row === 'string' ? row : row.row)
+    const committed = sumsOf(folder)
+    // A card's table is written for that card going back alone. So the command says which other cards have the plate they
+    // had in the pack, where one has, and nothing of it where none has. Gives those cards.
+    const saysWhoElseIsBack = (out, id) => {
+        const state = lines(), others = Object.keys(state.kept).filter(other => other !== id && other in TWO_PLATES && hadIsInThePack(other, TWO_PLATES, state))
+        if (others.length) assert.ok(out.includes(`the plate the card had is in the pack for card(s) ${others.join(', ')} as well`), `${id}: the command does not say that the plate the card had is in the pack for card(s) ${others.join(', ')} as well\n${out}`)
+        else assert.doesNotMatch(out, /is in the pack for card\(s\)/, `${id}: the command says that another card's plate is put back, and none is`)
+        return others
+    }
+    let said = ''
+    // One exchange of a card, held to what was kept before it: the line, the rows, the files and the credit.
+    const exchanged = async (id, typed) => {
+        const before = lines(), kept = before.kept[id], record = JSON.parse(kept.record)
+        // (b) The kept plate is one the import takes by itself, and the import writes its picture and its credit.
+        const alone = await runImport({ [id]: record }, { pictures: at(KEPT_DIR), mode: [] })
+        assert.equal(alone.code, 0, `${id}: the import does not take the kept plate\n${alone.stderr}`)
+        assert.deepEqual(alone.written.pictures[`${id}.webp`], readFileSync(at(`${KEPT_DIR}/${id}.webp`)), id)
+        // (c) The command brings it in.
+        const there = swap(folder, id)
+        assert.equal(there.status, 0, `${id}: ${there.stderr}`)
+        said = there.stdout
+        assert.match(there.stdout, new RegExp(`card ${id} has ${kept.holds} in the pack now`))
+        if (theTableIsCurrent(id)) assert.doesNotMatch(there.stdout, /LEFT TO FOLLOW/, `${id}: a typed place or a counted sentence that the command could not follow`)
+        const after = lines()
+        assert.equal(after.plates[id], kept.record, `${id}: the card's line is the kept record, byte for byte`)
+        assert.equal(after.kept[id].record, before.plates[id], `${id}: the line the card had under "plates" is kept, byte for byte`)
+        assert.notEqual(after.kept[id].holds, kept.holds, id)
+        for (const row of rowsOf(kept)) assert.ok(table().includes(row), `${id}: a kept row is not in the fetch table: ${row}`)
+        for (const row of rowsOf(after.kept[id]).filter(row => !rowsOf(kept).includes(row))) assert.ok(!table().includes(row), `${id}: a row that left is in the fetch table: ${row}`)
+        for (const [name, pin] of Object.entries(kept.files)) {
+            const data = readFileSync(at(name.startsWith('masks/') ? `${MASKS_DIR}/${name.slice('masks/'.length)}` : `${PACK_DIR}/${name}`))
+            assert.deepEqual({ bytes: data.length, sha256: sha256(data) }, pin, `${id}: ${name} in the pack is the kept file`)
+        }
+        assert.deepEqual(JSON.parse(readFileSync(at('src/assets/data/plates.json'), 'utf8')).plates[id], alone.written.credits[id], `${id}: the credit`)
+        assert.deepEqual(keptProblems(folder), [], id)
+        assert.deepEqual(twoPlatesProblems(typed, after), [], id)
+        return after
+    }
+    try {
+        // Every card that has two plates: to the other of its two plates, whichever of them the tree has in the pack, and
+        // back to the files as they were. (e) With either plate in the pack the list of the first import is the first
+        // import's, and with the plate the card had in the pack a card of that list has the first import's line.
+        for (const id of Object.keys(theRecords.kept)) {
+            const before = lines()
+            const after = await exchanged(id, TWO_PLATES)
+            saysWhoElseIsBack(said, id)
+            assert.notEqual(hadIsInThePack(id, TWO_PLATES, after), hadIsInThePack(id, TWO_PLATES, before), `${id}: the other of the card's two plates is in the pack`)
+            for (const state of [before, after]) {
+                const inThePack = hadIsInThePack(id, TWO_PLATES, state) ? HAD : BETTER
+                const first = firstImportOf(TWO_PLATES, state).map(([card, plate]) => [card, firstImportLine(plate)])
+                assert.equal(sha256(onePerLine(first)), FIRST_IMPORT_KEPT_SHA256, `${id}: the list of the first import, with ${inThePack} in the pack`)
+                if (FIRST_IMPORT_LIST.includes(id) && inThePack === HAD) assert.deepEqual(first.find(([card]) => card === id)[1], firstImportLine(JSON.parse(state.plates[id])), id)
+            }
+            const back = swap(folder, id)
+            assert.equal(back.status, 0, `${id}: ${back.stderr}`)
+            saysWhoElseIsBack(back.stdout, id)
+            if (theTableIsCurrent(id)) assert.doesNotMatch(back.stdout, /LEFT TO FOLLOW/, id)
+            if (theTableIsCurrent(id)) assert.deepEqual(sumsOf(folder), committed, `${id}: run again, the command gives the files as they were, byte for byte`)
+            else assert.deepEqual(ofThePackAlone(sumsOf(folder)), ofThePackAlone(committed), `${id}: run again, the command gives the files of the pack as they were, byte for byte`)
+        }
+
+        // Two cards put back, one after the other: of the second the command says that the first card's plate is in the pack
+        // as well. Then both return, the second first. Where every better picture was in the pack at the start, every
+        // file is then as it was, byte for byte. Where the plate another card had is in the pack, the files of the pack
+        // are: a sentence that the cards reword together is one that no card's table has.
+        const [one, two] = Object.keys(theRecords.kept).filter(id => !hadIsInThePack(id))
+        if (two) {
+            for (const [id, withOne] of [[one, false], [two, true], [two, true], [one, false]]) {
+                const run = swap(folder, id)
+                assert.equal(run.status, 0, `${id}: ${run.stderr}`)
+                assert.equal(saysWhoElseIsBack(run.stdout, id).includes(one), withOne, `${id}: card ${one}`)
+            }
+            if (Object.keys(theRecords.kept).every(id => !hadIsInThePack(id))) assert.deepEqual(sumsOf(folder), committed, `${one} and ${two}: put back and brought in again, the second first, the files are as they were, byte for byte`)
+            else assert.deepEqual(ofThePackAlone(sumsOf(folder)), ofThePackAlone(committed), `${one} and ${two}: put back and brought in again, the second first, the files of the pack are as they were, byte for byte`)
+        }
+
+        // A made-up better picture, for a card that has one plate: the card's own record without its edit and its notes
+        // and with no larger picture, and for its picture that of another plate. The first card that is no card of the
+        // first import, is edited with a mask, has a larger picture and a line of the hand review under "species".
+        const card = Object.keys(plates).find(id => !FIRST_IMPORT_LIST.includes(id) && !(id in theRecords.kept) && plates[id].source.name === COMMONS
+            && Object.keys(plates[id].edit?.masks ?? {}).length > 0 && plates[id].large && id in decisions.species
+            && !decisions.scenes.plates.some(row => String(row.card) === id))
+        const donor = Object.keys(plates).find(id => id !== card && !plates[id].edit)
+        assert.ok(card && donor, 'no card to try a made-up better picture on')
+        const had = plates[card]
+        const owned = table().filter(row => row.startsWith(`${card}\t`))
+        const shared = new Set(table().filter(row => row.startsWith('-\t')).map(row => row.split('\t')[2]))
+        const address = `${had.fetched.rendition.address}?made-up`
+        const better = {
+            ...Object.fromEntries(Object.entries(had).filter(([field]) => !['edit', 'notes', 'large'].includes(field))),
+            read: Object.fromEntries(Object.entries(had.read).map(([field, quotes]) =>
+                [field, Array.isArray(quotes) ? quotes.filter(quote => !shared.has(quote?.in)) : quotes])),
+            picture: plates[donor].picture,
+            fetched: { ...had.fetched, rendition: { ...had.fetched.rendition, address } },
+        }
+        mkdirSync(at('lay'))
+        writeFileSync(at('lay/record.json'), JSON.stringify(better))
+        writeFileSync(at('lay/rows.tsv'), owned.map(row => row.replace(had.fetched.rendition.address, address)).join('\n') + '\n')
+        copyFileSync(join(packDir, `${donor}.webp`), at(`lay/${card}.webp`))
+        const laid = swap(folder, card, '--lay', at('lay'), '--why', 'A made-up better picture, for this test.', '--when', '2026-12-20')
+        assert.equal(laid.status, 0, laid.stderr)
+        assert.deepEqual(keptProblems(folder), [])
+        const typed = { ...TWO_PLATES, [card]: { kind: BETTER_SCAN, had: sha256(theRecords.plates[card]) } }
+        assert.deepEqual(twoPlatesProblems(typed, lines()), [])
+        assert.equal(lines().kept[card].holds, BETTER)
+        const start = sumsOf(folder)
+
+        // There: the made-up picture is in the pack, the plate the card had is kept with its masks and its larger picture,
+        // and the pack has no larger picture and no mask of the card, because the made-up record pins none.
+        const after = await exchanged(card, typed)
+        assert.deepEqual(JSON.parse(after.plates[card]), better)
+        assert.equal(after.kept[card].record, theRecords.plates[card], 'the kept record is the line of the repository, byte for byte')
+        assert.deepEqual(Object.keys(after.kept[card].files).sort(), Object.keys(filesOfARecord(card, had)).sort())
+        assert.ok(!existsSync(at(`${PACK_DIR}/large/${card}.webp`)) && existsSync(at(`${KEPT_DIR}/large/${card}.webp`)), 'the larger picture went with its plate')
+        assert.deepEqual(filesUnder(at(MASKS_DIR)).filter(name => name.startsWith(`${card}.`)), [], 'the masks went with their plate')
+        assert.ok(table().some(row => row.includes(address)) && !table().some(row => row.split('\t')[2] === had.fetched.rendition.address))
+        assert.equal(JSON.parse(readFileSync(at('scripts/plates/decisions.json'), 'utf8')).species[card], undefined, 'the hand review\'s line went with its record')
+        assert.deepEqual(after.kept[card].decisions.species.line, readFileSync(join(root, 'scripts/plates/decisions.json'), 'utf8').split('\n')
+            .find(line => line.startsWith(`    "${card}": `) && line.includes(decisions.species[card].why.slice(0, 40))).replace(/,$/, ''))
+        const credit = JSON.parse(readFileSync(at('src/assets/data/plates.json'), 'utf8')).plates[card]
+        assert.ok(credit.edited === undefined && credit.large === undefined && manifest[card].edited !== undefined, 'the credit is the made-up plate\'s')
+        const there = sumsOf(folder)
+
+        // Fault: the kept record's line changed in one value. Neither of the card's two lines is the line the card had.
+        const records = readFileSync(at('scripts/plates/records.json'), 'utf8')
+        const changed = records.replace(`   "record": ${after.kept[card].record}`, `   "record": ${after.kept[card].record.replace(`"ground": "${had.ground}"`, '"ground": "a ninth ground"')}`)
+        assert.notEqual(changed, records)
+        writeFileSync(at('scripts/plates/records.json'), changed)
+        assert.deepEqual(twoPlatesProblems(typed, lines()),
+            [`${card}: neither the card's line under "plates" nor its kept record is the line the card had (SHA-256 ${typed[card].had}): a value of a record was changed, or the two are one plate`])
+        // And a run that stops half-way leaves the tree as it found it, and says so: the import does not take that record.
+        const stopped = swap(folder, card)
+        assert.notEqual(stopped.status, 0)
+        assert.match(stopped.stderr, /import-plates\.py does not take the tree so[^]*every file was put back; the tree is as it was found\./)
+        assert.deepEqual(sumsOf(folder), { ...there, 'scripts/plates/records.json': sha256(changed) })
+        writeFileSync(at('scripts/plates/records.json'), records)
+
+        // And back: byte for byte the tree before the exchange.
+        const back = swap(folder, card)
+        assert.equal(back.status, 0, back.stderr)
+        assert.deepEqual(sumsOf(folder), start, 'run again, the command gives the files back byte for byte')
+
+        // Fault: a kept file one byte longer. The test names it, and the command writes nothing.
+        const keptPicture = at(`${KEPT_DIR}/${card}.webp`), whole = readFileSync(keptPicture)
+        appendFileSync(keptPicture, Buffer.from([0]))
+        assert.deepEqual(keptProblems(folder), [`${KEPT_DIR}/${card}.webp: not the file that the kept record of card ${card} pins: it has ${whole.length + 1} bytes and the SHA-256 ${sha256(readFileSync(keptPicture))}`])
+        const refused = swap(folder, card)
+        assert.notEqual(refused.status, 0)
+        assert.match(refused.stderr, /is not the file the record pins[^]*nothing was written; the tree is as it was found\./)
+        writeFileSync(keptPicture, whole)
+        assert.deepEqual(sumsOf(folder), start)
+
+        // Fault: a kept row of the fetch table that is not the kept record's, by one figure of its SHA-256 and by its
+        // address. The kept rows are what the command writes into the table when the plate comes in, so a wrong one would
+        // give a tree that is not the one it was: the test names the row, and the command and its check write nothing.
+        const recordsAtStart = readFileSync(at('scripts/plates/records.json'), 'utf8')
+        const keptRendition = rowsOf(lines().kept[card]).find(row => row.startsWith(`${card}\trendition\t`))
+        const cells = keptRendition.split('\t')
+        for (const [what, wrong] of [
+            ['its SHA-256', [...cells.slice(0, 5), cells[5].replace(/^./, first => first === '0' ? '1' : '0')].join('\t')],
+            ['its address', [...cells.slice(0, 2), `${cells[2]}-another`, ...cells.slice(3)].join('\t')],
+        ]) {
+            const planted = recordsAtStart.replace(JSON.stringify(keptRendition), JSON.stringify(wrong))
+            assert.notEqual(planted, recordsAtStart, what)
+            writeFileSync(at('scripts/plates/records.json'), planted)
+            assert.deepEqual(keptProblems(folder), [
+                `${card}: no kept row is the rendition that the kept record names, by its address and SHA-256`,
+                `${card}: a kept row of the card is none that the kept record names (rendition ${wrong.split('\t')[2]}, SHA-256 ${wrong.split('\t')[5]})`,
+            ], what)
+            for (const run of [swap(folder, card), swap(folder, card, '--check')]) {
+                assert.notEqual(run.status, 0, what)
+                assert.match(run.stderr, /no row of card \d+ is the rendition that its record names[^]*nothing was written; the tree is as it was found\./, what)
+            }
+            writeFileSync(at('scripts/plates/records.json'), recordsAtStart)
+        }
+        assert.deepEqual(sumsOf(folder), start)
+
+        // A machine without node: the boxes are made by node, so the command says so before it writes anything. And a
+        // node that is found and cannot be started, and a node that fails: every file is put back, and the command says so.
+        const pythonPath = python.includes('/') ? python : process.env.PATH.split(':').map(dir => join(dir, python)).find(file => existsSync(file))
+        const bin = mkdtempSync(join(tmpdir(), 'no-node-'))
+        try {
+            const swapWith = PATH => spawnSync(pythonPath, ['-B', SWAP, card, '--root', folder], { cwd: root, encoding: 'utf8', env: { ...process.env, PATH } })
+            const without = swapWith(bin)
+            assert.notEqual(without.status, 0)
+            assert.match(without.stderr, /node is not found[^]*nothing was written; the tree is as it was found\./)
+            assert.deepEqual(sumsOf(folder), start, 'without node nothing is written')
+            writeFileSync(join(bin, 'node'), '#!/nowhere/at-all\n', { mode: 0o755 })
+            const unstartable = swapWith(`${bin}:${process.env.PATH}`)
+            assert.notEqual(unstartable.status, 0)
+            assert.match(unstartable.stderr, /was stopped on the way[^]*every file was put back; the tree is as it was found\./)
+            assert.deepEqual(sumsOf(folder), start, 'a node that cannot be started leaves the tree as it was found')
+            writeFileSync(join(bin, 'node'), '#!/bin/sh\nexit 1\n', { mode: 0o755 })
+            const failing = swapWith(`${bin}:${process.env.PATH}`)
+            assert.notEqual(failing.status, 0)
+            assert.match(failing.stderr, /plate-boxes\.mjs failed[^]*every file was put back; the tree is as it was found\./)
+            assert.deepEqual(sumsOf(folder), start, 'a node that fails leaves the tree as it was found')
+        } finally {
+            rmSync(bin, { recursive: true, force: true })
+        }
+
+        // Fault: a file of the kept folder named in the pack's index.
+        const index = readFileSync(at('src/assets/data/extra-assets.json'), 'utf8')
+        writeFileSync(at('src/assets/data/extra-assets.json'), index.replace('"plates": {', `"plates": {\n    "replaced/${card}": true,`))
+        assert.deepEqual(keptProblems(folder), [`src/assets/data/extra-assets.json: names a file of ${KEPT_DIR}, and no file that is kept is a file of the pack`])
+        writeFileSync(at('src/assets/data/extra-assets.json'), index)
+
+        // Fault: a larger picture left in the pack that the state does not pin. With the made-up picture in the pack, the
+        // larger picture of the plate the card had is put back beside it: the test names it, and so does the import.
+        assert.equal(swap(folder, card).status, 0)
+        assert.deepEqual(sumsOf(folder), there)
+        copyFileSync(at(`${KEPT_DIR}/large/${card}.webp`), at(`${PACK_DIR}/large/${card}.webp`))
+        assert.deepEqual(keptProblems(folder), [`${PACK_DIR}/large/${card}.webp: a larger picture of card ${card} is in the pack, and the plate that is in the pack pins none`])
+        const leftBehind = swap(folder, card)
+        assert.notEqual(leftBehind.status, 0)
+        assert.match(leftBehind.stderr, /large\/\d+\.webp is a larger picture of card \d+ that the record on that side does not pin[^]*nothing was written/)
+        rmSync(at(`${PACK_DIR}/large/${card}.webp`))
+        // A mask left in the pack is named in the same way.
+        copyFileSync(at(`${KEPT_DIR}/masks/${Object.values(had.edit.masks)[0].file}`), at(`${MASKS_DIR}/${Object.values(had.edit.masks)[0].file}`))
+        assert.deepEqual(keptProblems(folder), [`${MASKS_DIR}/${Object.values(had.edit.masks)[0].file}: a mask of card ${card} that the plate in the pack does not pin`])
+        rmSync(at(`${MASKS_DIR}/${Object.values(had.edit.masks)[0].file}`))
+        assert.equal(swap(folder, card).status, 0)
+        assert.deepEqual(sumsOf(folder), start)
+
+        // A card without a kept plate, a card that is held back and a second plate laid for a card that keeps one are refused.
+        const none = swap(folder, donor)
+        assert.match(none.stderr, /has no kept plate under "replaced"[^]*nothing was written/)
+        assert.match(swap(folder, card, '--lay', at('lay'), '--why', 'A second plate, for this test.', '--when', '2026-12-20').stderr,
+            /holds files of card \d+ already|has a kept plate under "replaced" already/)
+        assert.deepEqual(sumsOf(folder), start)
+    } finally {
+        rmSync(folder, { recursive: true, force: true })
+    }
 })
 
 // "The import reads the records, the list of plates that are held back and the pictures, and nothing
@@ -17716,6 +18303,22 @@ const noRightsYearProblems = (id, plate) => {
         : [`${id}: the source states no rights, and the plate itself bears a later year (${later.join(', ')}) than the year of its ground, which the record of its scanned volume gives`]
 }
 
+// What the notes' sentence on the days of the fetch says of the better pictures that are in the pack: how many of their
+// files are of which day, a day a part, and how many are of the first day. `rows` are their rows of the fetch table.
+const betterPicturesClause = (rows, count) => {
+    if (count === 0) return ''
+    const counted = (n, one, many) => `${IN_WORDS[n]} ${n === 1 ? one : many}`
+    const days = [...new Set(rows.map(row => row.log_time_utc.slice(8, 10)))].filter(day => day !== '04').sort()
+    const parts = days.map(day => ['page', 'rendition']
+        .map(what => [rows.filter(row => row.what === what && row.log_time_utc.slice(8, 10) === day).length, what])
+        .filter(([n]) => n > 0)
+        .map(([n, what]) => `${what === 'page' ? counted(n, 'file page', 'file pages') : counted(n, 'rendition', 'renditions')} on ${Number(day)} December`)
+        .join(' and '))
+    const first = rows.filter(row => row.log_time_utc.slice(8, 10) === '04').length
+    return `; ${parts.join(', ')}, of the ${counted(count, 'better picture', 'better pictures')} that took the place of the ${count === 1 ? 'plate its card' : 'plates their cards'} had`
+        + (first ? `, whose other ${counted(first, 'file is', 'files are')} of 4 December` : '')
+}
+
 test('the numbers the READMEs and the project notes give for the pack are the records\' numbers', () => {
     const hummingbirds = Object.keys(plates).filter(id => Number(id) >= 2000).length
     const total = Object.keys(plates).length
@@ -17883,8 +18486,10 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     // The files that were found later by the bird's name, for birds that had no plate: every file of Wikimedia Commons
     // outside the first import but one, the wider scan of a plate that was in it (the American Bittern's), which is
     // held to the same rules and was cut a day later.
-    const forBirdsWithoutAPlate = foundByName.filter(id => id !== WIDER_SCAN)
-    assert.equal(forBirdsWithoutAPlate.length, foundByName.length - 1, 'the wider scan of a plate of the first import has no record of a file of Wikimedia Commons')
+    // A better picture that is in the pack was found for a bird that had a plate, as the wider scan was: it is none of these.
+    const forBirdsWithoutAPlate = foundByName.filter(id => id !== WIDER_SCAN && withThePlateItHad(id))
+    assert.equal(forBirdsWithoutAPlate.length, foundByName.length - 1 - foundByName.filter(id => BETTER_IN.includes(id)).length,
+        'the wider scan of a plate of the first import has no record of a file of Wikimedia Commons')
     // The pictures of the first nineteen of them were cut on 5 Dec 2026. The files that came after them, for plates
     // that enter the pack edited after the cut or are held back from the start, were cut on 7 Dec: no field of a
     // record holds the day of its cut, so those are named above, and a file that is added later is added to that list
@@ -17945,7 +18550,14 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     const cutOn5December = difference(forBirdsWithoutAPlate, [...CUT_ON_7_DECEMBER, ...CUT_ON_9_DECEMBER, ...CUT_ON_10_DECEMBER, ...CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT, ...EDITED_ON_11_AND_12_DECEMBER, ...CUT_ON_11_DECEMBER, ...CUT_ON_12_DECEMBER_FROM_CARD_465, ...CUT_ON_10_DECEMBER_CARDS_354_562_649, ...EDITED_ON_12_DECEMBER, ...CUT_ON_12_DECEMBER_CARD_37, ...CUT_ON_12_DECEMBER_FROM_CARD_60, ...CUT_ON_12_DECEMBER_CARDS_455, ...CUT_ON_12_DECEMBER_CARDS_610_677, ...CUT_ON_12_DECEMBER_CARDS_230_499, ...CUT_BY_12_DECEMBER_CARDS_39, ...CUT_ON_12_DECEMBER_CARDS_38, ...CUT_ON_12_DECEMBER_CARDS_250, ...CUT_ON_12_DECEMBER_CARDS_420_421_469, ...CUT_ON_12_DECEMBER_CARDS_403_407_414_427, ...CUT_ON_12_DECEMBER_CARDS_285_329_342, ...CAME_ON_13_DECEMBER, ...CUT_BY_12_DECEMBER_CARDS_208, ...CUT_BY_12_DECEMBER_CARDS_210, ...CUT_ON_12_DECEMBER_CARDS_222, ...CUT_ON_12_DECEMBER_CARDS_299_523, ...CUT_ON_12_DECEMBER_CARDS_406_674_655, ...CUT_BY_12_DECEMBER_CARDS_61, ...CUT_ON_12_DECEMBER_CARDS_372_433_628_637_640_643_661_676_686_705_2001_2007, ...CUT_BY_13_DECEMBER_CARDS_301_307_537, ...CUT_BY_14_DECEMBER_CARDS_699_697_408_458_460, ...CUT_BY_14_DECEMBER_CARDS_404, ...CUT_BY_14_DECEMBER_CARDS_2005, ...CUT_BY_14_DECEMBER_CARDS_647, ...CUT_BY_14_DECEMBER_CARDS_620, ...CUT_BY_14_DECEMBER_CARDS_481, ...CUT_BY_14_DECEMBER_CARDS_490, ...CUT_ON_15_DECEMBER_CARDS_445, ...CUT_BY_15_DECEMBER, ...CUT_ON_15_DECEMBER_CARDS_315, ...CUT_BY_12_DECEMBER_CARDS_629, ...MADE_BY_15_DECEMBER_CARD_356, ...MADE_ON_15_DECEMBER_CARD_409, ...CUT_BY_16_DECEMBER_CARDS_226, ...MADE_BY_17_DECEMBER_CARD_621, ...MADE_BY_17_DECEMBER_CARD_66, ...MADE_BY_12_DECEMBER_CARD_171, ...MADE_BY_12_DECEMBER_CARD_286, ...MADE_BY_17_DECEMBER_CARD_495, ...MADE_BY_17_DECEMBER_CARD_293, ...MADE_BY_15_DECEMBER_CARD_543, ...MADE_BY_18_DECEMBER_CARD_707, ...MADE_ON_12_DECEMBER_CARD_617, ...MADE_BY_12_DECEMBER_CARD_309])
     // The files of Wikimedia Commons, renditions and file pages, that the table has of another day than the first.
     const commonsFiles = table.filter(row => ['rendition', 'page'].includes(row.what) && /^https:\/\/(commons|upload)\.wikimedia\.org\//.test(row.address))
-    const fetchedLater = commonsFiles.filter(row => !MADE_BY_12_DECEMBER_CARD_309.includes(row.card_id) && !MADE_ON_12_DECEMBER_CARD_617.includes(row.card_id) && !MADE_BY_18_DECEMBER_CARD_707.includes(row.card_id) && !MADE_BY_15_DECEMBER_CARD_543.includes(row.card_id) && !MADE_BY_17_DECEMBER_CARD_293.includes(row.card_id) && !MADE_BY_17_DECEMBER_CARD_495.includes(row.card_id) && !MADE_BY_12_DECEMBER_CARD_286.includes(row.card_id) && !MADE_BY_12_DECEMBER_CARD_171.includes(row.card_id) && !MADE_BY_17_DECEMBER_CARD_66.includes(row.card_id) && !MADE_BY_17_DECEMBER_CARD_621.includes(row.card_id) && !CUT_BY_16_DECEMBER_CARDS_226.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_629.includes(row.card_id) && (!CUT_BY_15_DECEMBER.includes(row.card_id) && !CUT_ON_15_DECEMBER_CARDS_315.includes(row.card_id) && !MADE_BY_15_DECEMBER_CARD_356.includes(row.card_id) && !MADE_ON_15_DECEMBER_CARD_409.includes(row.card_id) && !CUT_ON_15_DECEMBER_CARDS_445.includes(row.card_id) && !CUT_BY_14_DECEMBER_CARDS_490.includes(row.card_id) && (!CUT_BY_14_DECEMBER_CARDS_481.includes(row.card_id) && !CUT_BY_14_DECEMBER_CARDS_620.includes(row.card_id) && !CUT_BY_14_DECEMBER_CARDS_647.includes(row.card_id) && !CUT_BY_14_DECEMBER_CARDS_2005.includes(row.card_id) && (!CUT_BY_14_DECEMBER_CARDS_404.includes(row.card_id) && (!CUT_BY_14_DECEMBER_CARDS_699_697_408_458_460.includes(row.card_id) && !CUT_BY_13_DECEMBER_CARDS_301_307_537.includes(row.card_id) && !CUT_ON_12_DECEMBER_CARDS_372_433_628_637_640_643_661_676_686_705_2001_2007.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_61.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_406_674_655.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_299_523.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_222.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_210.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_208.includes(row.card_id) && (!CAME_ON_13_DECEMBER.includes(row.card_id) && !CUT_ON_12_DECEMBER_CARDS_285_329_342.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_403_407_414_427.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_420_421_469.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_250.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_38.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_39.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_230_499.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_610_677.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_455.includes(row.card_id) && (!CUT_ON_12_DECEMBER_FROM_CARD_60.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARD_37.includes(row.card_id) && (!CUT_ON_10_DECEMBER_CARDS_354_562_649.includes(row.card_id) && (!CUT_ON_12_DECEMBER_FROM_CARD_465.includes(row.card_id) && (!CUT_ON_11_DECEMBER.includes(row.card_id) && (!CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.includes(row.card_id) && (!row.log_time_utc.startsWith('2026-12-04T')) && !EDITED_ON_11_AND_12_DECEMBER.includes(row.card_id)))) && !EDITED_ON_12_DECEMBER.includes(row.card_id)))))))))))))))))))))))))
+    // The files of the better pictures that are in the pack (TWO_PLATES, above) are held here, each row with its day, and are
+    // left out of the rows below: a better scan of the same plate has the file page the card's plate had and a rendition of a
+    // later day, and another picture has two rows of its own.
+    const fetchedForBetterPictures = commonsFiles.filter(row => BETTER_IN.includes(row.card_id))
+    assert.deepEqual(fetchedForBetterPictures.map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`).sort(),
+        BETTER_IN.flatMap(id => TWO_PLATES[id].files).sort(),
+        'the files of the better pictures that are in the pack: these are the rows the fetch table has of them, each with its day')
+    const fetchedLater = commonsFiles.filter(row => withThePlateItHad(row.card_id) && !MADE_BY_12_DECEMBER_CARD_309.includes(row.card_id) && !MADE_ON_12_DECEMBER_CARD_617.includes(row.card_id) && !MADE_BY_18_DECEMBER_CARD_707.includes(row.card_id) && !MADE_BY_15_DECEMBER_CARD_543.includes(row.card_id) && !MADE_BY_17_DECEMBER_CARD_293.includes(row.card_id) && !MADE_BY_17_DECEMBER_CARD_495.includes(row.card_id) && !MADE_BY_12_DECEMBER_CARD_286.includes(row.card_id) && !MADE_BY_12_DECEMBER_CARD_171.includes(row.card_id) && !MADE_BY_17_DECEMBER_CARD_66.includes(row.card_id) && !MADE_BY_17_DECEMBER_CARD_621.includes(row.card_id) && !CUT_BY_16_DECEMBER_CARDS_226.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_629.includes(row.card_id) && (!CUT_BY_15_DECEMBER.includes(row.card_id) && !CUT_ON_15_DECEMBER_CARDS_315.includes(row.card_id) && !MADE_BY_15_DECEMBER_CARD_356.includes(row.card_id) && !MADE_ON_15_DECEMBER_CARD_409.includes(row.card_id) && !CUT_ON_15_DECEMBER_CARDS_445.includes(row.card_id) && !CUT_BY_14_DECEMBER_CARDS_490.includes(row.card_id) && (!CUT_BY_14_DECEMBER_CARDS_481.includes(row.card_id) && !CUT_BY_14_DECEMBER_CARDS_620.includes(row.card_id) && !CUT_BY_14_DECEMBER_CARDS_647.includes(row.card_id) && !CUT_BY_14_DECEMBER_CARDS_2005.includes(row.card_id) && (!CUT_BY_14_DECEMBER_CARDS_404.includes(row.card_id) && (!CUT_BY_14_DECEMBER_CARDS_699_697_408_458_460.includes(row.card_id) && !CUT_BY_13_DECEMBER_CARDS_301_307_537.includes(row.card_id) && !CUT_ON_12_DECEMBER_CARDS_372_433_628_637_640_643_661_676_686_705_2001_2007.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_61.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_406_674_655.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_299_523.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_222.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_210.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_208.includes(row.card_id) && (!CAME_ON_13_DECEMBER.includes(row.card_id) && !CUT_ON_12_DECEMBER_CARDS_285_329_342.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_403_407_414_427.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_420_421_469.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_250.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_38.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_39.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_230_499.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_610_677.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_455.includes(row.card_id) && (!CUT_ON_12_DECEMBER_FROM_CARD_60.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARD_37.includes(row.card_id) && (!CUT_ON_10_DECEMBER_CARDS_354_562_649.includes(row.card_id) && (!CUT_ON_12_DECEMBER_FROM_CARD_465.includes(row.card_id) && (!CUT_ON_11_DECEMBER.includes(row.card_id) && (!CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.includes(row.card_id) && (!row.log_time_utc.startsWith('2026-12-04T')) && !EDITED_ON_11_AND_12_DECEMBER.includes(row.card_id)))) && !EDITED_ON_12_DECEMBER.includes(row.card_id)))))))))))))))))))))))))
     // The files of the plates whose pictures were cut by 16 Dec 2026 are held here, each row with its day, and are left out of the
     // rows above: their file pages are of 9 Dec 2026, and a rendition is of that day or of the day this list gives.
     const fetchedForCards226 = commonsFiles.filter(row => CUT_BY_16_DECEMBER_CARDS_226.includes(row.card_id))
@@ -18512,7 +19124,7 @@ test('the numbers the READMEs and the project notes give for the pack are the re
             + ', and those of the (\\w+) files? that follows? by 18 December'
             + ', and those of the (\\w+) files? that follows? on 12 December'
             + ', and those of the (\\w+) files? that follows? by 12 December\\)'),
-            [FIRST_IMPORT.length, cutOn5December.length, cutOn5December.length, CUT_ON_7_DECEMBER.length, CUT_ON_9_DECEMBER.length, CUT_ON_10_DECEMBER.length, CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.length, EDITED_ON_11_AND_12_DECEMBER.length, CUT_ON_11_DECEMBER.length, CUT_ON_12_DECEMBER_FROM_CARD_465.length, CUT_ON_10_DECEMBER_CARDS_354_562_649.length, EDITED_ON_12_DECEMBER.length, CUT_ON_12_DECEMBER_CARD_37.length, CUT_ON_12_DECEMBER_FROM_CARD_60.length, CUT_ON_12_DECEMBER_CARDS_455.length, CUT_ON_12_DECEMBER_CARDS_610_677.length, CUT_ON_12_DECEMBER_CARDS_230_499.length, CUT_BY_12_DECEMBER_CARDS_39.length, CUT_ON_12_DECEMBER_CARDS_38.length, CUT_ON_12_DECEMBER_CARDS_250.length, CUT_ON_12_DECEMBER_CARDS_420_421_469.length, CUT_ON_12_DECEMBER_CARDS_403_407_414_427.length, CUT_ON_12_DECEMBER_CARDS_285_329_342.length, CAME_ON_13_DECEMBER.length, CUT_BY_12_DECEMBER_CARDS_208.length, CUT_BY_12_DECEMBER_CARDS_210.length, CUT_ON_12_DECEMBER_CARDS_222.length, CUT_ON_12_DECEMBER_CARDS_299_523.length, CUT_ON_12_DECEMBER_CARDS_406_674_655.length, CUT_BY_12_DECEMBER_CARDS_61.length, CUT_ON_12_DECEMBER_CARDS_372_433_628_637_640_643_661_676_686_705_2001_2007.length, CUT_BY_13_DECEMBER_CARDS_301_307_537.length, CUT_BY_14_DECEMBER_CARDS_699_697_408_458_460.length, CUT_BY_14_DECEMBER_CARDS_404.length, CUT_BY_14_DECEMBER_CARDS_2005.length, CUT_BY_14_DECEMBER_CARDS_647.length, CUT_BY_14_DECEMBER_CARDS_620.length, CUT_BY_14_DECEMBER_CARDS_481.length, CUT_BY_14_DECEMBER_CARDS_490.length, CUT_ON_15_DECEMBER_CARDS_445.length, CUT_BY_15_DECEMBER.length, CUT_ON_15_DECEMBER_CARDS_315.length, CUT_BY_12_DECEMBER_CARDS_629.length, MADE_BY_15_DECEMBER_CARD_356.length, MADE_ON_15_DECEMBER_CARD_409.length, CUT_BY_16_DECEMBER_CARDS_226.length, MADE_BY_17_DECEMBER_CARD_621.length, MADE_BY_17_DECEMBER_CARD_66.length, MADE_BY_12_DECEMBER_CARD_171.length, MADE_BY_12_DECEMBER_CARD_286.length, MADE_BY_17_DECEMBER_CARD_495.length, MADE_BY_17_DECEMBER_CARD_293.length, MADE_BY_15_DECEMBER_CARD_543.length, MADE_BY_18_DECEMBER_CARD_707.length, MADE_ON_12_DECEMBER_CARD_617.length, MADE_BY_12_DECEMBER_CARD_309.length]],
+            [FIRST_IMPORT.filter(withThePlateItHad).length, cutOn5December.length, cutOn5December.length, CUT_ON_7_DECEMBER.length, CUT_ON_9_DECEMBER.length, CUT_ON_10_DECEMBER.length, CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.length, EDITED_ON_11_AND_12_DECEMBER.length, CUT_ON_11_DECEMBER.length, CUT_ON_12_DECEMBER_FROM_CARD_465.length, CUT_ON_10_DECEMBER_CARDS_354_562_649.length, EDITED_ON_12_DECEMBER.length, CUT_ON_12_DECEMBER_CARD_37.length, CUT_ON_12_DECEMBER_FROM_CARD_60.length, CUT_ON_12_DECEMBER_CARDS_455.length, CUT_ON_12_DECEMBER_CARDS_610_677.length, CUT_ON_12_DECEMBER_CARDS_230_499.length, CUT_BY_12_DECEMBER_CARDS_39.length, CUT_ON_12_DECEMBER_CARDS_38.length, CUT_ON_12_DECEMBER_CARDS_250.length, CUT_ON_12_DECEMBER_CARDS_420_421_469.length, CUT_ON_12_DECEMBER_CARDS_403_407_414_427.length, CUT_ON_12_DECEMBER_CARDS_285_329_342.length, CAME_ON_13_DECEMBER.length, CUT_BY_12_DECEMBER_CARDS_208.length, CUT_BY_12_DECEMBER_CARDS_210.length, CUT_ON_12_DECEMBER_CARDS_222.length, CUT_ON_12_DECEMBER_CARDS_299_523.length, CUT_ON_12_DECEMBER_CARDS_406_674_655.length, CUT_BY_12_DECEMBER_CARDS_61.length, CUT_ON_12_DECEMBER_CARDS_372_433_628_637_640_643_661_676_686_705_2001_2007.length, CUT_BY_13_DECEMBER_CARDS_301_307_537.length, CUT_BY_14_DECEMBER_CARDS_699_697_408_458_460.length, CUT_BY_14_DECEMBER_CARDS_404.length, CUT_BY_14_DECEMBER_CARDS_2005.length, CUT_BY_14_DECEMBER_CARDS_647.length, CUT_BY_14_DECEMBER_CARDS_620.length, CUT_BY_14_DECEMBER_CARDS_481.length, CUT_BY_14_DECEMBER_CARDS_490.length, CUT_ON_15_DECEMBER_CARDS_445.length, CUT_BY_15_DECEMBER.length, CUT_ON_15_DECEMBER_CARDS_315.length, CUT_BY_12_DECEMBER_CARDS_629.length, MADE_BY_15_DECEMBER_CARD_356.length, MADE_ON_15_DECEMBER_CARD_409.length, CUT_BY_16_DECEMBER_CARDS_226.length, MADE_BY_17_DECEMBER_CARD_621.length, MADE_BY_17_DECEMBER_CARD_66.length, MADE_BY_12_DECEMBER_CARD_171.length, MADE_BY_12_DECEMBER_CARD_286.length, MADE_BY_17_DECEMBER_CARD_495.length, MADE_BY_17_DECEMBER_CARD_293.length, MADE_BY_15_DECEMBER_CARD_543.length, MADE_BY_18_DECEMBER_CARD_707.length, MADE_ON_12_DECEMBER_CARD_617.length, MADE_BY_12_DECEMBER_CARD_309.length]],
         ['how many plates the review left out', /\((\d+) left out for good,/, [Object.keys(decisions.drop).length]],
         // A clause for each reason that holds a plate back today, in this order, and none for a reason that holds none:
         // the sentence is looked for with exactly those clauses, so one that lost its last plate, or one that is missing, fails.
@@ -18572,12 +19184,39 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         assert.ok(typed, `CLAUDE.md no longer has the sentence that says ${what}`)
         assert.deepEqual(typed.slice(1).map(number), counted, `CLAUDE.md, ${what}`)
     }
+    // The sentence on the days ends with the files of the better pictures that are in the pack, counted from their rows by
+    // their day, and with nothing of them while no better picture is in the pack. They stand after the clause of the file
+    // that came last before them, Major Mitchell's Cockatoo's (card 309), and the sentence is read from that clause on.
+    const afterTheLastDay = notes.match(/one file page on 11 December and one rendition on 9 December, of the one plate whose picture was made by 12 December([^()]*)\), each once \(/)
+    assert.ok(afterTheLastDay, 'CLAUDE.md no longer has the end of the sentence that says on which day the files of Wikimedia Commons were fetched')
+    assert.equal(afterTheLastDay[1], betterPicturesClause(fetchedForBetterPictures, BETTER_IN.length), 'CLAUDE.md, the files of the better pictures and their days')
+    {
+        // And the clause can fail, and is nothing without a better picture: made-up rows of one, two and three cards.
+        const row = (what, day) => ({ what, log_time_utc: `2026-12-${day}T10:00:00Z` })
+        assert.equal(betterPicturesClause([], 0), '')
+        assert.equal(betterPicturesClause([row('page', '04'), row('rendition', '11')], 1),
+            '; one rendition on 11 December, of the one better picture that took the place of the plate its card had, whose other one file is of 4 December')
+        assert.equal(betterPicturesClause([row('page', '04'), row('rendition', '11'), row('page', '11'), row('rendition', '11')], 2),
+            '; one file page on 11 December and two renditions on 11 December, of the two better pictures that took the place of the plates their cards had, whose other one file is of 4 December')
+        assert.equal(betterPicturesClause([row('page', '11'), row('rendition', '12'), row('page', '11'), row('rendition', '11'), row('page', '09'), row('rendition', '09')], 3),
+            '; one file page on 9 December and one rendition on 9 December, two file pages on 11 December and one rendition on 11 December, one rendition on 12 December, '
+            + 'of the three better pictures that took the place of the plates their cards had')
+    }
     // The files of 5 December, and which: every other rendition and file page of Wikimedia Commons is of 4 December.
     assert.ok(commonsFiles.length > 800, 'the table no longer has the files of Wikimedia Commons')
-    assert.deepEqual([...fetchedOn5, ...fetchedForThe9th].map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`).sort(),
-        ['2026-12-05: Amazon Kingfisher, rendition', '2026-12-05: American Bittern, page', '2026-12-05: American Bittern, rendition', '2026-12-05: Red Avadavat, rendition',
-            '2026-12-09: Brahminy Starling, page', '2026-12-09: Brazilian Merganser, page', '2026-12-09: Eurasian Coot, page', '2026-12-09: Great Eared Nightjar, page', '2026-12-09: Great Kiskadee, page', '2026-12-09: Greater Rhea, page', '2026-12-09: Inca Tern, page', '2026-12-09: Italian Sparrow, page', '2026-12-09: Large-Billed Crow, page', '2026-12-09: Olive-Backed Sunbird, page', '2026-12-09: Paradise Tanager, page', '2026-12-09: Pheasant Coucal, page', '2026-12-09: Red-Vented Bulbul, page', '2026-12-09: Sunbittern, page', '2026-12-09: Wattled Jacana, page', '2026-12-09: Zebra Dove, page'],
-        'CLAUDE.md names the files of Wikimedia Commons that were not fetched on 4 December: these are the ones the table has')
+    // The list as it was typed. A card whose better picture is in the pack has the rows of the plate it had under
+    // "replaced" (TWO_PLATES, above) and not in the table: the line this list has of such a plate is held to the rows
+    // that are kept for it, each with its day, and to the table again once that plate is back.
+    const NOT_OF_4_DECEMBER = ['2026-12-05: Amazon Kingfisher, rendition', '2026-12-05: American Bittern, page', '2026-12-05: American Bittern, rendition', '2026-12-05: Red Avadavat, rendition',
+            '2026-12-09: Brahminy Starling, page', '2026-12-09: Brazilian Merganser, page', '2026-12-09: Eurasian Coot, page', '2026-12-09: Great Eared Nightjar, page', '2026-12-09: Great Kiskadee, page', '2026-12-09: Greater Rhea, page', '2026-12-09: Inca Tern, page', '2026-12-09: Italian Sparrow, page', '2026-12-09: Large-Billed Crow, page', '2026-12-09: Olive-Backed Sunbird, page', '2026-12-09: Paradise Tanager, page', '2026-12-09: Pheasant Coucal, page', '2026-12-09: Red-Vented Bulbul, page', '2026-12-09: Sunbittern, page', '2026-12-09: Wattled Jacana, page', '2026-12-09: Zebra Dove, page']
+    const keptOfTheList = BETTER_IN.flatMap(id => theRecords.kept[id].rows.map(row => (typeof row === 'string' ? row : row.row).split('\t'))
+        .filter(([card, what]) => card === id && ['rendition', 'page'].includes(what))
+        .map(([, what, , time]) => `${time.slice(0, 10)}: ${plateTheCardHad(id).bird}, ${what}`))
+        .filter(line => NOT_OF_4_DECEMBER.includes(line))
+    assert.deepEqual([...[...fetchedOn5, ...fetchedForThe9th].map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`), ...keptOfTheList].sort(),
+        NOT_OF_4_DECEMBER,
+        'CLAUDE.md names the files of Wikimedia Commons that were not fetched on 4 December: these are the ones the table has, or the rows kept for a plate that gave way to a better picture')
+    assert.deepEqual(keptOfTheList.filter((line, at) => keptOfTheList.indexOf(line) !== at), [], 'a line of the list that two kept plates have')
     // "One plate of the pack has the first", and which: the notes name each plate whose source states no rights by its
     // card. Such a plate is allowed where its ground rests on a year that was read and quoted, never on one that somebody
     // typed: the year of the ground is quoted from the plate itself, or (answered on 13 December 2026) from a field of the
