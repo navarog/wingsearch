@@ -483,13 +483,23 @@ const editedWithOne = editedInThePack.filter(id => plates[id].large)
 // A larger picture of an edited plate comes into the pack only after a look at it (the folder's README says
 // what is looked at). A plate whose larger picture showed a fault has none, and gets one only by a change of
 // this list, which is to say with a new look.
-const EDITED_KEPT_OUT_BY_A_LOOK = [
+// The list is typed as the looks left it. A card of it whose plate gave way to a better picture has that plate kept
+// under "replaced" in the records (scripts/plates/swap-plate.py brings it back). While the better picture is in the
+// pack the look's plate is no plate of the pack, and the list that the tests below go by, and that the README's
+// sentence gives, is the typed list without that card: which of the two plates is in the pack is read from the
+// records, so the tests hold with the plate the card had back as well, and the kept plate is held to the look all
+// the while (it pins no larger picture, and none of it is kept).
+const EDITED_KEPT_OUT_BY_A_LOOK_LIST = [
     2, 4, 12, 14, 30, 32, 33, 34, 40, 47, 49, 64, 77, 79, 81, 83, 89, 92, 93, 96, 132, 136, 141, 144, 146, 148, 161,
     167, 172, 173, 179, 188, 192, 194, 199, 201, 203, 205, 206, 239, 242, 245, 248, 255, 271, 277, 282, 292, 308,
     313, 334, 337, 347, 348, 357, 359, 369, 371, 373, 380, 383, 393, 402, 413, 418, 422, 425, 426, 428, 432, 434,
     444, 453, 463, 466, 471, 473, 484, 487, 488, 497, 507, 539, 546, 551, 553, 564, 567, 580, 582, 592, 599, 615,
     618, 629, 634, 642, 667, 675, 681, 2010, 2015, 2032, 2036,
 ]
+const keptPlates = Object.fromEntries(Object.entries(json('scripts/plates/records.json').replaced ?? {}).filter(([id]) => id !== 'about'))
+const gaveWay = (id, kept = keptPlates) => kept[id]?.holds === 'the plate the card had'
+const ofThePack = (list, kept = keptPlates) => list.filter(id => !gaveWay(id, kept))
+const EDITED_KEPT_OUT_BY_A_LOOK = ofThePack(EDITED_KEPT_OUT_BY_A_LOOK_LIST)
 
 test('the larger picture of a plate that was edited after the cut is pinned like any other, comes from the scan alone, and the credit says it is there', () => {
     assert.ok(editedInThePack.length > 0, 'no plate of the pack was edited after the cut')
@@ -513,9 +523,21 @@ test('the larger picture of a plate that was edited after the cut is pinned like
 })
 
 test('no edited plate has a larger picture that a look kept out, and the README names the same plates', () => {
-    assert.equal(new Set(EDITED_KEPT_OUT_BY_A_LOOK).size, EDITED_KEPT_OUT_BY_A_LOOK.length, 'a plate is in the list twice')
+    assert.equal(new Set(EDITED_KEPT_OUT_BY_A_LOOK_LIST).size, EDITED_KEPT_OUT_BY_A_LOOK_LIST.length, 'a plate is in the list twice')
     for (const id of EDITED_KEPT_OUT_BY_A_LOOK)
         assert.ok(everything[id]?.edit, `${id} is no edited plate`)
+    // A plate of the list that gave way to a better picture is kept, and the look holds for it there: the kept record
+    // is the edited plate, it pins no larger picture, and no larger picture of it lies in the kept folder.
+    for (const id of EDITED_KEPT_OUT_BY_A_LOOK_LIST.filter(id => gaveWay(id))) {
+        assert.ok(keptPlates[id].record.edit, `${id}: the plate that is kept for the card is no edited plate`)
+        assert.equal(keptPlates[id].record.large, undefined, `${id}: the kept plate pins a larger picture, and a look kept its larger picture out`)
+        assert.ok(!existsSync(join(root, 'scripts/plates/replaced/large', `${id}.webp`)), `${id}: a larger picture of the kept plate, which a look kept out`)
+    }
+    // And the reading goes both ways, on made-up cards: a card whose plate gave way leaves the list, and it is in the
+    // list again once the plate it had is back, which the records then say.
+    assert.deepEqual(ofThePack([1, 2, 3], { 2: { holds: 'the plate the card had' } }), [1, 3])
+    assert.deepEqual(ofThePack([1, 2, 3], { 2: { holds: 'the better picture' } }), [1, 2, 3])
+    assert.deepEqual(ofThePack([1, 2, 3], {}), [1, 2, 3])
     assert.deepEqual(editedWithOne.filter(id => EDITED_KEPT_OUT_BY_A_LOOK.includes(Number(id))), [], 'larger pictures of edited plates that a look kept out')
     const notes = read('scripts/plates/README.md').replace(/\s+/g, ' ')
     const listed = cards => cards.length > 1 ? `${cards.slice(0, -1).join(', ')} and ${cards.at(-1)}` : `${cards[0]}`
@@ -523,6 +545,13 @@ test('no edited plate has a larger picture that a look kept out, and the README 
         ? `the look kept ${EDITED_KEPT_OUT_BY_A_LOOK.length} out (card${EDITED_KEPT_OUT_BY_A_LOOK.length > 1 ? 's' : ''} ${listed(EDITED_KEPT_OUT_BY_A_LOOK)})`
         : 'the look kept none out'
     assert.ok(notes.includes(sentence), `the README does not say: ${sentence}`)
+    // What the README then says of some of those plates, it says of that many: "Five of the <n> (cards …) were not looked
+    // at at that size", "One of the <n> (card …) is on that list" and "Three of the <n> passed both looks" each count the
+    // list as the sentence before them does.
+    const ofThem = [...notes.matchAll(/\b(?:One|Two|Three|Four|Five|Six|Seven|Eight|Nine|Ten) of the (\d+) (?:\(cards? [\d, and]+\) )?(?:were not looked at at that size|is on that list|passed both looks)/g)]
+    assert.equal(ofThem.length, 3, 'the README says of some of the plates that a look kept out how many they are of, in three sentences')
+    for (const said of ofThem)
+        assert.equal(Number(said[1]), EDITED_KEPT_OUT_BY_A_LOOK.length, `the README: "${said[0]}", and the look kept ${EDITED_KEPT_OUT_BY_A_LOOK.length} out`)
 })
 
 // An edited plate without a larger picture is of one of two kinds: a look kept its larger picture out, and
