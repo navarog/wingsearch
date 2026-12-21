@@ -33,6 +33,8 @@ const SIZES: Size[] = [DESK, { width: 1080, height: 800 }, { width: 1079, height
 /** The class of the root element at which every rule of the bar begins, and the two numbers beside it (src/app/bar-room.ts). */
 const SITE_BARS = 'site-bars'
 const ROOM = { auto: '--bar-room-auto', thin: '--bar-room-thin' }
+/** The class of the element that holds the two boxes the app reads a bar's room from (src/app/bar-room.ts). */
+const BAR_BOXES = 'bar-boxes'
 
 interface Scroller {
   /** The element, as a visitor names it. */
@@ -629,6 +631,49 @@ test.describe('with a finger in a wide window', () => {
       expect((await drawn(page, target, thumb)).thumb, `${scroller.name} draws nothing in the thumb's colour`).toBeNull()
       await keepsTheBrowsersBar(page, scroller)
     }
+  })
+})
+
+// The app reads the room of the browser's bars again at every resize of the window, and a window is
+// resized often: by hand with a mouse, and on a phone whenever the browser's own bar comes or goes.
+// It reads two boxes that stay in the page, in a host nobody sees (src/app/bar-room.ts). A box that
+// was put into the page and taken out again at each reading sent the browser through the whole
+// page's styles: some milliseconds a resize on a phone, for a bar that a finger never gets.
+test.describe('at a resize of the window, with a mouse and with a finger', () => {
+  test('the app puts nothing into the page and takes nothing out, and the boxes it reads take no room and show nothing', async ({ page }) => {
+    await page.goto('./')
+    await expect(tiles(page).first()).toBeVisible()
+    const frames = () => page.evaluate(() => new Promise<void>(done => requestAnimationFrame(() => requestAnimationFrame(() => done()))))
+
+    const host = await page.evaluate(name => {
+      const hosts = Array.from(document.querySelectorAll<HTMLElement>(`.${name}`))
+      const [host] = hosts
+      const rect = host?.getBoundingClientRect()
+      // From here on: every element that comes into the page beside the app or leaves it, and whatever changes among the boxes.
+      const seen = { changes: 0 }
+      const watch = new MutationObserver(records => { seen.changes += records.length })
+      watch.observe(document.body, { childList: true })
+      if (host?.shadowRoot) watch.observe(host.shadowRoot, { childList: true, subtree: true, attributes: true })
+      Object.assign(window, { barBoxesSeen: seen })
+      return {
+        hosts: hosts.length, inTheBody: host?.parentElement === document.body, holds: host?.children.length, boxes: host?.shadowRoot?.children.length,
+        size: rect && [rect.width, rect.height], visibility: host && getComputedStyle(host).visibility, hidden: host?.getAttribute('aria-hidden'),
+      }
+    }, BAR_BOXES)
+    expect(host, 'one host, which takes no room, shows nothing and is kept from a screen reader, with the two boxes where no walk over the page meets them')
+      .toEqual({ hosts: 1, inTheBody: true, holds: 0, boxes: 2, size: [0, 0], visibility: 'hidden', hidden: 'true' })
+
+    // The window made smaller and as large as it was again, and five more resizes told to the page.
+    const size = page.viewportSize()
+    await page.setViewportSize({ width: size.width - 40, height: size.height - 60 })
+    await frames()
+    await page.setViewportSize(size)
+    await frames()
+    await page.evaluate(() => { for (let i = 0; i < 5; i++) window.dispatchEvent(new Event('resize')) })
+    await frames()
+
+    expect(await page.evaluate(() => (window as unknown as { barBoxesSeen: { changes: number } }).barBoxesSeen.changes),
+      'what came into the page beside the app, left it or changed among the boxes').toBe(0)
   })
 })
 
