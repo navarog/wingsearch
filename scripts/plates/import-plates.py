@@ -11624,9 +11624,17 @@ def english_name_lettered_problems(record, note, kinds):
                      f'is quoted, and no sentence that says that the other Latin name is the card\'s bird, which bird it means or how old '
                      f'it is, is typed into a note')
     return found
-# A year as a title page prints one in Roman figures: capitals that begin as a year from 1500 on begins (MD, MCM or
-# MM), three letters or more, read with the points that an old print sets between its parts left out.
-A_ROMAN_YEAR = re.compile(r'\b(?=[MDCLXVI]{3,}\b)M(?:D|CM|M)[CLXVI]*\b')
+# A year as a title page prints one in Roman figures: Roman letters, capitals or small, that begin as a year from 1500
+# on begins (MD, MCM or MM), three letters or more: MD or MM and one or more of C, L, X, V and I, or MCM and none or
+# more of them. Between two of its letters may stand what a print sets between the parts of such a year
+# (BETWEEN_ROMAN_PARTS): a point, with or without white space round it, or white space alone, and nothing else. And a
+# year in figures is read broken in its middle too (A_BROKEN_YEAR): four figures that begin 15 to 20, as
+# A_QUOTED_YEAR reads them, with one space between the second and the third. Each is read on the side of refusing
+# (decided on 20 December 2026): a reading that one of them takes for a year and that holds none is worded again.
+BETWEEN_ROMAN_PARTS = r'(?:\s*\.\s*|\s+)?'
+A_ROMAN_YEAR = re.compile(r'\bM(?:{between}[DM](?:{between}[CLXVI])+|{between}C{between}M(?:{between}[CLXVI])*)\b'.format(between=BETWEEN_ROMAN_PARTS),
+                          re.IGNORECASE)
+A_BROKEN_YEAR = re.compile(r'(?<!\d)(?:1[5-9]|20) \d\d(?!\d)')
 # The words in which a reading of a title page says that it prints no year: that no year, or no figure, stands in the
 # print.
 NO_YEAR_IN_PRINT = re.compile(r'\bno (?:year|figure)\b|\b(?:years?|figures?)\b[^.]{0,40}\b(?:none|not printed)\b', re.IGNORECASE)
@@ -11639,10 +11647,15 @@ def doubted_year(words, year):
 
 
 def holds_a_year(words):
-    """Whether words hold a year: four figures that begin 15 to 20 (A_QUOTED_YEAR), or a Roman number in capitals that
-    begins as such a year begins (A_ROMAN_YEAR)."""
+    """Whether words hold a year, as the refusal of a reading reads one: four figures that begin 15 to 20
+    (A_QUOTED_YEAR), the same with one space between the second and the third (A_BROKEN_YEAR), or a Roman number, in
+    capitals or in small letters, that begins as such a year begins (A_ROMAN_YEAR), with or without a point or white
+    space between two of its letters (BETWEEN_ROMAN_PARTS).
+
+    It reads a year, and not what a reading says of one: a year in words, and words that say that a year stands in
+    the print without spelling it, are not seen."""
     words = text(words)
-    return A_QUOTED_YEAR.search(words) is not None or A_ROMAN_YEAR.search(re.sub(r'(?<=[MDCLXVI])\.\s?(?=[MDCLXVI])', '', words)) is not None
+    return A_QUOTED_YEAR.search(words) is not None or A_BROKEN_YEAR.search(words) is not None or A_ROMAN_YEAR.search(words) is not None
 
 
 def doubted_words(note):

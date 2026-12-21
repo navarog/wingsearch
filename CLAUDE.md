@@ -4853,6 +4853,10 @@ with three,
 with none or with an empty one,
 with a reading that holds a year in figures or in Roman figures,
 with points between their parts too,
+with a Roman year in small letters,
+with white space or a point and white space between its letters,
+or with a year in figures broken by one space,
+each in the first reading and in the second,
 with a reading that does not say that no year stands in the print,
 beside each of the six other notes on a year,
 with a date that says that the year is not known,
@@ -4860,6 +4864,17 @@ twice in a record,
 and with a year,
 a sentence on the volume or the volume typed into it;
 and it holds the kind for a year that the page gives with the day and the hour of the file's own data to refusing this note beside its own.
+It holds what is no year to being taken in either reading:
+a volume's number in Roman figures,
+after the word for a volume and alone,
+in capitals and in small letters,
+a measure in millimetres and two line numbers side by side.
+And it pins what the refusal does not see,
+each as it is:
+a year in words,
+words that say that a year stands in the print without spelling it,
+two readings in the same words,
+and the record of another item than the volume which the plate's page names.
 It holds a record that quotes the year of its credit from the name of a category of its page alone to a note on a year (see "The historical plates"),
 over the pack's records and on records of its own,
 and runs the import on such a record of the pack:
@@ -25374,14 +25389,43 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   with words of the page's date field that do not hold the record's year or give it with no mark of doubt,
   with words of the library's record that do not hold the record's year or give it with a mark of doubt,
   with fewer or more than two readings,
-  with a reading that holds a year,
-  in figures or as a Roman number,
+  with a reading that holds a year (`holds_a_year()`),
   with a reading that does not say that no year,
   or no figure,
   stands in the print,
   beside another note on a year,
   and with anything else typed into it.
   The kind is itself a note on a year, so each kind that refuses a note on a year beside its own refuses this one.
+  **What the refusal of a reading that holds a year reads is wider on three sides, and four things that it does not see are named** (decided on 20 December 2026).
+  It reads four figures that begin 15 to 20, also with one space between the second figure and the third.
+  And it reads a Roman number,
+  in capitals or in small letters,
+  that begins as such a year begins:
+  MD or MM and one or more of the letters C,
+  L,
+  X,
+  V and I,
+  or MCM and none or more of them,
+  with or without a point (with or without white space round it) or white space between two of its letters,
+  and nothing else there.
+  Until then it read the Roman number in capitals alone, with a point and at most one white space between two of its letters, and the four figures unbroken.
+  Each is read on the side of refusing: a reading that the pattern takes for a year and that holds none is worded again.
+  A Roman numeral that does not begin so, a volume's number for one, is no year.
+  A year in words is not read: a title page can print one in any language.
+  A reading that says in its own words that a year stands in the print,
+  without spelling it,
+  is not refused for that:
+  the refusal reads a year,
+  and not what a reading says of one,
+  and the words in which a reading says that no year is printed are held as before (`NO_YEAR_IN_PRINT`).
+  Two readings in the same words are taken:
+  two readers who copy the same lines of a title page write the same words,
+  so the import cannot tell two readings from one that was written twice,
+  and that each was made apart rests on the papers of the change that made them.
+  No code ties the item whose record the note quotes to the volume which the plate's page names:
+  the note's sentence says "the volume that this plate's page names",
+  and what ties the two is told in the papers of the change that brought the card.
+  The Great Potoo's record (card 631) was not touched, and the import says of it, and of every other record, what it said before.
   **The picture of the title page is no row of the fetch table,
   and the pack does not have its file**:
   that the title page prints no year rests on the two readings,

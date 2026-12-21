@@ -14827,7 +14827,13 @@ test('a note says that the figure bears no signature and that the credit names t
 // question mark after it, square brackets round it, or both), and from the library's record of the volume that this
 // page names, which gives it plain. The ground of such a record rests on that year. The note quotes those two
 // entries, letter for letter, and has what each of two readers made of the title page of the volume: each says that
-// no year, or no figure, stands in the print, and neither holds a year. The credit is given the page's words for the
+// no year, or no figure, stands in the print, and neither holds a year. What is read as a year there (decided on 20
+// December 2026 for the wider forms): four figures that begin 15 to 20, also with one space between the second and the
+// third; and a Roman number, in capitals or in small letters, that begins as such a year begins, with or without a
+// point or white space between two of its letters. The refusal reads a year and not what a reading says of one: a year in
+// words, words that say that a year stands in the print without spelling it, two readings in the same words, and the
+// record of another item than the volume which the plate's page names are not seen, and the test pins each as it is.
+// The credit is given the page's words for the
 // year. And the import asks for the note: such a record is refused without it, but where its plate is held back; what
 // the page's date field says is read under "read.date" and under "pageSays.date". That
 // the quoted words stand on the fetched pages is held by check-fetched.py. Shown on a file of the pack, changed.
@@ -14888,6 +14894,33 @@ test('a note says that the year is the library\'s record\'s, that the title page
         })
     }
     const both = (given, plate, at, words) => { given.quotes[at].words = words; plate.read.date[at].words = words; if (at === 0) plate.pageSays.date = words }
+    // A year as the wider reading takes one, each with the words a reading says it in.
+    const widerYears = [
+        ['a Roman year in small letters', 'The foot of the leaf prints mdccclxxv.'],
+        ['a Roman year with spaces between its parts', 'The foot of the leaf prints M DCCC LXXV.'],
+        ['a Roman year in small letters with spaces between its parts', 'The foot of the leaf prints m dccc lxxv.'],
+        ['a Roman year with a point and two spaces between its parts', 'The foot of the leaf prints M.  DCCC.  LXXV.'],
+        ['a Roman year with a space, a point and a space between its parts', 'The foot of the leaf prints M . DCCC . LXXV .'],
+        ['a year in figures broken by one space', 'The foot of the leaf prints 18 75.'],
+    ]
+    // What is no year is taken, in either reading, as it was before the wider reading: a Roman numeral that is a
+    // volume's number, after the word for a volume and alone, in capitals and in small letters, a measure in
+    // millimetres, and two line numbers side by side.
+    const noYear = await Promise.all(['Line 11 reads VOL. II.', 'The volume\'s number, XII, stands alone in line 11.', 'Line 11 reads vol. ii., and the leaf is 260 mm high.',
+        'Lines 9 10 and 11 are in capitals.']
+        .flatMap(words => [0, 1].map(which => onAFile(given => { given.readings[which] += ` ${words}` }))))
+    noYear.forEach(run => assert.equal(run.code, 0, run.stderr))
+    // What the refusal does not see, pinned as it is (the guide names each, with why no test could hold it without
+    // guessing): a year in words; words that say that a year stands in the print without spelling it; two readings in
+    // the same words; and the record of another item than the volume which the plate's page names, which no code ties
+    // to that volume.
+    const notSeen = await Promise.all([
+        given => { given.readings[0] += ' The foot of the leaf prints eighteen hundred and seventy-five.' },
+        given => { given.readings[0] += ' A year in Roman numerals stands at the foot of the leaf.' },
+        given => { given.readings[1] = given.readings[0] },
+        (given, plate) => { given.quotes[1].in = plate.read.date[1].in = 'https://archive.org/metadata/anothermadeupbook01exam' },
+    ].map(change => onAFile(change)))
+    notSeen.forEach(run => assert.equal(run.code, 0, run.stderr))
     // And the rule can fail.
     await refused([
         // The ground rests on the year ("ground"), and the credit shows one year ("date").
@@ -14937,6 +14970,11 @@ test('a note says that the year is the library\'s record\'s, that the title page
             say(`a reading holds a year \\('FIGURES: ${year}, at the foot of the leaf\\.'\\): the note says that the title page of the volume prints no year`)],
         ['a reading that holds a year in Roman figures', given => { given.readings[0] = 'FIGURES: none. The foot of the leaf prints MDCCCLXXV.' }, say('a reading holds a year')],
         ['a reading that holds a year in Roman figures with points between its parts', given => { given.readings[0] = 'FIGURES: none. The foot of the leaf prints M.DCCC.LXXV.' }, say('a reading holds a year')],
+        // The same read more widely, each planted once in the first reading and once in the second: a Roman year in
+        // small letters; one with white space, or with a point and white space round it, between its parts; and a year
+        // in figures with one space between the second figure and the third.
+        ...[0, 1].flatMap(which => widerYears.map(([what, words]) => [`a reading that holds ${what}, in the ${['first', 'second'][which]} reading`,
+            given => { given.readings[which] += ` ${words}` }, say(`a reading holds a year \\('${['FIGURES: none that is sure\\.', 'FIGURES: none\\. No figure'][which]}`)])),
         ['a reading that does not say that no year stands in the print', given => { given.readings[1] = 'The leaf is a title page, and its imprint names a place and a firm.' },
             say('a reading does not say that no year, or no figure, stands in the print \\(\'The leaf is a title page, and its imprint names a place and a firm\\.\'\\): the note says that the title page of the volume prints no year, by both readings')],
         // One note on a year, and nothing typed.
