@@ -113,8 +113,9 @@ const SCROLLERS: Scroller[] = [
     name: 'the list of plate credits',
     at: DESK,
     open: async page => {
-      await page.goto('./')
-      await expect(tiles(page).first()).toBeVisible()
+      // Under a list of one card the footer is in reach: under the whole list it moves away as the list takes its next cards.
+      await page.goto('./?find=osprey')
+      await expect(tiles(page)).toHaveCount(1)
       await page.locator('app-root button.plate-credits').click()
       await expect(page.locator('.mat-mdc-dialog-content.plate-credits a').first()).toBeVisible()
     },
