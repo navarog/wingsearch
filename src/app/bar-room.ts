@@ -1,4 +1,4 @@
-import { DOCUMENT, Injectable, InjectionToken, OnDestroy, inject } from '@angular/core'
+import { DOCUMENT, DestroyRef, Injectable, InjectionToken, OnDestroy, inject } from '@angular/core'
 
 /** The two kinds of bar an element of the site has: its `scrollbar-width`. */
 export type BarKind = 'auto' | 'thin'
@@ -15,30 +15,74 @@ export interface BarMeasure {
   room(kind: BarKind): number
 }
 
+/** The class of the element that holds the two boxes a bar's room is read from: the one thing the measure adds to the page. */
+export const BAR_BOXES = 'bar-boxes'
+
+/** The host of the two boxes: it takes no room, shows nothing, takes no press, and what it holds is laid out by itself. */
+const HOST = 'position:fixed;top:0;left:0;width:0;height:0;overflow:hidden;visibility:hidden;pointer-events:none;contain:strict'
+
 /**
- * The room this browser gives a bar of that kind, read from an element nobody sees: a box that
- * always scrolls, with one child, which is as wide as the box less its bar. Read from the two
- * rectangles and not from `offsetWidth` and `clientWidth`, which are whole numbers: with the
- * page zoomed a bar is a whole number of device pixels and no whole number of CSS pixels.
+ * The browser's own measure: two boxes nobody sees, one of each kind, each of which always
+ * scrolls and holds one child, which is as wide as its box less the bar. The room is read from
+ * the two rectangles and not from `offsetWidth` and `clientWidth`, which are whole numbers: with
+ * the page zoomed a bar is a whole number of device pixels and no whole number of CSS pixels.
+ *
+ * The boxes are made at the first reading and stay in the page until the app is taken down. A
+ * box that is put into the page and taken out again at each reading sends the browser through
+ * the styles of the whole page: with the list drawn, a reading at a resize then took 0.5 to
+ * 1.3 ms in a desktop window and 2.6 to 5.9 ms on an emulated phone slowed four times, where a
+ * reading of boxes that are there takes some thousandths of a millisecond (measured in
+ * December 2026). They stand in the shadow root of a host that takes no room and is kept from
+ * a screen reader, so no stylesheet of the page reaches them and a walk over the page's
+ * elements meets the host alone.
  */
-export function roomOf(document: Document, kind: BarKind): number {
-  const box = document.createElement('div')
-  const inside = document.createElement('div')
-  box.style.cssText = 'position:absolute;top:-200px;left:0;width:100px;height:100px;overflow:scroll;visibility:hidden'
-  box.style.setProperty('scrollbar-width', kind)
-  inside.style.height = '200px'
-  box.appendChild(inside)
-  document.body.appendChild(box)
-  const room = box.getBoundingClientRect().width - inside.getBoundingClientRect().width
-  box.remove()
-  return room
+export class BarBoxes implements BarMeasure {
+  private host: HTMLElement | undefined
+  private readonly boxes = new Map<BarKind, { box: HTMLElement, inside: HTMLElement }>()
+
+  constructor(private readonly document: Document) {}
+
+  room(kind: BarKind): number {
+    const { box, inside } = this.boxes.get(kind) ?? this.make(kind)
+    return box.getBoundingClientRect().width - inside.getBoundingClientRect().width
+  }
+
+  /** Takes the boxes out of the page. */
+  remove() {
+    this.host?.remove()
+    this.host = undefined
+    this.boxes.clear()
+  }
+
+  private make(kind: BarKind) {
+    if (!this.host) {
+      this.host = this.document.createElement('div')
+      this.host.className = BAR_BOXES
+      this.host.setAttribute('aria-hidden', 'true')
+      this.host.style.cssText = HOST
+      this.host.attachShadow({ mode: 'open' })
+      this.document.body.appendChild(this.host)
+    }
+    const box = this.document.createElement('div')
+    const inside = this.document.createElement('div')
+    box.style.cssText = 'position:absolute;top:0;left:0;width:100px;height:100px;overflow:scroll'
+    box.style.setProperty('scrollbar-width', kind)
+    inside.style.height = '200px'
+    box.appendChild(inside)
+    this.host.shadowRoot?.appendChild(box)
+    const made = { box, inside }
+    this.boxes.set(kind, made)
+    return made
+  }
 }
 
 export const BAR_MEASURE = new InjectionToken<BarMeasure>('BAR_MEASURE', {
   providedIn: 'root',
   factory: () => {
-    const document = inject(DOCUMENT)
-    return { room: kind => roomOf(document, kind) }
+    const boxes = new BarBoxes(inject(DOCUMENT))
+    // The app is never taken down on the site; a spec's is, and the boxes leave the page with it.
+    inject(DestroyRef).onDestroy(() => boxes.remove())
+    return boxes
   },
 })
 

@@ -1,5 +1,5 @@
 import { TestBed } from '@angular/core/testing'
-import { BAR_MEASURE, BarKind, BarRoom, SITE_BARS, roomOf, roomProperty } from './bar-room'
+import { BAR_BOXES, BAR_MEASURE, BarBoxes, BarKind, BarRoom, SITE_BARS, roomProperty } from './bar-room'
 
 // The site draws its own bar where an element scrolls by itself (src/_scrollbar.scss), in exactly
 // the room the browser's own bar takes. What that room is, the browser says: these specs stand in
@@ -132,29 +132,93 @@ describe('the room of the browser\'s own bars, said on the root element', () => 
       return room
     }
 
-    it('is the room a box that always scrolls gives its bar, for each kind, and leaves nothing in the page', () => {
-      const children = document.body.children.length
+    /** Everything that is put into the page or taken out of it, and every attribute that is written, while `during` runs. */
+    const changes = (during: () => void, ...more: Node[]) => {
+      const seen: MutationRecord[] = []
+      const watch = new MutationObserver(records => seen.push(...records))
+      for (const node of [document.documentElement, ...more]) watch.observe(node, { childList: true, subtree: true, attributes: true })
+      during()
+      seen.push(...watch.takeRecords())
+      watch.disconnect()
+      return seen.length
+    }
+
+    it('is the room a box that always scrolls gives its bar, for each kind', () => {
+      const boxes = new BarBoxes(document)
 
       for (const kind of ['auto', 'thin'] as BarKind[]) {
-        const room = roomOf(document, kind)
+        const room = boxes.room(kind)
         expect(room).toBeGreaterThanOrEqual(0)
         expect(Math.round(room)).toBe(shown(kind))
       }
 
+      boxes.remove()
+    })
+
+    it('keeps its two boxes in the page, in one host that takes no room, shows nothing and holds nothing a walk of the page meets', () => {
+      const children = document.body.children.length
+      const elements = document.querySelectorAll('*').length
+      const boxes = new BarBoxes(document)
+      boxes.room('auto')
+      boxes.room('thin')
+
+      const host = document.body.lastElementChild as HTMLElement
+      const rect = host.getBoundingClientRect()
+      expect(document.body.children.length).toBe(children + 1)
+      expect(document.querySelectorAll('*').length).withContext('the host alone').toBe(elements + 1)
+      expect(host.classList.contains(BAR_BOXES)).toBeTrue()
+      expect(host.children.length).toBe(0)
+      expect(host.shadowRoot?.children.length).toBe(2)
+      expect([rect.width, rect.height]).toEqual([0, 0])
+      expect(getComputedStyle(host).visibility).toBe('hidden')
+      expect(getComputedStyle(host).pointerEvents).toBe('none')
+      expect(host.getAttribute('aria-hidden')).toBe('true')
+
+      boxes.remove()
       expect(document.body.children.length).toBe(children)
     })
 
-    it('is what the app is handed', () => {
+    // Putting a box into the page and taking it out again sends the browser through the whole page's
+    // styles, at every resize of the window. So a later reading only reads.
+    it('puts nothing into the page and takes nothing out at a later reading, and writes no attribute', () => {
+      const boxes = new BarBoxes(document)
+      const first = [boxes.room('auto'), boxes.room('thin')]
+      const host = document.body.lastElementChild as HTMLElement
+
+      const seen = changes(() => {
+        for (let i = 0; i < 3; i++) expect([boxes.room('auto'), boxes.room('thin')]).toEqual(first)
+      }, host.shadowRoot as ShadowRoot)
+
+      expect(seen).toBe(0)
+      boxes.remove()
+    })
+
+    it('is what the app is handed, and its boxes leave the page when the app is taken down', () => {
+      const children = document.body.children.length
+      const own = new BarBoxes(document)
       const measure = TestBed.inject(BAR_MEASURE)
 
-      expect(measure.room('auto')).toBe(roomOf(document, 'auto'))
-      expect(measure.room('thin')).toBe(roomOf(document, 'thin'))
+      expect(measure.room('auto')).toBe(own.room('auto'))
+      expect(measure.room('thin')).toBe(own.room('thin'))
+      expect(document.body.children.length).toBe(children + 2)
+
+      own.remove()
+      TestBed.resetTestingModule()
+      expect(document.body.children.length).toBe(children)
     })
 
     it('says a class exactly where that room is some', () => {
+      const own = new BarBoxes(document)
       TestBed.inject(BarRoom).follow()
 
-      expect(root.classList.contains(SITE_BARS)).toBe(roomOf(document, 'auto') > 0 && roomOf(document, 'thin') > 0)
+      expect(root.classList.contains(SITE_BARS)).toBe(own.room('auto') > 0 && own.room('thin') > 0)
+      own.remove()
+    })
+
+    it('changes nothing in the page at a resize of the window where the room is what it was', () => {
+      TestBed.inject(BarRoom).follow()
+
+      expect(changes(() => { for (let i = 0; i < 3; i++) resized() })).toBe(0)
     })
   })
 })
