@@ -4860,6 +4860,15 @@ twice in a record,
 and with a year,
 a sentence on the volume or the volume typed into it;
 and it holds the kind for a year that the page gives with the day and the hour of the file's own data to refusing this note beside its own.
+It holds a record that quotes the year of its credit from the name of a category of its page alone to a note on a year (see "The historical plates"),
+over the pack's records and on records of its own,
+and runs the import on such a record of the pack:
+which passes as it lies,
+is refused without its note,
+also with the year quoted from a second category or from another page beside the category,
+and is not asked with the year quoted from the Date field of its page too,
+with the year read on the plate itself,
+or where its plate is held back.
 It holds a record that quotes the words under which a page names an account or a collection through which its version of the picture came to naming a holder or to carrying the note of the record alone that says that the credit names none (see "The historical plates"),
 by the records' quotes and with no page,
 and tries that rule on records of its own:
@@ -22116,6 +22125,24 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_YEAR_OF_THE_WORK_NOT_SAID` in `plates.service.ts`).
   No plate came in with the form itself.
   The Rufescent Tiger-Heron's plate (card 669) carries a note of this form since 18 December 2026, which came into the pack with it.
+  **The import asks for a note on a year where a record quotes its year from the name of a category of its page alone** (decided on 20 December 2026).
+  The name of a category tells under which work, and under which year of that work, a page is filed, and not that the plate itself was printed in that year.
+  A record whose `read.date` quotes the year that its credit shows from a category of its own page,
+  and from no other field of that page,
+  carries a note on a year (`NOTES_ON_A_YEAR`),
+  of whichever kind is true of its page,
+  and the import refuses it without one (`category_year_wanted()`).
+  A record that quotes the year from another field of its page too, or as read on the plate itself, is not asked, and neither is a plate that is held back.
+  Two plates of the pack are such, both of Edward Lear's *Illustrations of the Family of Psittacidae, or Parrots*: Major Mitchell's Cockatoo's (card 309) and the Red-Winged Parrot's (card 333).
+  The page of each is filed under the category "Illustrations of the Family of Psittacidae, or Parrots (1832) by Edward Lear",
+  and no field of either page gives a year for the plate itself:
+  the Date field of each gives a day of 2008,
+  which is the file's.
+  Each record carries the note `year-of-the-work` for the whole work, with that category quoted as `read.date` quotes it.
+  Each credit shows 1832 and says that the date is that of the whole work the plate is from, as its page gives it, and that when the plate itself was printed was not read.
+  Until then the first credit showed the year with no word on whose it is, and the second showed "before 1888", the year of the artist's death, where the year stands.
+  No kind was built for it, and no line of the kind's form, of its sentence or of its strings changed.
+  The ground of both records is `artist`, which rests on no year.
   `two-years-on-page`:
   the page gives two years,
   one in its date field,

@@ -11760,6 +11760,33 @@ def library_year_wanted(record, held=False):
     return []
 
 
+def category_year_wanted(record, held=False):
+    """The import asks for a note on a year (NOTES_ON_A_YEAR) where a record quotes the year that its credit shows from
+    the name of a category of its own page, and from no other field of that page (decided on 20 December 2026).
+
+    The name of a category tells under which work, and under which year of that work, a page is filed. It does not
+    tell that the plate itself was printed in that year, and a credit that shows such a year with no word on whose
+    year it is says more than was read. So such a record carries a note on a year, of whichever kind is true of its
+    page, and is refused without one. What is read is "read.date": the entries that hold the year. A record that
+    quotes the year from another field of its page too, or as read on the plate itself ("on"), is not asked: the page,
+    or the print, then gives the year in a place that says more than a category's name. An entry of another page
+    ("in") is no field of the plate's own page and changes nothing. A plate that is held back may be held for the lack
+    of the note, and is not asked."""
+    if held or any(note_of(record, kind) is not None for kind in NOTES_ON_A_YEAR):
+        return []
+    read = (record.get('read') or {}).get('date')
+    entries = [entry for entry in read if isinstance(entry, dict)] if isinstance(read, list) else []
+    for year in years_of(record.get('date')):
+        holding = [entry for entry in entries if year in text(entry.get('words')) and 'in' not in entry]
+        if holding and all('on' not in entry and text(entry.get('field')).lower() == CATEGORY_FIELD for entry in holding):
+            return [f'"notes": "read.date" quotes the year {year}, which the credit shows, from the name of a category of the plate\'s own '
+                    f'page ({text(holding[0].get("words"))!r}) and from no other field of that page: the name of a category tells under '
+                    f'which work, and under which year of it, the page is filed, and not that the plate itself was printed in that '
+                    f'year; such a record says whose year it is in a note on a year ({", ".join(NOTES_ON_A_YEAR)}), or its plate is '
+                    f'held back ("held" in decisions.json)']
+    return []
+
+
 def poster_words():
     """The words under which a page names an account or a collection through which its version of the picture came,
     as the script that reads the fetched pages types them (POSTER_WORDS_FILE): none where that line is not found."""
@@ -12691,6 +12718,7 @@ def record_problems(key, record, cards, picture, held=False, scene=None):
     # A record whose ground rests on a year that its own page gives in doubt and another page gives says so in a note
     # (decided on 18 and 19 December 2026); a plate that is held back may be held for the lack of it.
     found += library_year_wanted(record, held)
+    found += category_year_wanted(record, held)
     found += maker_problems(record)
 
     also = record.get('also')

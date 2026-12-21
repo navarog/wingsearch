@@ -4418,6 +4418,37 @@ plate's own, with quoted words that do not hold the record's date, beside `year-
 with anything else in it. No plate came in with the kind itself, and the rule is shown on the two
 made-up records and on one of the pack's files of Wikimedia Commons on that ground.
 
+**A year that a record quotes from the name of a category of its page** (decided on 20 December
+2026). The name of a category tells under which work, and under which year of that work, a page
+is filed; it does not tell that the plate itself was printed in that year. **The import asks
+for a note on a year of a record whose `read.date` quotes the year that its credit shows from a
+category of its own page and from no other field of that page, and refuses the record without
+one** (`category_year_wanted()`). The note is of whichever kind is true of the page. A record
+that quotes the year from another field of its page too, or as read on the plate itself, is not
+asked, and neither is a plate that is held back.
+
+Two plates of the pack are such, both of Edward Lear's *Illustrations of the Family of
+Psittacidae, or Parrots*: Major Mitchell's Cockatoo's (card 309) and the Red-Winged Parrot's
+(card 333). The page of each is filed under the category "Illustrations of the Family of
+Psittacidae, or Parrots (1832) by Edward Lear", which names the whole work, with its year and
+its maker, and no volume or edition of it. No field of either page gives a year for the plate
+itself: the Date field of each gives a day of 2008, which is the file's. So each record carries
+this kind's note for the whole work, with the category quoted as `read.date` quotes it:
+
+```json
+"date": "1832",
+"read": { "date": [{ "field": "category", "words": "Illustrations of the Family of Psittacidae, or Parrots (1832) by Edward Lear" }] },
+"notes": [{ "kind": "year-of-the-work", "of": "whole work",
+            "quotes": [{ "field": "category", "words": "Illustrations of the Family of Psittacidae, or Parrots (1832) by Edward Lear" }] }]
+```
+
+Each credit shows 1832 and says: "The date in the credit is that of the whole work the plate is
+from, as its page gives it; when the plate itself was printed was not read." Until then the
+first credit showed the year with no word on whose it is, and the second showed "before 1888",
+the year of the artist's death, where the year stands, quoted from the Author field. No kind was
+built for it, and no line of this kind's form, of its sentence or of its strings changed. The
+ground of both records is `artist`, which rests on no year.
+
 **The kind has a form for a plate that letters a year of its own which two readings do not give
 alike** (answered on 14 December 2026). The sentence above ends "when the plate itself was printed
 was not read", and of a plate on which a year is lettered and was read, with a doubt, by two
@@ -11048,7 +11079,7 @@ One plate came into the pack on 18 December 2026: the Thekla's Lark's (card 233)
 
 Major Mitchell's Cockatoo's plate (card 309) is another file since 20 December 2026, by the way of "A card whose plate became another file" (above). The card's plate of the first import was a plate of *Onze vogels in huis en tuin* of 1876, a file of Wikimedia Commons that was held back for what its own page says in its file history, of the current version: "Vlek verwijderd" (Dutch: stain removed), so that the file is not the scan as it was made; it had no picture in the pack ("Four answers of 11 December 2026", above, under "What was not brought"). That file is under `drop` in `decisions.json` now, with the reason that is true today; its two rows left the fetch table with its record; and the line the first import had for the card is kept in the test (`LEFT_THE_FIRST_IMPORT` in `test/plates.test.mjs`), where the first import's list, its hash and its counts were renewed for this card alone, and where the card's line left the list of the files whose page says that they were changed, which is of the files of the pack's records. The reason that the first plate was held back for holds no plate back any more, so the sentences that name the reasons lost its clause ("A reason can lose its last plate", above): the list of all credits by the pack's way for a string that is reworded, this file's paragraph of numbers and its list of the reasons, the page of the plates and the project notes.
 
-**The print.** The card's plate is Edward Lear's plate of the bird in *Illustrations of the Family of Psittacidae, or Parrots* (1832), a file of Wikimedia Commons whose file history lists one version, the upload; `again` in `decisions.json` says which print is the card's. The page's Author field reads "Edward Lear (1812–1888)", and the plate stands on the ground of an artist who died more than 100 years ago. The work and its year are quoted from a category of the page, "Illustrations of the Family of Psittacidae, or Parrots (1832) by Edward Lear"; the page's Date field gives a day of 2008, which is not the print's. The page names nobody the scan comes from, so the credit has the source alone.
+**The print.** The card's plate is Edward Lear's plate of the bird in *Illustrations of the Family of Psittacidae, or Parrots* (1832), a file of Wikimedia Commons whose file history lists one version, the upload; `again` in `decisions.json` says which print is the card's. The page's Author field reads "Edward Lear (1812–1888)", and the plate stands on the ground of an artist who died more than 100 years ago. The work and its year are quoted from a category of the page, "Illustrations of the Family of Psittacidae, or Parrots (1832) by Edward Lear"; the page's Date field gives a day of 2008, which is not the print's. The record says whose year that is, in the note for a date of the whole work (`year-of-the-work`, decided on 20 December 2026: "A credit says what is not known", above), and the credit says that when the plate itself was printed was not read. The page names nobody the scan comes from, so the credit has the source alone.
 
 **The name.** Under the picture the print is lettered "PLYCTOLOPHUS LEADBEATERI.", as both readings of the scan gave the first line of its title, alike and for certain. The file's page gives the card's scientific name, *Lophochroa leadbeateri*, in its description and files the plate under "Lophochroa leadbeateri (illustrations)". The record gives the lettered name as the name the plate prints (`printedName`), so the credit says "The plate names this bird Plyctolophus leadbeateri.", and quotes beside it the page of Wikispecies to which the card's scientific name redirects, headed "Cacatua leadbeateri", which lists the lettered name under Synonymy. The line under `species` says that the tie rests on Wikispecies and on the file's page; that page of Wikispecies is a `species` row of the fetch table. Neither the record nor the line says how old the lettered name is.
 

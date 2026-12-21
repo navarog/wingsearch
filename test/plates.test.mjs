@@ -18331,6 +18331,89 @@ const noRightsYearProblems = (id, plate) => {
         : [`${id}: the source states no rights, and the plate itself bears a later year (${later.join(', ')}) than the year of its ground, which the record of its scanned volume gives`]
 }
 
+// A year that a record quotes from the name of a category of its page (decided on 20 December 2026). The name of a
+// category tells under which work, and under which year of that work, a page is filed; it does not tell that the plate
+// itself was printed in that year. So a record whose "read.date" quotes the year that its credit shows from a category
+// of its own page, and from no other field of that page, says whose year it is in a note on a year, of whichever kind
+// is true of its page, and the import refuses it without one. A record that quotes the year from another field of its
+// page too, or as read on the plate itself, is not asked, and neither is a plate that is held back. For the two plates
+// of the pack that are such, both of one work, the note is the one for a date of the whole work, which quotes the
+// category that "read.date" quotes: no kind was built, and no line of that kind's form, sentence or strings changed.
+const notesOnAYear = () => {
+    const source = read(script)
+    return source.match(/^NOTES_ON_A_YEAR = \(([^)]*)\)$/m)[1].split(',').map(name => name.trim()).filter(Boolean).map(name => source.match(new RegExp(`^${name} = '([^']+)'`, 'm'))[1])
+}
+// The entries of "read.date" that hold a year the credit shows and are of the plate's own page or read on the plate.
+const yearFromACategoryAlone = plate => (String(plate.date ?? '').match(/\d{4}/g) ?? []).some(year => {
+    const holding = (plate.read?.date ?? []).filter(entry => String(entry.words ?? '').includes(year) && entry.in === undefined)
+    return holding.length > 0 && holding.every(entry => entry.on === undefined && String(entry.field ?? '').toLowerCase() === 'category')
+})
+const categoryYearProblems = (records, heldBack, kinds) => Object.entries(records).flatMap(([id, plate]) =>
+    !(id in heldBack) && yearFromACategoryAlone(plate) && !notesOf(plate).some(note => kinds.includes(note.kind))
+        ? [`${id}: the record quotes the year of its credit from the name of a category of its page alone, and has no note on a year`] : [])
+test('a record that quotes its year from the name of a category of its page alone says whose year it is in a note on a year', needsPython, async () => {
+    const kinds = notesOnAYear()
+    assert.ok(kinds.includes('year-of-the-work') && kinds.includes('year-not-known') && kinds.length >= 7, 'the kinds of note on a year, as the import lists them')
+    // The pack: every such record carries a note on a year, and the pack has such records to show the rule on.
+    assert.deepEqual(categoryYearProblems(everything, held, kinds), [])
+    const such = Object.keys(plates).filter(key => yearFromACategoryAlone(plates[key]))
+    assert.ok(such.length > 0, 'no plate of the pack quotes its year from a category alone')
+    // Each of them says it with the note for a date of the whole work, which quotes the category that "read.date" quotes,
+    // letter for letter, and its credit has the note.
+    for (const id of such) {
+        const note = noteOf(plates[id], 'year-of-the-work')
+        assert.deepEqual(note, { kind: 'year-of-the-work', of: 'whole work', quotes: plates[id].read.date }, id)
+        assert.ok(manifest[id].notes.some(given => given.kind === 'year-of-the-work' && given.of === 'whole work'), `${id}: its credit does not say whose year it shows`)
+        assert.equal(plates[id].ground, 'artist', `${id}: the ground of such a record rests on no year`)
+    }
+    // The import asks: the same record without the note is refused, in words that say what the name of a category
+    // tells and what it does not.
+    const [id] = such
+    const year = plates[id].date
+    const tried = (change, options) => runImport(changed(id, plate => {
+        plate.notes = plate.notes.filter(note => note.kind !== 'year-of-the-work')
+        if (plate.notes.length === 0) delete plate.notes
+        change(plate)
+    }), options)
+    const asked = new RegExp(`^${id} [^\\n]*"notes": "read\\.date" quotes the year ${year}, which the credit shows, from the name of a category of the plate's own page `
+        + `\\('${plates[id].read.date[0].words.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}'\\) and from no other field of that page: the name of a category tells under which work, and under which year of it, `
+        + 'the page is filed, and not that the plate itself was printed in that year; such a record says whose year it is in a note on a year '
+        + `\\(${kinds.join(', ')}\\), or its plate is held back \\("held" in decisions\\.json\\)$`, 'm')
+    const lying = await runImport(changed(id, () => {}))
+    assert.equal(lying.code, 0, lying.stderr)
+    const without = await tried(() => {})
+    assert.notEqual(without.code, 0, 'the import took a record that quotes its year from a category alone, without a note on a year')
+    assert.match(without.stderr, asked)
+    // Not asked: a record that quotes the year from the Date field of its page too, or as read on the plate itself;
+    // and a plate that is held back.
+    const notAsked = await Promise.all([
+        plate => { plate.read.date.push({ field: 'Date', words: year }) },
+        plate => { plate.read.date.push({ on: 'plate', words: `Published ${year}` }) },
+    ].map(change => tried(change)))
+    notAsked.forEach(run => assert.doesNotMatch(run.stderr, /says whose year it is in a note on a year/))
+    const heldBack = await tried(() => {}, { heldBack: { [id]: { bird: plates[id].bird, why: 'The plate is to be looked at again.' } } })
+    assert.doesNotMatch(heldBack.stderr, /says whose year it is in a note on a year/)
+    // Still asked: the year quoted from a second category, and from another page beside the category.
+    const stillAsked = await Promise.all([
+        plate => { plate.read.date.push({ field: 'category', words: `Books of ${year}` }) },
+        plate => { plate.read.date.push({ in: 'https://commons.wikimedia.org/wiki/File:Another_file.jpg', words: year }) },
+    ].map(change => tried(change)))
+    stillAsked.forEach(run => assert.match(run.stderr, /"read\.date" quotes the year \d{4}, which the credit shows, from the name of a category/))
+    // And the rule can fail, on records of the test's own: a year from a category alone with no note; the same with a
+    // note on a year, held back, with the year from the Date field too and with the year read on the plate.
+    const category = { field: 'category', words: 'A Made-Up Book of Birds (1851) by Ann Example' }
+    const quoting = { bird: 'A Made-Up Bird', date: '1851', read: { date: [category] } }
+    const refused = ['9001: the record quotes the year of its credit from the name of a category of its page alone, and has no note on a year']
+    assert.deepEqual(categoryYearProblems({ 9001: quoting }, {}, kinds), refused)
+    assert.deepEqual(categoryYearProblems({ 9001: { ...quoting, read: { date: [category, { in: 'another page', words: '1851' }] } } }, {}, kinds), refused)
+    assert.deepEqual(categoryYearProblems({ 9001: { ...quoting, notes: [{ kind: 'poster-not-named' }] } }, {}, kinds), refused)
+    assert.deepEqual(categoryYearProblems({ 9001: { ...quoting, notes: [{ kind: 'year-of-the-work' }] } }, {}, kinds), [])
+    assert.deepEqual(categoryYearProblems({ 9001: quoting }, { 9001: { why: 'The plate is to be looked at again.' } }, kinds), [])
+    assert.deepEqual(categoryYearProblems({ 9001: { ...quoting, read: { date: [category, { field: 'Date', words: '1851' }] } } }, {}, kinds), [])
+    assert.deepEqual(categoryYearProblems({ 9001: { ...quoting, read: { date: [category, { on: 'plate', words: 'London, 1851' }] } } }, {}, kinds), [])
+    assert.deepEqual(categoryYearProblems({ 9001: { ...quoting, date: 'before 1888', read: { date: [{ field: 'Author', words: 'Ann Example (1812–1888)' }] } } }, {}, kinds), [])
+})
+
 // ---- A poster whom a page names and the credit does not (decided on 20 December 2026) ------------------------------
 //
 // The page of a file can name, beside the artist, an account or a collection through which this version of the
@@ -18406,19 +18489,27 @@ test('a record that quotes the words under which a page names a poster names a h
     assert.deepEqual(posterProblems({ 9001: { ...quoting, read: { licence: [{ field: 'Licensing', words: 'Public domain' }] } } }, {}, typed), [])
 })
 
+// A record of the pack that carries the note, of a file whose page lists one version: the one with the fewest notes
+// beside it. Such a record can carry other notes, a note on its year for one, which the tries below leave as they are.
+const posterNoted = () => Object.keys(plates).filter(key => noteOf(plates[key], POSTER_NOT_NAMED) && plates[key].pageSays.versions === undefined)
+    .sort((a, b) => notesOf(plates[a]).length - notesOf(plates[b]).length)[0]
+const withoutThePosterNote = plate => {
+    plate.notes = plate.notes.filter(note => note.kind !== POSTER_NOT_NAMED)
+    if (plate.notes.length === 0) delete plate.notes
+}
 test('the note of a poster whom the credit does not name has one form: the typed words, why, and never the name', needsPython, async () => {
     const typed = posterWords()
-    // A record of the pack that carries the note and no other, of a file whose page lists one version.
-    const id = Object.keys(plates).find(key => notesOf(plates[key]).length === 1 && noteOf(plates[key], POSTER_NOT_NAMED) && plates[key].pageSays.versions === undefined)
-    assert.ok(id, 'no plate of the pack carries the note alone')
-    const tried = change => { const plate = structuredClone(everything[id]); change(plate, plate.notes[0]); return runImport({ [id]: plate }) }
+    const id = posterNoted()
+    assert.ok(id, 'no plate of the pack carries the note')
+    const tried = change => { const plate = structuredClone(everything[id]); change(plate, noteOf(plate, POSTER_NOT_NAMED)); return runImport({ [id]: plate }) }
     // As it lies it passes, and so does it without the note: the import has the records alone and reads no page, so
     // that a page names a poster is for check-fetched.py to ask.
     const lying = await tried(() => {})
     assert.equal(lying.code, 0, lying.stderr)
-    assert.equal((await tried(plate => { delete plate.notes })).code, 0)
-    // The credit of the record is what it is without the note: no note in it.
-    assert.equal(manifest[id].notes, undefined, `${id}: its credit has notes`)
+    assert.equal((await tried(withoutThePosterNote)).code, 0)
+    // The credit of the record is what it is without the note: the record's other notes, and none of this kind.
+    assert.equal((manifest[id].notes ?? []).length, notesOf(plates[id]).length - 1, `${id}: its credit does not have the record's other notes alone`)
+    assert.ok(!(manifest[id].notes ?? []).some(note => note.kind === POSTER_NOT_NAMED), `${id}: its credit has the note`)
     // With "a-person" as why, with a colon after the words and without one, and with a quote for a second place.
     assert.equal((await tried((plate, note) => { note.why = 'a-person' })).code, 0)
     for (const words of typed) {
@@ -18458,11 +18549,13 @@ test('a page that names a poster: the check asks its record for a holder or the 
     const folder = mkdtempSync(join(tmpdir(), 'plates-poster-'))
     try {
         const typed = posterWords()
-        // A record of the pack that carries the note and no other, of a file whose page lists one version, with a page
-        // of the test's own: what the record quotes of its own page, and the words under which a page names a poster.
-        const id = Object.keys(plates).find(key => notesOf(plates[key]).length === 1 && noteOf(plates[key], POSTER_NOT_NAMED) && plates[key].pageSays.versions === undefined)
-        assert.ok(id, 'no plate of the pack carries the note alone')
+        // A record of the pack that carries the note, of a file whose page lists one version, with this note alone and
+        // with a page of the test's own: what the record quotes of its own page, and the words under which a page
+        // names a poster.
+        const id = posterNoted()
+        assert.ok(id, 'no plate of the pack carries the note')
         const plate = structuredClone(everything[id])
+        plate.notes = plate.notes.filter(note => note.kind === POSTER_NOT_NAMED)
         plate.read = Object.fromEntries(Object.entries(plate.read).map(([name, entries]) => [name, entries.filter(entry => !entry.in && !entry.on)]))
         const quoted = Object.values(plate.read).flat().map(entry => entry.words)
         const escaped = words => words.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
