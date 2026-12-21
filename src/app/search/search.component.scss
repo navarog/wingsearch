@@ -1,3 +1,5 @@
+@use '../../scrollbar';
+
 // The form's box: what tells the steps of the form's stylesheets how wide the form is. The form
 // stands in a sidebar beside the list or across the page in the list's place (filters-frame.scss),
 // so its layout goes by its own width and not by the window's. Every colour, face, type size and
@@ -55,6 +57,17 @@ mat-chip-row.custom-chip {
     --mat-chip-label-text-font: var(--ws-f-text);
     --mat-chip-elevated-container-color: var(--ws-accent-soft);
     --mat-chip-with-trailing-icon-trailing-icon-color: var(--ws-ink);
+}
+
+// The filters' own bar, where they scroll by themselves beside the list (filters-frame.scss, from
+// 1080px of window), is the site's for a visitor with a mouse (src/_scrollbar.scss, December
+// 2026): of the kind `thin`, as their `scrollbar-width` is, and clear of the panel's round
+// corners. The rule stands here and not beside the panel's own: that stylesheet is at the size
+// at which the build warns.
+@media (min-width: 1080px) {
+    .filters {
+        @include scrollbar.bar(thin, 10px);
+    }
 }
 
 // The closed field shows the chosen pack's name whole. The longest name in the site's languages

@@ -1,3 +1,5 @@
+@use '../../scrollbar';
+
 // The dialog's surface. The pane around it is sized in styles.scss (`.ruling-finder-panel`), because
 // it belongs to the overlay and not to this component; `max-height: inherit` hands that limit down
 // through the dialog container, so the results scroll and the question stays where it is.
@@ -49,6 +51,8 @@
     // Out to the surface's edge, so the scrollbar is the dialog's and not a strip inside it.
     margin: 0 -24px;
     padding: 6px 24px 20px;
+    // For a visitor with a mouse that bar is the site's own (src/_scrollbar.scss).
+    @include scrollbar.bar;
 }
 
 // The place of the line above the results. What the line says changes when the typing rests, and a

@@ -50,6 +50,7 @@ import { COUNTED_ERRORS, COUNTED_FILES } from './count-errors'
 import { CountShown } from './count-shown'
 import { CountDirective } from './count.directive'
 import { ApplinkDirective } from './applink.directive'
+import { BarRoom } from './bar-room'
 import { PageLanguage } from './page-language'
 import { PressToOpenDirective } from './press-to-open.directive'
 import { RulingSourcePipe } from './ruling-source.pipe'
@@ -187,6 +188,8 @@ import { SitePlatformLocation } from './browser-history'
     // `<html lang>` and `<html dir>` follow the language from the first moment on.
     provideAppInitializer(() => inject(PageLanguage).follow()),
     provideAppInitializer(() => inject(CountShown).follow()),
+    // The root element says how much room this browser's own bars take, for the site's own bar.
+    provideAppInitializer(() => inject(BarRoom).follow()),
   ],
   bootstrap: [AppComponent]
   // `entryComponents` was removed with ViewEngine: Ivy resolves dialog components from the

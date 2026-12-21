@@ -1,8 +1,13 @@
 @use 'daily';
+@use '../../scrollbar';
 
+// In a window lower than the sheet the sheet scrolls by itself, by the browser's own rule for a
+// dialog. For a visitor with a mouse its bar is then the site's own, clear of the sheet's round
+// corners (src/_scrollbar.scss).
 dialog {
     @include daily.sheet;
     padding: 0;
+    @include scrollbar.bar($ends: 10px);
 }
 
 .inside {

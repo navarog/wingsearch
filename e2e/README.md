@@ -1689,7 +1689,7 @@ A bonus card's dialog must have neither place.
 [card-page-scrollbar.spec.ts](card-page-scrollbar.spec.ts) runs in a browser with its scrollbars drawn:
 Playwright starts Chromium with `--hide-scrollbars`,
 and this file starts it without (`launchOptions` at the top of the file, which gives it a browser of its own).
-[search-row-scrollbar.spec.ts](search-row-scrollbar.spec.ts) is the other file that does.
+[search-row-scrollbar.spec.ts](search-row-scrollbar.spec.ts) and [scrollbar-desktop.spec.ts](scrollbar-desktop.spec.ts) are the other files that do.
 With a card's page open the window must have one scrollbar,
 the page's,
 at the window's edge,
@@ -1702,6 +1702,69 @@ with the list still held at its width under it,
 and one more Escape is the list as wide as it was,
 held no longer.
 It runs on the desktop only: a phone draws its scrollbars over the page.
+
+[scrollbar-desktop.spec.ts](scrollbar-desktop.spec.ts) holds the bar of an element that scrolls by itself, in a browser with its scrollbars drawn.
+For a visitor with a mouse the site draws that bar in its own look, in the room the browser's own bar takes, and for a finger nothing differs (`src/_scrollbar.scss`).
+The file has a table of the elements,
+each with a view in which it scrolls:
+the filters beside the list,
+the list of languages,
+the lists of the bonus cards field and of "Bird display",
+the list of plate credits,
+the dialog about helping with a language,
+the place that asks for hand-made art,
+a box of the part about the bird,
+the box of the note on a card's texts,
+the row of bonus cards on a card's page,
+and Birdle's list of birds,
+its two sheets and its result as a text to copy.
+Some scroll only in a low window, 1280 by 420 or by 300, and the row of bonus cards only in a narrow one.
+**No colour is typed in the file**: the thumb's two colours are read from the root's variables, as a browser reads a colour, and an element's ground from the element.
+On the desktop each element must draw the thumb in the thumb's colour,
+read from a picture of the window along the middle of the bar's room:
+at least 3px across and no more than half the room,
+with as much room on either side,
+narrower at its first line than in its middle,
+which is how round ends show,
+and beside it the element's own ground,
+also at the bar's far end,
+where a browser paints a white corner beside the grip of a text box or beside a second bar unless a stylesheet says otherwise.
+With the pointer on the thumb it must have the darker colour, and the filters' thumb is dragged, which must scroll the filters.
+The pointer is moved off the bar before the first picture: a press that opened an element can leave it where the thumb then stands.
+What a stylesheet makes of a part of a bar (`getComputedStyle` with `::-webkit-scrollbar-thumb`) goes by the element,
+where no bar is asked:
+with the pointer over the element it is the thumb's darker colour,
+so the test takes either there and holds the picture to the one.
+**No box may be another size**:
+at 1280 by 800,
+1080,
+1079,
+1920 by 1080 and 700 by 900 the element's inner and outer sizes,
+the room of its bar,
+what it holds and the boxes of its first and last child must be the same with the class on the root,
+at which every rule of the bar begins,
+and without it,
+which is the browser's own bar,
+read in one task on the page;
+where it scrolls,
+the room must be the room of a bar of the browser's own of its kind,
+which the test measures on a box of its own.
+An element is read once it stands where it stays: a list or a dialog of Material's grows to its size as it opens.
+A window 390px wide with a mouse must draw the site's bar, and at 1280 by 800 with a finger (`hasTouch`) the bar must be the browser's.
+On the phone each element must have the device's own bar,
+by what a stylesheet makes of the bar's parts and of `scrollbar-color` beside a box of the test's own,
+also with the class and the two numbers put on the root by hand,
+which is how the media rule is held where a device's bars take no room.
+The rail of the chosen filters must scroll and have no room for a bar,
+the window's bar and the bar of a bird's and of a bonus card's page must be the browser's own and equally wide,
+with nothing in the thumb's colour at the window's edge,
+and with forced colours the filters and the list of languages must have the system's bar.
+At a resize of the window, on both screens, nothing may come into the page beside the app or leave it.
+The app reads the room of the browser's bars at every resize, from two boxes that stay in the page, in one host that takes no room and shows nothing (`src/app/bar-room.ts`).
+The test makes the window smaller and as large again and sends five more `resize` events, and looks at the children of `body` and at what the host holds.
+The last test starts a browser of its own with the tests' default arguments, which hide every bar: there the root must have no class and no number.
+`launchOptions` are a worker's, so a `describe` block cannot ask for another browser, and Playwright hands a browser that a test starts itself the file's own options unless the test names them.
+On the base of the change the tests of the site's bar and the test of a resize are red and the others green: they hold what must not change.
 
 [every-card.spec.ts](every-card.spec.ts) opens the page of every bird and every hummingbird card, in English, at both sizes (on the phone with the fold of the related rulings open).
 On each page nothing may reach sideways past the sheet or past its own box (a tile,
@@ -4630,7 +4693,7 @@ That file is the machine's own font configuration with one thing more, `rgba` se
 **A test of pixels that holds letters and is red in the workflow alone is run that way before anything else is tried.**
 
 [head-letters.spec.ts](head-letters.spec.ts) holds the letters of the page's head in a browser that draws letters in colours, on the desktop project.
-It starts a browser of its own with that font configuration (`launchOptions`, as the two files that draw their scrollbars start theirs without an argument).
+It starts a browser of its own with that font configuration (`launchOptions`, as the files that draw their scrollbars start theirs without an argument).
 Down the list,
 with the filters hidden and the head thin and at rest,
 it takes the head's rows as the outline's tests take their pictures:

@@ -1,3 +1,5 @@
+@use '../../scrollbar';
+
 // The note on a card's texts that are not a printed edition's: a line that ends in a mark, and the
 // box the mark shows. The line stands under the texts beside the card, as wide as they are, so the
 // box opens under them and over none of them. The box is the box of the note beside a ruling.
@@ -101,7 +103,10 @@ $face: Jost, var(--script-face, sans-serif), sans-serif;
     box-sizing: border-box;
     width: min(440px, calc(100vw - 16px));
     padding: 10px 14px 6px;
+    // Where the window has less room than the box, the box scrolls. For a visitor with a mouse
+    // its bar is the site's own (src/_scrollbar.scss).
     overflow-y: auto;
+    @include scrollbar.bar;
     border: 1px solid $line;
     border-radius: 8px;
     background: #ffffff;

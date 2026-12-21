@@ -666,6 +666,20 @@ the name of a ruling's source in a bonus card's dialog and in the list's panel,
 and the line about a plate's upscaled picture under the plate and in the list of credits (see "Internationalization").
 It also holds the part about the bird, which is the other way round: the part says that it is English, and a word of the site's in it that the language has says the site's language.
 `src/app/page-language.spec.ts` holds `<html lang>` and `<html dir>` to the language of the store, and the CDK to being told a change of direction, with a stand-in language that runs right to left.
+`src/app/bar-room.spec.ts` holds the room of a browser's bars as the root element says it (see "The bar of an element that scrolls by itself"),
+with the measure stood in for:
+the class and the two numbers where a bar takes room,
+nothing where none does or only one kind does,
+a room that is no whole number written to its fourth place and rounded up,
+a new measure at every resize of the window,
+which writes nothing where the room is what it was and the room as it is then after a zoom,
+the class and the numbers taken away when the room becomes none,
+nothing heard once the app is taken down,
+the real measure against a box of the spec's own,
+its two boxes kept in the page in one host that takes no room,
+shows nothing and holds nothing a walk of the page meets,
+nothing put into the page or taken out at a later reading or at a resize,
+and the boxes gone when the app is taken down.
 `src/app/store/language-choice.spec.ts` holds which language a visitor is shown (see "A first visit's language, and what is kept of a choice"):
 which of the site's languages a browser asks for,
 a language that is shown by itself,
@@ -1296,6 +1310,28 @@ it plants a fault of each kind in memory,
 one at a time,
 and fails on one that is not found,
 and holds a comment that names a token to being no use of it.
+`test/scrollbar.test.mjs` holds the bar of an element that scrolls by itself as far as stylesheets show it (see "The bar of an element that scrolls by itself"):
+the mixin is one media rule,
+for a pointer that is a mouse and outside forced colours,
+whose rules begin at the root's class;
+both ways of writing a bar stand,
+and the second sets no `scrollbar-width`;
+no colour is typed,
+the mixin's colours being the three tokens,
+whose lines are what they were decided to be;
+the elements that take the mixin are the test's own list,
+each handed the kind of bar its own stylesheet gives it,
+the filters only beside the list;
+nothing else under `src` writes parts of a bar,
+a `scrollbar-color`,
+a `scrollbar-gutter` or the room of a bar;
+the rail of the chosen filters takes its bar away and a card's page and the window take no mixin;
+the class and the two numbers that the app writes are the ones the stylesheets read,
+and the app starts the part that writes them;
+this guide names each stylesheet of the list;
+and it plants a fault of each kind in memory,
+one at a time,
+and fails on one that is not found.
 `test/offline-pictures.test.mjs` does the same for the pictures the service worker fetches by itself (the `first-screen-pictures` group of `ngsw-config.json`):
 every picture a template,
 a component or a stylesheet can draw is in the group,
@@ -6079,6 +6115,35 @@ in a browser that runs no script;
 and a bonus card's dialog,
 which has neither.
 `e2e/card-page-scrollbar.spec.ts` runs in a browser with its scrollbars drawn, and holds a page to one scrollbar and the list behind it to its width.
+`e2e/scrollbar-desktop.spec.ts` runs in a browser with its scrollbars drawn as well,
+and holds the bar of an element that scrolls by itself (see "The bar of an element that scrolls by itself"),
+with the thumb's colours read from the root's variables and an element's ground from the element:
+with a mouse,
+the filters beside the list and each other such element,
+in a view in which it scrolls,
+to a slim thumb in the thumb's colour,
+in the middle of the bar's room,
+with round ends,
+on the element's own ground,
+darker under the pointer,
+read from a picture of the window,
+and the filters' thumb to being dragged;
+each such element at five sizes of window to the same boxes with the site's bar as with the browser's own,
+its own and its first and last child's,
+and to the room of a bar of the browser's own of its kind;
+a window as narrow as a phone's with a mouse to the site's bar;
+the rail of the chosen filters to no bar;
+the window's bar and the bar of a bird's and of a bonus card's page to being the browser's own and equally wide;
+forced colours to the system's bar;
+with a finger,
+on the phone and in a wide window,
+each element to the device's own bar,
+also with the class and the two numbers put on the root by hand;
+a browser whose bars take no room to a root without the class;
+and a resize of the window,
+with a mouse and with a finger,
+to putting nothing into the page and taking nothing out,
+with the two boxes the app reads in one host that takes no room and shows nothing.
 `e2e/every-card.spec.ts` opens the page of every bird and every hummingbird card in English,
 of the cards with the longest strings in each other language and of the cards with the widest values at more widths between 320px and 1920px,
 and fails on anything that reaches sideways past its box,
@@ -11423,7 +11488,8 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
   which is what makes the browser put the list's scrollbar back while the list is still held.
   The rule is not tied to Material's own class,
   because a page reached from a bonus card's page through a ruling's link is open without it (Material pins the list once, for the dialog that was open first).
-  Playwright starts Chromium with `--hide-scrollbars`, so no other test of a card's page and no screenshot sees a scrollbar; `e2e/card-page-scrollbar.spec.ts` starts it without.
+  Playwright starts Chromium with `--hide-scrollbars`, so a test of a card's page and a screenshot see no scrollbar unless their file starts the browser without that argument.
+  `e2e/card-page-scrollbar.spec.ts` and `e2e/scrollbar-desktop.spec.ts` do, and open a card's page with its bar drawn.
   **The list is pinned once more when it has been drawn.**
   A dialog pins what is behind it only where that is taller than the window as the dialog opens.
   The router can come to a card's address before the list is drawn: from the daily puzzle, whose page stands in the list's place.
@@ -13267,7 +13333,7 @@ Each look was made by a language model from the run's pictures and tables; no pe
   a second scrollbar at the window's edge in a browser that draws its scrollbars as part of the window,
   and a page that could be scrolled out of its window.
   It showed on the Acorn Woodpecker's page in `e2e/card-page-scrollbar.spec.ts`,
-  which is the one file that runs in a browser with its scrollbars drawn;
+  which runs in a browser with its scrollbars drawn;
   the frame's own tests now hold it by what the dialog holds,
   which no scrollbar is needed for.
   **What a part of a card's page takes out of the flow needs a positioned box of the page above it.**
@@ -17912,6 +17978,73 @@ That was in the list and on a card's page, at 1280×800, 390×844, 360×640, 844
 Birdle's tile shows one egg over the number (`.eggs .icons img` in `daily-tile.component.scss`).
 The tile of the egg limit in the card in words of a card's page shows the number and one egg, and the eggs' group of the filters one egg at its head and one in each step, beside the step's number.
 Birdle's reveal and a link's preview picture draw the card itself, and so its eggs by the card's rule.
+
+### The bar of an element that scrolls by itself
+
+Where an element of the site scrolls by itself, a browser draws a bar of its own on it, in its own grey.
+**For a visitor with a mouse the site draws that bar in its own look** (December 2026):
+a slim thumb with round ends in the brown of a panel's line,
+in the middle of the bar's room,
+a little darker under the pointer and while it is dragged.
+No track is drawn, so the element's own ground shows beside the thumb.
+The bar has no arrow, no shadow and nothing that moves.
+The look is written once, as the mixin `bar` of `src/_scrollbar.scss`, and the stylesheet of each such element takes it in.
+
+- **For whom.**
+  Every rule of the mixin stands inside `@media (hover: hover) and (pointer: fine) and (forced-colors: none)`.
+  So for a finger, at any width, not one declaration differs, and with forced colours the system's bar stands.
+  The pointer decides and not the window's width: a narrow window with a mouse has the site's bar, and a wide touch screen has not.
+- **The elements.**
+  The filters beside the list (`src/app/search/search.component.scss`, because `filters-frame.scss` is at the size at which the build warns),
+  the list of languages (`src/app/language-picker/language-picker.component.scss`),
+  Birdle's list of birds (`src/app/daily/daily-guess.scss`),
+  its sheet "How to play" (`src/app/daily/daily-help.component.scss`) and its sheet of the results (`src/app/daily/daily-stats.component.scss`),
+  the box of the note on a card's texts (`src/app/translation-note/translation-note.component.scss`),
+  the row of bonus cards on a card's page in a narrow window (`src/app/bonus-card/bonus-strip/bonus-strip.component.scss`),
+  and the results of the rules question page (`src/app/ruling-finder/ruling-finder.component.scss`).
+  `src/styles.scss` has the rules of what is drawn outside every component:
+  Material's lists (the bonus cards field's and the one of "Bird display"),
+  what a dialog of Material's holds and the dialog itself,
+  a box of the part about the bird,
+  and Birdle's result as a text to copy.
+- **Not these.**
+  The window's bar and the bar of a card's page, which stands in the window's place, are the browser's own: the rules of `src/styles.scss` leave a card's page out by name.
+  The rail of the chosen filters draws no bar, as before.
+  The box of the note beside a ruling and the box of the mark on a part's texts in a language never scroll, because nothing limits their height, so they draw no bar and take no mixin.
+- **The colours are three tokens** of `src/_tokens.scss`: `--ws-scroll-thumb`, which is `--ws-edge`, `--ws-scroll-thumb-on`, which is `--ws-ink`, and `--ws-scroll-track`, which is `transparent`.
+  By the tokens' values the thumb is 8.30 to 1 on `--ws-surface`, 7.53 on `--ws-ground`, 6.56 on `--ws-sunken` and 9.02 on white, and under the pointer 11.90, 10.80, 9.41 and 12.93.
+- **The bar takes exactly the room the browser's own bar takes, so no box of a page is another size with it.**
+  That room is another number from browser to browser, and none where a browser lays its bars over the content.
+  So the app measures it in the visitor's browser when it starts (`BarRoom` in `src/app/bar-room.ts`),
+  on two elements that are never seen:
+  the room of a bar of the kind `auto` and of one of the kind `thin`.
+  Where a bar takes room, the root element has the class `site-bars` and the two numbers, `--bar-room-auto` and `--bar-room-thin`, and every rule of the mixin begins at that class.
+  Where a bar takes no room, the root has neither and no rule applies.
+  When a page is zoomed a bar from a stylesheet grows with the page, and a browser's own bar is taken to keep its size on the screen.
+  That was measured with a stand-in alone, the CSS property `zoom` on a part of a page, in the tests' browser; a zoom by the browser's own control was not tried.
+  So the room is measured again at every resize of the window, which a zoom is to a page, and written again only where it is another.
+  **The two elements stay in the page for as long as the app does**,
+  in the shadow root of one host that takes no room,
+  shows nothing and is kept from a screen reader (`BarBoxes`; the host is a child of `body` with the class `bar-boxes`).
+  So a reading puts nothing into the page and takes nothing out, no stylesheet of the page reaches the two, and a walk over the page's elements meets the host alone.
+  A box that was put into the page and taken out again at each reading sent the browser through the styles of the whole page.
+  With the list drawn,
+  a `resize` then cost 2.6 to 5.9 ms on an emulated phone slowed four times,
+  which a phone has whenever its browser's own bar comes or goes,
+  and 0.5 to 1.3 ms in a desktop window;
+  with boxes that are there it costs about 0.02 ms on that phone (measured on 21 Dec 2026).
+  The tests' browser gives 15px and 10px, and there the thumb is 5px wide in a bar of the kind `auto` and 4px in one of the kind `thin`.
+  **An element is handed its own kind** (`@include scrollbar.bar(thin)` for the filters, whose stylesheet says `scrollbar-width: thin`), or its bar has another room than the browser's.
+- **Both ways of writing a bar stand.**
+  A browser that knows the `::-webkit-scrollbar` parts draws the bar from them,
+  and looks at them only while the element's `scrollbar-width` is `auto`,
+  so the mixin sets that there and makes the parts as wide as the room of the element's kind.
+  A browser that does not know the parts is given `scrollbar-color` and nothing else, so the bar is its own, of the element's own kind, in the two colours.
+  **The tests' browser takes the first way, and the second was run in no browser**: neither Firefox nor Safari was tried.
+- **Nothing else of an element changes**: not its `overflow`, not its padding and not what it holds, and nothing is kept or counted for the bar.
+- **An element that comes to scroll by itself** takes the mixin in its own stylesheet,
+  joins the list of `test/scrollbar.test.mjs`,
+  and joins the table of `e2e/scrollbar-desktop.spec.ts` with a view in which it scrolls.
 
 ### A script that the text families do not hold has a font of its own
 
