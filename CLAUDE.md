@@ -675,7 +675,11 @@ a new measure at every resize of the window,
 which writes nothing where the room is what it was and the room as it is then after a zoom,
 the class and the numbers taken away when the room becomes none,
 nothing heard once the app is taken down,
-and the real measure against a box of the spec's own.
+the real measure against a box of the spec's own,
+its two boxes kept in the page in one host that takes no room,
+shows nothing and holds nothing a walk of the page meets,
+nothing put into the page or taken out at a later reading or at a resize,
+and the boxes gone when the app is taken down.
 `src/app/store/language-choice.spec.ts` holds which language a visitor is shown (see "A first visit's language, and what is kept of a choice"):
 which of the site's languages a browser asks for,
 a language that is shown by itself,
@@ -6069,7 +6073,11 @@ with a finger,
 on the phone and in a wide window,
 each element to the device's own bar,
 also with the class and the two numbers put on the root by hand;
-and a browser whose bars take no room to a root without the class.
+a browser whose bars take no room to a root without the class;
+and a resize of the window,
+with a mouse and with a finger,
+to putting nothing into the page and taking nothing out,
+with the two boxes the app reads in one host that takes no room and shows nothing.
 `e2e/every-card.spec.ts` opens the page of every bird and every hummingbird card in English,
 of the cards with the longest strings in each other language and of the cards with the widest values at more widths between 320px and 1920px,
 and fails on anything that reaches sideways past its box,
@@ -17949,6 +17957,16 @@ The look is written once, as the mixin `bar` of `src/_scrollbar.scss`, and the s
   When a page is zoomed a bar from a stylesheet grows with the page, and a browser's own bar is taken to keep its size on the screen.
   That was measured with a stand-in alone, the CSS property `zoom` on a part of a page, in the tests' browser; a zoom by the browser's own control was not tried.
   So the room is measured again at every resize of the window, which a zoom is to a page, and written again only where it is another.
+  **The two elements stay in the page for as long as the app does**,
+  in the shadow root of one host that takes no room,
+  shows nothing and is kept from a screen reader (`BarBoxes`; the host is a child of `body` with the class `bar-boxes`).
+  So a reading puts nothing into the page and takes nothing out, no stylesheet of the page reaches the two, and a walk over the page's elements meets the host alone.
+  A box that was put into the page and taken out again at each reading sent the browser through the styles of the whole page.
+  With the list drawn,
+  a `resize` then cost 2.6 to 5.9 ms on an emulated phone slowed four times,
+  which a phone has whenever its browser's own bar comes or goes,
+  and 0.5 to 1.3 ms in a desktop window;
+  with boxes that are there it costs about 0.02 ms on that phone (measured on 21 Dec 2026).
   The tests' browser gives 15px and 10px, and there the thumb is 5px wide in a bar of the kind `auto` and 4px in one of the kind `thin`.
   **An element is handed its own kind** (`@include scrollbar.bar(thin)` for the filters, whose stylesheet says `scrollbar-width: thin`), or its bar has another room than the browser's.
 - **Both ways of writing a bar stand.**

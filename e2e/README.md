@@ -1759,9 +1759,12 @@ The rail of the chosen filters must scroll and have no room for a bar,
 the window's bar and the bar of a bird's and of a bonus card's page must be the browser's own and equally wide,
 with nothing in the thumb's colour at the window's edge,
 and with forced colours the filters and the list of languages must have the system's bar.
+At a resize of the window, on both screens, nothing may come into the page beside the app or leave it.
+The app reads the room of the browser's bars at every resize, from two boxes that stay in the page, in one host that takes no room and shows nothing (`src/app/bar-room.ts`).
+The test makes the window smaller and as large again and sends five more `resize` events, and looks at the children of `body` and at what the host holds.
 The last test starts a browser of its own with the tests' default arguments, which hide every bar: there the root must have no class and no number.
 `launchOptions` are a worker's, so a `describe` block cannot ask for another browser, and Playwright hands a browser that a test starts itself the file's own options unless the test names them.
-On the base of the change the tests of the site's bar are red and the others green: they hold what must not change.
+On the base of the change the tests of the site's bar and the test of a resize are red and the others green: they hold what must not change.
 
 [every-card.spec.ts](every-card.spec.ts) opens the page of every bird and every hummingbird card, in English, at both sizes (on the phone with the fold of the related rulings open).
 On each page nothing may reach sideways past the sheet or past its own box (a tile,
