@@ -18775,14 +18775,47 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     const ordinal = n => n < 20 ? FIRST_TO[n] : n >= 100 ? `${n}th` : n % 10 ? `${TENS[Math.floor(n / 10)]}y-${FIRST_TO[n % 10]}` : `${TENS[n / 10]}ieth`
     assert.deepEqual([3, 12, 20, 21, 40, 46, 48, 80].map(ordinal), ['third', 'twelfth', 'twentieth', 'twenty-first', 'fortieth', 'forty-sixth', 'forty-eighth', 'eightieth'])
     const underByTwo = Object.keys(manifest).filter(id => manifest[id].licence && titleOf(manifest[id].licence) === 'CC BY 2.0')
-    const fromAnAccount = underByTwo.filter(id => plates[id].licence.confirmed === 'review').length
-    const whomTheyName = (page, all = underByTwo.length, accounts = fromAnAccount) => {
+    // Each form of a credit under CC BY 2.0 is counted by what its record says, and the forms add up (decided on 20
+    // December 2026). Until then the credits that name a library were counted as all such credits less the account's,
+    // so a later credit under that licence in another form would have been counted as a library's. What each count reads:
+    //   a library's: "licence.author", whom the licence asks to be named, is "scan.by", the holder the scan comes from,
+    //     and the record has none of the fields that mark another form of a licence (OTHER_FORMS): "licence.confirmed"
+    //     (a licence that the page's box states and the review of the upload confirms), "licence.holder" (a page that
+    //     speaks as the holder of the file and names that holder only as an account), "licence.of" (a person's own
+    //     picture) and "read.ownWork" (the words of the page's source field that say that the file is the uploader's
+    //     own work);
+    //   the account's: "licence.confirmed" is "review";
+    //   neither: every other credit under that licence. No clause of the sentence counts such a credit, so the test
+    //     fails and names its card.
+    const OTHER_FORMS = {
+        'licence.confirmed': plate => plate.licence.confirmed,
+        'licence.holder': plate => plate.licence.holder,
+        'licence.of': plate => plate.licence.of,
+        'read.ownWork': plate => plate.read?.ownWork,
+    }
+    const marksOf = plate => Object.keys(OTHER_FORMS).filter(field => OTHER_FORMS[field](plate) !== undefined)
+    const formOf = plate => plate.licence.confirmed === 'review' ? 'account'
+        : plate.licence.author !== undefined && plate.licence.author === plate.scan?.by && marksOf(plate).length === 0 ? 'library' : 'neither'
+    const formsUnderByTwo = (records = plates) => ({
+        all: underByTwo.length,
+        library: underByTwo.filter(id => formOf(records[id]) === 'library').length,
+        account: underByTwo.filter(id => formOf(records[id]) === 'account').length,
+        neither: underByTwo.filter(id => formOf(records[id]) === 'neither').map(id => {
+            const plate = records[id], marks = marksOf(plate)
+            return `${PLATES_PAGE}: the credit of card ${id} (${plate.bird}) is under CC BY 2.0 and is counted by no clause of the sentence: it is not a library's as the count reads one `
+                + `("licence.author" is ${JSON.stringify(plate.licence.author)} and "scan.by" is ${JSON.stringify(plate.scan?.by)}${marks.length ? `, and the record has ${marks.map(mark => `"${mark}"`).join(' and ')}` : ''}), `
+                + 'and the review of its upload does not confirm its licence ("licence.confirmed": "review")'
+        }),
+    })
+    const whomTheyName = (page, forms = formsUnderByTwo()) => {
+        const { all, library, account, neither } = forms
         const said = page.match(/\((\d+) under CC BY 2\.0,[^\n]*? a library for (\d+) of those under CC BY 2\.0\b[^\n]*?, the account at Flickr that the scan came from for the ([a-z-]+) under CC BY 2\.0,/)
         if (!said) return [`${PLATES_PAGE} no longer says how many scans are under CC BY 2.0 and whom their credits name, a library or the account at Flickr that the scan came from`]
-        if (accounts !== 1) return [`${PLATES_PAGE}: ${accounts} credits under CC BY 2.0 name an account at Flickr whose licence the review of the upload confirmed; the sentence, and this test with it, is written for one`]
+        if (neither.length > 0) return neither
+        if (account !== 1) return [`${PLATES_PAGE}: ${account} credits under CC BY 2.0 name an account at Flickr whose licence the review of the upload confirmed; the sentence, and this test with it, is written for one`]
         return [
             Number(said[1]) === all ? null : `${PLATES_PAGE}: ${all} credits are under CC BY 2.0, and the page says ${said[1]}`,
-            Number(said[2]) === all - 1 ? null : `${PLATES_PAGE}: ${all - 1} of the credits under CC BY 2.0 name a library, and the page says ${said[2]}`,
+            Number(said[2]) === library ? null : `${PLATES_PAGE}: ${library} of the credits under CC BY 2.0 name a library, and the page says ${said[2]}`,
             said[3] === ordinal(all) ? null : `${PLATES_PAGE}: the credit under CC BY 2.0 that names an account at Flickr is the ${ordinal(all)} of them, and the page says the ${said[3]}`,
         ].filter(Boolean)
     }
@@ -18790,14 +18823,36 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     {
         // And it can fail: the sentence as it stood, two plates behind in both places, names both; so does a count under
         // CC BY 2.0 that is one short, and a pack with a second such account.
-        const page = read(PLATES_PAGE), all = underByTwo.length
-        const asItStood = page.replace(`a library for ${all - 1} of those`, `a library for ${all - 3} of those`).replace(`for the ${ordinal(all)} under`, `for the ${ordinal(all - 2)} under`)
+        const page = read(PLATES_PAGE), forms = formsUnderByTwo(), all = forms.all, library = forms.library
+        assert.equal(library + forms.account, all, 'the forms of the credits under CC BY 2.0 do not add up')
+        const asItStood = page.replace(`a library for ${library} of those`, `a library for ${library - 2} of those`).replace(`for the ${ordinal(all)} under`, `for the ${ordinal(all - 2)} under`)
         assert.deepEqual(whomTheyName(asItStood).map(problem => problem.replace(/^.*?: /, '')),
-            [`${all - 1} of the credits under CC BY 2.0 name a library, and the page says ${all - 3}`,
+            [`${library} of the credits under CC BY 2.0 name a library, and the page says ${library - 2}`,
                 `the credit under CC BY 2.0 that names an account at Flickr is the ${ordinal(all)} of them, and the page says the ${ordinal(all - 2)}`])
         assert.match(whomTheyName(page.replace(`(${all} under CC BY 2.0,`, `(${all - 1} under CC BY 2.0,`)).join(), new RegExp(`${all} credits are under CC BY 2\\.0, and the page says ${all - 1}$`))
-        assert.match(whomTheyName(page, all, 2).join(), /2 credits under CC BY 2\.0 name an account at Flickr/)
+        assert.match(whomTheyName(page, { ...forms, account: 2 }).join(), /2 credits under CC BY 2\.0 name an account at Flickr/)
         assert.match(whomTheyName(page.replace('a library for', 'libraries for')).join(), /no longer says how many scans are under CC BY 2\.0/)
+        // A credit under CC BY 2.0 in another form is counted by no clause, and is named by its card: a copy of the
+        // records in which a library's credit gets one of the fields that mark another form, each in its turn; one in
+        // which the licence no longer asks for the holder of the scan to be named; and one whose record names no holder.
+        const [id] = underByTwo.filter(key => formOf(plates[key]) === 'library')
+        const withOne = change => { const records = { ...plates, [id]: structuredClone(plates[id]) }; change(records[id]); return whomTheyName(page, formsUnderByTwo(records)) }
+        const named = new RegExp(`^${PLATES_PAGE}: the credit of card ${id} \\(.*\\) is under CC BY 2\\.0 and is counted by no clause of the sentence`)
+        for (const [mark, change] of [
+            ['"licence.holder"', plate => { plate.licence.holder = 'account' }],
+            ['"licence.of"', plate => { plate.licence.of = 'picture' }],
+            ['"read.ownWork"', plate => { plate.read.ownWork = [{ field: 'Source', words: 'Own work' }] }],
+            ['"licence.confirmed"', plate => { plate.licence.confirmed = 'box' }],
+        ]) {
+            const problems = withOne(change)
+            assert.equal(problems.length, 1, mark)
+            assert.match(problems[0], named, mark)
+            assert.ok(problems[0].includes(`and the record has ${mark}`), `${mark}: ${problems[0]}`)
+        }
+        assert.match(withOne(plate => { plate.licence.author = 'Another Made-Up Library' })[0], named)
+        assert.match(withOne(plate => { delete plate.scan.by })[0], named)
+        // The review's own form stays the account's, also beside a holder that the licence names.
+        assert.equal(formOf({ licence: { confirmed: 'review', author: 'A' }, scan: { by: 'A' } }), 'account')
     }
     // The same paragraph says on which days the files were fetched: the first and the last day of the fetch table.
     // It said "from 4 to 9 December" while the table had rows of 10 December, because nothing held it.
