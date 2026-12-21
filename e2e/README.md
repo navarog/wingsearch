@@ -1726,7 +1726,9 @@ at least 3px across and no more than half the room,
 with as much room on either side,
 narrower at its first line than in its middle,
 which is how round ends show,
-and beside it the element's own ground.
+and beside it the element's own ground,
+also at the bar's far end,
+where a browser paints a white corner beside the grip of a text box or beside a second bar unless a stylesheet says otherwise.
 With the pointer on the thumb it must have the darker colour, and the filters' thumb is dragged, which must scroll the filters.
 The pointer is moved off the bar before the first picture: a press that opened an element can leave it where the thumb then stands.
 What a stylesheet makes of a part of a bar (`getComputedStyle` with `::-webkit-scrollbar-thumb`) goes by the element,

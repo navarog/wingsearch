@@ -306,6 +306,8 @@ interface Drawn {
   track: string
   /** The ground of the element: the first colour behind it that lets nothing through. */
   ground: string
+  /** The colour at the bar's far end, beside the thumb's line: where a browser draws a corner beside a grip or a second bar. */
+  corner: string
   /** How many pixels of the thumb's colour lie across the bar at the thumb's middle, and at its first line. */
   across: number
   acrossAtItsEnd: number
@@ -367,6 +369,7 @@ async function drawn(page: Page, target: Locator, thumb: string, sideways = fals
     thumb: pixel(centre, mid),
     track: pixel(beside, mid),
     ground: at.ground,
+    corner: pixel(long - wide + 2, 2),
     across: count(centre),
     acrossAtItsEnd: count(best.from),
     sides: [line.indexOf(true), wide - 1 - line.lastIndexOf(true)],
@@ -408,6 +411,7 @@ async function showsTheSitesBar(page: Page, scroller: Scroller) {
   let bar: Drawn
   await expect.poll(async () => (bar = await drawn(page, target, thumb, scroller.sideways) as Drawn).thumb, `the thumb of ${scroller.name} is drawn in the colour of --ws-scroll-thumb`).toBe(thumb)
   expect(bar.track, 'the bar\'s room beside the thumb shows the element\'s own ground').toBe(bar.ground)
+  expect(bar.corner, 'so does the bar\'s far end, where a browser draws a corner beside a grip or a second bar').toBe(bar.ground)
   expect(bar.across, 'the thumb is slim: narrower than half the bar\'s room, and no hairline').toBeGreaterThanOrEqual(3)
   expect(bar.across).toBeLessThanOrEqual(bar.room / 2)
   expect(bar.sides[0], 'the thumb stands in the middle of the bar\'s room').toBe(bar.sides[1])

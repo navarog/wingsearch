@@ -54,6 +54,12 @@ $least: 40px;
                     background: var(--ws-scroll-track);
                 }
 
+                // Where two bars meet, or a bar meets the grip of a text box that can be made
+                // larger, a browser paints a white square unless it is told otherwise.
+                &::-webkit-scrollbar-corner {
+                    background: var(--ws-scroll-track);
+                }
+
                 // The thumb's box is as wide as the bar's room, and has a border in the track's
                 // colour all round: what is drawn of it is the slim middle, shorter than the box
                 // by that border at either end.
