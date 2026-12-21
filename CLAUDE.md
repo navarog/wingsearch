@@ -17946,10 +17946,9 @@ The look is written once, as the mixin `bar` of `src/_scrollbar.scss`, and the s
   the room of a bar of the kind `auto` and of one of the kind `thin`.
   Where a bar takes room, the root element has the class `site-bars` and the two numbers, `--bar-room-auto` and `--bar-room-thin`, and every rule of the mixin begins at that class.
   Where a bar takes no room, the root has neither and no rule applies.
-  A browser's own bar keeps its size on the screen when a page is zoomed and a bar from a stylesheet grows with the page,
-  so the room is measured again at every resize of the window,
-  which a zoom is to a page,
-  and written again only where it is another.
+  When a page is zoomed a bar from a stylesheet grows with the page, and a browser's own bar is taken to keep its size on the screen.
+  That was measured with a stand-in alone, the CSS property `zoom` on a part of a page, in the tests' browser; a zoom by the browser's own control was not tried.
+  So the room is measured again at every resize of the window, which a zoom is to a page, and written again only where it is another.
   The tests' browser gives 15px and 10px, and there the thumb is 5px wide in a bar of the kind `auto` and 4px in one of the kind `thin`.
   **An element is handed its own kind** (`@include scrollbar.bar(thin)` for the filters, whose stylesheet says `scrollbar-width: thin`), or its bar has another room than the browser's.
 - **Both ways of writing a bar stand.**

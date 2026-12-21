@@ -53,10 +53,11 @@ export const BAR_MEASURE = new InjectionToken<BarMeasure>('BAR_MEASURE', {
  * element gets the class `site-bars` and the two numbers, and the stylesheet's rules begin at
  * that class; where it takes none, nothing is set and the browser's own bar stays.
  *
- * A browser's own bar keeps its size on the screen when the page is zoomed, and a bar drawn by
- * a stylesheet grows with the page. A zoom is a resize of the window to the page, so the room is
- * measured again at every resize, and written again only where it is another: the site's bar is
- * then again as wide as the browser's.
+ * When the page is zoomed a bar drawn by a stylesheet grows with the page, and a browser's own
+ * bar is taken to keep its size on the screen (measured in December 2026 with a stand-in alone,
+ * the CSS property `zoom`, and not with a browser's own zoom). A zoom is a resize of the window
+ * to the page, so the room is measured again at every resize, and written again only where it
+ * is another: the site's bar is then again as wide as the browser's.
  *
  * Whether the pointer is a mouse is not asked here: the stylesheet's own media rule says that.
  */
