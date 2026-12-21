@@ -13,8 +13,6 @@ export const roomProperty = (kind: BarKind) => `--bar-room-${kind}`
 export interface BarMeasure {
   /** The room a bar of that kind takes beside what scrolls, in CSS pixels; 0 where bars lie over the content. */
   room(kind: BarKind): number
-  /** How many device pixels a CSS pixel is now: it changes with the page's zoom and with the screen. */
-  scale(): number
 }
 
 /**
@@ -40,7 +38,7 @@ export const BAR_MEASURE = new InjectionToken<BarMeasure>('BAR_MEASURE', {
   providedIn: 'root',
   factory: () => {
     const document = inject(DOCUMENT)
-    return { room: kind => roomOf(document, kind), scale: () => document.defaultView?.devicePixelRatio ?? 1 }
+    return { room: kind => roomOf(document, kind) }
   },
 })
 
@@ -56,8 +54,8 @@ export const BAR_MEASURE = new InjectionToken<BarMeasure>('BAR_MEASURE', {
  * that class; where it takes none, nothing is set and the browser's own bar stays.
  *
  * A browser's own bar keeps its size on the screen when the page is zoomed, and a bar drawn by
- * a stylesheet grows with the page. So the room is measured again whenever the number of device
- * pixels to a CSS pixel has changed, which a zoom and another screen change: the site's bar is
+ * a stylesheet grows with the page. A zoom is a resize of the window to the page, so the room is
+ * measured again at every resize, and written again only where it is another: the site's bar is
  * then again as wide as the browser's.
  *
  * Whether the pointer is a mouse is not asked here: the stylesheet's own media rule says that.
@@ -67,16 +65,13 @@ export class BarRoom implements OnDestroy {
   private readonly document = inject(DOCUMENT)
   private readonly measure = inject(BAR_MEASURE)
   private readonly heard = new AbortController()
-  private scale = 0
-  private said = false
+  /** What the root says now: the two numbers as they are written, or nothing. */
+  private said = ''
 
-  /** Measures, and goes on measuring when the scale changes. Called once, when the app starts (app.module.ts). */
+  /** Measures, and measures again when the window is resized. Called once, when the app starts (app.module.ts). */
   follow() {
     this.say()
-    // A zoom changes the window's size in CSS pixels, so the window says when to look again.
-    this.document.defaultView?.addEventListener('resize', () => {
-      if (this.measure.scale() !== this.scale) this.say()
-    }, { signal: this.heard.signal })
+    this.document.defaultView?.addEventListener('resize', () => this.say(), { signal: this.heard.signal })
   }
 
   /** The app is never taken down on the site; a spec's is, and its listener goes with it. */
@@ -85,20 +80,18 @@ export class BarRoom implements OnDestroy {
   }
 
   private say() {
-    this.scale = this.measure.scale()
-    const rooms: [BarKind, number][] = [['auto', this.measure.room('auto')], ['thin', this.measure.room('thin')]]
+    const kinds: BarKind[] = ['auto', 'thin']
+    const rooms = kinds.map(kind => this.measure.room(kind))
+    // Rounded up in the fourth place: a number a hair under the bar's own would make a bar a
+    // device pixel narrower.
+    const now = rooms.every(room => room > 0) ? rooms.map(room => `${Math.ceil(room * 1e4) / 1e4}px`).join(' ') : ''
+    if (now === this.said) return
+    this.said = now
     const root = this.document.documentElement
-    if (rooms.every(([, room]) => room > 0)) {
-      // Rounded up in the fourth place: a number a hair under the bar's own would make a bar a
-      // device pixel narrower.
-      for (const [kind, room] of rooms)
-        root.style.setProperty(roomProperty(kind), `${Math.ceil(room * 1e4) / 1e4}px`)
-      root.classList.add(SITE_BARS)
-      this.said = true
-    } else if (this.said) {
-      for (const [kind] of rooms) root.style.removeProperty(roomProperty(kind))
-      root.classList.remove(SITE_BARS)
-      this.said = false
+    for (const [index, kind] of kinds.entries()) {
+      if (now) root.style.setProperty(roomProperty(kind), now.split(' ')[index])
+      else root.style.removeProperty(roomProperty(kind))
     }
+    root.classList.toggle(SITE_BARS, now !== '')
   }
 }

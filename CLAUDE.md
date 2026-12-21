@@ -671,8 +671,8 @@ with the measure stood in for:
 the class and the two numbers where a bar takes room,
 nothing where none does or only one kind does,
 a room that is no whole number written to its fourth place and rounded up,
-one measure at the start and none at a resize that leaves the device pixels as they are,
-a new measure when they change,
+a new measure at every resize of the window,
+which writes nothing where the room is what it was and the room as it is then after a zoom,
 the class and the numbers taken away when the room becomes none,
 nothing heard once the app is taken down,
 and the real measure against a box of the spec's own.
@@ -17913,7 +17913,10 @@ The look is written once, as the mixin `bar` of `src/_scrollbar.scss`, and the s
   the room of a bar of the kind `auto` and of one of the kind `thin`.
   Where a bar takes room, the root element has the class `site-bars` and the two numbers, `--bar-room-auto` and `--bar-room-thin`, and every rule of the mixin begins at that class.
   Where a bar takes no room, the root has neither and no rule applies.
-  A browser's own bar keeps its size on the screen when a page is zoomed and a bar from a stylesheet grows with the page, so the room is measured again when the window's device pixels change.
+  A browser's own bar keeps its size on the screen when a page is zoomed and a bar from a stylesheet grows with the page,
+  so the room is measured again at every resize of the window,
+  which a zoom is to a page,
+  and written again only where it is another.
   The tests' browser gives 15px and 10px, and there the thumb is 5px wide in a bar of the kind `auto` and 4px in one of the kind `thin`.
   **An element is handed its own kind** (`@include scrollbar.bar(thin)` for the filters, whose stylesheet says `scrollbar-width: thin`), or its bar has another room than the browser's.
 - **Both ways of writing a bar stand.**

@@ -7,16 +7,14 @@ import { BAR_MEASURE, BarKind, BarRoom, SITE_BARS, roomOf, roomProperty } from '
 describe('the room of the browser\'s own bars, said on the root element', () => {
   const root = document.documentElement
   let rooms: Record<BarKind, number>
-  let scale: number
   let measured: number
   let before: { class: string | null, style: string | null }
 
-  /** The app starts in a browser whose bars take this much room, at a scale of 1. */
+  /** The app starts in a browser whose bars take this much room. */
   const start = (auto: number, thin: number) => {
     rooms = { auto, thin }
-    scale = 1
     measured = 0
-    const measure = { room: (kind: BarKind) => { measured++; return rooms[kind] }, scale: () => scale }
+    const measure = { room: (kind: BarKind) => { measured++; return rooms[kind] } }
     TestBed.configureTestingModule({ providers: [{ provide: BAR_MEASURE, useValue: measure }] })
     TestBed.inject(BarRoom).follow()
   }
@@ -69,36 +67,35 @@ describe('the room of the browser\'s own bars, said on the root element', () => 
     expect(said()).toEqual({ class: true, auto: '13.6364px', thin: '9.091px' })
   })
 
-  it('measures once when the app starts, and not again when the window changes its size at the same scale', () => {
+  it('measures again when the window is resized, and writes nothing where the room is what it was', () => {
     start(15, 10)
     expect(measured).toBe(2)
+    const written: string[] = []
+    const watch = new MutationObserver(records => written.push(...records.map(record => record.attributeName)))
+    watch.observe(root, { attributes: true })
 
     resized()
 
-    expect(measured).toBe(2)
+    expect(measured).toBe(4)
+    expect(watch.takeRecords()).toEqual([])
+    expect(written).toEqual([])
     expect(said()).toEqual({ class: true, auto: '15px', thin: '10px' })
+    watch.disconnect()
   })
 
-  it('measures again when the scale has changed, and the numbers follow', () => {
+  it('follows a zoom, which is a resize to the page: the numbers are the room as it is then', () => {
     start(15, 10)
 
     // The page is zoomed to 150%: the browser's bar keeps its device pixels.
-    scale = 1.5
     rooms = { auto: 10, thin: 20 / 3 }
     resized()
 
     expect(said()).toEqual({ class: true, auto: '10px', thin: '6.6667px' })
-
-    // And once more at that scale: nothing is measured.
-    const sofar = measured
-    resized()
-    expect(measured).toBe(sofar)
   })
 
   it('takes the class and the numbers away when bars take room no longer', () => {
     start(15, 10)
 
-    scale = 2
     rooms = { auto: 0, thin: 0 }
     resized()
 
@@ -108,7 +105,6 @@ describe('the room of the browser\'s own bars, said on the root element', () => 
   it('sets the class when bars come to take room that took none at the start', () => {
     start(0, 0)
 
-    scale = 2
     rooms = { auto: 15, thin: 10 }
     resized()
 
@@ -119,7 +115,6 @@ describe('the room of the browser\'s own bars, said on the root element', () => 
     start(15, 10)
     TestBed.resetTestingModule()
 
-    scale = 3
     resized()
 
     expect(measured).toBe(2)
@@ -149,12 +144,11 @@ describe('the room of the browser\'s own bars, said on the root element', () => 
       expect(document.body.children.length).toBe(children)
     })
 
-    it('is what the app is handed, with the window\'s own scale', () => {
+    it('is what the app is handed', () => {
       const measure = TestBed.inject(BAR_MEASURE)
 
       expect(measure.room('auto')).toBe(roomOf(document, 'auto'))
       expect(measure.room('thin')).toBe(roomOf(document, 'thin'))
-      expect(measure.scale()).toBe(window.devicePixelRatio)
     })
 
     it('says a class exactly where that room is some', () => {
