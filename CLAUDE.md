@@ -11414,7 +11414,8 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
   which is what makes the browser put the list's scrollbar back while the list is still held.
   The rule is not tied to Material's own class,
   because a page reached from a bonus card's page through a ruling's link is open without it (Material pins the list once, for the dialog that was open first).
-  Playwright starts Chromium with `--hide-scrollbars`, so no other test of a card's page and no screenshot sees a scrollbar; `e2e/card-page-scrollbar.spec.ts` starts it without.
+  Playwright starts Chromium with `--hide-scrollbars`, so a test of a card's page and a screenshot see no scrollbar unless their file starts the browser without that argument.
+  `e2e/card-page-scrollbar.spec.ts` and `e2e/scrollbar-desktop.spec.ts` do, and open a card's page with its bar drawn.
   **The list is pinned once more when it has been drawn.**
   A dialog pins what is behind it only where that is taller than the window as the dialog opens.
   The router can come to a card's address before the list is drawn: from the daily puzzle, whose page stands in the list's place.
@@ -13258,7 +13259,7 @@ Each look was made by a language model from the run's pictures and tables; no pe
   a second scrollbar at the window's edge in a browser that draws its scrollbars as part of the window,
   and a page that could be scrolled out of its window.
   It showed on the Acorn Woodpecker's page in `e2e/card-page-scrollbar.spec.ts`,
-  which is the one file that runs in a browser with its scrollbars drawn;
+  which runs in a browser with its scrollbars drawn;
   the frame's own tests now hold it by what the dialog holds,
   which no scrollbar is needed for.
   **What a part of a card's page takes out of the flow needs a positioned box of the page above it.**
