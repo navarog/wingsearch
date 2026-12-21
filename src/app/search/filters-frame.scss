@@ -490,6 +490,8 @@
         // sides, where it is drawn whole.
         overflow-x: hidden;
         overflow-y: auto;
+        // For a visitor with a mouse the bar is the site's own, in the room of this thin one
+        // (search.component.scss has the rule, src/_scrollbar.scss the bar).
         scrollbar-width: thin;
 
         // The wheel over the filters is theirs alone once the search row holds them under itself:

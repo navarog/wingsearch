@@ -1,4 +1,5 @@
 @use 'daily';
+@use '../../scrollbar';
 
 // The guess box of the puzzle's page: a part of the page's stylesheet in a file of its own, so that
 // neither is past the size at which the build warns about a component's stylesheet.
@@ -115,6 +116,9 @@
     overflow-y: auto;
     box-shadow: var(--ws-shadow-drop);
     list-style: none;
+    // For a visitor with a mouse the list's bar is the site's own, clear of the panel's round
+    // corners (src/_scrollbar.scss).
+    @include scrollbar.bar($ends: 10px);
 
     li {
         display: flex;

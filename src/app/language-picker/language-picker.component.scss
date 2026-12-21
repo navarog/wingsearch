@@ -1,3 +1,5 @@
+@use '../../scrollbar';
+
 // The language picker: its button among the filters, and the panel the button opens. The panel and
 // the veil under its sheet are popovers, so they are drawn in the window's own coordinates.
 $ink: #2b2b2b;
@@ -211,6 +213,8 @@ $hover: #e9eef1;
     overflow-y: auto;
     overscroll-behavior: contain;
     padding: 2px 8px 10px;
+    // For a visitor with a mouse the list's bar is the site's own (src/_scrollbar.scss).
+    @include scrollbar.bar;
 
     &:focus {
         outline: none;
