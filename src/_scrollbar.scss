@@ -1,0 +1,93 @@
+// The bar of an element that scrolls by itself, in the site's look, for a visitor with a mouse
+// (December 2026). Written once, here; the stylesheet of each such element takes it in.
+//
+// The look: a slim thumb with round ends in the brown of a panel's line, in the middle of the
+// bar's room, a little darker under the pointer and while it is dragged. No track is drawn, so
+// the element's own ground shows. No arrow, no shadow and nothing that moves. The colours are
+// the three --ws-scroll- tokens of _tokens.scss.
+//
+// For whom: a pointer that is a mouse. Every rule stands inside the media rule below, so for a
+// finger, at any width, the device's own bar is what it was. With forced colours the system's
+// bar stands.
+//
+// The bar takes exactly the room the browser's own bar takes, so that no box of the page is
+// another size with it. That room is another number from browser to browser, and none where a
+// browser lays its bars over the content, so the app measures it in the visitor's own browser
+// when it starts (src/app/bar-room.ts): where a bar takes room, the root element has the class
+// `site-bars` and the two numbers, --bar-room-auto and --bar-room-thin; where it takes none,
+// nothing here applies. `$kind` is the element's own `scrollbar-width`, `auto` or `thin`.
+//
+// Both ways of writing a bar stand. A browser that knows the ::-webkit-scrollbar parts
+// (Chromium, Safari) draws the bar from them, and looks at them only while the element's
+// `scrollbar-width` is `auto`, so it is `auto` there and the parts are as wide as the room of
+// the element's kind. A browser that does not know them (Firefox) keeps its own bar, at the
+// element's own `scrollbar-width`, in the two colours.
+//
+// `$ends` keeps the thumb's box that far from both ends of the bar, clear of an element's round
+// corners. `$page` is how the stylesheet reaches the root element: a component's stylesheet by
+// `:host-context`, the site's own (styles.scss) by the element's name.
+
+@use 'sass:map';
+
+// How wide the thumb is drawn, in a bar of each kind: where the browser's bars take 15px and
+// 10px, it stands 5px and 3px from either side of its room, on whole pixels.
+$thumbs: (auto: 5px, thin: 4px);
+// The thumb's box is never shorter than this along the bar, however much the element holds.
+$least: 40px;
+
+@mixin bar($kind: auto, $ends: 4px, $page: ':host-context(.site-bars)') {
+    $room: var(--bar-room-#{$kind});
+    $thumb: map.get($thumbs, $kind);
+
+    @media (hover: hover) and (pointer: fine) and (forced-colors: none) {
+        @supports selector(::-webkit-scrollbar) {
+            #{$page} & {
+                scrollbar-width: auto;
+
+                &::-webkit-scrollbar {
+                    width: $room;
+                    height: $room;
+                }
+
+                &::-webkit-scrollbar-track {
+                    margin: $ends;
+                    background: var(--ws-scroll-track);
+                }
+
+                // Where two bars meet, or a bar meets the grip of a text box that can be made
+                // larger, a browser paints a white square unless it is told otherwise.
+                &::-webkit-scrollbar-corner {
+                    background: var(--ws-scroll-track);
+                }
+
+                // The thumb's box is as wide as the bar's room, and has a border in the track's
+                // colour all round: what is drawn of it is the slim middle, shorter than the box
+                // by that border at either end.
+                &::-webkit-scrollbar-thumb {
+                    border: max(0px, calc(($room - $thumb) / 2)) solid var(--ws-scroll-track);
+                    border-radius: var(--ws-r-pill);
+                    background: var(--ws-scroll-thumb) padding-box;
+                }
+
+                &::-webkit-scrollbar-thumb:vertical {
+                    min-height: $least;
+                }
+
+                &::-webkit-scrollbar-thumb:horizontal {
+                    min-width: $least;
+                }
+
+                &::-webkit-scrollbar-thumb:hover,
+                &::-webkit-scrollbar-thumb:active {
+                    background-color: var(--ws-scroll-thumb-on);
+                }
+            }
+        }
+
+        @supports not selector(::-webkit-scrollbar) {
+            #{$page} & {
+                scrollbar-color: var(--ws-scroll-thumb) var(--ws-scroll-track);
+            }
+        }
+    }
+}

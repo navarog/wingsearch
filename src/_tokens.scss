@@ -25,6 +25,11 @@
   --ws-on-warm: #462c08;
   --ws-focus: #462c08;
   --ws-scrim: rgba(70, 44, 8, .55);
+  // colour: the bar of an element that scrolls by itself, where the site draws it (_scrollbar.scss):
+  // the thumb, the thumb under the pointer and while it is dragged, and the track, which is not drawn
+  --ws-scroll-thumb: var(--ws-edge);
+  --ws-scroll-thumb-on: var(--ws-ink);
+  --ws-scroll-track: transparent;
   // colour: the five power colours and the card's paper, as the cards print them
   --ws-p-brown: #c27532;
   --ws-p-pink: #f59ca8;

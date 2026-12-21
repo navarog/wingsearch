@@ -13,6 +13,8 @@
 @use '@angular/material' as mat;
 @use 'sass:map';
 @use 'sass:meta';
+// The bar of an element that scrolls by itself (its mixin; the rules that take it are further down).
+@use 'scrollbar';
 
 // `mat-core()` split in two: elevation classes and the app background.
 @include mat.elevation-classes();
@@ -406,6 +408,27 @@ html:has(.card-page-panel) {
     // `overflow-x: hidden` clip the appendix. Setting the token the declaration reads wins
     // without a specificity fight: custom properties resolve per element, not per rule.
     --mat-dialog-content-padding: 0;
+}
+
+// The site's own bar (_scrollbar.scss, December 2026) for the elements whose own stylesheet cannot
+// take it in. Material scrolls its lists and its dialogs by its own stylesheets: the list of the
+// bonus cards field, the list of "Bird display", a dialog's content, as the list of plate credits
+// is, and a dialog's surface. A box of the part about the bird is styled by a sheet that is taken
+// in and never changed by hand. And Birdle's result as a text to copy is in a stylesheet that the
+// bar's rules would take past the size at which the build warns; its corners are a panel's.
+// A card's page is a dialog's content as well. Its bar stands at the window's edge in the place of
+// the window's own, so it stays the browser's, as the window's does, and so does the surface
+// around it.
+.mat-mdc-autocomplete-panel,
+.mat-mdc-select-panel,
+.mat-mdc-dialog-content:not(.card-page),
+.cdk-overlay-pane:not(.card-page-panel) .mat-mdc-dialog-surface,
+app-bird-side .pop {
+    @include scrollbar.bar($page: 'html.site-bars');
+}
+
+app-daily-reveal .share-text {
+    @include scrollbar.bar($ends: 10px, $page: 'html.site-bars');
 }
 
 // Material 22 ships no `mat mat-icon svg` display rule, so an inline SVG icon sits on the

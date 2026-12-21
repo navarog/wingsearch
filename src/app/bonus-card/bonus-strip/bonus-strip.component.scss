@@ -1,3 +1,5 @@
+@use '../../../scrollbar';
+
 :host {
     display: block;
 }
@@ -104,5 +106,10 @@ h3 {
             outline: 3px solid var(--ws-focus);
             outline-offset: -3px;
         }
+    }
+
+    // For a visitor with a mouse the row's bar is the site's own (src/_scrollbar.scss).
+    .strip {
+        @include scrollbar.bar;
     }
 }

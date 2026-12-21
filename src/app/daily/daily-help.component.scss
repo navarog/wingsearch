@@ -1,4 +1,5 @@
 @use 'daily';
+@use '../../scrollbar';
 
 // The sheet scrolls inside itself where the screen is short; its button stays at its foot, in
 // sight, so the keyboard's focus on it does not scroll the top of the sheet away.
@@ -19,6 +20,9 @@ dialog {
     min-height: 0;
     overflow-y: auto;
     padding: var(--ws-s5) var(--ws-s5) var(--ws-s1);
+    // For a visitor with a mouse its bar is the site's own, clear of the sheet's round corner
+    // (src/_scrollbar.scss).
+    @include scrollbar.bar($ends: 10px);
 }
 
 p {
