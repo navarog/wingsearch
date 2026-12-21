@@ -195,6 +195,8 @@ function faults(files) {
     const part = head => rules(first).filter(rule => rule.head === head).flatMap(rule => said(rule.holds));
     if (plain(part('&::-webkit-scrollbar').join('; ')) !== 'width: $room; height: $room') found.push(`${MIXIN}: the bar is as wide and as high as the room of the browser's own (\`width: $room; height: $room\`)`);
     if (!part('&::-webkit-scrollbar-track').includes('background: var(--ws-scroll-track)')) found.push(`${MIXIN}: the track has the colour of --ws-scroll-track`);
+    // Beside the grip of a text box, or a second bar, a browser paints a white corner unless it is told otherwise.
+    if (part('&::-webkit-scrollbar-corner').join('; ') !== 'background: var(--ws-scroll-track)') found.push(`${MIXIN}: the corner beside a bar has the colour of --ws-scroll-track`);
     if (!part('&::-webkit-scrollbar-thumb').includes('background: var(--ws-scroll-thumb) padding-box')) found.push(`${MIXIN}: the thumb has the colour of --ws-scroll-thumb`);
     const on = rules(first).filter(rule => /:hover/.test(rule.head) && /:active/.test(rule.head)).flatMap(rule => said(rule.holds));
     if (on.join('; ') !== 'background-color: var(--ws-scroll-thumb-on)') found.push(`${MIXIN}: under the pointer and while it is dragged the thumb has the colour of --ws-scroll-thumb-on`);
@@ -337,6 +339,7 @@ test('a planted fault of each kind is found', () => {
     'a colour typed on the second way': change(MIXIN, 'scrollbar-color: var(--ws-scroll-thumb) var(--ws-scroll-track)', 'scrollbar-color: hsl(38, 73%, 22%) transparent'),
     'a colour of the page in a token\'s place': change(MIXIN, 'background: var(--ws-scroll-thumb) padding-box', 'background: var(--ws-accent) padding-box'),
     'a colour typed in a token': change(TOKENS, '--ws-scroll-thumb: var(--ws-edge)', '--ws-scroll-thumb: #62430f'),
+    'a corner that is drawn': change(MIXIN, '&::-webkit-scrollbar-corner {', '&::-webkit-scrollbar-button {'),
     'a track that is drawn': change(TOKENS, '--ws-scroll-track: transparent', '--ws-scroll-track: var(--ws-sunken)'),
     'a fourth token of the bar': change(TOKENS, '--ws-scroll-track: transparent;', '--ws-scroll-track: transparent;\n    --ws-scroll-glow: var(--ws-ink);'),
     '`thin` given on the second way': change(MIXIN, 'scrollbar-color: var(--ws-scroll-thumb) var(--ws-scroll-track);', 'scrollbar-color: var(--ws-scroll-thumb) var(--ws-scroll-track);\n                scrollbar-width: thin;'),
