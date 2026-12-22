@@ -282,16 +282,19 @@ test('a name that a test credits to the list\'s publisher is made up for the tes
   for (const code of codes) for (const entry of Object.values(fileOf(code).birds)) names.add(entry['Common name'])
   for (const name of Object.values(MADE_UP).flat()) assert.ok(!names.has(name), `${name} is a bird's name on the site`)
 
-  // The look is tried on one fault of each kind, planted in the texts in memory.
+  // The look is tried on one fault of each kind, planted in the texts in memory. The planted words are
+  // no bird's names either: "Anderer Name" and "Noch ein Name" stand for a name that is not made up.
   const spec = 'src/app/translation-note/translation-note.component.spec.ts'
   const planted = change => madeUpFaults({ ...texts, ...change })
-  // A bird's real name in a made-up name's place, credited to the publisher.
-  assert.match(planted({ [spec]: texts[spec].replace('\'Listeneule\'', '\'Fischuhu\'') }).join('\n'), /does not have the made-up name Listeneule[^]*credits "Fischuhu" to the list's publisher/)
+  // Another name in a made-up name's place, credited to the publisher.
+  assert.match(planted({ [spec]: texts[spec].replace('\'Listeneule\'', '\'Anderer Name\'') }).join('\n'),
+    /does not have the made-up name Listeneule[^]*credits "Anderer Name" to the list's publisher/)
   // A second card with such a credit, and a credit in a file that is not named here.
-  assert.match(planted({ [spec]: `${texts[spec]}\nconst MORE = { 'Common name': 'Uhu', c: { 'Common name': NAME_LISTS[0] } }\n` }).join('\n'), /credits 2 names[^]*credits "Uhu"/)
+  assert.match(planted({ [spec]: `${texts[spec]}\nconst MORE = { 'Common name': 'Noch ein Name', c: { 'Common name': NAME_LISTS[0] } }\n` }).join('\n'),
+    /credits 2 names[^]*credits "Noch ein Name"/)
   assert.match(planted({ 'e2e/more.spec.ts': 'const card = { c: { \'Common name\': PUBLISHER } }' }).join('\n'), /the files that credit a name[^]*e2e\/more\.spec\.ts/)
   // A made-up name that does not say what it is.
-  assert.match(madeUpFaults(texts, { ...MADE_UP, [spec]: ['Uhu'] }).join('\n'), /Uhu does not say that it is made up/)
+  assert.match(madeUpFaults(texts, { ...MADE_UP, [spec]: ['Name'] }).join('\n'), /Name does not say that it is made up/)
 })
 
 // =============================================================================================
