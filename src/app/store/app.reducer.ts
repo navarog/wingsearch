@@ -651,21 +651,16 @@ const reducer = createReducer(
     on(appActions.setLanguage, (state, action) => {
         // Who wrote the texts that are not a printed edition's: the marks the builder of the language
         // files writes on an entry (`m`: its fields a machine translated, `c`: the people who wrote a
-        // field, `v`: the fields that are a visitor's own wording, each with the number of its issue),
-        // for the texts the card takes from the entry and under the names the card has for them. A
-        // visitor's wording is the visitor's whatever else is said of it, and a field that people
-        // wrote is theirs before it is a machine's.
+        // field), for the texts the card takes from the entry and under the names the card has for
+        // them. A field that people wrote is theirs whatever else is said of it.
         const marksOf = (entry: object, texts: string[], renamed: { [field: string]: string } = {}) => {
-            const { m: machine, c: people, v: visitors } = entry as { m?: unknown, c?: unknown, v?: unknown }
+            const { m: machine, c: people } = entry as { m?: unknown, c?: unknown }
             const name = (field: string) => renamed[field] || field
-            const v = Object.fromEntries(Object.entries(visitors && typeof visitors === 'object' ? visitors : {})
-                .map(([field, issue]) => [name(field), Number(issue)] as [string, number])
-                .filter(([text, issue]) => texts.includes(text) && Number.isInteger(issue)))
             const c = Object.fromEntries(Object.entries(people && typeof people === 'object' ? people : {})
                 .map(([field, credit]) => [name(field), String(credit ?? '')])
-                .filter(([text]) => texts.includes(text) && !(text in v)))
-            const m = (Array.isArray(machine) ? machine : []).map(name).filter(text => texts.includes(text) && !(text in c) && !(text in v))
-            return { ...(m.length ? { m } : {}), ...(Object.keys(c).length ? { c } : {}), ...(Object.keys(v).length ? { v } : {}) }
+                .filter(([text]) => texts.includes(text)))
+            const m = (Array.isArray(machine) ? machine : []).map(name).filter(text => texts.includes(text) && !(text in c))
+            return { ...(m.length ? { m } : {}), ...(Object.keys(c).length ? { c } : {}) }
         }
 
         const translateBirds = (card: BirdCard) => {

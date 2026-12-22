@@ -43,9 +43,8 @@ let notes = 0
 
 /**
  * The note on a card's own view, where at least one text of the card is not a printed edition's:
- * one mark, and a box that names each such text, says what it is (a machine's translation, the
- * bird's name from Wikidata, a translation by players, or a visitor's own wording with the number
- * of its issue), and has a button to the form for a better wording of it. Under the rows, that those texts may be wrong and that the English text
+ * one mark, and a box that names each such text, says what it is, and has a button to the form for
+ * a better wording of it. Under the rows, that those texts may be wrong and that the English text
  * counts; that the card's other texts are printed, where it has such; and a button that shows the
  * named texts in English, in place, and back.
  *
@@ -200,8 +199,6 @@ export class TranslationNoteComponent implements OnChanges, OnDestroy {
   /** What a text is, by who wrote it. */
   private said(text: string, writer: Writer): { says: string, fill?: Fill } {
     if (writer.by === 'machine') return { says: WORDS.machine }
-    // A visitor's own wording names its issue and nobody: it is no list's name and no players' translation.
-    if (writer.by === 'visitor') return { says: WORDS.visitor, fill: { issue: writer.issue } }
     // A bird's usual name in the language is Wikidata's label of the species.
     if (text === 'Common name' && writer.credit === 'Wikidata') return { says: WORDS.wikidata }
     return { says: WORDS.players, fill: { name: writer.credit } }

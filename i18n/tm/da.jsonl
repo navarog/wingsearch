@@ -1710,7 +1710,6 @@
 {"kind":"name","en":"Neotropic Cormorant","t":"Olivenskarv","from":"community","source":"Wikidata Q849173, revision 2551934935: common name; key Nannopterum brasilianum; the item is the species under its other scientific name, Phalacrocorax brasilianus, which Wikidata Q117254632 (Nannopterum brasilianum, revision 2568695786) names as a taxon synonym","by":"Wikidata","licence":"CC0"}
 {"kind":"name","en":"New Holland Honeyeater","t":"Hvidskægget Honningæder","from":"official","source":"i18n/da.xlsx, sheet Birds: printed edition, typed in by a player"}
 {"kind":"name","en":"New Zealand Dabchick","t":"Newzealandsk Lappedykker","from":"community","source":"Wikidata Q1080950, revision 2574032977: common name; key Poliocephalus rufopectus","by":"Wikidata","licence":"CC0"}
-{"kind":"name","en":"New Zealand Fairy Tern","t":"Newzealandsk Terne","from":"community","source":"issue 347 of the site's repository, sent with the form for a better translation: the visitor's own wording, from no printed edition and no published list","by":"a visitor","issue":347}
 {"kind":"name","en":"New Zealand Falcon","t":"Newzealandsk falk","from":"community","source":"src/assets/data/species/dk.json: the title of the species' Wikipedia article","by":"Wikidata","licence":"CC0"}
 {"kind":"name","en":"New Zealand Rock Wren","t":"Klippesmutte","from":"community","source":"Wikidata Q135589, revision 2569099880: common name; key Xenicus gilviventris","by":"Wikidata","licence":"CC0"}
 {"kind":"name","en":"New Zealand Scaup","t":"Newzealandsk troldand","from":"community","source":"src/assets/data/species/dk.json: the title of the species' Wikipedia article","by":"Wikidata","licence":"CC0"}
@@ -1946,7 +1945,6 @@
 {"kind":"name","en":"Twite","t":"Bjergirisk","from":"community","source":"src/assets/data/species/dk.json: the title of the species' Wikipedia article","by":"Wikidata","licence":"CC0"}
 {"kind":"name","en":"Tūī","t":"Præstefugl","from":"official","source":"i18n/da.xlsx, sheet Birds: printed edition, typed in by a player"}
 {"kind":"name","en":"Ultramarine Grosbeak","t":"Ultramarijnbisschop","from":"community","source":"Wikidata Q28837198, revision 2567903605: common name; key Cyanoloxia brissonii","by":"Wikidata","licence":"CC0"}
-{"kind":"name","en":"Vampire Ground-Finch","t":"Vampyrjordfinke","from":"community","source":"issue 343 of the site's repository, sent with the form for a better translation: the visitor's own wording, from no printed edition and no published list","by":"a visitor","issue":343}
 {"kind":"name","en":"Variable Oystercatcher","t":"Newzealandsk Strandskade","from":"community","source":"Wikidata Q974671, revision 2569248343: common name; key Haematopus unicolor","by":"Wikidata","licence":"CC0"}
 {"kind":"name","en":"Variable Seedeater","t":"Brilleklerkefinke","from":"community","source":"Wikidata Q3121257, revision 2572601992: common name; key Sporophila corvina","by":"Wikidata","licence":"CC0"}
 {"kind":"name","en":"Varied Thrush","t":"Flammedrossel","from":"community","source":"Wikidata Q26656, revision 2569185797: common name; key Ixoreus naevius","by":"Wikidata","licence":"CC0"}
@@ -3113,7 +3111,6 @@
 {"kind":"ui","en":"Your question names {card}. Its page has {count} rulings:","t":"Dit spørgsmål nævner {card}. Dens side har {count} regelafklaringer:","from":"machine","by":"haiku","run":"2026-12-08-da-02","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Your results","t":"Dine resultater","from":"machine","by":"haiku","run":"2026-12-05-da-06","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"a daily Wingspan puzzle","t":"et dagligt Wingspan-puslespil","from":"machine","by":"haiku","run":"2026-12-08-da-02","glossary":3,"mcheck":"ok"}
-{"kind":"ui","en":"a visitor's own wording (issue #{issue}), not from a published list","t":"en besøgendes eget forslag (issue #{issue}), ikke fra en udgivet liste","from":"machine","by":"opus"}
 {"kind":"ui","en":"acorns","t":"agern","from":"machine","by":"haiku","run":"2026-12-08-da-02","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"adapted to fit the card","t":"tilpasset til kortet","from":"machine","by":"haiku","run":"2026-12-08-da-02","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"anatomist","t":"anatom","from":"machine","by":"haiku","run":"2026-12-08-da-02","glossary":3,"mcheck":"ok"}
