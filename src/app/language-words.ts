@@ -54,6 +54,8 @@ export const LANGUAGE_WORDS = {
     machine: 'machine translation',
     wikidata: 'the bird\'s usual name in this language, from Wikidata',
     players: 'translated by players ({name})',
+    /** A visitor's own wording, sent with the form for a better translation; `{issue}` is the number of its issue. */
+    visitor: 'a visitor\'s own wording (issue #{issue}), not from a published list',
     /** Under the rows: said where a machine translated one of the named texts. */
     byMachine: 'A machine translated the texts named here, not the publisher. They may be wrong. When in doubt, the English text counts.',
     /** Under the rows where no named text is a machine's. */

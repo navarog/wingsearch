@@ -19,6 +19,10 @@
 //
 //     "m": ["Flavor text", "Note"]            the entry's fields that a machine translated
 //     "c": {"Common name": "Wikidata"}        the entry's fields by people, each with its credit
+//     "v": {"Common name": 343}               the entry's fields that are a visitor's own wording, sent
+//                                             with the site's form: each with the number of its issue,
+//                                             and with nobody's name (a line by people that has an
+//                                             `issue`; since December 2026)
 //     "o": ["Power text"]                     fields whose printed text was typed in for another card
 //                                             that has the same English: with --shared, and without it
 //                                             in a language whose memory a translation run made
@@ -140,7 +144,10 @@ export const build = (site, memory, { order = orderOf(site), stays = new Set(), 
       counted[line.from]++
       lineTaken.heard?.(kind, card, mine, line)
       if (mark === 'm') (marks.m ??= []).push(mine)
-      if (mark === 'c') (marks.c ??= {})[mine] = line.by ?? ''
+      // A line by people that came with an issue is a visitor's own wording: the entry says the
+      // issue's number in the place of a credit, because the site knows no name for a visitor.
+      if (mark === 'c' && line.issue !== undefined) (marks.v ??= {})[mine] = line.issue
+      else if (mark === 'c') (marks.c ??= {})[mine] = line.by ?? ''
       if (mark === 'o') {
         (marks.o ??= []).push(mine)
         counted.sharedFields++
@@ -166,7 +173,7 @@ export const build = (site, memory, { order = orderOf(site), stays = new Set(), 
 
   /** Whether somebody filled a row in: one that holds its English name and nothing else says nothing. */
   const filled = ([, row]) => Object.entries(row).some(([field, value]) =>
-    !['English name', 'm', 'c', 'o'].includes(field) && value !== null && String(value).trim() !== '')
+    !['English name', 'm', 'c', 'o', 'v'].includes(field) && value !== null && String(value).trim() !== '')
 
   // A plain object lists keys that are whole numbers first and in rising order, whatever order they
   // were put in. The parts of a language file are in the order of the workbook's rows, so each is a Map.
