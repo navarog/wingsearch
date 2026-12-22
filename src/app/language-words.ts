@@ -53,6 +53,8 @@ export const LANGUAGE_WORDS = {
     /** Where a text is from. */
     machine: 'machine translation',
     wikidata: 'the bird\'s usual name in this language, from Wikidata',
+    /** A bird's name from a published list of names; `{name}` is the list's publisher. */
+    list: 'the bird\'s name in this language, from {name}',
     players: 'translated by players ({name})',
     /** Under the rows: said where a machine translated one of the named texts. */
     byMachine: 'A machine translated the texts named here, not the publisher. They may be wrong. When in doubt, the English text counts.',

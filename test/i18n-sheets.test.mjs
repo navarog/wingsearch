@@ -253,7 +253,10 @@ test('what a row says of who wrote its text is the built file\'s mark, and the l
       assert.equal(row['Written by'] === WRITTEN.machine, text.mark === 'machine', `${where}: a machine's text, by the file's mark`)
       if (text.mark === 'community') {
         assert.equal(row['Written by'], WRITTEN.people, `${where}: a person's text, by the file's mark`)
-        assert.equal(row.Credit === null ? '' : row.Credit.replace(/ \([^()]*\)$/, ''), text.credit, `${where}: the credit of the file's mark`)
+        // The credit, and after it the line's licence in brackets where it has one; a licence can hold brackets of its own.
+        const credited = row.Credit ?? ''
+        assert.ok(credited === text.credit || (credited.startsWith(`${text.credit} (`) && credited.endsWith(')')),
+          `${where}: the credit of the file's mark is ${JSON.stringify(text.credit)}, and the row says ${JSON.stringify(credited)}`)
       }
       const marked = ['Birds', 'Bonuses', 'Rulings'].includes(text.sheet) && KIND[`${text.sheet}\u0000${text.text}`] !== 'flag'
       if (marked && !text.mark) assert.ok(SAYS.official.includes(row['Written by']), `${where}: a text without a mark is a printed one`)

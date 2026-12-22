@@ -9512,7 +9512,7 @@
     },
     "530": {
       "English name": "New Zealand Fairy Tern",
-      "Common name": null,
+      "Common name": "Newzealandsk Alfeterne",
       "Power text": "Smid op til 3 bonuskort. For hvert, gem 3 [fish] fra forr\u00e5det p\u00e5 denne fugl. Tr\u00e6k derefter 1 nyt bonuskort.",
       "Flavor text": "Pr. 2025 er der f\u00e6rre end et dusin ynglende par af denne engang udbredte terne.",
       "Note": null,
@@ -9520,6 +9520,9 @@
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
+      "c": {
+        "Common name": "Dansk Ornitologisk Forening, Navnegruppen"
+      },
       "m": [
         "Power text",
         "Flavor text"
@@ -11401,7 +11404,7 @@
     },
     "698": {
       "English name": "Vampire Ground-Finch",
-      "Common name": null,
+      "Common name": "Darwin Island-darwinfinke",
       "Power text": "L\u00e6g 1 [egg] p\u00e5 hver fugl med et [wild]-symbol i sin f\u00f8depris.",
       "Flavor text": "Kosten for denne galapagosfinke omfatter guano, \u00e6g, parasitter og lejlighedsvis sulernes blod.",
       "Note": null,
@@ -11409,6 +11412,9 @@
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
+      "c": {
+        "Common name": "Dansk Ornitologisk Forening, Navnegruppen"
+      },
       "m": [
         "Power text",
         "Flavor text"
@@ -15837,6 +15843,10 @@
     },
     "The year in the credit is from the library's record of the volume that this plate's page names, and the plate's public-domain ground rests on it. The title page of that volume prints no year, and this plate's page gives the year with a mark of doubt, as {doubted}. The library's record does not say whether its year is that of this volume or of the whole work.": {
       "Translated": null
+    },
+    "the bird's name in this language, from {name}": {
+      "Translated": "fuglens navn p\u00e5 dette sprog, fra {name}",
+      "m": true
     }
   },
   "parameters": {

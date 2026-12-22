@@ -10,7 +10,7 @@ import { BirdCard, BonusCard } from '../store/app.interfaces'
 import { initialState } from '../store/app.reducer'
 import { TranslatePipe } from '../translate.pipe'
 import { WORDS } from '../words.directive'
-import { TranslationNoteComponent } from './translation-note.component'
+import { NAME_LISTS, TranslationNoteComponent } from './translation-note.component'
 
 // The note on a card's texts that are not a printed edition's: what its box names and says for each
 // kind of card, what its buttons do, and how the box opens and closes. The cards are the site's own,
@@ -28,6 +28,16 @@ const MACAW = {
   translated: ['Common name', 'Power text', 'Flavor text'],
   m: ['Power text', 'Flavor text'],
   c: { 'Common name': 'Wikidata' },
+} as BirdCard
+// A name from a published list of bird names, credited to the list's publisher, and a machine's texts.
+const OWL = {
+  ...bird('Giant Fish Owl'),
+  'Common name': 'Riesenfischuhu',
+  'Power text': 'Fange 1 [fish] aus dem Vorrat auf dieser Karte.',
+  'Flavor text': 'Die größte Eule der Welt.',
+  translated: ['Common name', 'Power text', 'Flavor text'],
+  m: ['Power text', 'Flavor text'],
+  c: { 'Common name': NAME_LISTS[0] },
 } as BirdCard
 // The usual card: printed name, power and flavor text, and an appendix entry by a machine.
 const CUCKOO = {
@@ -146,6 +156,39 @@ describe('TranslationNoteComponent', () => {
       expect(box().querySelector('.may').textContent)
         .toBe('A machine translated the texts named here, not the publisher. They may be wrong. When in doubt, the English text counts.')
       expect(box().querySelector('.others')).toBeNull()
+    })
+
+    it('says of a name from a published list of names that it is the bird\'s name in the language, from the list\'s publisher', () => {
+      expect(NAME_LISTS).toEqual(['Dansk Ornitologisk Forening, Navnegruppen'])
+      show(OWL)
+      expect(said()).toEqual([
+        'Name: the bird\'s name in this language, from Dansk Ornitologisk Forening, Navnegruppen',
+        'Power text: machine translation',
+        'Flavor text: machine translation',
+      ])
+      // The row is the name's, and the form is handed the name as the site shows it.
+      expect(rows().map(row => row.dataset.text)).toEqual(['Common name', 'Power text', 'Flavor text'])
+    })
+
+    it('says so only of a bird\'s name, and only of a publisher it knows: any other credit is a translation by players', () => {
+      const put = (card: BirdCard) => {
+        fixture.componentInstance.card.set(card)
+        fixture.detectChanges()
+      }
+      // A name that somebody else is credited with is no list's name.
+      show({ ...OWL, c: { 'Common name': 'Vogelfreunde Köln' } })
+      expect(said()[0]).toBe('Name: translated by players (Vogelfreunde Köln)')
+      // Wikidata's name keeps Wikidata's row.
+      put({ ...OWL, c: { 'Common name': 'Wikidata' } })
+      expect(said()[0]).toBe('Name: the bird\'s usual name in this language, from Wikidata')
+      // And another text with the publisher's credit is a text by people, as before.
+      put({ ...WEAVER, c: { 'Flavor text': NAME_LISTS[0] } })
+      expect(said()).toEqual(['Flavor text: translated by players (Dansk Ornitologisk Forening, Navnegruppen)'])
+    })
+
+    it('says a list\'s row in the visitor\'s language where it has the row, with the publisher as it is written', () => {
+      show(OWL, { 'the bird\'s name in this language, from {name}': 'der Name des Vogels in dieser Sprache, von {name}' })
+      expect(said()[0]).toBe('Name: der Name des Vogels in dieser Sprache, von Dansk Ornitologisk Forening, Navnegruppen')
     })
 
     it('names only the text that is not printed on the usual card, and says that the others are printed', () => {
