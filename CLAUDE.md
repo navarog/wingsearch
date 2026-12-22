@@ -21087,9 +21087,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     `plate_style.py check` makes every one again byte for byte, and with `--green` it measures the picture's colours and its opacity at its own size against the scan's.
     The import holds the file to its entry and refuses an upscaler's name on it; it reads no scan, so it cannot tell whether the pinned picture is the edit's.
     `cut-plate.py --check` cuts no such picture and fails on an entry that pins the cutter's own cut-out.
-    229 of the 349 plates that were edited after the cut have the larger picture of their edit.
+    230 of the 350 plates that were edited after the cut have the larger picture of their edit.
     17 have a scan that gives none worth its file.
-    **Each of the other 332 was looked at before it came in**,
+    **Each of the other 333 was looked at before it came in**,
     because a larger picture shows a fault of a mask's edge two to three times as large as the card does:
     as a phone with three device pixels draws it,
     on white and on a dark ground,
@@ -21681,10 +21681,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   one file page on 11 December and one rendition on 9 December,
   of the one plate whose picture was made by 12 December;
   three file pages on 11 December and six renditions on 11 December,
-  five renditions on 19 December,
-  of the eleven better pictures that took the place of the plates their cards had,
-  whose other eight files are of 4 December),
-  each once (the pictures of the first 386 were cut on 3 December from an earlier fetch of the same bytes,
+  six renditions on 19 December,
+  of the twelve better pictures that took the place of the plates their cards had,
+  whose other nine files are of 4 December),
+  each once (the pictures of the first 385 were cut on 3 December from an earlier fetch of the same bytes,
   which the folder's README says and each record's hashes hold;
   those of the first 20 files found later were cut on 5 December from the files of the table,
   the American Bittern's,
@@ -25603,7 +25603,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   files of Wikimedia Commons,
   whose bird stands in a vignette of ground,
   water and sky that the survey's cutter kept (the American Oystercatcher, the Common Kingfisher, the Snowy Owl).
-  201 plates of that kind have had their scene taken away since (the American White Pelican's,
+  202 plates of that kind have had their scene taken away since (the American White Pelican's,
   the Anhinga's and the American Bittern's first,
   and fifty-five more that the table of the folder's README names,
   the House Sparrow's,
@@ -25874,6 +25874,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the Carolina Wren's (a file of the first import whose plate gave way to a better scan of the same plate that was edited after the cut and had no painted scene either);
   and the Painted Bunting's (a file of the first import whose plate gave way to a better scan of the same plate that was edited after the cut and had no painted scene either);
   and Bell's Vireo's (a file of the first import whose plate gave way to a better scan of the same plate that was edited after the cut and had no painted scene either);
+  and Sprague's Pipit's (a file of the first import whose plate gave way to a better scan of the same plate that was edited after the cut and had no painted scene either);
   six of the eighty others had no painted scene,
   the Red-Crowned Crane's,
   which stood on bare paper,
