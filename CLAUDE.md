@@ -139,6 +139,7 @@ a word of a text,
 a name with a stress mark typed with the mark and without,
 a name with an apostrophe typed with each of three apostrophes,
 and every run of one to four letters of every Japanese text against the cards that have it),
+the site's own Danish file (a name that Wikidata gives and the two names that a published list gives, each whole, by its start and by letters inside it),
 a query of one letter,
 which lists no card without the letter and nearly every card that has it,
 made-up cards in Thai,
@@ -745,6 +746,8 @@ with that ruling handed to it.
 `src/app/note-box.ts` has no spec of its own: the specs of the two notes that open their box with it hold it.
 `src/app/translation-note/translation-note.component.spec.ts` holds the note on a card's texts that are not a printed edition's (see "The note on a card's texts that are not printed"):
 a row for each such text and what it says by who wrote it,
+a name from a published list of names by a row that names the list's publisher,
+which is said only of a bird's name and only of a publisher the note knows,
 the sentences under the rows,
 what each row hands to the form,
 the button that shows the English text,
@@ -1622,6 +1625,28 @@ and the repository to having no built file committed,
 the package's build scripts to beginning with the builder,
 and every language file to naming birds exactly where its language has a pages memory,
 which today is no language.
+`test/visitor-wording.test.mjs` holds the six Danish birds that had no Danish name until December 2026,
+for which visitors asked for one (see "The translation memory, and the files built from it"):
+each to its name,
+letter for letter,
+to the line of the memory that says where the name is from and to the credit on its entry of the language file;
+four to Wikidata's item and the revision that was read,
+and two to the Danish list of the world's birds,
+with its publisher,
+its edition,
+its page and the publisher's sentence on single names;
+the memory to holding nothing else of that list,
+and no line or entry to holding the wording a visitor asked for where the list has another name;
+every bird's name that people gave,
+in every language,
+to Wikidata or to a publisher the note on a card's texts knows,
+with its source and its terms;
+the builder,
+on a language that is made up,
+to crediting a list's name to its publisher;
+the spreadsheet of the language to saying who gave each name and on what terms;
+and the note's row for a list's name to being a row of every language file,
+with Danish words that the file marks as a machine's.
 `test/i18n-sheets.test.mjs` holds the workbooks of a language's texts that the build makes for readers (see "The translation memory, and the files built from it"):
 a workbook for every language of the list but English;
 every text of a committed language file to being a row,
@@ -7515,13 +7540,23 @@ and "Back" leaving the card after it;
 no mark on a card that is printed throughout,
 none on a tile;
 on the build as it is,
+in Danish,
+the page of a bird whose name is Wikidata's and of one whose name is a published list's,
+each named by its Danish name,
+with the name's row saying where the name is from,
+the form handed that name,
+the English name in place at a press and the Danish one at the next,
+and a name of each kind typed into the search finding its bird;
+on the build as it is,
 in a test for every language of the list,
 no mark and no footer sentence in a language whose files are its workbook's,
 and in a language whose files hold a machine's texts the mark on a bird's page and in a bonus card's dialog,
 with a row for each text the file names,
 the footer's sentence,
 and no mark on a card that is printed throughout;
-"Show the English text" on a bird's page and in a bonus card's dialog;
+"Show the English text" on a bird's page and in a bonus card's dialog,
+and for a name from a published list,
+there and back;
 the keyboard,
 the mouse and a finger in both;
 a first visit at three sizes;
@@ -10195,6 +10230,29 @@ And it takes out the lines of a sentence that the daily puzzle shows no more (`s
   a machine's line;
   and of two of one kind the card's own before the plain one.
   An `orphan` (a line whose English no card has any more) is never built, and neither is a machine's line of a text that `i18n/tm/<code>.english.jsonl` says stays English.
+- **A bird's name comes from a published list of names where no printed edition has one, and its line says which list.**
+  Such a name is a line by people (`"from":"community"`).
+  Its `by` is the list's publisher in the publisher's own words,
+  its `source` the list with its edition,
+  its date and the address of its page,
+  and what the list gives the name to,
+  and its `licence` the terms the list states.
+  Wikidata's names are such lines (`"by":"Wikidata"`, `"licence":"CC0"`, with the item and the revision that was read in `source`).
+  Six Danish birds had no Danish name until December 2026, and visitors asked for one each with the form for a better translation.
+  Four have the name Wikidata gives the species, each on the item of the species' other scientific name, which the card's own item links.
+  Two,
+  Vampire Ground-Finch (card 698) and New Zealand Fairy Tern (card 530),
+  have the name of the Danish list of the world's birds,
+  "Navne på alverdens fugle" (3rd edition, 20 December 2024),
+  which gives each under the card's own scientific name.
+  That list states no open licence.
+  Its publisher's page says that single names may be used freely and that the files, or parts of them, may not be reproduced, so each of the two lines quotes that sentence as its `licence`.
+  **Nothing else of that list is in the repository: no file, no table and no third name.**
+  **Where a published list has a name for a bird, the site shows the list's name**: a visitor had asked for another wording of each of those two, and neither wording is shown.
+  The builder credits such a name on its entry like any line by people (`"c": {"Common name": "Dansk Ornitologisk Forening, Navnegruppen"}`),
+  and the note on the card's page names the publisher (see "The note on a card's texts that are not printed").
+  Such a bird keeps the English card's four flags for the bonus cards that go by a bird's name, by the rule for a bird that the workbook says nothing of.
+  `test/visitor-wording.test.mjs` holds the six names, their lines and their credits.
 - **The language files are, byte for byte, what the notebook wrote.**
   The builder writes them as `simplejson` did (ASCII only, two spaces a level, no line end after the last brace),
   with the rows in the order of the language's own workbook,
@@ -10977,10 +11035,21 @@ A language whose files hold a machine's texts has such texts and its cards the m
   Nothing is added inside the card's frame.
 - **The box has a row for each such text**:
   the text's name ("Name", "Power text", "Flavor text", "Appendix entry", "Condition", "Explanatory text", "Points"),
-  what it is ("machine translation", "the bird's usual name in this language, from Wikidata", "translated by players (…)" with their credit),
+  what it is ("machine translation",
+  "the bird's usual name in this language, from Wikidata",
+  "the bird's name in this language, from …" with the publisher of a published list of names,
+  "translated by players (…)" with their credit),
   and its own button to the form for a better wording of that text (next section).
   Under the rows it says that the named texts are not the publisher's and may be wrong, and that the English text counts when in doubt; where a machine translated one of them, the sentence says so.
   Where the card also has printed texts, one more sentence says that the other texts are from the printed edition.
+- **A bird's name from a published list of names has a row of its own** (since December 2026): "the bird's name in this language, from Dansk Ornitologisk Forening, Navnegruppen".
+  The note knows such a list by the credit of its publisher, as it knows Wikidata by its credit: `NAME_LISTS` in the component names the publishers, one today.
+  Every other credit is called a translation by players, as before, and so is the publisher's credit on a text that is no bird's name.
+  So a list whose publisher is not in `NAME_LISTS` would be called a translation by players:
+  `test/visitor-wording.test.mjs` holds every bird's name that people gave,
+  in every language's memory,
+  to Wikidata or to a publisher of that table.
+  The publisher's name is shown as it is written and is no row of the sheets; the row's own words are (`list` in `src/app/language-words.ts`), with Danish words that a machine wrote.
 - **"Show the English text" shows the named texts in English, in place, and back.**
   The page hands the card to `withEnglish()` ([src/app/store/english-card.ts](src/app/store/english-card.ts)),
   which puts the English text in the place of each named text and takes it out of the card's translated ones.
