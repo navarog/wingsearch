@@ -5948,7 +5948,8 @@ Which texts of which card a language's file marks changes with the language,
 so the tests answer the request for the German file with one of their own ([translated-cards.ts](translated-cards.ts)):
 a card of each kind,
 with texts by a machine,
-by players and from Wikidata beside printed ones.
+by players,
+from Wikidata and from a published list of names beside printed ones.
 A test a kind of card holds the one mark,
 the row for each such text,
 the sentences under the rows,
@@ -5957,6 +5958,13 @@ the box whole,
 inside the window and over none of the card's texts,
 and what each row's button hands to the form.
 A card that is printed throughout has no mark, and a tile of the list has none.
+On the build as it is, in Danish, two tests open the page of a bird that had no Danish name until December 2026, one whose name is Wikidata's and one whose name is a published list's.
+Each reads the words it expects from the build's Danish file and finds the mark, the row's button and the button that shows the English text by their roles and names.
+The page is named by the Danish name,
+the name's row says where the name is from,
+the row's button hands the form that name,
+and the English name stands in its place after one press and the Danish one after the next.
+A third types a name of each kind into the search and finds its bird.
 On the build as it is there is a test for every language of the list,
 made from what `test/languages-today.json` says of it:
 a language whose files are its workbook's has neither a mark nor the footer's sentence,
@@ -5965,6 +5973,7 @@ with a row for each text the file names,
 the footer's sentence,
 and no mark on a card that is printed throughout.
 "Show the English text" shows the named texts in English, in place and marked, and back, with the box open and the focus on the button, on a bird's page and in a bonus card's dialog.
+For a name from a published list it shows the English name in the page's heading and on the card, and the list's name again at the next press.
 In both places the keyboard opens the note and reaches its buttons,
 Escape closes the note and not the card,
 the mouse shows the note and may cross to it,

@@ -12,6 +12,14 @@ import { Fill, TranslatePipe } from '../translate.pipe'
 const WORDS = LANGUAGE_WORDS.note
 
 /**
+ * The publishers of the published lists of bird names that a language's names are taken from, each
+ * as its lines of the translation memory credit it. A bird's name with such a credit is the list's,
+ * and its row says so with the publisher. Wikidata has a row of its own, and every other credit is a
+ * translation by players. Since December 2026.
+ */
+export const NAME_LISTS: readonly string[] = ['Dansk Ornitologisk Forening, Navnegruppen']
+
+/**
  * A card's texts as the note names them: the row's label, the word the page is told for the tint,
  * and the field's name in the language's file, which the form is handed (a bonus card's name is
  * `Name` there).
@@ -201,6 +209,8 @@ export class TranslationNoteComponent implements OnChanges, OnDestroy {
     if (writer.by === 'machine') return { says: WORDS.machine }
     // A bird's usual name in the language is Wikidata's label of the species.
     if (text === 'Common name' && writer.credit === 'Wikidata') return { says: WORDS.wikidata }
+    // A bird's name from a published list of names is the list's, and the row names its publisher.
+    if (text === 'Common name' && NAME_LISTS.includes(writer.credit)) return { says: WORDS.list, fill: { name: writer.credit } }
     return { says: WORDS.players, fill: { name: writer.credit } }
   }
 }
