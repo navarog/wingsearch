@@ -25,7 +25,7 @@ The bird itself is never repainted, recoloured or mirrored, and no model draws o
 
 Many of the scans come from a library or a museum, and where the page of a scan names who it comes from, the credit does too; for a book at the Internet Archive that is the library its record there names as the contributor.
 The artist, book, year, source and scan of every plate, the ground on which it is in the public domain and the licence of its scan where the scan has one, are in [src/assets/data/plates.json](../src/assets/data/plates.json), which the site lists under "Plate credits"; what each ground rests on, the words of the scan's page for each thing a credit shows, the source's own public-domain statement, or what its record says of rights where it gives no such statement, and a hash of each picture are in [scripts/plates/records.json](../scripts/plates/records.json).
-The scans, their pages and the records of the books were fetched from 4 to 17 December 2026, and [scripts/plates/fetched.tsv](../scripts/plates/fetched.tsv) lists every file with its address and its SHA-256.
+The scans, their pages and the records of the books were fetched from 4 to 19 December 2026, and [scripts/plates/fetched.tsv](../scripts/plates/fetched.tsv) lists every file with its address and its SHA-256.
 A plate from another source can join the pack if it comes with the same record.
 
 ## The tools

@@ -45,9 +45,9 @@ const WIDEST: Framed[] = [
   { id: 227, name: 'Spotted Sandpiper', box: [73, 209, 355, 124], tall: 40, faint: { left: 7 } },
   { id: 660, name: 'Plain Chachalaca', box: [73, 206, 355, 129], tall: 40 },
 ]
-// The ninth widest, and the widest that was not edited after the cut.
-// The tests of a credit or of boxes that arrive late open its page.
-const PIPIT: Framed = { id: 229, name: 'Sprague\'s Pipit', box: [73, 192, 355, 157], tall: 40 }
+// The eighth widest, and an edited plate: it was cut again and its background was taken away, and
+// every side of it is a hard edge. The tests of a credit or of boxes that arrive late open its page.
+const NIGHTJAR: Framed = { id: 459, name: 'Great Eared Nightjar', box: [73, 193, 355, 155], tall: 40 }
 // The twelfth widest, and an edited plate too: it was the widest, in the lowest frame too, until its
 // painted scene was taken away. Its page is the one the tests of the two files open.
 const ROADRUNNER: Framed = { id: 140, name: 'Greater Roadrunner', box: [73, 189, 355, 163], tall: 42 }
@@ -263,7 +263,7 @@ test('the box of every plate is the box of what a browser draws of its picture',
   // Every box lies inside the picture, and the plates of this spec are as the spec says.
   for (const [left, top, width, height] of Object.values(boxes))
     expect(left >= 0 && top >= 0 && width > 0 && height > 0 && left + width <= PICTURE.width && top + height <= PICTURE.height).toBe(true)
-  for (const plate of [...SHOWN, PIPIT, ROADRUNNER]) expect(boxes[plate.id], plate.name).toEqual(plate.box)
+  for (const plate of [...SHOWN, NIGHTJAR, ROADRUNNER]) expect(boxes[plate.id], plate.name).toEqual(plate.box)
   // The three widest and the three narrowest birds of the pack are the ones named above.
   const byShape = Object.keys(boxes).sort((a, b) => boxes[b][2] / boxes[b][3] - boxes[a][2] / boxes[a][3]).map(Number)
   expect(byShape.slice(0, 3)).toEqual(WIDEST.map(plate => plate.id))
@@ -474,7 +474,7 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
 
       // A plate in the lowest frame, a tall one with the longest credit, the narrowest, and a hummingbird's;
       // the file that comes last is the credits for two of them and the boxes for the other two.
-      for (const [plate, last] of [[PIPIT, 'credits'], [WOODPECKER, 'boxes'], [TALLEST[0], 'credits'], [WOODSTAR, 'boxes']] as const) {
+      for (const [plate, last] of [[NIGHTJAR, 'credits'], [WOODPECKER, 'boxes'], [TALLEST[0], 'credits'], [WOODSTAR, 'boxes']] as const) {
         const first = last === 'credits' ? 'boxes' : 'credits'
         const said = `${plate.name} (${plate.id})`
         await page.goto(`card/${plate.id}`)
@@ -612,17 +612,17 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       await expect(tiles(page)).toHaveCount(firstPage(page))
       // A visitor who has chosen nothing is shown the plates, and nothing has opened to say so.
       await expect(page.getByRole('dialog')).toHaveCount(0)
-      await searchBox(page).fill('Anthus spragueii')
+      await searchBox(page).fill('Lyncornis macrotis')
       await expect(tiles(page)).toHaveCount(1)
       await tiles(page).first().click()
-      await expect(credit(page).locator('.credit')).toContainText('John James Audubon')
+      await expect(credit(page).locator('.credit')).toContainText('John Gerrard Keulemans')
       await frameOf(page).evaluate(frame => frame.scrollIntoView({ block: 'center', behavior: 'instant' }))
       await expect(pagePlate(page).locator('img')).toBeVisible()
       await page.evaluate(() => document.fonts.ready)
       // The frame is the lowest there is, and the bird is in it.
       const at = await lie(page)
       expect(at.inner.height / at.inner.width).toBeCloseTo(0.5, 2)
-      expect(around(at, PIPIT.box).left).toBeCloseTo(MARGIN * at.inner.width, 0)
+      expect(around(at, NIGHTJAR.box).left).toBeCloseTo(MARGIN * at.inner.width, 0)
 
       /** The parts under `root` that match, each scrolled into view, with the lines of it that a tap at their middle would miss. */
       const missed = (root: Locator, selector: string) => root.evaluate((el, parts) => {
@@ -645,7 +645,8 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       const under = await missed(credit(page), '.credit, .source, .source a, .ground, .note, button.all')
       // Who made it, where the scan is from and the link in that line, the ground, the sentence about
       // the beak, and the button: this plate's credit has those six parts and no sentence beside its
-      // ground. A credit that has one, on an edited plate from a book, takes its taps on the Acorn
+      // ground. Its line on what this site did after the cut is none of the six. A credit that has a
+      // sentence beside its ground, on an edited plate from a book, takes its taps on the Acorn
       // Woodpecker's page (plates.spec.ts).
       expect(under.length, 'the parts under the frame').toBe(6)
       expect(under.map(part => part.part)).toEqual(expect.arrayContaining(['Wikimedia Commons', 'Plate credits']))

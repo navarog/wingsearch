@@ -684,6 +684,12 @@ const TWO_PLATES = {
     334: { kind: ANOTHER_PICTURE, had: 'f964065d1ce5bb9a68153f9223752d883216595c7ebcca182688a0f2ba75e32c', files: ['2026-12-11: Regent Bowerbird, page', '2026-12-11: Regent Bowerbird, rendition'] },
     658: { kind: ANOTHER_PICTURE, had: 'b30f59c5f8f62e96da530fa019d1529a93b0effb6dd98552df24583335e292d5', files: ['2026-12-04: Paradise Tanager, page', '2026-12-11: Paradise Tanager, rendition'] },
     454: { kind: ANOTHER_PICTURE, had: '2021871a640557eacb2ef475f772e5c1a37213afd55e5cc7692dff25d06653b8', files: ['2026-12-11: Crimson-Bellied Tragopan, page', '2026-12-11: Crimson-Bellied Tragopan, rendition'] },
+    67: { kind: BETTER_SCAN, had: '916c2cf282dbb21dbbf19b9d2dcfce1a88e54b18652078715d6d88644cb810e0', files: ['2026-12-04: Cedar Waxwing, page', '2026-12-19: Cedar Waxwing, rendition'] },
+    236: { kind: BETTER_SCAN, had: '3e9c8d0c34ab538cec8a79c7aeee83dc38c5a93a442a7f6e51dacf78a7433143', files: ['2026-12-04: Tufted Titmouse, page', '2026-12-19: Tufted Titmouse, rendition'] },
+    63: { kind: BETTER_SCAN, had: '18e112a295c2164db1c44d77f14360677bfa79ee466f401b116daacbe4b116f9', files: ['2026-12-04: Carolina Wren, page', '2026-12-19: Carolina Wren, rendition'] },
+    183: { kind: BETTER_SCAN, had: '46f03d6067e0e3ff3bec868e82d16158b821309eeb29c17167e41a9a09619cd6', files: ['2026-12-04: Painted Bunting, page', '2026-12-19: Painted Bunting, rendition'] },
+    26: { kind: BETTER_SCAN, had: 'e1895aa0f8c867c393f77a590b2dd4965e1fdd43cebf3dc17e74cc00e4a89e54', files: ['2026-12-04: Bell\'s Vireo, page', '2026-12-19: Bell\'s Vireo, rendition'] },
+    229: { kind: BETTER_SCAN, had: '645057d678c799495a33461d8d1d66c87c78a9b06213eba753462cb109f79a6e', files: ['2026-12-04: Sprague\'s Pipit, page', '2026-12-19: Sprague\'s Pipit, rendition'] },
 }
 const HAD = 'the plate the card had'
 const BETTER = 'the better picture'

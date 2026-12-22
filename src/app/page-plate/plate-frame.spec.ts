@@ -62,7 +62,7 @@ describe('the frame of a plate on a card\'s page', () => {
     })
 
     it('is never lower than half the width and never taller than the picture\'s own shape', () => {
-      // The widest box of the pack (Sprague's Pipit's) needs 39.8 eightieths.
+      // One of the widest boxes of the pack (the Titicaca Grebe's) needs 39.8 eightieths.
       expect(frameHeight([73, 192, 355, 157])).toBe(LEAST)
       // And a line of a box would give a sliver of a frame.
       expect(frameHeight([73, 260, 355, 20])).toBe(LEAST)

@@ -19813,7 +19813,7 @@ listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds
 a plate for 720 of the 747 bird and hummingbird cards (96.4%).
 585 of the 720 plates have a larger picture for a card's page as well,
 in `assets/cards/birds-plates/large/<id>.webp`,
-41.0 MB,
+41.3 MB,
 which no list names and only that page asks for ("The larger picture" below).
 565 are files of Wikimedia Commons and 155 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 52 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
@@ -21124,7 +21124,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the folder's README,
   "The larger pictures that were looked at after their plates came in on the answer of 12 December 2026: cards 151, 174 and 220").
   The other 6 came into the pack after the larger pictures were made and have none yet (cards 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-  Together they are 41.0 MB, 70 kB a plate and 220 kB at the most.
+  Together they are 41.3 MB, 71 kB a plate and 220 kB at the most.
   - **It is the bird's box alone**,
     without the card-shaped canvas:
     the cutter's cut-out,
@@ -21160,9 +21160,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     `plate_style.py check` makes every one again byte for byte, and with `--green` it measures the picture's colours and its opacity at its own size against the scan's.
     The import holds the file to its entry and refuses an upscaler's name on it; it reads no scan, so it cannot tell whether the pinned picture is the edit's.
     `cut-plate.py --check` cuts no such picture and fails on an entry that pins the cutter's own cut-out.
-    224 of the 344 plates that were edited after the cut have the larger picture of their edit.
+    230 of the 350 plates that were edited after the cut have the larger picture of their edit.
     17 have a scan that gives none worth its file.
-    **Each of the other 327 was looked at before it came in**,
+    **Each of the other 333 was looked at before it came in**,
     because a larger picture shows a fault of a mask's edge two to three times as large as the card does:
     as a phone with three device pixels draws it,
     on white and on a dark ground,
@@ -21754,9 +21754,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   one file page on 11 December and one rendition on 9 December,
   of the one plate whose picture was made by 12 December;
   three file pages on 11 December and six renditions on 11 December,
-  of the six better pictures that took the place of the plates their cards had,
-  whose other three files are of 4 December),
-  each once (the pictures of the first 391 were cut on 3 December from an earlier fetch of the same bytes,
+  six renditions on 19 December,
+  of the twelve better pictures that took the place of the plates their cards had,
+  whose other nine files are of 4 December),
+  each once (the pictures of the first 385 were cut on 3 December from an earlier fetch of the same bytes,
   which the folder's README says and each record's hashes hold;
   those of the first 20 files found later were cut on 5 December from the files of the table,
   the American Bittern's,
@@ -25675,7 +25676,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   files of Wikimedia Commons,
   whose bird stands in a vignette of ground,
   water and sky that the survey's cutter kept (the American Oystercatcher, the Common Kingfisher, the Snowy Owl).
-  198 plates of that kind have had their scene taken away since (the American White Pelican's,
+  202 plates of that kind have had their scene taken away since (the American White Pelican's,
   the Anhinga's and the American Bittern's first,
   and fifty-five more that the table of the folder's README names,
   the House Sparrow's,
@@ -25943,6 +25944,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and one whose picture was made by 12 December 2026,
   Major Mitchell's Cockatoo's,
   which had no painted scene either;
+  and the Carolina Wren's (a file of the first import whose plate gave way to a better scan of the same plate that was edited after the cut and had no painted scene either);
+  and the Painted Bunting's (a file of the first import whose plate gave way to a better scan of the same plate that was edited after the cut and had no painted scene either);
+  and Bell's Vireo's (a file of the first import whose plate gave way to a better scan of the same plate that was edited after the cut and had no painted scene either);
+  and Sprague's Pipit's (a file of the first import whose plate gave way to a better scan of the same plate that was edited after the cut and had no painted scene either);
   six of the eighty others had no painted scene,
   the Red-Crowned Crane's,
   which stood on bare paper,
@@ -26020,6 +26025,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The boxes are made by `node`, and where `node` is not found the command says so and writes nothing.
   `--check` writes nothing and says which of the card's two plates is in the pack, by the kept entry's own word, which the test holds to the typed sum of the line the card had.
   A better picture goes in by the same path, laid as the kept side first (`--lay`).
+  A better picture can be a plate that was edited after the cut: its masks, the larger picture of its edit and its row of the table of edited plates go in and out with it.
   After an exchange the command follows the typed places of the tests and the counted sentences of the guides that go with one plate or the other,
   from the card's table `scripts/plates/replaced/<id>.follows.tsv`,
   and lists each one it could not follow with the words to put there.
