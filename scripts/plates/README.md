@@ -1348,7 +1348,7 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   sky, which the survey's cutter kept with the bird: the American Oystercatcher (card 9), the
   Common Kingfisher (84), the House Sparrow (152), the Common Cuckoo (81), the Snowy Owl (224),
   the Wrybill (357) and the Malleefowl (310) are seven of at least 22 that were counted before
-  any plate was edited. 199 plates of that kind have had their scene taken away since (the
+  any plate was edited. 200 plates of that kind have had their scene taken away since (the
   first were the American White Pelican, card 12, which was kept whole as a rectangle with its
   border, the Anhinga, 14, and the American Bittern, 4: "The edit", below; and fifty-five more,
   which the table of "The plates that were edited" names, and says "background removed" for each:
@@ -1647,6 +1647,7 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   12 December 2026 ("The print of 1832 that became Major Mitchell's Cockatoo's plate on 20 December 2026: card 309", below), a row of that table too:
   Major Mitchell's Cockatoo (309), which had no painted scene either;
   and the Carolina Wren (63), a file of the first import whose plate gave way to a better scan of the same plate that was edited after the cut ("The cards whose plate gave way to a better picture", below), a row of that table too, which had no painted scene either and is counted for its credit's words: loose strokes of the plate's printed caption were cleared inside two small rectangles;
+  and the Painted Bunting (183), a file of the first import whose plate gave way to a better scan of the same plate that was edited after the cut ("The cards whose plate gave way to a better picture", below), a row of that table too, which had no painted scene either and is counted for its credit's words: two loose bits of a drawn thread and remnants of the plate's printed figure numbers were cleared inside five small rectangles;
   six
   of the eighty others
   had no painted scene and are counted for their credits'
@@ -2208,6 +2209,7 @@ masks:
 | Cedar Waxwing (67) | a better scan of the same plate, twice as wide ("The cards whose plate gave way to a better picture", below); its plain cut kept the page's paper in the closed gaps between the cedar's twiglets, among them a buff patch beside the main stem of the upper sprig: the plate is cut again with a smaller number of the cutter's for closed gaps, so that the largest of those gaps are opened and their paper is cut away, while nothing that is drawn is taken away and neither bird is touched | recut |
 | Tufted Titmouse (236) | a better scan of the same plate, twice as wide ("The cards whose plate gave way to a better picture", below); its plain cut kept the scan's paper as picture in gaps that the drawing closes, between the lower bird's back and the twig it hangs from, under the upper bird's tail and belly, between its legs, between the two cones and among the pine needles: the plate is cut again with a smaller hole number of the cutter, and those gaps are clear but for thin slivers beside needles, while both birds, the cones, the twigs and the needles stay as the cutter draws them | recut |
 | Carolina Wren (63) | a better scan of the same plate, twice as wide ("The cards whose plate gave way to a better picture", below); its plain cut kept the scan's paper as picture in the closed gaps between the flowers along the whole flower spike, and detached strokes of the printed caption under the stem's end and beside the tip of the lowest leaf: the plate is cut again with a smaller hole area, which opens those gaps, and the strokes are cleared inside two rectangles that hold nothing else of the cut, so that both birds and the plant keep every drawn part the cut has | recut, background removed |
+| Painted Bunting (183) | a better scan of the same plate, twice as wide ("The cards whose plate gave way to a better picture", below); its plain cut kept the page's paper as picture in the gaps that the birds, the branch, the stalks and the leaves close in, two loose bits of the fine thread that the uppermost bird holds in its bill, and small remnants of the printed figure numbers beside four other birds: the plate is cut again with a smaller number of the cutter's for closed gaps, and the two loose bits and the remnants beside three of those birds are cleared inside five small rectangles, each with the bare paper around it; the short end of the thread at the bill and the remnant under the right-hand bird's throat stay as the cut has them | recut, background removed |
 
 Three plates were looked at with the first six and are good as they are: the Alpine Swift (498), the
 American Crow (6) and the American Robin (11). They have no `edit` and their files are the files
@@ -2493,14 +2495,14 @@ screen with one and a half device pixels to a CSS pixel or more.
 enlarged by an upscaler. 135 keep the card's picture: 8 because the scan has hardly more of the
 bird than the card's picture shows, and an enlarged picture of it did not pass the checks below,
 and 120 that were edited after the cut and have no larger picture of their edit
-(227 of the 347 plates that were edited after the cut have the larger picture of their edit: "An
+(228 of the 348 plates that were edited after the cut have the larger picture of their edit: "An
 edited plate has the larger picture of its edit", below).
 One had a larger picture that was taken out of the pack again when it was looked at (card 174: "The
 larger pictures that were looked at after their plates came in on the answer of 12 December 2026:
 cards 151, 174 and 220", below).
 The other 6 came into the pack after the larger pictures were made and have none yet (cards
 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-Together the larger pictures are 41.2 MB (the card's pictures are 18.9 MB); the mean is 70 kB and
+Together the larger pictures are 41.3 MB (the card's pictures are 18.9 MB); the mean is 71 kB and
 the largest 220 kB. A visitor is sent one only on the page of its bird.
 
 **What the file is.** The bird's box alone: the cut-out `cut-plate.py` makes for the card, from the
@@ -2542,9 +2544,9 @@ the card off.) Its size is the pack's
 rule, as for every plate (`PAGE_BOX`, a scale of 1 at the most, `WORTH`), and its quality is
 `quality()`'s. The record pins it under `large`, beside the `edit` and not in it.
 
-Of the 347 plates that were edited, 17 have a scan that gives no larger picture worth its file (cards
+Of the 348 plates that were edited, 17 have a scan that gives no larger picture worth its file (cards
 157, 219, 254, 310, 321, 448, 480, 492, 496, 523, 562, 574, 617, 668, 684, 706 and 2007), and they keep the card's picture. A larger picture shows a
-fault of a mask's edge two to three times as large as the card does, so **each of the other 330 was
+fault of a mask's edge two to three times as large as the card does, so **each of the other 331 was
 looked at before it came into the pack**, by a reader who had not made it (a fresh run of a language
 model that was given the pictures and the questions and nothing else): the larger picture as a phone
 with three device pixels to a CSS pixel draws it, on the frame's white and on a dark ground, beside
@@ -2582,7 +2584,7 @@ wider (`WORTH`, 1.25) than the bird is in the card's picture.
 weighed and stay as they are; the bound is 45 MB since 17 December 2026 (answered on that day), and the
 test fails above that. Written at quality 80, as the card's pictures are,
 the 456 larger pictures that the scans' own pixels gave when this was weighed are 50.6 MB (twenty-two
-plates came later, one hundred and twenty were edited and lost theirs, two hundred and twenty-seven edited plates
+plates came later, one hundred and twenty-one were edited and lost theirs, two hundred and twenty-eight edited plates
 have the larger picture of their edit, and the pack has 585). Two ways lead under 40, fewer pixels or
 a lower quality, and at about the same bytes the lower quality is closer to the scan on a phone's
 screen. That was measured on the 23 plates whose scan has at least one and a half times the box:
@@ -2613,13 +2615,13 @@ colour than the card's picture is.
 45 and 70 is the pair that was taken, because it leaves room for later plates and for pictures an
 upscaler enlarges (below; sixteen such pictures, which the pack had for a time, added 1.1 MB);
 the pairs under 40 MB differ by little. With the twenty-two plates that came later, without the cutter's
-pictures of the one hundred and twenty that were edited after the cut, and with the two hundred and twenty-seven larger
-pictures of edited plates, the pack's larger pictures are 41.2 MB. At these qualities no picture of the 456 is
+pictures of the one hundred and twenty-one that were edited after the cut, and with the two hundred and twenty-eight larger
+pictures of edited plates, the pack's larger pictures are 41.3 MB. At these qualities no picture of the 456 is
 farther from the scan in brightness than the card's picture is, and the 27 that are farther in
 colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
 is the second row: 7.22 where the pack has 7.80, and at two device pixels 4.95 where it has 5.71.
 
-**When the 45 MB are full.** A larger picture is about 70 kB, so the pack has room for about fifty-four more.
+**When the 45 MB are full.** A larger picture is about 71 kB, so the pack has room for about fifty-two more.
 A plate needs no larger picture: without one its page draws the card's picture, as every page did
 before. So when a new plate's larger picture would take the pack past 45 MB, leave it out (no
 `--large`, no `large` in the record) until the bound is raised or the qualities are lowered for
@@ -8105,7 +8107,7 @@ the birds that had no plate, and cut here.
 The survey's picks are where the list of files comes from; its reading of the pages is not what
 the records rest on. Their renditions and file pages are in `fetched.tsv` as they were
 fetched on 4 December 2026 (393 file pages
-and 388 renditions, since the American Bittern's plate, the Black Vulture's,
+and 387 renditions, since the American Bittern's plate, the Black Vulture's,
 the Crimson Topaz's, the Laughing Kookaburra's, the Emu's and Major Mitchell's Cockatoo's are taken from other files, the record of the North Island Brown Kiwi's left the pack, and a card whose plate gave way to a better picture has that picture's files in the table while that picture is in the pack: "The American Bittern's wider scan", "The plates of 10 December
 2026", "The print that became the Laughing Kookaburra's plate on 13 December 2026: card 303", "The print of 1789 that became the Emu's plate on 18 December 2026: card 286", "The print of 1832 that became Major Mitchell's Cockatoo's plate on 20 December 2026: card 309" and "The cards whose plate gave way to a better picture", below). Each of those renditions is byte for byte the file the survey cut, and the
 survey's cutter, which is `cut-plate.py` here, cuts the pack's exact picture from it. Each record was then brought up
@@ -11261,7 +11263,7 @@ scripts/plates/swap-plate.py <card id> --check    # writes nothing: says which p
 
 ### The cards whose plate gave way to a better picture
 
-Which cards get a better picture was answered on 11 December 2026. Three more cards followed the first six: the better picture of each of them is a better scan of the same plate that was edited after the cut, as the bullets tell. Each is told here once its
+Which cards get a better picture was answered on 11 December 2026. Four more cards followed the first six: the better picture of each of them is a better scan of the same plate that was edited after the cut, as the bullets tell. Each is told here once its
 better picture is in the pack, in the order in which they came in: which file its record is of
 now, when its two files were fetched, whose words its credit has, what was done after the cut, and
 how the plate the card had comes back. The two pictures of each were looked at side by side
@@ -11456,6 +11458,28 @@ before, by two who each said yes, as the rule above asks.
   593, so the larger picture of the card's page is 548 by 1,020 pixels, the edit's own, where it was 320
   by 593. The plate the card had is kept whole, with its picture and its larger picture, and
   `scripts/plates/swap-plate.py 63` brings it back: the better picture's mask and its row of the table of
+  the plates that were edited leave the pack with it.
+- **The Painted Bunting (card 183): a better scan of the same plate, edited after the cut.** The record is of the same file
+  of Wikimedia Commons as before, "53 Painted Finch.jpg", fetched 1,920 pixels wide where the plate the card had
+  was cut from the rendition of 960 pixels. The file page is the row it was, fetched on 4 December 2026,
+  and the wider rendition was fetched on 19 December 2026, once and by its own address. The credit is that page's, word for word what it was, and gains one line, "Edited for Wingsearch: recut,
+  background removed": the record differs from the line the card had in the rendition's address and sum, in
+  the picture, in the larger picture and in its `edit`, which the plate the card had has not, and in
+  nothing else. What was done after the cut is six operations (the outcome is `recut`): the plain cut of
+  the wider scan kept the page's paper as picture in the gaps that the birds, the branch, the stalks and
+  the leaves close in, two loose bits of the fine thread that the uppermost bird holds in its bill, and
+  small remnants of the printed figure numbers beside four other birds, so the plate is cut again with a
+  smaller number of the cutter's for closed gaps (`holeArea`), and the two loose bits and the remnants
+  beside three of those birds are cleared inside five small rectangles, each with the bare paper around it
+  (`remove-background`, five times, each in a `region`); the plate had no painted scene, and no part of a
+  bird, the branch, a leaf or a plum is taken.
+  A mask model marked where the birds are (`183.bird.png`), and no model drew or filled a pixel: an edit
+  changes how much of a pixel shows and nothing else. The edited picture and its larger picture were looked at beside the scan by a verifier who had not made
+  the mask; the short end of the thread at the uppermost bird's bill and a faint rest of one printed
+  figure number beside the right-hand bird's throat stay as the cut has them.
+  The five birds on their branch are 748 by 1,078 pixels in the wider scan where they were 372 by 533, so
+  the larger picture of the card's page is 644 by 928 pixels, the edit's own, where it was 372 by 533. The plate the card had is kept whole, with its picture and its larger picture, and
+  `scripts/plates/swap-plate.py 183` brings it back: the better picture's mask and its row of the table of
   the plates that were edited leave the pack with it.
 
 ## The hand review
