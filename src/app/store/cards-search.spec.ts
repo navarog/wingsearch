@@ -269,6 +269,33 @@ describe('the text search in every script', () => {
     // either. So a query of one letter misses a few cards that have a word starting with it (7 of 209 for
     // the Ukrainian з, 2 of 776 for the English t, when this was written), and lists none without the
     // letter. English has always done so; it is pinned here, not mended.
+    describe('in Danish, with the site\'s own file', () => {
+        // Six Danish birds had no Danish name until December 2026 and were found by their English names
+        // alone. Each has a name now and is found by it as every other bird is: a name is indexed whole and
+        // by every part of each of its words, whoever gave it. One name of each kind is typed here: one that
+        // Wikidata gives, and the two that a published list of names gives.
+        const NAMED: [number, string, string, string][] = [
+            [653, 'Olivenskarv', 'Oliven', 'venska'],
+            [698, 'Darwin Island-darwinfinke', 'Darwin Isl', 'winfink'],
+            [530, 'Newzealandsk Alfeterne', 'Newzealandsk Alf', 'lfetern'],
+        ]
+        const strangers = (found: AppState, query: string): string[] => shown(found).filter(card => !holds(card, query)).map(nameOf)
+
+        const title = (id: number) => `finds card ${id} by its whole name, by the start of it and by letters inside it`
+
+        NAMED.forEach(([id, name, start, inside]) => it(title(id), () => {
+            expect(nameOf(cardsOf('da').find(card => card.id === id))).toBe(name)
+            for (const typed of [name, name.toLowerCase(), start, inside]) {
+                const found = searchIn('da', typed)
+
+                expect(resultIds(found)).withContext(typed).toContain(id)
+                expect(strangers(found, typed)).withContext(typed).toEqual([])
+                // The text search found it: no closest names were shown in the place of a result.
+                expect(found.suggestionsFor).withContext(typed).toBeFalsy()
+            }
+        }))
+    })
+
     describe('a query of one letter', () => {
         const LETTERS: [string, string][] = [['uk', 'з'], ['uk', 'у'], ['uk', 'я'], ['uk', 'м'], ['uk', 'і'], ['en', 't'], ['en', 'e']]
 

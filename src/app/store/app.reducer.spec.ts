@@ -1347,6 +1347,21 @@ describe('appReducer', () => {
         expect(notPrinted(osprey)).toEqual(['Common name', 'Power text'])
       })
 
+      it('carries the credit of a name from a published list of names as it is written, publisher and all', () => {
+        const publisher = 'Dansk Ornitologisk Forening, Navnegruppen'
+        // The name is made up for the spec and is no bird's name: no name of a list stands in a test.
+        const listed = {
+          ...marked,
+          birds: { 182: { 'Common name': 'Listenadler', 'Power text': 'Kraft', m: ['Power text'], c: { 'Common name': publisher } } },
+        }
+        const osprey = inGerman(listed).birdCards.find(card => card.id === 182)
+
+        expect(osprey['Common name']).toBe('Listenadler')
+        expect(osprey.c).toEqual({ 'Common name': publisher })
+        expect(writerOf(osprey, 'Common name')).toEqual({ by: 'people', credit: publisher })
+        expect(notPrinted(osprey)).toEqual(['Common name', 'Power text'])
+      })
+
       it('carries a bonus card\'s marks under the card\'s own names for its texts', () => {
         const anatomist = withMarks().bonusCards.find(card => card.id === 1000)
 

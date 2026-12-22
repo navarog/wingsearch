@@ -9,6 +9,8 @@ import { languageFile, manyLanguages } from './made-up-languages'
 //              Wikidata's, its power and its flavor text a machine's;
 //   mixed      Common Cuckoo: name, power and flavor text printed, the appendix entry a machine's;
 //   players    Baya Weaver: its flavor text translated by players, who are named;
+//   listed     Vampire Ground-Finch, which the build's German has no text of: its name is a published
+//              list's, credited to the list's publisher, and its other texts are English;
 //   longest    Eurasian Eagle-Owl: all four texts not printed, which is the longest box a card has;
 //   printed    Osprey, as the build has it: no mark;
 //   bonus      Behaviorist: its condition and its explanatory text a machine's, name and points printed;
@@ -20,9 +22,16 @@ export const MACAW = 614
 export const CUCKOO = 81
 export const WEAVER = 361
 export const OWL = 382
+export const FINCH = 698
 export const OSPREY = 182
 export const BEHAVIORIST = 1002
 export const HUMMINGBIRD = 2000
+
+/**
+ * The publisher of a published list of bird names, as a language file credits a name from the list:
+ * the one such publisher the note knows (NAME_LISTS in translation-note.component.ts).
+ */
+export const PUBLISHER = 'Dansk Ornitologisk Forening, Navnegruppen'
 
 export const TEXTS = {
   macaw: {
@@ -32,6 +41,8 @@ export const TEXTS = {
   },
   cuckoo: { note: '[star]-Nester zählen für diesen Vogel als [bowl] und [ground].' },
   weaver: { flavor: 'Dieser gesellige Vogel webt bis zu 60 Nester in einen einzigen Baum.' },
+  // Made up for the tests and no bird's name: no name of a list stands in a test.
+  finch: { name: 'Listenfink' },
   // The owl's name, power and flavor text are the build's German ones, said here to be not printed.
   owl: {
     note: 'Dies ist eine Fähigkeit, bei der du dein Glück herausforderst: Nach jeder gezogenen [card] prüfst du, ob die Gesamtspannweite '
@@ -56,6 +67,7 @@ export const WORDS = {
   'Explanatory text': 'Erklärung',
   'machine translation': 'maschinelle Übersetzung',
   'the bird\'s usual name in this language, from Wikidata': 'der übliche Name des Vogels in dieser Sprache, von Wikidata',
+  'the bird\'s name in this language, from {name}': 'der Name des Vogels in dieser Sprache, von {name}',
   'translated by players ({name})': 'von Spielern übersetzt ({name})',
   'A machine translated the texts named here, not the publisher. They may be wrong. When in doubt, the English text counts.':
     'Eine Maschine hat die hier genannten Texte übersetzt, nicht der Verlag. Sie können Fehler enthalten. Im Zweifel gilt der englische Text.',
@@ -88,6 +100,7 @@ export const change = (words = true): FileChange => ({
     },
     [CUCKOO]: { Note: TEXTS.cuckoo.note, m: ['Note'] },
     [WEAVER]: { 'Flavor text': TEXTS.weaver.flavor, c: { 'Flavor text': 'Vogelfreunde Köln' } },
+    [FINCH]: { 'English name': 'Vampire Ground-Finch', 'Common name': TEXTS.finch.name, c: { 'Common name': PUBLISHER } },
     [OWL]: {
       Note: TEXTS.owl.note,
       m: ['Power text', 'Note'],

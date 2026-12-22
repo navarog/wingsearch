@@ -8356,7 +8356,7 @@
     },
     "457": {
       "English name": "Giant Fish Owl",
-      "Common name": null,
+      "Common name": "Stor Fiskeugle",
       "Power text": "Tr\u00e6k 1 nyt bonuskort. Du m\u00e5 smide 1 bonuskort for at gemme 3 [fish] fra forr\u00e5det p\u00e5 denne fugl.",
       "Flavor text": "Ogs\u00e5 kaldet Blakistons fiskeugle er denne truede art den st\u00f8rste af alle nulevende ugler.",
       "Note": null,
@@ -8364,6 +8364,9 @@
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
+      "c": {
+        "Common name": "Wikidata"
+      },
       "m": [
         "Power text",
         "Flavor text"
@@ -8529,7 +8532,7 @@
     },
     "526": {
       "English name": "Great Spotted Kiwi",
-      "Common name": null,
+      "Common name": "Stor Kiwi",
       "Power text": "Gem 2 [invertebrate] fra forr\u00e5det p\u00e5 denne fugl. Du m\u00e5 bruge [invertebrate], der er gemt p\u00e5 denne fugl, hver gang der ligger et \u00e6g p\u00e5 den.",
       "Flavor text": "De selvst\u00e6ndige unger af denne art henter n\u00e6ringsstoffer fra reserver af blomme i bughulen.",
       "Note": null,
@@ -8537,6 +8540,9 @@
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
+      "c": {
+        "Common name": "Wikidata"
+      },
       "m": [
         "Power text",
         "Flavor text"
@@ -9470,7 +9476,7 @@
     },
     "653": {
       "English name": "Neotropic Cormorant",
-      "Common name": null,
+      "Common name": "Olivenskarv",
       "Power text": "N\u00e5r en anden spiller bruger handlingen \u201dl\u00e6g \u00e6g\u201d, tager alle spillere 1 [fish] fra forr\u00e5det. Du tager 1 ekstra [fish].",
       "Flavor text": "Disse fugle slutter sig ofte til store redekolonier med andre vandfugle og fisker nogle gange i grupper.",
       "Note": null,
@@ -9478,6 +9484,9 @@
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
+      "c": {
+        "Common name": "Wikidata"
+      },
       "m": [
         "Power text",
         "Flavor text"
@@ -9503,7 +9512,7 @@
     },
     "530": {
       "English name": "New Zealand Fairy Tern",
-      "Common name": null,
+      "Common name": "Newzealandsk Alfeterne",
       "Power text": "Smid op til 3 bonuskort. For hvert, gem 3 [fish] fra forr\u00e5det p\u00e5 denne fugl. Tr\u00e6k derefter 1 nyt bonuskort.",
       "Flavor text": "Pr. 2025 er der f\u00e6rre end et dusin ynglende par af denne engang udbredte terne.",
       "Note": null,
@@ -9511,6 +9520,9 @@
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
+      "c": {
+        "Common name": "Dansk Ornitologisk Forening, Navnegruppen"
+      },
       "m": [
         "Power text",
         "Flavor text"
@@ -11392,7 +11404,7 @@
     },
     "698": {
       "English name": "Vampire Ground-Finch",
-      "Common name": null,
+      "Common name": "Darwin Island-darwinfinke",
       "Power text": "L\u00e6g 1 [egg] p\u00e5 hver fugl med et [wild]-symbol i sin f\u00f8depris.",
       "Flavor text": "Kosten for denne galapagosfinke omfatter guano, \u00e6g, parasitter og lejlighedsvis sulernes blod.",
       "Note": null,
@@ -11400,6 +11412,9 @@
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
+      "c": {
+        "Common name": "Dansk Ornitologisk Forening, Navnegruppen"
+      },
       "m": [
         "Power text",
         "Flavor text"
@@ -11751,7 +11766,7 @@
     },
     "705": {
       "English name": "White-Throated Magpie-Jay",
-      "Common name": null,
+      "Common name": "Halsb\u00e5ndstopskade",
       "Power text": "V\u00e6lg et valgfrit antal fugle, der er tilst\u00f8dende til denne, og l\u00e6g 1 [card] fra h\u00e5nden under hver. For hver fugl tr\u00e6k 1 [card] fra stakken.",
       "Flavor text": "Disse meget sociale fugle yngler samarbejdende, hvor hunlige afkom bliver for at hj\u00e6lpe deres for\u00e6ldre.",
       "Note": null,
@@ -11759,6 +11774,9 @@
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
+      "c": {
+        "Common name": "Wikidata"
+      },
       "m": [
         "Power text",
         "Flavor text"
@@ -15825,6 +15843,10 @@
     },
     "The year in the credit is from the library's record of the volume that this plate's page names, and the plate's public-domain ground rests on it. The title page of that volume prints no year, and this plate's page gives the year with a mark of doubt, as {doubted}. The library's record does not say whether its year is that of this volume or of the whole work.": {
       "Translated": null
+    },
+    "the bird's name in this language, from {name}": {
+      "Translated": "fuglens navn p\u00e5 dette sprog, fra {name}",
+      "m": true
     }
   },
   "parameters": {

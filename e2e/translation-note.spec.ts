@@ -5,10 +5,11 @@ import { test, expect, tiles, birdTile, drawsCard, searchBox } from './fixtures'
 import { FORM_ADDRESS, form, noTabs, tabs, takesPress } from './correction-form'
 import { LISTED, TODAY } from './languages-today'
 import { languageFile, withLanguages } from './made-up-languages'
-import { BEHAVIORIST, CUCKOO, HUMMINGBIRD, LIST, MACAW, OSPREY, OWL, TEXTS, WEAVER, WORDS, change, german } from './translated-cards'
+import { BEHAVIORIST, CUCKOO, FINCH, HUMMINGBIRD, LIST, MACAW, OSPREY, OWL, PUBLISHER, TEXTS, WEAVER, WORDS, change, german } from './translated-cards'
 
 // The note on a card's texts that are not a printed edition's. A language can hold a machine's
-// translation, a name from Wikidata or a wording by players, and a card with such a text has one
+// translation, a name from Wikidata or from a published list of names, or a wording by players, and
+// a card with such a text has one
 // mark on its own view, a bird's page or a bonus card's dialog: on the mouse over it, on the
 // keyboard's focus and on a press it shows a box that names each such text with what it is and a
 // button to the form for a better wording, says whether a machine wrote them, and has a button that
@@ -34,6 +35,7 @@ const FORM_IDS = [...readFileSync(join('.github', 'ISSUE_TEMPLATE', 'translation
 
 const MACHINE = WORDS['machine translation']
 const WIKIDATA = WORDS['the bird\'s usual name in this language, from Wikidata']
+const LIST_NAME = WORDS['the bird\'s name in this language, from {name}'].replace('{name}', PUBLISHER)
 const PLAYERS = WORDS['translated by players ({name})'].replace('{name}', 'Vogelfreunde Köln')
 const BY_MACHINE = WORDS['A machine translated the texts named here, not the publisher. They may be wrong. When in doubt, the English text counts.']
 const NOT_PUBLISHER = WORDS['The texts named here are not the publisher\'s. They may be wrong. When in doubt, the English text counts.']
@@ -67,6 +69,10 @@ const KINDS: { [kind: string]: Kind } = {
   'a bird whose flavor text players translated': {
     id: WEAVER, english: 'Baya Weaver', says: [NOT_PUBLISHER, OTHERS], tints: ['flavor'],
     rows: [row('Flavor text', WORDS['Flavor text'], PLAYERS, TEXTS.weaver.flavor)],
+  },
+  'a bird whose name is a published list\'s, credited to the list\'s publisher': {
+    id: FINCH, english: 'Vampire Ground-Finch', says: [NOT_PUBLISHER], tints: ['name'],
+    rows: [row('Common name', WORDS.Name, LIST_NAME, TEXTS.finch.name)],
   },
   'a bird none of whose four texts is printed, which is the longest box': {
     id: OWL, english: 'Eurasian Eagle-Owl', says: [BY_MACHINE], tints: ['name', 'power', 'flavor', 'note'],
@@ -330,6 +336,78 @@ for (const { code, english } of LISTED.filter(language => language.code !== 'en'
   })
 }
 
+// ---- the build as it is: the Danish birds that had no Danish name until December 2026 ----
+//
+// Six Danish birds showed their English names. Each has the name of a published list now: four the
+// name Wikidata gives the species, two the name of the Danish list of the world's birds, whose
+// publisher the note names in a row of its own. One bird of each kind is opened here, by the roles
+// and the names a visitor meets, in the words the build's Danish file has.
+{
+  const danish = JSON.parse(readFileSync(join(SITE, 'assets', 'data', 'i18n', 'da.json'), 'utf8'))
+  /** A text of the interface as the build's Danish says it: the Danish words, or the English ones where it has none. */
+  const said = (text: string): string => danish.other[text]?.Translated ?? text
+  const NAMED: { id: number, from: string, what: () => string }[] = [
+    { id: 653, from: 'Wikidata', what: () => said('the bird\'s usual name in this language, from Wikidata') },
+    { id: 698, from: PUBLISHER, what: () => said('the bird\'s name in this language, from {name}').replace('{name}', PUBLISHER) },
+  ]
+
+  for (const { id, from, what } of NAMED) {
+    test(`the build as it is, Danish: card ${id} has its Danish name, and its note says that the name is from ${from}`, async ({ page }) => {
+      const name: string = danish.birds[id]['Common name']
+      const english = ENGLISH[id]['Common name']
+      expect(name && name !== english, 'the bird has a Danish name').toBeTruthy()
+      expect(danish.birds[id].c, 'who the file credits the name to').toEqual({ 'Common name': from })
+
+      await noTabs(page)
+      await page.goto(`./card/${id}?lang=da`)
+      await expect(page.locator('html')).toHaveAttribute('lang', 'da')
+      await drawsCard(page, id)
+      await expect(dialog(page).locator('.card-page.arriving')).toHaveCount(0)
+      // The page is named by the Danish name, which nothing says is English.
+      const heading = dialog(page).getByRole('heading', { level: 1 })
+      await expect(dialog(page)).toHaveAccessibleName(name)
+      await expect(heading).toHaveText(name)
+      await expect(heading).not.toHaveAttribute('lang', 'en')
+      await expect(dialog(page).locator('.card-content .title > span')).toHaveText(name)
+
+      // The mark, by its name; its box has the name's row first, with where the name is from.
+      const about = dialog(page).getByRole('button', { name: said('About this translation'), exact: true })
+      await expect(about).toHaveCount(1)
+      await about.click()
+      await expect(box(page)).toBeVisible()
+      await expect(rows(page).first()).toHaveAttribute('data-text', 'Common name')
+      expect(await words(rows(page).first().locator('.row'))).toBe(`${said('Name')}: ${what()}`)
+
+      // The row's button asks for the form with the name as the site shows it.
+      await rows(page).first().getByRole('button', { name: said('Suggest a better translation'), exact: true }).click()
+      expect((await tabs(page)).map(tab => form(tab[0]))).toEqual([{
+        at: FORM_ADDRESS, template: 'translation.yml', title: `[da] ${english}`, language: 'da', card: String(id), field: 'Common name', current: name,
+      }])
+
+      // The English name is one press away, in place, and the Danish one a press after it.
+      await box(page).getByRole('button', { name: said('Show the English text'), exact: true }).click()
+      await expect(heading).toHaveText(english)
+      await expect(heading).toHaveAttribute('lang', 'en')
+      await expect(dialog(page)).toHaveAccessibleName(english)
+      await box(page).getByRole('button', { name: said('Hide the English text'), exact: true }).click()
+      await expect(heading).toHaveText(name)
+      await expect(heading).not.toHaveAttribute('lang', 'en')
+      await expect(dialog(page)).toHaveAccessibleName(name)
+    })
+  }
+
+  test('the build as it is, Danish: a name of each kind that is typed into the search finds its bird', async ({ page }) => {
+    await page.goto('./?lang=da')
+    await expect(page.locator('html')).toHaveAttribute('lang', 'da')
+    for (const { id } of NAMED) {
+      const name: string = danish.birds[id]['Common name']
+      await searchBox(page).fill(name)
+      await expect(tiles(page), name).toHaveCount(1)
+      await expect(birdTile(page, name)).toBeVisible()
+    }
+  })
+}
+
 test('the note\'s words are English, and say so, in a language that has none of them', async ({ page }) => {
   await open(page, MIXED.id, false)
   await expect(mark(page)).toHaveAccessibleName('About this translation')
@@ -412,6 +490,37 @@ test.describe('"Show the English text"', () => {
     await page.goto(`./card/${MIXED.id}?lang=de`)
     await expect(page.locator('html')).toHaveAttribute('lang', 'de')
     await expect(dialog(page).locator('.note > div')).toHaveText(drawn(TEXTS.cuckoo.note))
+  })
+
+  test('puts the English name in the place of a name from a published list, and the list\'s name back', async ({ page }) => {
+    await open(page, FINCH)
+    const heading = dialog(page).getByRole('heading', { level: 1 })
+    const title = dialog(page).locator('.card-content .title > span')
+    await expect(heading).toHaveText(TEXTS.finch.name)
+    await expect(title).toHaveText(TEXTS.finch.name)
+    expect(await heading.getAttribute('lang'), 'the list\'s name is no English').toBeNull()
+
+    await mark(page).click()
+    await swap(page).click()
+    // The English name, marked as English, in the page's heading and on the card; the box stays open.
+    await expect(swap(page)).toHaveAttribute('aria-pressed', 'true')
+    await expect(swap(page)).toHaveText(HIDE)
+    await expect(heading).toHaveText(ENGLISH[FINCH]['Common name'])
+    await expect(heading).toHaveAttribute('lang', 'en')
+    await expect(title).toHaveText(ENGLISH[FINCH]['Common name'])
+    await expect(dialog(page)).toHaveAccessibleName(ENGLISH[FINCH]['Common name'])
+    await expect(box(page)).toBeVisible()
+    // The row still names the text and where it is from.
+    expect(await words(rows(page).first().locator('.row'))).toBe(`${WORDS.Name}: ${LIST_NAME}`)
+
+    // And back: the list's name, with nothing that says English.
+    await swap(page).click()
+    await expect(swap(page)).toHaveAttribute('aria-pressed', 'false')
+    await expect(swap(page)).toHaveText(SHOW)
+    await expect(heading).toHaveText(TEXTS.finch.name)
+    await expect(heading).not.toHaveAttribute('lang', 'en')
+    await expect(title).toHaveText(TEXTS.finch.name)
+    await expect(dialog(page)).toHaveAccessibleName(TEXTS.finch.name)
   })
 
   test('puts English in the place of a bonus card\'s condition and explanatory text, and leaves its name', async ({ page }) => {

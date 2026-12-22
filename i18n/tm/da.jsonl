@@ -1548,6 +1548,7 @@
 {"kind":"name","en":"Franklin's Gull","t":"Præriemåge","from":"official","source":"i18n/da.xlsx, sheet Birds: printed edition, typed in by a player"}
 {"kind":"name","en":"Galah","t":"Rosakakadu","from":"official","source":"i18n/da.xlsx, sheet Birds: printed edition, typed in by a player"}
 {"kind":"name","en":"Garden Warbler","t":"Havesanger","from":"community","source":"src/assets/data/species/dk.json: the title of the species' Wikipedia article","by":"Wikidata","licence":"CC0"}
+{"kind":"name","en":"Giant Fish Owl","t":"Stor Fiskeugle","from":"community","source":"Wikidata Q1137288, revision 2563898813: common name; key Ketupa blakistoni; the item is the species under its other scientific name, Bubo blakistoni, which Wikidata Q25654576 (Ketupa blakistoni, revision 2533967813) names as its original combination","by":"Wikidata","licence":"CC0"}
 {"kind":"name","en":"Gilded Hummingbird","t":"Gylden Safir","from":"community","source":"Wikidata Q1273179, revision 2533953612: common name; key Hylocharis chrysura","by":"Wikidata","licence":"CC0"}
 {"kind":"name","en":"Goldcrest","t":"Fuglekonge","from":"official","source":"i18n/da.xlsx, sheet Birds: printed edition, typed in by a player"}
 {"kind":"name","en":"Golden Eagle","t":"Kongeørn","from":"official","source":"i18n/da.xlsx, sheet Birds: printed edition, typed in by a player"}
@@ -1575,6 +1576,7 @@
 {"kind":"name","en":"Great Indian Bustard","t":"Indisk trappe","from":"community","source":"src/assets/data/species/dk.json: the title of the species' Wikipedia article","by":"Wikidata","licence":"CC0"}
 {"kind":"name","en":"Great Kiskadee","t":"Kiskadie","from":"community","source":"Wikidata Q202804, revision 2568901393: common name; key Pitangus sulphuratus","by":"Wikidata","licence":"CC0"}
 {"kind":"name","en":"Great Potoo","t":"Stor Potu","from":"community","source":"Wikidata Q1262284, revision 2543485816: common name; key Nyctibius grandis","by":"Wikidata","licence":"CC0"}
+{"kind":"name","en":"Great Spotted Kiwi","t":"Stor Kiwi","from":"community","source":"Wikidata Q730091, revision 2563822489: common name; key Apteryx maxima; the item is the species under its other scientific name, Apteryx haastii, and names Wikidata Q21365526 (Apteryx maxima, revision 2533955469) as a taxon synonym","by":"Wikidata","licence":"CC0"}
 {"kind":"name","en":"Great Spotted Woodpecker","t":"Stor flagspætte","from":"community","source":"src/assets/data/species/dk.json: the title of the species' Wikipedia article","by":"Wikidata","licence":"CC0"}
 {"kind":"name","en":"Great Tit","t":"Musvit","from":"official","source":"i18n/da.xlsx, sheet Birds: printed edition, typed in by a player"}
 {"kind":"name","en":"Great-Tailed Grackle","t":"Kragegrackel","from":"community","source":"Wikidata Q1234856, revision 2550102717: common name; key Quiscalus mexicanus","by":"Wikidata","licence":"CC0"}
@@ -1705,8 +1707,10 @@
 {"kind":"name","en":"Musk Duck","t":"Bisamand","from":"official","source":"i18n/da.xlsx, sheet Birds: printed edition, typed in by a player"}
 {"kind":"name","en":"Mute Swan","t":"Knopsvane","from":"official","source":"i18n/da.xlsx, sheet Birds: printed edition, typed in by a player"}
 {"kind":"name","en":"Nanday Parakeet","t":"Nandayparakit","from":"community","source":"Wikidata Q27074973, revision 2569983120: common name; key Aratinga nenday","by":"Wikidata","licence":"CC0"}
+{"kind":"name","en":"Neotropic Cormorant","t":"Olivenskarv","from":"community","source":"Wikidata Q849173, revision 2551934935: common name; key Nannopterum brasilianum; the item is the species under its other scientific name, Phalacrocorax brasilianus, which Wikidata Q117254632 (Nannopterum brasilianum, revision 2568695786) names as a taxon synonym","by":"Wikidata","licence":"CC0"}
 {"kind":"name","en":"New Holland Honeyeater","t":"Hvidskægget Honningæder","from":"official","source":"i18n/da.xlsx, sheet Birds: printed edition, typed in by a player"}
 {"kind":"name","en":"New Zealand Dabchick","t":"Newzealandsk Lappedykker","from":"community","source":"Wikidata Q1080950, revision 2574032977: common name; key Poliocephalus rufopectus","by":"Wikidata","licence":"CC0"}
+{"kind":"name","en":"New Zealand Fairy Tern","t":"Newzealandsk Alfeterne","from":"community","source":"Navne på alverdens fugle, 3. udgave, 20. december 2024 (https://www.dof.dk/om-dof/aktiv-i-dof/grupper-og-udvalg/navnegruppen/publikationer-navnegruppen): the name the list gives Sternula nereis davisae","by":"Dansk Ornitologisk Forening, Navnegruppen","licence":"De enkelte navne kan anvendes frit, men filerne eller dele heraf må ikke gengives i anden trykt eller elektronisk form uden skriftlig tilladelse fra Navnegruppen. (single names; the publisher's own terms)"}
 {"kind":"name","en":"New Zealand Falcon","t":"Newzealandsk falk","from":"community","source":"src/assets/data/species/dk.json: the title of the species' Wikipedia article","by":"Wikidata","licence":"CC0"}
 {"kind":"name","en":"New Zealand Rock Wren","t":"Klippesmutte","from":"community","source":"Wikidata Q135589, revision 2569099880: common name; key Xenicus gilviventris","by":"Wikidata","licence":"CC0"}
 {"kind":"name","en":"New Zealand Scaup","t":"Newzealandsk troldand","from":"community","source":"src/assets/data/species/dk.json: the title of the species' Wikipedia article","by":"Wikidata","licence":"CC0"}
@@ -1942,6 +1946,7 @@
 {"kind":"name","en":"Twite","t":"Bjergirisk","from":"community","source":"src/assets/data/species/dk.json: the title of the species' Wikipedia article","by":"Wikidata","licence":"CC0"}
 {"kind":"name","en":"Tūī","t":"Præstefugl","from":"official","source":"i18n/da.xlsx, sheet Birds: printed edition, typed in by a player"}
 {"kind":"name","en":"Ultramarine Grosbeak","t":"Ultramarijnbisschop","from":"community","source":"Wikidata Q28837198, revision 2567903605: common name; key Cyanoloxia brissonii","by":"Wikidata","licence":"CC0"}
+{"kind":"name","en":"Vampire Ground-Finch","t":"Darwin Island-darwinfinke","from":"community","source":"Navne på alverdens fugle, 3. udgave, 20. december 2024 (https://www.dof.dk/om-dof/aktiv-i-dof/grupper-og-udvalg/navnegruppen/publikationer-navnegruppen): the name the list gives Geospiza septentrionalis","by":"Dansk Ornitologisk Forening, Navnegruppen","licence":"De enkelte navne kan anvendes frit, men filerne eller dele heraf må ikke gengives i anden trykt eller elektronisk form uden skriftlig tilladelse fra Navnegruppen. (single names; the publisher's own terms)"}
 {"kind":"name","en":"Variable Oystercatcher","t":"Newzealandsk Strandskade","from":"community","source":"Wikidata Q974671, revision 2569248343: common name; key Haematopus unicolor","by":"Wikidata","licence":"CC0"}
 {"kind":"name","en":"Variable Seedeater","t":"Brilleklerkefinke","from":"community","source":"Wikidata Q3121257, revision 2572601992: common name; key Sporophila corvina","by":"Wikidata","licence":"CC0"}
 {"kind":"name","en":"Varied Thrush","t":"Flammedrossel","from":"community","source":"Wikidata Q26656, revision 2569185797: common name; key Ixoreus naevius","by":"Wikidata","licence":"CC0"}
@@ -1984,6 +1989,7 @@
 {"kind":"name","en":"White-Necked Jacobin","t":"Hvidnakket Jacobin","from":"community","source":"Wikidata Q1084570, revision 2551238829: common name; key Florisuga mellivora","by":"Wikidata","licence":"CC0"}
 {"kind":"name","en":"White-Throated Dipper","t":"Vandstær","from":"official","source":"i18n/da.xlsx, sheet Birds: printed edition, typed in by a player"}
 {"kind":"name","en":"White-Throated Kingfisher","t":"Smyrnaisfugl","from":"community","source":"Wikidata Q735158, revision 2577582367: common name; key Halcyon smyrnensis","by":"Wikidata","licence":"CC0"}
+{"kind":"name","en":"White-Throated Magpie-Jay","t":"Halsbåndstopskade","from":"community","source":"Wikidata Q958459, revision 2534003518: common name; key Cyanocorax formosus; the item is the species under its other scientific name, Calocitta formosa, which Wikidata Q28823117 (Cyanocorax formosus, revision 2576669081) names as a taxon synonym","by":"Wikidata","licence":"CC0"}
 {"kind":"name","en":"White-Throated Swift","t":"Mesasejler","from":"official","source":"i18n/da.xlsx, sheet Birds: printed edition, typed in by a player"}
 {"kind":"name","en":"White-Tipped Dove","t":"Hvidpandet Jorddue","from":"community","source":"Wikidata Q1066498, revision 2533977419: common name; key Leptotila verreauxi","by":"Wikidata","licence":"CC0"}
 {"kind":"name","en":"White-Tipped Sicklebill","t":"Hvidspidset seglnæbskolibri","from":"community","source":"src/assets/data/species/dk.json: the title of the species' Wikipedia article","by":"Wikidata","licence":"CC0"}
@@ -3225,6 +3231,7 @@
 {"kind":"ui","en":"teal","t":"turkis","from":"machine","by":"haiku","run":"2026-12-05-da-08","glossary":2,"mcheck":"ok"}
 {"kind":"ui","en":"teal power","t":"Turkis effekt","from":"machine","by":"haiku","run":"2026-12-05-da-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"the answer's number is larger or smaller","t":"svarets tal er større eller mindre","from":"machine","by":"haiku","run":"2026-12-05-da-06","glossary":1,"mcheck":"ok"}
+{"kind":"ui","en":"the bird's name in this language, from {name}","t":"fuglens navn på dette sprog, fra {name}","from":"machine","by":"opus"}
 {"kind":"ui","en":"the bird's usual name in this language, from Wikidata","t":"fuglens sædvanlige navn på dette sprog, fra Wikidata","from":"machine","by":"haiku","run":"2026-12-08-da-02","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"the same as today's bird","t":"det samme som dagens fugl","from":"machine","by":"haiku","run":"2026-12-05-da-06","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"this revision","t":"denne revision","from":"machine","by":"haiku","run":"2026-12-08-da-02","glossary":3,"mcheck":"ok"}

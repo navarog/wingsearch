@@ -170,6 +170,22 @@ const lineOf = (memory, row, stays = new Set()) => {
 
 const SAYS = { machine: [WRITTEN.machine], community: [WRITTEN.people], official: [WRITTEN.typed, WRITTEN.printed] }
 
+/**
+ * What a row's credit says after the name of who wrote its text: nothing, or the line's licence in one
+ * bracket that opens after a space and closes at the credit's end. A licence can hold brackets of its
+ * own ("… (single names; the publisher's own terms)"), so the bracket is followed to where it closes.
+ */
+const oneBracket = rest => {
+  if (rest === '') return true
+  if (!rest.startsWith(' (')) return false
+  let depth = 0
+  for (let at = 1; at < rest.length; at++) {
+    if (rest[at] === '(') depth++
+    else if (rest[at] === ')' && --depth === 0) return at === rest.length - 1
+  }
+  return false
+}
+
 /** Holds a row to a line: the text, who wrote it, the credit, the source, the reading and the kind. */
 const holdsTo = (row, line, language, where) => {
   assert.ok(line, `${where}: no line of the memory is built into it`)
@@ -240,6 +256,8 @@ test('a row\'s English text is the text of the English card, and a row of the in
 })
 
 test('what a row says of who wrote its text is the built file\'s mark, and the line of the memory that the builder takes', () => {
+  // The reading of what follows a credit, tried: no licence, a licence, a licence with a bracket of its own, and what is none of these.
+  assert.deepEqual(['', ' (CC0)', ' (a (b) c)', ' (a) and (b)', ' (a', ' (a))', 'x (a)', ' a (b)'].map(oneBracket), [true, true, true, false, false, false, false, false])
   for (const { code } of languages) {
     const memory = Memory.load(path.join(at.memories, `${code}.jsonl`))
     const english = path.join(at.memories, `${code}.english.jsonl`)
@@ -253,7 +271,10 @@ test('what a row says of who wrote its text is the built file\'s mark, and the l
       assert.equal(row['Written by'] === WRITTEN.machine, text.mark === 'machine', `${where}: a machine's text, by the file's mark`)
       if (text.mark === 'community') {
         assert.equal(row['Written by'], WRITTEN.people, `${where}: a person's text, by the file's mark`)
-        assert.equal(row.Credit === null ? '' : row.Credit.replace(/ \([^()]*\)$/, ''), text.credit, `${where}: the credit of the file's mark`)
+        // The credit, and after it the line's licence in one bracket where it has one; a licence can hold brackets of its own.
+        const credited = row.Credit ?? ''
+        assert.ok(credited.startsWith(text.credit) && oneBracket(credited.slice(text.credit.length)),
+          `${where}: the credit of the file's mark is ${JSON.stringify(text.credit)}, and the row says ${JSON.stringify(credited)}`)
       }
       const marked = ['Birds', 'Bonuses', 'Rulings'].includes(text.sheet) && KIND[`${text.sheet}\u0000${text.text}`] !== 'flag'
       if (marked && !text.mark) assert.ok(SAYS.official.includes(row['Written by']), `${where}: a text without a mark is a printed one`)

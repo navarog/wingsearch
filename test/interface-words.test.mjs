@@ -83,6 +83,8 @@ const NOT_WORDS = {
   'Does a bird with a star nest count for a goal that asks for a bowl nest?': 'an example question to the English rulings, as above',
   'Can I look through the discard pile?': 'an example question to the English rulings, as above',
   'CC BY 4.0': 'the name of a licence, which the credit of a player\'s picture prints as the licence writes it',
+  'Dansk Ornitologisk Forening, Navnegruppen': 'the name of the publisher of a published list of bird names, as its lines of the '
+    + 'translation memory credit it: the note on a card\'s texts knows a list\'s name by it and shows it as it is written',
   'Bird art:': 'what the title of an issue begins with in the form a picture is sent with, on GitHub: part of an address, never shown',
   'Bird page:': 'what the title of an issue begins with in the form a bird\'s page is proposed with, on GitHub: part of an address, never shown',
   'Bird page correction:': 'the same in the form a bird\'s page is corrected with',
