@@ -145,7 +145,9 @@ test('a bird\'s name that people gave is the name of a list the note knows, in e
       if (line.kind !== 'name' || line.from !== 'community') continue
       const where = `${code}, ${JSON.stringify(line.en)}`
       // A name by people is a data set's: it says whose, where it stands there and on what terms.
-      assert.ok(line.by === 'Wikidata' || lists.includes(line.by), `${where}: the note would call the name of ${JSON.stringify(line.by)} a translation by players`)
+      assert.ok(line.by === 'Wikidata' || lists.includes(line.by), `${where}: the note would call the name of ${JSON.stringify(line.by)} a translation by players. `
+        + 'If it is the name of a published list, add the list\'s publisher to NAME_LISTS of src/app/translation-note/translation-note.component.ts and its terms to this test. '
+        + 'If players worded the name themselves, the note\'s row for it is the players\' row, and this test is to be widened for such a name on purpose')
       assert.ok(String(line.source ?? '').trim() !== '' && String(line.licence ?? '').trim() !== '', `${where}: a list's name without its source or its licence`)
       if (line.by === 'Wikidata') assert.equal(line.licence, 'CC0', `${where}: Wikidata's licence`)
       else assert.deepEqual([code, line.licence], ['da', DANISH_LIST.licence], `${where}: the terms of ${line.by}`)
@@ -212,6 +214,84 @@ test('the spreadsheet of the language says of each such name who gave it, and on
 
 test('the committed Danish file is what its memory builds', () => {
   assert.deepEqual(runBuild({ at, codes: ['da'], check: true }).da.differs, [])
+})
+
+// =============================================================================================
+// the tests' own names
+// =============================================================================================
+
+/**
+ * The names that a test credits to the list's publisher, by the file that does so. Each is made up for
+ * its test and is no bird's name: it begins with "Listen", German for "of a list", so that it says
+ * what it is. So the two Danish names above are the only names of the list in the repository, in a
+ * test too. (The builder's test above gives its made-up language "navn fra en liste", which is no
+ * name either.)
+ */
+const MADE_UP = {
+  'e2e/translated-cards.ts': ['Listenfink'],
+  'src/app/store/app.reducer.spec.ts': ['Listenadler'],
+  'src/app/translation-note/translation-note.component.spec.ts': ['Listeneule'],
+}
+
+/** Where a file credits a bird's name to the list's publisher, in each way a test writes the publisher. */
+const CREDITED = /c:\s*\{\s*'Common name':\s*(?:NAME_LISTS\[\d+\]|PUBLISHER|publisher|'Dansk Ornitologisk Forening, Navnegruppen')\s*\}/g
+
+/** The name such a place credits, where it is written out beside it: the last `'Common name': '…'` before it, in the same card. */
+const creditedName = (text, at) => {
+  const before = text.slice(Math.max(0, at - 600), at)
+  const found = [...before.matchAll(/'Common name':\s*('(?:[^'\\]|\\.)*'|[^,}\n]+)/g)].pop()
+  return found && found[1].startsWith('\'') ? found[1].slice(1, -1) : null
+}
+
+/** What `MADE_UP` is held to, for the files as they are and for a planted fault. */
+const madeUpFaults = (texts, made = MADE_UP) => {
+  const faults = []
+  const crediting = Object.keys(texts).filter(file => texts[file].match(CREDITED)).sort()
+  if (JSON.stringify(crediting) !== JSON.stringify(Object.keys(made).sort())) {
+    faults.push(`the files that credit a name to the list's publisher are ${crediting.join(', ')}`)
+  }
+  for (const [file, names] of Object.entries(made)) {
+    const text = texts[file] ?? ''
+    const places = [...text.matchAll(CREDITED)]
+    if (places.length !== names.length) faults.push(`${file} credits ${places.length} names to the list's publisher, and ${names.length} are named here`)
+    for (const name of names) {
+      if (!/^Listen[a-zäöü]+$/.test(name)) faults.push(`${file}: ${name} does not say that it is made up`)
+      if (!text.includes(`'${name}'`)) faults.push(`${file} does not have the made-up name ${name}`)
+    }
+    for (const place of places) {
+      const name = creditedName(text, place.index)
+      if (name !== null && !names.includes(name)) faults.push(`${file} credits ${JSON.stringify(name)} to the list's publisher, which is not a name made up for the test`)
+    }
+  }
+  return faults
+}
+
+test('a name that a test credits to the list\'s publisher is made up for the test, and is no bird\'s name', () => {
+  const under = (folder, fits) => fs.readdirSync(path.join(root, folder), { recursive: true })
+    .map(name => `${folder}/${name.split(path.sep).join('/')}`).filter(fits)
+  // Every data test but this one, which holds the planted lines the look is tried on below.
+  const own = `test/${path.basename(fileURLToPath(import.meta.url))}`
+  const files = [...under('src/app', name => name.endsWith('.ts')), ...under('e2e', name => /\.(ts|mjs)$/.test(name)),
+    ...under('test', name => name.endsWith('.mjs') && name !== own)]
+  assert.ok(files.length > 300, 'the app\'s code and specs, the browser tests and the data tests are read')
+  const texts = Object.fromEntries(files.map(file => [file, fs.readFileSync(path.join(root, file), 'utf8')]))
+  assert.deepEqual(madeUpFaults(texts), [])
+
+  // No made-up name is a name the site has for a bird, in any language.
+  const names = new Set([...json('src/assets/data/master.json'), ...json('src/assets/data/hummingbirds.json')].map(card => card['Common name']))
+  for (const code of codes) for (const entry of Object.values(fileOf(code).birds)) names.add(entry['Common name'])
+  for (const name of Object.values(MADE_UP).flat()) assert.ok(!names.has(name), `${name} is a bird's name on the site`)
+
+  // The look is tried on one fault of each kind, planted in the texts in memory.
+  const spec = 'src/app/translation-note/translation-note.component.spec.ts'
+  const planted = change => madeUpFaults({ ...texts, ...change })
+  // A bird's real name in a made-up name's place, credited to the publisher.
+  assert.match(planted({ [spec]: texts[spec].replace('\'Listeneule\'', '\'Fischuhu\'') }).join('\n'), /does not have the made-up name Listeneule[^]*credits "Fischuhu" to the list's publisher/)
+  // A second card with such a credit, and a credit in a file that is not named here.
+  assert.match(planted({ [spec]: `${texts[spec]}\nconst MORE = { 'Common name': 'Uhu', c: { 'Common name': NAME_LISTS[0] } }\n` }).join('\n'), /credits 2 names[^]*credits "Uhu"/)
+  assert.match(planted({ 'e2e/more.spec.ts': 'const card = { c: { \'Common name\': PUBLISHER } }' }).join('\n'), /the files that credit a name[^]*e2e\/more\.spec\.ts/)
+  // A made-up name that does not say what it is.
+  assert.match(madeUpFaults(texts, { ...MADE_UP, [spec]: ['Uhu'] }).join('\n'), /Uhu does not say that it is made up/)
 })
 
 // =============================================================================================

@@ -30,9 +30,10 @@ const MACAW = {
   c: { 'Common name': 'Wikidata' },
 } as BirdCard
 // A name from a published list of bird names, credited to the list's publisher, and a machine's texts.
+// The name is made up for the spec and is no bird's name: no name of a list stands in a test.
 const OWL = {
   ...bird('Giant Fish Owl'),
-  'Common name': 'Riesenfischuhu',
+  'Common name': 'Listeneule',
   'Power text': 'Fange 1 [fish] aus dem Vorrat auf dieser Karte.',
   'Flavor text': 'Die größte Eule der Welt.',
   translated: ['Common name', 'Power text', 'Flavor text'],

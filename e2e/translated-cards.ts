@@ -41,6 +41,7 @@ export const TEXTS = {
   },
   cuckoo: { note: '[star]-Nester zählen für diesen Vogel als [bowl] und [ground].' },
   weaver: { flavor: 'Dieser gesellige Vogel webt bis zu 60 Nester in einen einzigen Baum.' },
+  // Made up for the tests and no bird's name: no name of a list stands in a test.
   finch: { name: 'Listenfink' },
   // The owl's name, power and flavor text are the build's German ones, said here to be not printed.
   owl: {

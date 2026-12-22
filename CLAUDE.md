@@ -1645,6 +1645,9 @@ the builder,
 on a language that is made up,
 to crediting a list's name to its publisher;
 the spreadsheet of the language to saying who gave each name and on what terms;
+every name that a spec or a browser test credits to the list's publisher to being made up for the test and no bird's name,
+by a list of the test's own,
+which it tries on planted lines;
 and the note's row for a list's name to being a row of every language file,
 with Danish words that the file marks as a machine's.
 `test/i18n-sheets.test.mjs` holds the workbooks of a language's texts that the build makes for readers (see "The translation memory, and the files built from it"):
@@ -10248,6 +10251,7 @@ And it takes out the lines of a sentence that the daily puzzle shows no more (`s
   That list states no open licence.
   Its publisher's page says that single names may be used freely and that the files, or parts of them, may not be reproduced, so each of the two lines quotes that sentence as its `licence`.
   **Nothing else of that list is in the repository: no file, no table and no third name.**
+  A test that credits a name to the list's publisher gives it a name that is made up for the test and is no bird's name.
   **Where a published list has a name for a bird, the site shows the list's name**: a visitor had asked for another wording of each of those two, and neither wording is shown.
   The builder credits such a name on its entry like any line by people (`"c": {"Common name": "Dansk Ornitologisk Forening, Navnegruppen"}`),
   and the note on the card's page names the publisher (see "The note on a card's texts that are not printed").
