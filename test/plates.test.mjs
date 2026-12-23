@@ -17771,15 +17771,16 @@ test('a credit says what the record of the book holds about rights exactly where
     assert.match(byItsMaker(plate => { delete plate.read.died; delete plate.read.date }), /\(b\) [^]*\n[^]*\(d\) /, 'the same leaf with neither year quoted misses two clauses, and each is named')
     // Clause (c) reads the later year, so each of those forms is taken with a year of death of 1925; and what gives no
     // year of death in those two places is taken: a year of birth alone, a span whose end is open, and a year that
-    // stands by itself.
+    // stands by itself, each tried with a year later than the bound, so that a reading of it as a year of death would
+    // refuse the leaf.
     for (const [what, change] of [
         ['a span whose first year is not there', plate => { plate.pageSays.creator = 'Example, Ben, -1925, artist | Example, Cora, 1868-1921, ill' }],
         ['a doubted first year', plate => { plate.pageSays.creator = 'Example, Ben, 1840?-1925. cn | Example, Cora, 1868-1921, ill' }],
         ['a doubled dash', plate => { plate.pageSays.artist = 'Example, Ben, 1840--1925' }],
         ['a long dash', plate => { plate.pageSays.artist = 'Ben Example (1840—1925)' }],
         ['"died"', plate => { plate.pageSays.creator = ['Example, Ben, died 1925', 'Example, Cora, 1868-1921, ill'] }],
-        ['a year of birth alone', plate => { plate.pageSays.creator = 'Example, Ben, b. 1880 | Example, Cora, 1868-1921, ill' }],
-        ['a span whose end is open', plate => { plate.pageSays.creator = 'Example, Ben, 1880- | Example, Cora, 1868-1921, ill' }],
+        ['a year of birth alone', plate => { plate.pageSays.creator = 'Example, Ben, b. 1926 | Example, Cora, 1868-1921, ill' }],
+        ['a span whose end is open', plate => { plate.pageSays.creator = 'Example, Ben, 1926- | Example, Cora, 1868-1921, ill' }],
         ['a year that stands by itself', plate => { plate.pageSays.artist = 'C. Example del. (1926), A Book of Examples' }],
     ])
         assert.equal(byItsMaker(change), '', what)
