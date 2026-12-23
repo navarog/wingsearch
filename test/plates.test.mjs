@@ -255,7 +255,7 @@ const NOTE_KINDS = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex
     'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-book-list', 'maker-years-by-name', 'drawer-not-lettered', 'name-tie-inferred', 'initials-not-read', 'name-tie-other-file-category', 'year-with-file-time', 'file-data-software', 'name-tie-catalogue', 'year-in-a-span', 'maker-by-signature', 'dedication-beside-ground', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread',
     'year-plate-or-volume', 'one-figure-of-several',
     'author-not-credited', 'which-figure', 'maker-or-direction', 'other-kind-left-out',
-    'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use', 'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone', 'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told', 'name-tie-account', 'source-scan-licence', 'second-line-not-read', 'second-figure-not-named', 'sex-sign-not-quoted', 'file-put-back', 'lettering-not-quoted', 'figure-by-page-note', 'sex-and-age-not-said', 'name-tie-species-file', 'english-name-lettered', 'year-by-library-record', 'name-then-wider']
+    'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use', 'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone', 'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told', 'name-tie-account', 'source-scan-licence', 'second-line-not-read', 'second-figure-not-named', 'sex-sign-not-quoted', 'file-put-back', 'lettering-not-quoted', 'figure-by-page-note', 'sex-and-age-not-said', 'name-tie-species-file', 'english-name-lettered', 'year-by-library-record', 'name-then-wider', 'colourists-not-named']
 const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-unsure': 'role', 'maker-line-unread': 'role',
     ...Object.fromEntries(NAME_TIES.map(kind => [kind, 'name'])), 'name-tie-older': 'older', 'maker-not-lettered': 'role',
     'year-of-the-work': 'of', 'two-years-on-page': 'other', 'name-tie-page-name': 'name', 'name-tie-other-file': 'name',
@@ -272,7 +272,7 @@ const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-
     'file-data-software': 'rows', 'name-tie-catalogue': 'name', 'year-in-a-span': 'from', 'maker-by-signature': 'name', 'dedication-beside-ground': 'holder', 'licence-version-described': 'stated', 'maker-lines-in-doubt': 'did', 'maker-by-page-lines-unread': 'did', 'one-figure-of-several': 'figure',
     'author-not-credited': 'author', 'which-figure': 'figure',
     'maker-or-direction': 'maker', 'other-kind-left-out': 'title',
-    'volume-margins-cropped': 'says', 'name-tie-catalogue-plate': 'name', 'printed-name-cut-off': 'heading', 'stone-by-a-firm': 'firm', 'name-tie-figure-number': 'page', 'file-data-terms-of-use': 'library', 'signature-in-doubt': 'where', 'firm-lettered-alone': 'firm', 'sex-by-book-entry': 'name', 'record-rights-fields': 'date', 'author-no-maker': 'years', 'english-name-ties': 'name', 'name-tie-account': 'name', 'source-scan-licence': 'licence', 'second-line-not-read': 'line', 'second-figure-not-named': 'where', 'sex-sign-not-quoted': 'where', 'file-put-back': 'versions', 'figure-by-page-note': 'figure', 'name-tie-species-file': 'lettered', 'english-name-lettered': 'name', 'year-by-library-record': 'doubted', 'name-then-wider': 'name' }
+    'volume-margins-cropped': 'says', 'name-tie-catalogue-plate': 'name', 'printed-name-cut-off': 'heading', 'stone-by-a-firm': 'firm', 'name-tie-figure-number': 'page', 'file-data-terms-of-use': 'library', 'signature-in-doubt': 'where', 'firm-lettered-alone': 'firm', 'sex-by-book-entry': 'name', 'record-rights-fields': 'date', 'author-no-maker': 'years', 'english-name-ties': 'name', 'name-tie-account': 'name', 'source-scan-licence': 'licence', 'second-line-not-read': 'line', 'second-figure-not-named': 'where', 'sex-sign-not-quoted': 'where', 'file-put-back': 'versions', 'figure-by-page-note': 'figure', 'name-tie-species-file': 'lettered', 'english-name-lettered': 'name', 'year-by-library-record': 'doubted', 'name-then-wider': 'name', 'colourists-not-named': 'group' }
 // The kinds of a name that one other page ties, each with what the pages it quotes besides the file's own are, as
 // their rows of the fetch table say: the page Wikispecies has for the card's scientific name or pages of categories of
 // Wikimedia Commons, and the page of another file. A title that was read only in pieces, on a file whose own page
@@ -5952,6 +5952,7 @@ const NOTE_SENTENCES = {
     'english-name-lettered': ['NOTE_ENGLISH_NAME_LETTERED', 'The plate letters this card\'s English name, {name}, and that name is what ties the plate to this card. Beside it the plate letters another Latin name, {latin}, of which one word was read with a doubt. The page of this plate gives it no name of a bird: its fields, its tags and its categories hold neither this card\'s English name nor its scientific name, and a tag that is a word for birds or one word of this card\'s English name names no one bird by itself. No page that was read gives this card\'s scientific name for the plate.'],
     'year-by-library-record': ['NOTE_YEAR_BY_LIBRARY_RECORD', 'The year in the credit is from the library\'s record of the volume that this plate\'s page names, and the plate\'s public-domain ground rests on it. The title page of that volume prints no year, and this plate\'s page gives the year with a mark of doubt, as {doubted}. The library\'s record does not say whether its year is that of this volume or of the whole work.'],
     'name-then-wider': ['NOTE_NAME_THEN_WIDER', 'The plate\'s own book names this bird {name} and takes that name wider than this card\'s bird is taken today: Wikipedia, which volunteers write, says that {split} has since been separated from this card\'s species. Which of the two the painted bird is was read nowhere.'],
+    'colourists-not-named': ['NOTE_COLOURISTS_NOT_NAMED', 'The book says that its plates are coloured by hand and that their colouring was entrusted to {group}. It names none of them, does not say who of them coloured this plate, and none is lettered on it.'],
 }
 // The one kind whose sentence has a second wording: a name tied in two steps, where the note names another bird that
 // the older name was also used for. It has a second place, for that bird.
@@ -6354,7 +6355,7 @@ test('a note of a credit has one form for every kind: its kind and what the kind
         // Each kind in its form passes, and the credit has the note with the one thing its sentence gives.
         assert.deepEqual(NOTE_KINDS.filter(kind => !(kind in MADE_UP_NOTES)), ['name-tie-page', 'name-tie-category', 'name-tie-older', 'picture-of-a-painting', 'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-inferred',
             'name-tie-catalogue', 'maker-by-signature', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread', 'author-not-credited', 'which-figure',
-            'maker-or-direction', 'other-kind-left-out', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use', 'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone', 'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told', 'name-tie-account', 'source-scan-licence', 'second-line-not-read', 'second-figure-not-named', 'sex-sign-not-quoted', 'file-put-back', 'lettering-not-quoted', 'figure-by-page-note', 'sex-and-age-not-said', 'name-tie-species-file', 'english-name-lettered', 'year-by-library-record', 'name-then-wider'],
+            'maker-or-direction', 'other-kind-left-out', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use', 'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone', 'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told', 'name-tie-account', 'source-scan-licence', 'second-line-not-read', 'second-figure-not-named', 'sex-sign-not-quoted', 'file-put-back', 'lettering-not-quoted', 'figure-by-page-note', 'sex-and-age-not-said', 'name-tie-species-file', 'english-name-lettered', 'year-by-library-record', 'name-then-wider', 'colourists-not-named'],
             'the kinds that are for a file of Wikimedia Commons, the picture of a painting, which is for a record without a work, a maker whom the credit does not name, '
             + 'which is for a plate on another ground than this one\'s, and the card of a race, which this card is not: the last three of those have a test of their own, '
             + 'and so have the name that a printed catalogue\'s list ties and the maker whom a drawing\'s signature names, which are for a file of Wikimedia Commons too, '
@@ -6396,7 +6397,8 @@ test('a note of a credit has one form for every kind: its kind and what the kind
             + ', and a name tied by the page\'s one category of a bird and by the site\'s own species file, for a file of Wikimedia Commons whose card that file has a line for: it has a test of its own'
             + ', and a print that letters the card\'s own English name on a page that names no bird, for a file of Wikimedia Commons found by the bird\'s name: it has a test of its own'
             + ', and a year that the library\'s record of the volume gives, where the title page prints none and the plate\'s own page gives it in doubt, for a record whose ground rests on that year: it has a test of its own'
-            + ', and a name that the plate\'s own book takes wider than the card\'s bird is taken today, beside the tie through that book: it has a test of its own')
+            + ', and a name that the plate\'s own book takes wider than the card\'s bird is taken today, beside the tie through that book: it has a test of its own'
+            + ', and those to whom a book says the colouring of its plates was entrusted, whom it names only together: it has a test of its own')
         assert.deepEqual(Object.keys(MADE_UP_NOTE_RECORD), Object.keys(MADE_UP_NOTES))
         for (const kind of Object.keys(MADE_UP_NOTES)) {
             const run = await tried(withNote(kind))
@@ -13068,6 +13070,111 @@ test('a note says that the book names two who coloured its plates, and not which
     assert.match(sentence, /does not say which of the two coloured this plate\. Neither is lettered on it\.$/)
     assert.doesNotMatch(sentence, /was coloured by|\{name\}|\{colourist\}/)
 })
+// Those to whom a book says the colouring of its plates was entrusted, whom it names only together (answered on
+// 23 December 2026). The text of the plate's own book says that its plates are coloured by hand and says to whom their
+// colouring was entrusted: it names those people only together, gives none of them a name of their own and does not
+// say who of them coloured this plate, and none is lettered on it. The note has the form of the note on a colourist
+// who is not told, with one more key: the book's own words for those people. It gives the record no ground and takes
+// none away.
+const NOT_NAMED_TITLE = 'WITH HAND-COLOURED PLATES BY J. SAMPLE'
+const NOT_NAMED_ENTRUSTED = 'the colouring of the plates has been entrusted to Dr. Model’s talented daughters, whose work will speak for itself.'
+const NOT_NAMED_NOTE = { kind: 'colourists-not-named',
+    readings: ['Under the picture the bird\'s name, and under its left corner a line of who drew the plate; no line names who coloured it.',
+        'Under the picture the name of the bird and one small line at the left; nothing is lettered of who coloured the plate.'],
+    group: 'Dr. Model’s talented daughters',
+    quotes: [{ in: MADE_UP_BOOK_TEXT, words: NOT_NAMED_TITLE }, { in: MADE_UP_BOOK_TEXT, words: NOT_NAMED_ENTRUSTED }] }
+const colouristsNotNamed = (change = () => {}) => plate => {
+    plate.notes = [structuredClone(NOT_NAMED_NOTE)]
+    change(plate.notes[0], plate)
+}
+test('a note says to whom a book says the colouring of its plates was entrusted, where it names them only together, and not who of them coloured this plate', needsPython, async () => {
+    const KIND = 'colourists-not-named'
+    const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
+    const [title, entrusted] = [0, 1]
+    await onTheMadeUpPlate(async ({ tried, refused }) => {
+        // In its form it passes, and the credit has the kind and the book's own words for those people, as the record has them.
+        const taken = await tried(colouristsNotNamed())
+        assert.equal(taken.code, 0, taken.stderr)
+        assert.deepEqual(taken.written.credits[MADE_UP_ID].notes, [{ kind: KIND, group: 'Dr. Model’s talented daughters' }])
+        assert.deepEqual(noteCredit(NOT_NAMED_NOTE), taken.written.credits[MADE_UP_ID].notes[0])
+        // The note gives the record no ground and takes none away: the credit is otherwise the one the leaf has without it.
+        const without = await tried(plate => { delete plate.notes })
+        assert.equal(without.code, 0, without.stderr)
+        assert.deepEqual({ ...taken.written.credits[MADE_UP_ID], notes: undefined }, { ...without.written.credits[MADE_UP_ID], notes: undefined })
+        // A title page's line in capitals that says by whom the plates are names nobody who coloured: the "by" of a name
+        // is read as a sentence prints it. The book may say it in the other spelling and in the other order of the words,
+        // and in one sentence.
+        assert.equal((await tried(colouristsNotNamed(note => { note.quotes[title].words = 'with plates colored by hand' }))).code, 0)
+        assert.equal((await tried(colouristsNotNamed(note => { note.quotes = [{ in: MADE_UP_BOOK_TEXT, words: 'The plates are hand-coloured, and their colouring has been entrusted to Dr. Model’s talented daughters.' }] }))).code, 0)
+        // A name after "by" that stands before the word of colouring is the name of somebody who did something else.
+        assert.equal((await tried(colouristsNotNamed(note => { note.quotes[title].words = 'The plates, drawn by Mr. J. Sample, are coloured by hand.' }))).code, 0,
+            'a name after "by" that stands before the word of colouring')
+        // The same two readings in the same words: two readers who found the same write the same.
+        assert.equal((await tried(colouristsNotNamed(note => { note.readings[1] = note.readings[0] }))).code, 0)
+        await refused([
+            // The words quoted are of a text of the plate's own book, and of no other page.
+            ['a quote of another page', colouristsNotNamed(note => { note.quotes.push({ in: MADE_UP_PERSON, field: 'heading', words: 'Jane Model (1850–1930), who coloured plates' }) }),
+                say('the words quoted are of a text of the scan of the plate\'s own book \\("in": its address\\), and of no other page')],
+            ['a quote of the text of another item', colouristsNotNamed(note => { note.quotes[entrusted].in = 'https://archive.org/stream/anotherbook/anotherbook_djvu.txt' }),
+                say('the words quoted are of a text of the scan of the plate\'s own book')],
+            ['a field of the record of the book', colouristsNotNamed(note => { note.quotes.push({ field: 'description', words: 'Plates coloured by hand' }) }),
+                say('the words quoted are of a text of the scan of the plate\'s own book')],
+            ['a field of the record of the book beside the text\'s address', colouristsNotNamed(note => { note.quotes[entrusted].field = 'description' }),
+                say('the words quoted are of a text of the scan of the plate\'s own book')],
+            // One of them says that the plates are coloured by hand.
+            ['no quoted words that say that the plates are coloured by hand', colouristsNotNamed(note => { note.quotes.shift() }),
+                say('no words quoted from the text of the plate\'s own book say that the plates are coloured by hand \\("hand-coloured", "coloured by hand"\\): the sentence says so')],
+            ['quoted words that say that the plates are coloured, and not by hand', colouristsNotNamed(note => { note.quotes[title].words = 'WITH COLOURED PLATES BY J. SAMPLE' }),
+                say('no words quoted from the text of the plate\'s own book say that the plates are coloured by hand')],
+            // "group" stands letter for letter in quoted words that speak of colouring and say that it was entrusted.
+            ['a "group" changed by one letter', colouristsNotNamed(note => { note.group = 'Dr. Model’s talented daughter' + 'z' }),
+                say('"group", the book\'s own words for those to whom the colouring of its plates was entrusted, stands letter for letter in words quoted from the book that speak of colouring: \'Dr. Model’s talented daughterz\' does not')],
+            ['a "group" with the other apostrophe', colouristsNotNamed(note => { note.group = 'Dr. Model\'s talented daughters' }),
+                say('"group", the book\'s own words for those to whom the colouring of its plates was entrusted, stands letter for letter in words quoted from the book that speak of colouring')],
+            ['no "group"', colouristsNotNamed(note => { delete note.group }), say('"group", the book\'s own words for those to whom the colouring of its plates was entrusted, stands letter for letter in words quoted from the book that speak of colouring: \'\' does not')],
+            ['a "group" that stands only in quoted words that do not speak of colouring', colouristsNotNamed(note => { note.quotes[entrusted].words = 'the work has been entrusted to Dr. Model’s talented daughters.' }),
+                say('"group", the book\'s own words for those to whom the colouring of its plates was entrusted, stands letter for letter in words quoted from the book that speak of colouring')],
+            ['quoted words that hold "group" and do not say that the colouring was entrusted', colouristsNotNamed(note => { note.quotes[entrusted].words = 'the colouring of the plates is the work of Dr. Model’s talented daughters.' }),
+                say('the quoted words that hold "group" do not say that the colouring was entrusted to them \\("entrusted"\\): the sentence says so')],
+            // Where the book says who coloured this very plate, or names who coloured by a name of their own, the note is left out.
+            ['a quote on colouring that speaks of this plate', colouristsNotNamed(note => { note.quotes[entrusted].words = 'the colouring of this plate has been entrusted to Dr. Model’s talented daughters.' }),
+                say('the words quoted on the colouring speak of one plate or name the card\'s bird: where the book says who coloured this very plate, that is what is said, and this note is left out')],
+            ['a quote on colouring that speaks of a plate by its number', colouristsNotNamed(note => { note.quotes[entrusted].words = 'the colouring of plate 12 has been entrusted to Dr. Model’s talented daughters.' }),
+                say('the words quoted on the colouring speak of one plate or name the card\'s bird')],
+            ['a quote on colouring that names the card\'s bird', colouristsNotNamed(note => { note.quotes[entrusted].words = 'the colouring of the American Bittern has been entrusted to Dr. Model’s talented daughters.' }),
+                say('the words quoted on the colouring speak of one plate or name the card\'s bird')],
+            ['a quote with "coloured by" and a name', colouristsNotNamed(note => { note.quotes[entrusted].words += ' Some were coloured by Miss Jane Model.' }),
+                say('the words quoted on the colouring name who coloured \\("by" and a name of their own, after a word of colouring\\): a book that names its colourists has the note "colourist-not-told", or they are makers the record names, and this note is left out')],
+            ['a quote that names who coloured after its word of colouring, by a name without a title', colouristsNotNamed(note => { note.quotes[title].words = 'With plates hand-coloured by Jane Model' }),
+                say('the words quoted on the colouring name who coloured')],
+            // A reading names nobody, and there are two.
+            ['a reading with a name', colouristsNotNamed(note => { note.readings[0] = 'The print is lettered Miss Jane Model col.' }),
+                say('a reading names nobody: it says in plain words what was found lettered on the scan')],
+            ['one reading', colouristsNotNamed(note => { note.readings.pop() }), say('"readings", what each of two readers found lettered on the scan beside the picture, in plain words: two readings')],
+            // The note stands beside none of the kinds that say who coloured, or what the print letters of it.
+            ['the note beside "colourist-not-told"', colouristsNotNamed((note, plate) => { plate.notes.push(structuredClone(COLOURIST_NOTE)) }),
+                say('the record also has the note "colourist-not-told", which says that the book names two who coloured its plates: this note is for a book that names those who coloured its plates only together')],
+            ...['drawer-not-lettered', 'stone-by-a-firm', 'firm-lettered-alone'].map(other => [`the note beside "${other}"`,
+                colouristsNotNamed((note, plate) => { plate.notes.push({ kind: other }) }),
+                say(`the record also has the note "${other}", which says what the print letters of who put it on stone or coloured it`)]),
+            // Nothing else is typed into it, and the kind stands once.
+            ['a sentence that says who of them coloured this plate', colouristsNotNamed(note => { note.sentence = 'This plate was coloured by the eldest daughter.' }),
+                say('the kind, "readings", "quotes" and "group", and nothing else: the note gives none of those people a name of their own and does not say who of them coloured this plate')],
+            ['a name of one of them in a field of its own', colouristsNotNamed(note => { note.colourist = 'Jane Model' }), say('the kind, "readings", "quotes" and "group", and nothing else')],
+            ['nothing quoted', colouristsNotNamed(note => { delete note.quotes }), say('"quotes", the words of a fetched page the note rests on')],
+            ['the note twice', colouristsNotNamed((note, plate) => { plate.notes.push(structuredClone(NOT_NAMED_NOTE)) }), /"notes": one note of a kind/],
+            ['a file of Wikimedia Commons', plate => { colouristsNotNamed()(plate); plate.source = { name: 'Wikimedia Commons', page: 'https://commons.wikimedia.org/wiki/File:A_plate.jpg' } },
+                say('the note is for a leaf of a book at the Internet Archive: it says what the text of the plate\'s own book says of the colouring of its plates')],
+        ])
+    })
+    // The site says the kind in one sentence, with the book's own words for those people in their place: it gives none of
+    // them a name and never says who of them coloured the plate.
+    const [, sentence] = NOTE_SENTENCES[KIND]
+    assert.deepEqual(sentence.match(/\{\w+\}/g), ['{group}'])
+    assert.equal(sentence, 'The book says that its plates are coloured by hand and that their colouring was entrusted to {group}. '
+        + 'It names none of them, does not say who of them coloured this plate, and none is lettered on it.')
+    assert.doesNotMatch(sentence, /was coloured by|\{name\}|\{colourist\}/)
+})
 // A name that the plate's own book takes wider than the card's bird is taken today (decided on 23 December 2026), for a
 // leaf of a book. The print letters a name that its own book also ties to the card's scientific name: the record's
 // note "name-tie-book" says that, and stays as it is. The book uses that name for more birds than the card's species
@@ -17975,7 +18082,7 @@ test('a translation keeps the places for the numbers and the names', () => {
     assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{artist}', '{died}', '{year}'], ['{year}'],
         ['{artist}', '{year}'], ['{name}'], ['{name}'], ['{bird}'], ['{part}'], ['{role}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'],
         ['{role}'], ['{craft}'], ['{older}'], ['{another}', '{older}'], ['{role}'], ['{of}'], ['{of}'], ['{of}'], ['{other}'], ['{name}'], ['{name}'], ['{names}', '{name}'], ['{did}', '{line}'], ['{name}'],
-        ['{name}', '{older}'], ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{pieces}', '{source}'], ['{source}'], ['{earlier}', '{name}'], ['{did}', '{name}'], ['{did}'], ['{did}'], ['{name}'], ['{another}', '{name}'], ['{where}'], ['{name}'], ['{rows}'], ['{file}'], ['{first}', '{name}', '{other}'], ['{from}', '{to}', '{who}'], ['{name}'], ['{holder}'], ['{described}', '{stated}'], ['{did}'], ['{did}'], ['{figures}', '{figure}'], ['{role}'], ['{author}', '{called}'], ['{figure}'], ['{figure}'], ['{birds}', '{figure}', '{kinds}'], ['{maker}'], ['{maker}'], ['{name}', '{under}'], ['{other}', '{title}'], ['{name}', '{title}'], ['{says}'], ['{first}', '{name}'], ['{heading}', '{plate}', '{says}'], ['{card}', '{name}'], ['{card}', '{name}', '{volume}'], ['{firm}'], ['{number}', '{page}', '{race}'], ['{library}', '{under}'], ['{figures}', '{figure}', '{legend}'], ['{where}'], ['{english}', '{name}'], ['{firm}'], ['{name}'], ['{name}'], ['{where}'], ['{date}', '{region}'], ['{after}', '{years}'], ['{latin}', '{name}'], ['{where}'], ['{name}', '{under}'], ['{where}'], ['{word}'], ['{called}', '{name}'], ['{name}'], ['{name}'], ['{library}', '{licence}'], ['{line}', '{where}'], ['{where}'], ['{where}'], ['{versions}'], ['{author}', '{called}'], ['{figure}'], ['{filed}', '{lettered}', '{says}'], ['{latin}', '{name}'], ['{doubted}'], ['{name}', '{split}'], ['{drawn}', '{name}', '{split}'], ['{earlier}', '{listed}', '{name}'],
+        ['{name}', '{older}'], ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{pieces}', '{source}'], ['{source}'], ['{earlier}', '{name}'], ['{did}', '{name}'], ['{did}'], ['{did}'], ['{name}'], ['{another}', '{name}'], ['{where}'], ['{name}'], ['{rows}'], ['{file}'], ['{first}', '{name}', '{other}'], ['{from}', '{to}', '{who}'], ['{name}'], ['{holder}'], ['{described}', '{stated}'], ['{did}'], ['{did}'], ['{figures}', '{figure}'], ['{role}'], ['{author}', '{called}'], ['{figure}'], ['{figure}'], ['{birds}', '{figure}', '{kinds}'], ['{maker}'], ['{maker}'], ['{name}', '{under}'], ['{other}', '{title}'], ['{name}', '{title}'], ['{says}'], ['{first}', '{name}'], ['{heading}', '{plate}', '{says}'], ['{card}', '{name}'], ['{card}', '{name}', '{volume}'], ['{firm}'], ['{number}', '{page}', '{race}'], ['{library}', '{under}'], ['{figures}', '{figure}', '{legend}'], ['{where}'], ['{english}', '{name}'], ['{firm}'], ['{name}'], ['{name}'], ['{where}'], ['{date}', '{region}'], ['{after}', '{years}'], ['{latin}', '{name}'], ['{where}'], ['{name}', '{under}'], ['{where}'], ['{word}'], ['{called}', '{name}'], ['{name}'], ['{name}'], ['{library}', '{licence}'], ['{line}', '{where}'], ['{where}'], ['{where}'], ['{versions}'], ['{author}', '{called}'], ['{figure}'], ['{filed}', '{lettered}', '{says}'], ['{latin}', '{name}'], ['{doubted}'], ['{name}', '{split}'], ['{drawn}', '{name}', '{split}'], ['{group}'], ['{earlier}', '{listed}', '{name}'],
         ['{author}', '{licence}', '{what}'], ['{author}', '{licence}', '{title}', '{what}'], ['{author}', '{licence}', '{what}'],
         ['{author}', '{licence}', '{title}', '{what}'], ['{licence}'], ['{what}']], 'the strings with places')
     for (const string of withPlaces) {

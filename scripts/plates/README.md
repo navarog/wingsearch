@@ -3483,6 +3483,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `english-name-lettered` | a file of Wikimedia Commons whose plate letters the card's own English name, alike and for certain in two readings, and beside it another Latin name of which one word was read with a doubt, on a page that names no bird, in no field and in no category; no page that was read gives the card's scientific name for the plate | the English name as the plate letters it (`name`), which is the card's English name letter for letter, the case of its letters aside, and the whole of one line that the record quotes as read on the plate, with two readings of it (`readings`), each the name itself and without a mark of a doubt; the other Latin name (`latin`), the whole of one line that the record quotes as read on the plate and no name of the card, with two readings of it (`latinReadings`), alike, and the one word of it that was read with a doubt (`doubted`). The note quotes no page. The record's `read.name` has no entry of the file's own page, and no entry of a fetched page that gives the card's scientific name but for the page Wikispecies has for that name. `printedName`, where the record has it, is the other Latin name, and the credit leaves it out | the English name and the other Latin name (`name`, `latin`): "The plate letters this card's English name, {name}, and that name is what ties the plate to this card. Beside it the plate letters another Latin name, {latin}, of which one word was read with a doubt. The page of this plate gives it no name of a bird: its fields, its tags and its categories hold neither this card's English name nor its scientific name, and a tag that is a word for birds or one word of this card's English name names no one bird by itself. No page that was read gives this card's scientific name for the plate." |
 | `year-by-library-record` | a record whose ground rests on its year, where the library's record of the volume that the plate's page names gives that year plain, the title page of that volume prints no year and the plate's own page gives the year with a mark of doubt (a question mark after the year, square brackets round it, or both): the ground of such a record rests on a year which the library's record gives and the plate's own page gives in doubt, and the credit says so. The import asks for the note: such a record is refused without it, but where its plate is held back | the record's own two entries under `read.date`, each letter for letter (`quotes`): the words of the date field of the plate's own page, which hold the record's year with a mark of doubt, and the words of the library's record, by its address, which hold the year and no mark of doubt; and what each of two readers made of the title page of the volume (`readings`), each of which says that no year, or no figure, stands in the print and neither of which holds a year: four figures that begin 15 to 20, also with one space between the second and the third, or a Roman number, in capitals or in small letters, that begins as such a year begins (MD or MM and one or more of C, L, X, V and I, or MCM and none or more of them), with or without a point or white space between two of its letters. Not seen: A year in words is not read: a title page can print one in any language. A reading that says in its own words that a year stands in the print, without spelling it, is not refused for that: the refusal reads a year, and not what a reading says of one, and the words in which a reading says that no year is printed are held as before (`NO_YEAR_IN_PRINT`). Two readings in the same words are taken: two readers who copy the same lines of a title page write the same words, so the import cannot tell two readings from one that was written twice, and that each was made apart rests on the papers of the change that made them. No code ties the item whose record the note quotes to the volume which the plate's page names: the note's sentence says "the volume that this plate's page names", and what ties the two is told in the papers of the change that brought the card. | the page's words for the year, read from the quote of its date field (`doubted`): "The year in the credit is from the library's record of the volume that this plate's page names, and the plate's public-domain ground rests on it. The title page of that volume prints no year, and this plate's page gives the year with a mark of doubt, as {doubted}. The library's record does not say whether its year is that of this volume or of the whole work." |
 | `name-then-wider` | a leaf of a book: it letters a name that its own book also ties to the card's scientific name, the book uses that name for more birds than the card's species holds today, and nothing that was read says which of today's species the painted bird is. The note stands beside the record's `name-tie-book`, which ties the name; it ties no name itself, and the import asks for it of no record | the lettered name (`name`) and the plate's lettering of it as each of two readers read it (`readings`), both as the record's note `name-tie-book` has them; `quotes`, each with what it gives (`gives`): one or more of a text of the scan of the plate's own book whose words say where the book has the bird (`range`); ONE of an article of the English Wikipedia, the article of the card's scientific name or of its English name, whose words say that a form has been separated from the card's species (`split`); and, where the book says it, the book's words on what its figure is drawn from, with the book's own correction of them where it prints one (`figure`); the separated species in the article's words (`split`: letter for letter a piece of that one quote, and never a name of the card); what the book says of its figure, in plain words (`drawn`: it names no person and no bird, and every word of it that begins with a capital and every figure in it stands in the quotes on the figure), which stands exactly where the words on the figure are quoted; and `form`: `short` where the credit leaves the sentence on the figure out. The article is a row of an article in the fetch table, and the book's text a row of a book | "The plate's own book names this bird … and takes that name wider than this card's bird is taken today: Wikipedia, which volunteers write, says that … has since been separated from this card's species. Which of the two the painted bird is was read nowhere." Where the record gives what the book says of its figure, and is not in its short form, one sentence more: "The book says that …." |
+| `colourists-not-named` | a leaf of a book whose own text says that its plates are coloured by hand and says to whom their colouring was entrusted, naming those people only together and none of them by a name of their own, without saying who of them coloured this plate, where none is lettered on it | `readings`, what each of two readers found lettered on the scan beside the picture, in plain words, with no name; `quotes`: words of a text of the scan of the plate's own book that say that the plates are coloured by hand, and words of it that say to whom the colouring was entrusted, which speak of no one plate and name nobody who coloured by a name of their own; `group`: the book's own words for those people, letter for letter a piece of the quoted words that say to whom the colouring was entrusted | "The book says that its plates are coloured by hand and that their colouring was entrusted to …. It names none of them, does not say who of them coloured this plate, and none is lettered on it." |
 | `poster-not-named` | **of the record alone**: its own page names, beside the artist, an account or a collection through which this version of the picture came, and the page does not say that the account is an institution's, so the credit does not name it | the words under which the page names it, each with its field (`quotes`), as the page prints them up to the name: one of the phrases that `check-fetched.py` types (`POSTER_WORDS`), with at most a colon after it; and why the credit does not name it (`why`: `not-said`, or `a-person` where the page gives the account as a person's); never the name; never beside `scan.by` | nothing: the note is in the record and in no credit, and the credit is to the letter what it is without the note |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
@@ -5989,6 +5990,54 @@ ground and takes none away**: a colourist of whom nothing says that they coloure
 no maker the record counts, no year of anybody's death is asked for it, and the record's ground
 is held by its own rules, as without the note. No plate came in with the kind itself.
 The Thekla's Lark's plate (card 233) carries the note since 18 December 2026, which came into the pack with it.
+### Those who coloured the plates, where the book names them only together
+
+**`colourists-not-named`** (answered on 23 December 2026) is for a leaf of a book whose own text
+says that its plates are coloured by hand and says to whom their colouring was entrusted: it
+names those people only together, gives none of them a name of their own, and does not say who
+of them coloured this plate. Nobody who coloured is lettered on the plate. The kind for a
+colourist who is not told (`colourist-not-told`) is for a book that names two who coloured its
+plates, each by a name of their own, and takes no such words; the kinds for a print that letters
+who put it on stone or coloured it (`drawer-not-lettered`, `stone-by-a-firm`,
+`firm-lettered-alone`) are for lettering of the print. The note has the form of
+`colourist-not-told` with one more key.
+
+```json
+"notes": [{ "kind": "colourists-not-named",
+            "readings": ["<what the first reader found lettered on the scan beside the picture, in plain words>",
+                         "<what the second reader found>"],
+            "group": "<the book's own words for those people, as the text of its scan has them>",
+            "quotes": [{ "in": "<the address of a text of the scan of the plate's own book>", "words": "<its words that the plates are coloured by hand>" },
+                       { "in": "<the same text>", "words": "<its words on to whom the colouring of the plates was entrusted>" }] }]
+```
+
+A reading names nobody: after its first word it has no word that begins with a capital. The
+quoted words are of a text of the plate's own book and of no other page. One of them says that
+the plates are coloured by hand ("hand-coloured" or "coloured by hand", in either spelling and
+in any case). `group` is the book's own words for those to whom the colouring was entrusted,
+letter for letter a piece of quoted words that speak of colouring and say that it was entrusted,
+with the text's own marks kept. The quoted words that speak of colouring speak of no one plate
+(this plate, a plate by its number or its place, the frontispiece), hold no name of the card,
+and name nobody who coloured by "by" and a name of their own after their word of colouring:
+where the book says who coloured this very plate, or names its colourists, that is what is
+said, and the import refuses this note. **The "by" is read as a sentence prints it, in small
+letters**: a title page's line in capitals that says by whom the plates are, which is the one
+who drew them, names nobody who coloured. The import refuses the note beside
+`colourist-not-told`, beside the three kinds for lettering of the print, and with anything else
+typed into it: the note gives none of those people a name of their own.
+
+The credit is given the book's own words for those people, as the record has them, and its
+sentence says: "The book says that its plates are coloured by hand and that their colouring was
+entrusted to …. It names none of them, does not say who of them coloured this plate, and none is
+lettered on it." **The note gives the record no ground and takes none away**: people of whom
+the book says together that they coloured its plates, without a name of their own and without a
+word on this plate, are no makers the record counts, no year of anybody's death is asked for
+them, and the record's ground is held by its own rules, as without the note. **Whether the
+book's words give one of those people a name of her own is for whoever writes the record**: the
+import holds `group` to the quoted words and cannot tell a name in them from the name of
+somebody else. The sentence is a row of the translators' sheets; `strings.json` brings a
+translation of it for eight languages, which no speaker has read. No plate came in with the kind
+itself, and the rule is shown on the made-up leaf.
 ### What the plate's own account says of the name, beside the tie by a list
 
 **`name-tie-account`** (answered on 17 December 2026) is for a file of Wikimedia Commons whose
@@ -11721,7 +11770,9 @@ credits, and the list's last paragraph, which was reworded.
 "Upscaled for Wingsearch", the line an enlarged picture's credit gains, has no translation in any
 language either: it is a row of every workbook, for a translator to fill.
 The two sentences of the note on a name that the plate's own book takes wider than the card's
-bird is taken today (`name-then-wider`) came with a translation for eight of the nine languages:
+bird is taken today (`name-then-wider`), and the sentence of the note on those who coloured a
+book's plates where the book names them only together (`colourists-not-named`), came with a
+translation for eight of the nine languages:
 German, Danish, Spanish, French, Dutch, Polish, Portuguese and Ukrainian. A language model wrote
 them and no speaker has read them. Japanese has none: the font of the Japanese texts holds the
 characters of those texts and no others, and a translation with a character more needs the font

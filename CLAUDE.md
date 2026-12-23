@@ -4509,6 +4509,34 @@ with one reading,
 with words of another page or a field of the record of the book,
 with nothing quoted,
 and twice in a record.
+It runs the import on the kind for those who coloured a book's plates where the book names them only together,
+on the made-up leaf of a book:
+which passes with the book's own words for those people in its credit and with the credit the leaf has without the note otherwise,
+also where the book says that its plates are coloured by hand in the other spelling and the other order of the words,
+where it says both in one sentence,
+where a title page's line in capitals says by whom the plates are,
+and with two readings in the same words,
+and is refused with a quote of another page,
+with a quote of the text of another item or of a field of the record of the book,
+without quoted words that say that the plates are coloured by hand,
+with a `group` changed by one letter,
+with the other apostrophe,
+with no `group`,
+with a `group` that stands only in quoted words that do not speak of colouring,
+with quoted words that hold `group` and do not say that the colouring was entrusted,
+with a quote on colouring that speaks of this plate,
+of a plate by its number or of the card's bird,
+with a quote with "coloured by" and a name,
+with a title or without,
+with a reading with a name,
+with one reading,
+beside the note for a colourist who is not told,
+beside each of the three kinds for lettering of the print,
+with a sentence that says who of them coloured this plate,
+with a name of one of them in a field of its own,
+with nothing quoted,
+twice in a record,
+and on a file of Wikimedia Commons.
 It runs the import on the kind for what the plate's own account says of a name that a list ties,
 on a file of the pack whose record has a note for the tie by the list of Wikispecies,
 with a made-up account:
@@ -25014,6 +25042,65 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_COLOURIST_NOT_TOLD` in `plates.service.ts`).
   No plate came in with the kind itself.
   The Thekla's Lark's plate (card 233) carries the note since 18 December 2026, which came into the pack with it.
+  **One kind that was answered on 23 December 2026 is for those who coloured a book's plates, where the book names them only together.**
+  `colourists-not-named`:
+  the text of the plate's own book says that its plates are coloured by hand and says to whom their colouring was entrusted;
+  it names those people only together,
+  gives none of them a name of their own,
+  and does not say who of them coloured this plate;
+  nobody who coloured is lettered on the plate;
+  the kind for a colourist who is not told (`colourist-not-told`) is for a book that names two who coloured its plates,
+  each by a name of their own,
+  and takes no such words;
+  the note has that kind's form with one more key:
+  what each of two readers found lettered on the scan beside the picture,
+  in plain words and with no name (`readings`),
+  words of one kind of place,
+  a text of the scan of the plate's own book (`quotes`):
+  words that say that the plates are coloured by hand,
+  and words that say to whom the colouring was entrusted;
+  and the book's own words for those people (`group`),
+  letter for letter a piece of quoted words that speak of colouring and say that it was entrusted,
+  with the text's own marks kept;
+  the credit is given the book's words for those people,
+  as the record has them,
+  and its sentence says that the book says that its plates are coloured by hand and that their colouring was entrusted to those people,
+  that it names none of them,
+  does not say who of them coloured this plate,
+  and that none is lettered on it.
+  It gives none of them a name, and never says who of them coloured this plate.
+  **The note gives the record no ground and takes none away**:
+  people of whom the book says together that they coloured its plates,
+  without a name of their own and without a word on this plate,
+  are no makers the record counts,
+  no year of anybody's death is asked for them,
+  and the record's ground is held by its own rules,
+  as without the note.
+  The import refuses the note on a file of Wikimedia Commons,
+  with a quote of another page than a text of the plate's own book,
+  without quoted words that say that the plates are coloured by hand ("hand-coloured" or "coloured by hand", in either spelling and in any case),
+  with a `group` that does not stand letter for letter in quoted words that speak of colouring,
+  where those words do not say that the colouring was entrusted,
+  where quoted words on the colouring speak of one plate or name the card's bird,
+  which is the book saying who coloured this very plate,
+  where quoted words on the colouring name who coloured by "by" and a name of their own after their word of colouring,
+  with a reading that names somebody,
+  with one reading,
+  beside the note for a colourist who is not told,
+  beside a note on what the print letters of who put it on stone or coloured it,
+  and with a name or a sentence typed into it.
+  **The "by" of such a name is read as a sentence prints it,
+  in small letters**:
+  a title page's line in capitals that says by whom the plates are,
+  which is the one who drew them,
+  names nobody who coloured.
+  **Whether the book's words give one of those people a name of her own is for whoever writes the record**:
+  the import holds `group` to the quoted words and cannot tell a name in them from the name of somebody else.
+  Its sentence is a row of the translators' sheets (`NOTE_COLOURISTS_NOT_NAMED` in `plates.service.ts`);
+  `strings.json` brings a translation of it for eight languages (German, Danish, Spanish, French, Dutch, Polish, Brazilian Portuguese and Ukrainian),
+  which no speaker has read,
+  and every other language shows it in English.
+  No plate came in with the kind itself.
   **Kinds of note that were answered on 17 December 2026 for a file of Wikimedia Commons whose own account in its volume was read** say what a visitor has to be told of such a plate beside what its page gives.
   `name-tie-account`:
   what the plate's own account says of the lettered name,
@@ -26485,6 +26572,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   "Upscaled for Wingsearch" is a row of the sheets like the others and is translated in no workbook yet.
   So is "The plate shows the female.", the sentence of a plate that shows the female alone on a sheet that letters no word for her.
   The two sentences of the note on a name that the plate's own book takes wider than the card's bird is taken today came with a translation for eight of those nine languages, all but Japanese.
+  So did the sentence of the note on those who coloured a book's plates where the book names them only together.
   A language model wrote them, and no speaker has read them.
   Japanese has none, because the font of the Japanese texts is cut to the characters of those texts, and a translation with a character more needs the font made again from its package.
   Names of artists, works, libraries, sources and licences are not translated.

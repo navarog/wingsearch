@@ -98,6 +98,7 @@ import {
   NOTE_ENGLISH_NAME_LETTERED,
   NOTE_YEAR_BY_LIBRARY_RECORD,
   NOTE_NAME_THEN_WIDER, NOTE_NAME_THEN_WIDER_DRAWN,
+  NOTE_COLOURISTS_NOT_NAMED,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -3083,6 +3084,35 @@ describe('historical plates', () => {
           expect(groundFacts(noted(figure), said)).toEqual([told + more])
         })
       })
+      // The kind for those who coloured a book's plates, where the book names them only together
+      // (answered on 23 December 2026).
+      describe('those who coloured the plates, where the book names them only together', () => {
+        const together: PlateNote = { kind: 'colourists-not-named', group: 'Dr. Sharpe’s talented daughters' }
+        const told = 'The book says that its plates are coloured by hand and that their colouring was entrusted to Dr. Sharpe’s '
+          + 'talented daughters. It names none of them, does not say who of them coloured this plate, and none is lettered on it.'
+
+        it('says what the book says of the colouring, in the book\'s own words for those people, and names none of them', () => {
+          expect(groundFacts(noted(together), english)).toEqual([told])
+          expect(NOTE_COLOURISTS_NOT_NAMED.match(/\{\w+\}/g)).toEqual(['{group}'])
+          // It never says who of them coloured this plate, and has no place for a name of one of them.
+          expect(NOTE_COLOURISTS_NOT_NAMED).not.toMatch(/was coloured by|\{name\}|\{colourist\}/i)
+          expect(NOTE_COLOURISTS_NOT_NAMED).toMatch(/does not say who of them coloured this plate, and none is lettered on it\.$/)
+        })
+
+        it('is said in a language\'s own words where the language has them, with the book\'s words in their place', () => {
+          const german = 'Das Buch sagt, dass seine Tafeln von Hand koloriert sind; die Kolorierung wurde {group} anvertraut.'
+          const said = (words: string) => words === NOTE_COLOURISTS_NOT_NAMED ? german : words
+          expect(groundFacts(noted(together), said))
+            .toEqual(['Das Buch sagt, dass seine Tafeln von Hand koloriert sind; die Kolorierung wurde Dr. Sharpe’s talented daughters '
+              + 'anvertraut.'])
+        })
+
+        it('is the English sentence where a translation has lost the place of the book\'s words', () => {
+          const german = 'Das Buch sagt, dass seine Tafeln von Hand koloriert sind.'
+          const said = (words: string) => words === NOTE_COLOURISTS_NOT_NAMED ? german : words
+          expect(groundFacts(noted(together), said)).toEqual([told])
+        })
+      })
       // The kind for a year that the page of the scan does not give (answered on 17 December 2026).
       describe('a year that the page of the scan does not give', () => {
         const byCategory: PlateNote = { kind: 'year-by-the-works-category' }
@@ -3711,7 +3741,7 @@ describe('historical plates', () => {
           'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told', 'name-tie-account',
           'source-scan-licence', 'second-line-not-read', 'second-figure-not-named', 'sex-sign-not-quoted', 'file-put-back',
           'lettering-not-quoted', 'figure-by-page-note', 'sex-and-age-not-said', 'name-tie-species-file', 'english-name-lettered',
-          'year-by-library-record', 'name-then-wider']
+          'year-by-library-record', 'name-then-wider', 'colourists-not-named']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

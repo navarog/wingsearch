@@ -264,6 +264,7 @@ export type PlateNote =
   | { kind: 'english-name-lettered', name: string, latin: string }
   | { kind: 'year-by-library-record', doubted: string }
   | { kind: 'name-then-wider', name: string, split: string, drawn?: string }
+  | { kind: 'colourists-not-named', group: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -1500,6 +1501,14 @@ export const NOTE_NAME_THEN_WIDER = phrase('The plate\'s own book names this bir
 export const NOTE_NAME_THEN_WIDER_DRAWN = phrase('The plate\'s own book names this bird {name} and takes that name wider than this card\'s bird is taken today: Wikipedia, which volunteers write, says that {split} has since been separated from this card\'s species. Which of the two the painted bird is was read nowhere. The book says that {drawn}.')
 
 /**
+ * Those to whom a book says the colouring of its plates was entrusted, whom it names only together
+ * (answered on 23 December 2026). `{group}` is the book's own words for those people, as the
+ * record has them. It gives none of them a name, and never says who of them coloured this plate.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_COLOURISTS_NOT_NAMED = phrase('The book says that its plates are coloured by hand and that their colouring was entrusted to {group}. It names none of them, does not say who of them coloured this plate, and none is lettered on it.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1738,6 +1747,7 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     case 'year-by-library-record': return { text: NOTE_YEAR_BY_LIBRARY_RECORD, place: '{doubted}', fill: note.doubted }
     // eslint-disable-next-line max-len
     case 'name-then-wider': return { text: NOTE_NAME_THEN_WIDER, place: '{name}', fill: note.name, second: { place: '{split}', fill: note.split } }
+    case 'colourists-not-named': return { text: NOTE_COLOURISTS_NOT_NAMED, place: '{group}', fill: note.group }
     default: return null
   }
 }

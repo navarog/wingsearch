@@ -2742,7 +2742,16 @@ YEAR_BY_LIBRARY_RECORD = 'year-by-library-record'
 # stands in no list of the kinds that tie a name to the card's bird, and the tie of the record is its "name-tie-book".
 # The import asks for the note of no record: nothing in a record tells that a book takes a name wider.
 NAME_THEN_WIDER = 'name-then-wider'
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE, SEX_BY_BOOK_ENTRY, RECORD_RIGHTS_FIELDS, AUTHOR_NO_MAKER, ENGLISH_NAME_TIES, COLOURIST_NOT_TOLD, NAME_TIE_ACCOUNT, SOURCE_SCAN_LICENCE, SECOND_LINE_NOT_READ, SECOND_FIGURE_NOT_NAMED, SEX_SIGN_NOT_QUOTED, FILE_PUT_BACK, LETTERING_NOT_QUOTED, FIGURE_BY_PAGE_NOTE, SEX_AND_AGE_NOT_SAID, NAME_TIE_SPECIES_FILE, ENGLISH_NAME_LETTERED, YEAR_BY_LIBRARY_RECORD, NAME_THEN_WIDER)
+# Those to whom a book says the colouring of its plates was entrusted, whom it names only together (answered on
+# 23 December 2026). The text of the plate's own book says that its plates are coloured by hand and says to whom their
+# colouring was entrusted: it names those people only together, gives none of them a name of their own, and does not
+# say who of them coloured this plate; none is lettered on it. The kind for a colourist who is not told is for a book
+# that names two who coloured its plates, each by a name of their own, and takes no such words. The note has that
+# kind's form with one more key, the book's own words for those people. It gives the record no ground and takes none
+# away: people of whom the book says together that they coloured its plates, without a name of their own and without
+# a word on this plate, are no makers the record counts, and no year of anybody's death is asked for them.
+COLOURISTS_NOT_NAMED = 'colourists-not-named'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE, SEX_BY_BOOK_ENTRY, RECORD_RIGHTS_FIELDS, AUTHOR_NO_MAKER, ENGLISH_NAME_TIES, COLOURIST_NOT_TOLD, NAME_TIE_ACCOUNT, SOURCE_SCAN_LICENCE, SECOND_LINE_NOT_READ, SECOND_FIGURE_NOT_NAMED, SEX_SIGN_NOT_QUOTED, FILE_PUT_BACK, LETTERING_NOT_QUOTED, FIGURE_BY_PAGE_NOTE, SEX_AND_AGE_NOT_SAID, NAME_TIE_SPECIES_FILE, ENGLISH_NAME_LETTERED, YEAR_BY_LIBRARY_RECORD, NAME_THEN_WIDER, COLOURISTS_NOT_NAMED)
 # A poster whom a page names and the credit does not (decided on 20 December 2026). The page of a file can name,
 # beside the artist, an account or a collection through which this version of the picture came (the upload log of
 # another wiki names who put a version there, which is an earlier one where the file was uploaded again since).
@@ -12007,6 +12016,91 @@ def name_then_wider_problems(record, note, kinds):
                      f'from, "drawn" (with "form": "short" where the credit leaves that sentence out), and nothing else: no sentence '
                      f'that says which of today\'s species the painted bird is is typed into a note')
     return found
+# What a book's words say where they say that its plates are coloured by hand (COLOURISTS_NOT_NAMED): "hand-coloured"
+# or "coloured by hand", in either spelling and in any case; and its word for those to whom a work was given.
+COLOURED_BY_HAND = re.compile(r'\bhand[-\s]?colou?red\b|\bcolou?red\s+by\s+hand\b', re.I)
+ENTRUSTED = re.compile(r'\bentrusted\b', re.I)
+
+
+def colourists_not_named_problems(record, note, kinds):
+    """A note on those to whom a book says the colouring of its plates was entrusted, whom it names only together
+    (COLOURISTS_NOT_NAMED, answered on 23 December 2026), for a leaf of a book.
+
+    The note has the form of the note on a colourist who is not told (COLOURIST_NOT_TOLD), with one more key.
+    "readings" is what each of two readers found lettered on the scan beside the picture, in plain words; a reading
+    names nobody: after its first word it has no word that begins with a capital. The words quoted ("quotes") are of
+    a text of the scan of the plate's own book ("in": its address), and of no other page: words that say that the
+    plates are coloured by hand, and words that say to whom the colouring was entrusted. "group" is the book's own
+    words for those people, letter for letter a piece of quoted words that speak of colouring and say that it was
+    entrusted. No quoted words that speak of colouring speak of one plate (this plate, a plate by its number or its
+    place) or hold a name of the card, and none names who coloured by "by" and a name of their own after its word
+    of colouring: a book that names its colourists has the note COLOURIST_NOT_TOLD, or they are makers the record
+    names, and this note is left out. The "by" is read as the book prints it in a sentence, in small letters: a
+    title page's line in capitals that says by whom the plates are (the one who drew them) names nobody who
+    coloured.
+
+    The credit's sentence says that the book says that its plates are coloured by hand and that their colouring was
+    entrusted to those people, in the book's words, that it names none of them, does not say who of them coloured
+    this plate, and that none is lettered on it. The note gives the record no ground and takes none away: people of
+    whom the book says together that they coloured its plates, without a name of their own and without a word on
+    this plate, are no makers the record counts, no year of anybody's death is asked for them, and the record's
+    ground is held by its own rules, as without the note."""
+    kind, found = note['kind'], []
+    readings, group = note.get('readings'), text(note.get('group'))
+    if not from_a_book(record):
+        found.append(f'"notes" ({kind}): the note is for a leaf of a book at the {ARCHIVE}: it says what the text of the plate\'s own '
+                     f'book says of the colouring of its plates')
+    if not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
+        found.append(f'"notes" ({kind}): "readings", what each of two readers found lettered on the scan beside the picture, in plain '
+                     f'words: two readings')
+    elif any(re.search(r'\s\W*[A-Z]', text(reading)) for reading in readings):
+        found.append(f'"notes" ({kind}): a reading names nobody: it says in plain words what was found lettered on the scan, and after '
+                     f'its first word it has no word that begins with a capital. A print that letters who coloured it has that line '
+                     f'quoted as read on the plate, and this note is left out')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    quotes = [] if unquoted else note_quotes(note)
+    item = ARCHIVE_ITEM.fullmatch(text((record.get('source') or {}).get('page')))
+    of_the_book = lambda quote: bool(item) and 'field' not in quote and (f'/items/{item.group(1)}/' in text(quote.get('in'))
+                                                                      or text(quote.get('in')).startswith(f'https://archive.org/stream/{item.group(1)}'))
+    coloured = [text(quote.get('words')) for quote in quotes if COLOURED.search(text(quote.get('words')))]
+    names = [name for name in (text(record.get('bird')), text(record.get('scientific'))) if name]
+    if unquoted:
+        pass
+    elif not all(of_the_book(quote) for quote in quotes):
+        found.append(f'"notes" ({kind}): the words quoted are of a text of the scan of the plate\'s own book ("in": its address), and of '
+                     f'no other page: the sentence says what the book says')
+    else:
+        holding = [words for words in coloured if group and group in words]
+        if not any(COLOURED_BY_HAND.search(words) for words in coloured):
+            found.append(f'"notes" ({kind}): no words quoted from the text of the plate\'s own book say that the plates are coloured by '
+                         f'hand ("hand-coloured", "coloured by hand"): the sentence says so')
+        if not holding:
+            found.append(f'"notes" ({kind}): "group", the book\'s own words for those to whom the colouring of its plates was entrusted, '
+                         f'stands letter for letter in words quoted from the book that speak of colouring: {group!r} does not')
+        elif not any(ENTRUSTED.search(words) for words in holding):
+            found.append(f'"notes" ({kind}): the quoted words that hold "group" do not say that the colouring was entrusted to them '
+                         f'("entrusted"): the sentence says so')
+        if any(COLOURING_OF_ONE_PLATE.search(words) or any(lettered(name) in lettered(words) for name in names) for words in coloured):
+            found.append(f'"notes" ({kind}): the words quoted on the colouring speak of one plate or name the card\'s bird: where the '
+                         f'book says who coloured this very plate, that is what is said, and this note is left out')
+        if any(COLOURED_BY_A_NAME.search(words, COLOURED.search(words).end()) for words in coloured):
+            found.append(f'"notes" ({kind}): the words quoted on the colouring name who coloured ("by" and a name of their own, after '
+                         f'a word of colouring): a book that names its colourists has the note "{COLOURIST_NOT_TOLD}", or they are '
+                         f'makers the record names, and this note is left out')
+    beside = [other for other in (COLOURIST_NOT_TOLD, DRAWER_NOT_LETTERED, STONE_BY_A_FIRM, FIRM_LETTERED_ALONE) if other in kinds]
+    if beside:
+        found.append(f'"notes" ({kind}): the record also has the note "{beside[0]}", which says '
+                     + ('that the book names two who coloured its plates' if beside[0] == COLOURIST_NOT_TOLD
+                        else 'what the print letters of who put it on stone or coloured it')
+                     + ': this note is for a book that names those who coloured its plates only together, and for a plate on which '
+                       'none of them is lettered, and the two do not stand together')
+    if set(note) - {'kind', 'readings', 'quotes', 'group'}:
+        found.append(f'"notes" ({kind}): the kind, "readings", "quotes" and "group", and nothing else: the note gives none of those '
+                     f'people a name of their own and does not say who of them coloured this plate')
+    return found
+
+
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -12461,6 +12555,9 @@ def notes_problems(record):
         elif kind == NAME_THEN_WIDER:
             # The lettered name as the record's note "name-tie-book" has it, the book's words on where it has the bird, ONE article of the English Wikipedia, and the book's words on its figure.
             found += name_then_wider_problems(record, note, kinds)
+        elif kind == COLOURISTS_NOT_NAMED:
+            # What two readers found lettered on the scan, the book's words that its plates are coloured by hand and to whom their colouring was entrusted, and the book's own words for those people.
+            found += colourists_not_named_problems(record, note, kinds)
         elif kind == YEAR_PLATE_OR_VOLUME:
             # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
             found += year_plate_or_volume_problems(record, note, kinds)
@@ -12645,7 +12742,8 @@ def notes_credit(record):
              SECOND_FIGURE_NOT_NAMED: 'where',
              SEX_SIGN_NOT_QUOTED: 'where',
              FIGURE_BY_PAGE_NOTE: 'figure',
-             NAME_THEN_WIDER: 'name'}
+             NAME_THEN_WIDER: 'name',
+             COLOURISTS_NOT_NAMED: 'group'}
     # A note that is without the one thing its kind may give (the role of a maker whom the print does not letter, where
     # the page does not say what that one did) gives the credit its kind alone, and the site has a wording for that.
     notes = [{'kind': note['kind'], **({given[note['kind']]: note[given[note['kind']]].strip()} if note['kind'] in given and given[note['kind']] in note else {}),

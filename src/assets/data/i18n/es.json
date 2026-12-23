@@ -16345,6 +16345,9 @@
     },
     "The plate's own book names this bird {name} and takes that name wider than this card's bird is taken today: Wikipedia, which volunteers write, says that {split} has since been separated from this card's species. Which of the two the painted bird is was read nowhere. The book says that {drawn}.": {
       "Translated": "El propio libro de la l\u00e1mina llama a esta ave {name} y da a ese nombre un sentido m\u00e1s amplio que el que hoy tiene el ave de esta carta: Wikipedia, escrita por voluntarios, dice que {split} se ha separado desde entonces de la especie de esta carta. No se ley\u00f3 en ning\u00fan sitio cu\u00e1l de las dos es el ave pintada. El libro dice: {drawn}."
+    },
+    "The book says that its plates are coloured by hand and that their colouring was entrusted to {group}. It names none of them, does not say who of them coloured this plate, and none is lettered on it.": {
+      "Translated": "El libro dice que sus l\u00e1minas est\u00e1n coloreadas a mano y que su coloreado se confi\u00f3 a {group}. No nombra a ninguna de esas personas, no dice cu\u00e1l de ellas colore\u00f3 esta l\u00e1mina, y ninguna figura rotulada en ella."
     }
   },
   "parameters": {
