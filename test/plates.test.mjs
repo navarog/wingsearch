@@ -17498,13 +17498,15 @@ const FORBIDS_THE_USE = /all rights reserved|non-?commercial|no derivative|may n
 //     names nobody as having drawn the plate (no artist, "artist not named", a line that ends "and others") has no such
 //     case.
 // (c) Every year of death that the record keeps is ARTIST_DIED_BY or earlier, wherever the record keeps one: every
-//     entry of "read.died", every pair under "pageSays.people", the later year of every span of two years (and a year
-//     after "d.") in what "pageSays" keeps of the record's field of its makers ("creator") and of the makers' own line
-//     ("artist"), "evidence.died", and a year under "evidence.painter" or "evidence.others".
-// (d) The years of the work are quoted from a field of the same record and lie before PUBLISHED_BEFORE: every run of
-//     four figures of the record's "date", which the credit shows, stands in the words of an entry of "read.date" that
-//     has a "field" and neither "on" nor "in"; the latest of them is before PUBLISHED_BEFORE; and no entry of
-//     "read.date" that was read on the plate holds a later year than that latest one.
+//     entry of "read.died", every pair under "pageSays.people", every year of death in what "pageSays" keeps of the
+//     record's field of its makers ("creator") and of the makers' own line ("artist"), in each form in which a record
+//     of the pack writes one there (yearsOfDeathIn), "evidence.died", and a year under "evidence.painter" or
+//     "evidence.others".
+// (d) The years of the work are quoted from a field of the same record and lie before PUBLISHED_BEFORE: the record's
+//     "date", which the credit shows, is one year or a span of years, as the ground of the two years asks of its year
+//     of publication (no "c.", no year in brackets, no "before"); every run of four figures of it stands in the words
+//     of an entry of "read.date" that has a "field" and neither "on" nor "in"; the latest of them is before
+//     PUBLISHED_BEFORE; and no entry of "read.date" that was read on the plate holds a later year than that latest one.
 // (e) The record of the book holds no copyright notice and no words on rights that forbid the use, as the case of
 //     17 December 2026 reads them.
 // Both bounds are the pack's own (100 years for the ground "artist", and before 1929 for a year of publication): the
@@ -17513,6 +17515,18 @@ const FORBIDS_THE_USE = /all rights reserved|non-?commercial|no derivative|may n
 // of the pack's numbers asks (d) alone where it holds the year of every other ground by noRightsYearProblems.
 const NO_RIGHTS_ARTIST = 'artist beside a record of a book that states no rights'
 const LIFE_SPAN_KEYS = ['creator', 'artist']
+// A year of death in words that name people, in each form in which the records of the pack write one under
+// "pageSays.creator" and "pageSays.artist": the year after a dash, whichever dash it is and however many of them
+// ("1804-1881", "1754–1794", "1842--1912"), also where the first year is doubted or is not there ("1748?-1817",
+// ", -1904, artist") or a word of doubt stands before the year ("ca. 1801-1856?", "approximately 1840-approximately
+// 1926"); and the year after "d.", "died", "ob." or a dagger. A year of birth alone ("b. 1839"), a span whose end is
+// open ("1865-") and a year that stands by itself ("(1820), Nouveau recueil") give no year of death: the record
+// keeps none there.
+const ANY_DASH = '[-\\u2010-\\u2015\\u2212]'
+const WORD_OF_DOUBT = '(?:(?:ca?\\.|circa|approximately|approx\\.|about|probably|after|before)\\s*)?'
+const YEAR_OF_DEATH = new RegExp(`${ANY_DASH}+\\s*${WORD_OF_DOUBT}(\\d{4})(?!\\d)`
+    + `|(?:\\b(?:d\\.|died|ob\\.|obiit|deceased)|†)\\s*(?:in\\s+)?${WORD_OF_DOUBT}(\\d{4})(?!\\d)`, 'gi')
+const yearsOfDeathIn = words => [...String(words ?? '').matchAll(YEAR_OF_DEATH)].map(([, later, died]) => Number(later ?? died))
 const artistWithoutRightsProblems = (id, plate, only = 'abcde') => {
     const found = []
     const misses = (clause, what) => { if (only.includes(clause)) found.push(`${id}: ${NO_RIGHTS_ARTIST}: (${clause}) ${what}`) }
@@ -17537,8 +17551,7 @@ const artistWithoutRightsProblems = (id, plate, only = 'abcde') => {
             misses('b', `the year of death that is quoted for ${who} is not the year that the ground counts (${evidence.died})`)
     }
     // (c) Every year of death that the record keeps, wherever it keeps one.
-    const spans = LIFE_SPAN_KEYS.flatMap(key => [says[key] ?? []].flat())
-        .flatMap(words => [...String(words).matchAll(/(?<!\d)\d{4}\s*[-–]\s*(\d{4})(?!\d)|\bd\.\s*(\d{4})(?!\d)/g)].map(([, later, died]) => Number(later ?? died)))
+    const spans = LIFE_SPAN_KEYS.flatMap(key => [says[key] ?? []].flat()).flatMap(yearsOfDeathIn)
     const kept = [...(read.died ?? []).map(entry => entry.died), ...(says.people ?? []).map(pair => pair?.[1]), ...spans,
         evidence.died, evidence.painter?.died, ...(evidence.others ?? []).map(other => other?.died)].filter(Number.isInteger)
     const late = [...new Set(kept.filter(year => year > ARTIST_DIED_BY))]
@@ -17550,6 +17563,7 @@ const artistWithoutRightsProblems = (id, plate, only = 'abcde') => {
     const latest = Math.max(...years)
     const onThePlate = dates.filter(entry => entry.on === 'plate').flatMap(entry => yearsIn(entry.words)).filter(year => year > latest)
     if (years.length === 0) misses('d', 'the credit shows no year of the work')
+    else if (!/^(?:\d{4}–)?\d{4}$/.test(plate.date)) misses('d', `the date in the credit ("${plate.date}") is not one year or a span of years that was read: no "c.", no year in brackets and no "before"`)
     else if (unquoted.length > 0) misses('d', `the record does not quote the year of the work (${unquoted.join(', ')}) from a field of the record of its scanned volume`)
     else if (latest >= PUBLISHED_BEFORE) misses('d', `the latest year of the work (${latest}) is not before ${PUBLISHED_BEFORE}`)
     else if (onThePlate.length > 0) misses('d', `the plate itself bears a later year (${onThePlate.join(', ')}) than the latest year of the work that the record of its scanned volume gives (${latest})`)
@@ -17689,6 +17703,7 @@ test('a credit says what the record of the book holds about rights exactly where
     const TOO_LATE = clause('c', 'the record keeps a year of death later than 1925 \\(1926\\)')
     const NO_YEAR_OF = years => clause('d', `the record does not quote the year of the work \\(${years}\\) from a field of the record of its scanned volume`)
     const FORBIDDEN = clause('e', 'the words of the record of the book on rights forbid the use \\("All rights reserved"\\)')
+    const NOT_READ_AS = date => clause('d', `the date in the credit \\("${date}"\\) is not one year or a span of years that was read: no "c\\.", no year in brackets and no "before"`)
     const died = (plate, change) => Object.assign(plate.read.died[0], change)
     for (const [what, change, said] of [
         // (a)
@@ -17717,6 +17732,17 @@ test('a credit says what the record of the book holds about rights exactly where
         ['one year too late in a span of the makers\' field', plate => { plate.pageSays.creator = 'Example, Ben, 1840-1926 | Example, Cora, 1868-1921, ill' }, TOO_LATE],
         ['one year too late after "d." in the makers\' field', plate => { plate.pageSays.creator = ['Example, Ben, d. 1926', 'Example, Cora, 1868-1921, ill'] }, TOO_LATE],
         ['one year too late in a span of the makers\' own line', plate => { plate.pageSays.artist = 'Example, Ben, 1840–1926' }, TOO_LATE],
+        // (c), in each other form in which a record of the pack writes a year of death in those two places
+        ['one year too late in a span whose first year is not there', plate => { plate.pageSays.creator = 'Example, Ben, -1926, artist | Example, Cora, 1868-1921, ill' }, TOO_LATE],
+        ['one year too late after a doubted first year', plate => { plate.pageSays.creator = 'Example, Ben, 1840?-1926. cn | Example, Cora, 1868-1921, ill' }, TOO_LATE],
+        ['one year too late as a doubted later year', plate => { plate.pageSays.creator = 'Example, Ben, ca. 1840-1926?, lithographer | Example, Cora, 1868-1921, ill' }, TOO_LATE],
+        ['one year too late after a doubled dash, in the makers\' own line', plate => { plate.pageSays.artist = 'Example, Ben, 1840--1926' }, TOO_LATE],
+        ['one year too late after a long dash, in the makers\' own line', plate => { plate.pageSays.artist = 'Ben Example (1840—1926)' }, TOO_LATE],
+        ['one year too late with a word of doubt before either year', plate => { plate.pageSays.creator = ['Example, Ben, approximately 1840-approximately 1926', 'Example, Cora, 1868-1921, ill'] }, TOO_LATE],
+        ['one year too late after "died"', plate => { plate.pageSays.creator = ['Example, Ben, died 1926', 'Example, Cora, 1868-1921, ill'] }, TOO_LATE],
+        ['one year too late after "died in", in the makers\' own line', plate => { plate.pageSays.artist = 'Ben Example, who died in 1926' }, TOO_LATE],
+        ['one year too late after "ob."', plate => { plate.pageSays.creator = 'Example, Ben, ob. 1926 | Example, Cora, 1868-1921, ill' }, TOO_LATE],
+        ['one year too late after a dagger, in the makers\' own line', plate => { plate.pageSays.artist = 'Ben Example († 1926)' }, TOO_LATE],
         ['one year too late under evidence.died', plate => { plate.evidence.died = 1926 }, /\(b\) [^]*\n[^]*\(c\) the record keeps a year of death later than 1925 \(1926\)$/],
         ['one year too late under evidence.painter', plate => { plate.evidence.painter = { who: 'Ben Example', died: 1926 } }, TOO_LATE],
         ['one year too late under evidence.others', plate => { plate.evidence.others = [{ who: 'W. Sample', what: 'put the plate on stone', died: 1926 }] }, TOO_LATE],
@@ -17727,6 +17753,9 @@ test('a credit says what the record of the book holds about rights exactly where
         ['the years of the work read on the plate alone', plate => { plate.read.date = [{ on: 'plate', words: 'Published 1907-1912.' }] }, NO_YEAR_OF('1907, 1912')],
         ['no year of the work in the credit', plate => { plate.date = 'year not known' }, clause('d', 'the credit shows no year of the work')],
         ['a latest year of 1929', plate => { plate.date = '1907–1929'; plate.read.date = [{ field: 'volume', words: 'v. 1 (1907-1929)' }] }, clause('d', 'the latest year of the work \\(1929\\) is not before 1929')],
+        ['years of the work with "c." before them', plate => { plate.date = 'c. 1907–1912' }, NOT_READ_AS('c\\. 1907–1912')],
+        ['years of the work in brackets', plate => { plate.date = '[1907–1912]' }, NOT_READ_AS('\\[1907–1912\\]')],
+        ['"before" a year of the work', plate => { plate.date = 'before 1912' }, NOT_READ_AS('before 1912')],
         ['a later year on the plate', plate => { plate.read.date.push({ on: 'plate', words: 'Published 1913.' }) },
             clause('d', 'the plate itself bears a later year \\(1913\\) than the latest year of the work that the record of its scanned volume gives \\(1912\\)')],
         // (e)
@@ -17740,6 +17769,31 @@ test('a credit says what the record of the book holds about rights exactly where
     ])
         assert.match(byItsMaker(change), said, what)
     assert.match(byItsMaker(plate => { delete plate.read.died; delete plate.read.date }), /\(b\) [^]*\n[^]*\(d\) /, 'the same leaf with neither year quoted misses two clauses, and each is named')
+    // Clause (c) reads the later year, so each of those forms is taken with a year of death of 1925; and what gives no
+    // year of death in those two places is taken: a year of birth alone, a span whose end is open, and a year that
+    // stands by itself.
+    for (const [what, change] of [
+        ['a span whose first year is not there', plate => { plate.pageSays.creator = 'Example, Ben, -1925, artist | Example, Cora, 1868-1921, ill' }],
+        ['a doubted first year', plate => { plate.pageSays.creator = 'Example, Ben, 1840?-1925. cn | Example, Cora, 1868-1921, ill' }],
+        ['a doubled dash', plate => { plate.pageSays.artist = 'Example, Ben, 1840--1925' }],
+        ['a long dash', plate => { plate.pageSays.artist = 'Ben Example (1840—1925)' }],
+        ['"died"', plate => { plate.pageSays.creator = ['Example, Ben, died 1925', 'Example, Cora, 1868-1921, ill'] }],
+        ['a year of birth alone', plate => { plate.pageSays.creator = 'Example, Ben, b. 1880 | Example, Cora, 1868-1921, ill' }],
+        ['a span whose end is open', plate => { plate.pageSays.creator = 'Example, Ben, 1880- | Example, Cora, 1868-1921, ill' }],
+        ['a year that stands by itself', plate => { plate.pageSays.artist = 'C. Example del. (1926), A Book of Examples' }],
+    ])
+        assert.equal(byItsMaker(change), '', what)
+    // And that clause reads the pack's own records: every year of death that a record keeps, under "read.died",
+    // "pageSays.people" or "evidence.died", and that stands in what the record keeps of its makers' field or of the
+    // makers' own line, is a year that yearsOfDeathIn finds there. A form that a later record writes and that it does
+    // not know fails here, and is then added to YEAR_OF_DEATH.
+    const keptAndWritten = Object.entries(everything).flatMap(([id, plate]) => {
+        const kept = [...(plate.read?.died ?? []).map(entry => entry.died), ...(plate.pageSays?.people ?? []).map(pair => pair?.[1]), plate.evidence?.died].filter(Number.isInteger)
+        return LIFE_SPAN_KEYS.flatMap(key => [plate.pageSays?.[key] ?? []].flat()).flatMap(words => [...new Set(kept)]
+            .filter(year => new RegExp(`(?<!\\d)${year}(?!\\d)`).test(String(words))).map(year => ({ id, year, words: String(words) })))
+    })
+    assert.ok(keptAndWritten.length > 0, 'no record of the pack keeps a year of death that also stands in its makers\' field')
+    assert.deepEqual(keptAndWritten.filter(({ year, words }) => !yearsOfDeathIn(words).includes(year)).map(({ id, year, words }) => `${id}: ${year} in "${words}"`), [])
     // The clause on the years of the work alone, as the loop of the pack's numbers asks it.
     assert.deepEqual(artistWithoutRightsProblems('planted', NO_RIGHTS_BY_ITS_MAKER, 'd'), [])
     const onlyYears = change => { const plate = structuredClone(NO_RIGHTS_BY_ITS_MAKER); change(plate); return artistWithoutRightsProblems('planted', plate, 'd').join('\n') }
@@ -20248,6 +20302,8 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         assert.equal(byItsMaker(() => {}), '', 'the leaf of the case of 23 December 2026')
         assert.deepEqual(artistWithoutRightsProblems('planted', NO_RIGHTS_BY_ITS_MAKER, 'd'), [])
         assert.match(byItsMaker(plate => { plate.read.died = [{ who: 'Cora Example', died: 1921, on: 'plate', words: 'C. Example, d. 1921' }] }), NO_YEAR_GROUND, 'the leaf of that case with a year of death read on the plate')
+        assert.match(byItsMaker(plate => { plate.pageSays.creator = 'Example, Ben, -1926, artist | Example, Cora, 1868-1921, ill' }), NO_YEAR_GROUND, 'the leaf of that case with a later year of death in a span whose first year is not there')
+        assert.match(byItsMaker(plate => { plate.pageSays.artist = 'Example, Ben, 1840--1926' }), NO_YEAR_GROUND, 'the leaf of that case with a later year of death after a doubled dash')
     }
     {
         // And the rule can fail, on a record of the test's own: a leaf of a volume whose record gives the year of the
