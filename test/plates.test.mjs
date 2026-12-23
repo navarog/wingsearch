@@ -17153,18 +17153,95 @@ test('a record that says the source states no rights is refused when the fetched
     }
 })
 
-// What a plate of a book whose record gives no statement of rights may stand on: a ground that rests on years that
-// were read (us-before-1929, printed-by-1849, artist), as before; every other ground rests on the source's word.
+// What a plate of a book whose record gives no statement of rights may stand on: a ground that rests on a year of the
+// plate that was read (us-before-1929, printed-by-1849), as before; every other ground rests on the source's word, but
+// for the two cases that follow.
 // ONE more case (answered on 17 December 2026): the ground of a painter who died by 1955, where the record of the
 // book states no rights at all and the plate's record quotes both years of that ground: (1) the year of death of the
 // one its credit names, from a fetched page that is a row of the fetch table (the record of the book, by a field of
 // it, or another page, by its address), and (2) the year of the book, from a field of the record of the book. Both
 // bounds are the ground's own, which the import holds: this asks that the two years are quoted, adds no bound and
 // takes none away. A copyright notice in the record of the book and words on rights that forbid the use are refused.
-const READ_YEARS_WITHOUT_RIGHTS = ['us-before-1929', 'printed-by-1849', 'artist']
+// ONE more case (decided on 23 December 2026): the ground of makers who died more than 100 years ago ("artist"). Until
+// then this test took that ground beside such a record with no quote asked, and the test of the pack's numbers refused
+// it: the two tests say one thing now (artistWithoutRightsProblems, below).
+const READ_YEARS_WITHOUT_RIGHTS = ['us-before-1929', 'printed-by-1849']
 const FORBIDS_THE_USE = /all rights reserved|non-?commercial|no derivative|may not be|not be (?:used|reproduced|copied)|permission (?:is |was |must be )?(?:required|needed|obtained)|©/i
+// A leaf of a book whose record at the Internet Archive states no rights, on the ground "artist" (decided on
+// 23 December 2026). It may stand on that ground where all of these hold, and in no other case.
+// (a) It is a leaf of a book at the Internet Archive, and the page that its record quotes is the record of its own
+//     scanned volume: "fetched.page.address" is the record of an item, and "scan.page" is a leaf of that same item.
+// (b) The year of death of everyone who drew the plate is quoted from a field of that record: each name that the
+//     credit gives as having drawn the plate (drewThePlate, above) and the one under "evidence.last" has an entry of
+//     "read.died" with the name under "who", the year under "died", a "field" and neither "on" nor "in", and words that
+//     hold the year; and the year that is quoted for the one under "evidence.last" is "evidence.died". A credit that
+//     names nobody as having drawn the plate (no artist, "artist not named", a line that ends "and others") has no such
+//     case.
+// (c) Every year of death that the record keeps is ARTIST_DIED_BY or earlier, wherever the record keeps one: every
+//     entry of "read.died", every pair under "pageSays.people", the later year of every span of two years (and a year
+//     after "d.") in what "pageSays" keeps of the record's field of its makers ("creator") and of the makers' own line
+//     ("artist"), "evidence.died", and a year under "evidence.painter" or "evidence.others".
+// (d) The years of the work are quoted from a field of the same record and lie before PUBLISHED_BEFORE: every run of
+//     four figures of the record's "date", which the credit shows, stands in the words of an entry of "read.date" that
+//     has a "field" and neither "on" nor "in"; the latest of them is before PUBLISHED_BEFORE; and no entry of
+//     "read.date" that was read on the plate holds a later year than that latest one.
+// (e) The record of the book holds no copyright notice and no words on rights that forbid the use, as the case of
+//     17 December 2026 reads them.
+// Both bounds are the pack's own (100 years for the ground "artist", and before 1929 for a year of publication): the
+// case asks that both years are quoted, adds no ground and takes no bound away, and no word of the import changed.
+// It says of a record that misses a clause which clause it misses. `only` names the clauses that are asked: the loop
+// of the pack's numbers asks (d) alone where it holds the year of every other ground by noRightsYearProblems.
+const NO_RIGHTS_ARTIST = 'artist beside a record of a book that states no rights'
+const LIFE_SPAN_KEYS = ['creator', 'artist']
+const artistWithoutRightsProblems = (id, plate, only = 'abcde') => {
+    const found = []
+    const misses = (clause, what) => { if (only.includes(clause)) found.push(`${id}: ${NO_RIGHTS_ARTIST}: (${clause}) ${what}`) }
+    const says = plate.pageSays ?? {}
+    const read = plate.read ?? {}
+    const evidence = plate.evidence ?? {}
+    const ofTheRecord = entry => entry.field !== undefined && entry.on === undefined && entry.in === undefined
+    const holds = (words, year) => new RegExp(`(?<!\\d)${year}(?!\\d)`).test(words ?? '')
+    const yearsIn = words => [...String(words ?? '').matchAll(/(?<!\d)\d{4}(?!\d)/g)].map(([year]) => Number(year))
+    // (a) The record that is quoted is that of the plate's own scanned volume.
+    const item = plate.fetched?.page?.address?.match(/^https:\/\/archive\.org\/metadata\/([^/?#]+)$/)?.[1]
+    if (item === undefined || !plate.scan?.page?.startsWith(`https://archive.org/details/${item}/`))
+        misses('a', 'the page that the record quotes is not the record of the scanned volume that the plate is a leaf of')
+    // (b) The year of death of everyone who drew the plate, each from a field of that record.
+    const drew = drewThePlate(plate.artist)
+    if (drew === undefined) misses('b', 'the credit names nobody as having drawn the plate')
+    else for (const who of new Set([...drew, evidence.last])) {
+        const quoted = (read.died ?? []).filter(entry => entry.who === who && ofTheRecord(entry) && Number.isInteger(entry.died) && holds(entry.words, entry.died))
+        if (who === undefined) misses('b', 'the record does not say who died last of those who drew the plate ("evidence.last")')
+        else if (quoted.length === 0) misses('b', `the record does not quote the year of death of ${who} from a field of the record of its scanned volume`)
+        else if (who === evidence.last && !quoted.some(entry => entry.died === evidence.died))
+            misses('b', `the year of death that is quoted for ${who} is not the year that the ground counts (${evidence.died})`)
+    }
+    // (c) Every year of death that the record keeps, wherever it keeps one.
+    const spans = LIFE_SPAN_KEYS.flatMap(key => [says[key] ?? []].flat())
+        .flatMap(words => [...String(words).matchAll(/(?<!\d)\d{4}\s*[-–]\s*(\d{4})(?!\d)|\bd\.\s*(\d{4})(?!\d)/g)].map(([, later, died]) => Number(later ?? died)))
+    const kept = [...(read.died ?? []).map(entry => entry.died), ...(says.people ?? []).map(pair => pair?.[1]), ...spans,
+        evidence.died, evidence.painter?.died, ...(evidence.others ?? []).map(other => other?.died)].filter(Number.isInteger)
+    const late = [...new Set(kept.filter(year => year > ARTIST_DIED_BY))]
+    if (late.length > 0) misses('c', `the record keeps a year of death later than ${ARTIST_DIED_BY} (${late.join(', ')})`)
+    // (d) The years of the work, each from a field of that record, the latest before PUBLISHED_BEFORE.
+    const years = yearsIn(plate.date)
+    const dates = read.date ?? []
+    const unquoted = years.filter(year => !dates.some(entry => ofTheRecord(entry) && holds(entry.words, year)))
+    const latest = Math.max(...years)
+    const onThePlate = dates.filter(entry => entry.on === 'plate').flatMap(entry => yearsIn(entry.words)).filter(year => year > latest)
+    if (years.length === 0) misses('d', 'the credit shows no year of the work')
+    else if (unquoted.length > 0) misses('d', `the record does not quote the year of the work (${unquoted.join(', ')}) from a field of the record of its scanned volume`)
+    else if (latest >= PUBLISHED_BEFORE) misses('d', `the latest year of the work (${latest}) is not before ${PUBLISHED_BEFORE}`)
+    else if (onThePlate.length > 0) misses('d', `the plate itself bears a later year (${onThePlate.join(', ')}) than the latest year of the work that the record of its scanned volume gives (${latest})`)
+    // (e) No copyright notice, and no words on rights that forbid the use.
+    if (says.rights !== 'none' || says.copyrightNotice !== undefined) misses('e', 'the record of the book holds a copyright notice: a notice is taken beside us-before-1929 alone')
+    const forbids = [...(says.alsoOnRights ?? []), ...(read.rights ?? []), ...(read.licence ?? [])].map(entry => entry.words ?? '').find(words => FORBIDS_THE_USE.test(words))
+    if (forbids !== undefined) misses('e', `the words of the record of the book on rights forbid the use ("${forbids}")`)
+    return found
+}
 const noRightsGroundProblems = (id, plate, fetchedAddresses = table.map(row => row.address)) => {
     if (READ_YEARS_WITHOUT_RIGHTS.includes(plate.ground)) return []
+    if (plate.ground === 'artist') return artistWithoutRightsProblems(id, plate)
     if (plate.ground !== 'died-by-1955') return [`${id}: ${plate.ground} rests on the source's word`]
     const found = []
     const says = plate.pageSays
@@ -17191,14 +17268,30 @@ const noRightsGroundProblems = (id, plate, fetchedAddresses = table.map(row => r
 }
 // The same case where the test of the pack's numbers asks a ground that rests on a year of every plate whose source
 // states no rights: us-before-1929 and printed-by-1849, as before, and the ground of a painter who died by 1955 where
-// the rule above names nothing against the record.
+// the rule above names nothing against the record. And (decided on 23 December 2026) the ground of makers who died more
+// than 100 years ago, where the case of that day names nothing against the record (artistWithoutRightsProblems).
 const noRightsYearGroundProblems = (id, plate, fetchedAddresses) =>
     ['us-before-1929', 'printed-by-1849'].includes(plate.ground) || (plate.ground === 'died-by-1955' && noRightsGroundProblems(id, plate, fetchedAddresses).length === 0)
+        || (plate.ground === 'artist' && artistWithoutRightsProblems(id, plate).length === 0)
         ? [] : [`${id}: the source states no rights, and the ground does not rest on a year`]
 // A planted leaf of a book on the ground of a painter who died by 1955 whose book record states no rights: the made-up
 // plate of the two years, which quotes both years from fields of the record of its book, less its book's statement.
 const NO_RIGHTS_TWO_YEARS = (() => { const plate = structuredClone(MADE_UP_1955_RECORD); delete plate.pageSays.licence; delete plate.pageSays.licenceField; plate.pageSays.rights = 'none'; return plate })()
 const PLANTED_ADDRESSES = [MADE_UP_1955_RECORD.fetched.page.address, 'https://commons.wikimedia.org/wiki/Category:Cora_Example']
+// A planted leaf of the case of 23 December 2026: the same leaf on the ground "artist", with a maker who died in 1921
+// and a work of 1907 to 1912, each year quoted from a field of the record of its book, whose field of its makers also
+// names the book's author with his years.
+const NO_RIGHTS_BY_ITS_MAKER = (() => {
+    const plate = structuredClone(NO_RIGHTS_TWO_YEARS)
+    plate.ground = 'artist'
+    plate.date = '1907–1912'
+    plate.evidence = { last: 'Cora Example', died: 1921, names: 'printed', read: 'the plate prints who drew it; her year of death is in the record of the book, under its creator, and the years of the work under its volume' }
+    plate.read.artist = [{ on: 'plate', words: 'C. Example del.' }]
+    plate.read.date = [{ field: 'volume', words: 'v. 1 (1907-1912)' }]
+    plate.read.died = [{ who: 'Cora Example', died: 1921, field: 'creator', words: 'Example, Cora, 1868-1921, ill' }]
+    plate.pageSays = { ...plate.pageSays, creator: 'Example, Ben, 1840-1919 | Example, Cora, 1868-1921, ill', date: '1907-1912', artist: 'C. Example del.', people: [['Cora Example', 1921]] }
+    return plate
+})()
 
 // The pack's real plates with a fact beside their ground, held to the kind of record that may have one. The six
 // plates of Cassin's Illustrations are of one kind: the record of the book has no field about rights, and one line of
@@ -17258,6 +17351,82 @@ test('a credit says what the record of the book holds about rights exactly where
     ])
         assert.match(twoYears(change), said, what)
     assert.match(twoYears(plate => { delete plate.read.died; delete plate.read.date }), /the year of death of the one its credit names[^]*the year of the book from the record of the book$/)
+    // The case of 23 December 2026, tried on the planted leaf of its own: the ground of makers who died more than
+    // 100 years ago. The leaf is taken, also with a second maker whose year the record of the book gives and with an
+    // earlier year on the plate; and the same leaf on that ground with no quote, which this test took until that day,
+    // is refused.
+    const byItsMaker = (change = () => {}) => { const plate = structuredClone(NO_RIGHTS_BY_ITS_MAKER); change(plate); return noRightsGroundProblems('planted', plate, PLANTED_ADDRESSES).join('\n') }
+    const clause = (letter, words) => new RegExp(`^planted: artist beside a record of a book that states no rights: \\(${letter}\\) ${words}$`)
+    assert.equal(byItsMaker(), '')
+    assert.deepEqual(artistWithoutRightsProblems('planted', NO_RIGHTS_BY_ITS_MAKER), [])
+    const second = plate => { plate.artist = 'Cora Example and W. Sample'; plate.read.died.push({ who: 'W. Sample', died: 1900, field: 'creator', words: 'Sample, W., d. 1900, lithographer' }) }
+    assert.equal(byItsMaker(second), '', 'a second maker whose year of death the record of the book gives')
+    assert.equal(byItsMaker(plate => { plate.read.date.push({ on: 'plate', words: 'Published 1910.' }) }), '', 'an earlier year on the plate')
+    assert.match(byItsMaker(plate => { delete plate.read.died; delete plate.read.date }), /^planted: artist beside a record of a book that states no rights: \(b\) /, 'the same leaf with neither year quoted')
+    const NOT_ITS_VOLUME = clause('a', 'the page that the record quotes is not the record of the scanned volume that the plate is a leaf of')
+    const NO_DEATH_OF = who => clause('b', `the record does not quote the year of death of ${who} from a field of the record of its scanned volume`)
+    const DRAWN_BY_NOBODY = clause('b', 'the credit names nobody as having drawn the plate')
+    const TOO_LATE = clause('c', 'the record keeps a year of death later than 1925 \\(1926\\)')
+    const NO_YEAR_OF = years => clause('d', `the record does not quote the year of the work \\(${years}\\) from a field of the record of its scanned volume`)
+    const FORBIDDEN = clause('e', 'the words of the record of the book on rights forbid the use \\("All rights reserved"\\)')
+    const died = (plate, change) => Object.assign(plate.read.died[0], change)
+    for (const [what, change, said] of [
+        // (a)
+        ['the record of another item than the leaf is of', plate => { plate.scan.page = 'https://archive.org/details/anotherbook/page/n77/mode/1up' }, NOT_ITS_VOLUME],
+        ['a page that is no record of the Internet Archive', plate => { plate.fetched.page.address = 'https://commons.wikimedia.org/wiki/File:A_plate_of_a_book.jpg' }, NOT_ITS_VOLUME],
+        // (b)
+        ['no quoted year of death', plate => { delete plate.read.died }, NO_DEATH_OF('Cora Example')],
+        ['a year of death quoted from another page', plate => { plate.read.died = [{ who: 'Cora Example', died: 1921, in: PLANTED_ADDRESSES[1], words: 'Cora Example illustrator (1868–1921)' }] }, NO_DEATH_OF('Cora Example')],
+        ['a year of death from a field of the record that also names another page', plate => { died(plate, { in: PLANTED_ADDRESSES[1] }) }, NO_DEATH_OF('Cora Example')],
+        ['a year of death read on the plate', plate => { plate.read.died = [{ who: 'Cora Example', died: 1921, on: 'plate', words: 'C. Example, d. 1921' }] }, NO_DEATH_OF('Cora Example')],
+        ['a year of death typed without where it was read', plate => { plate.read.died = [{ who: 'Cora Example', died: 1921, words: '1921' }] }, NO_DEATH_OF('Cora Example')],
+        ['a year of death of somebody the credit does not name', plate => { died(plate, { who: 'W. Sample' }) }, NO_DEATH_OF('Cora Example')],
+        ['quoted words that do not hold the year of death', plate => { died(plate, { words: 'Example, Cora' }) }, NO_DEATH_OF('Cora Example')],
+        ['quoted words that hold the year only inside a longer number', plate => { died(plate, { words: 'Example, Cora, 18681921' }) }, NO_DEATH_OF('Cora Example')],
+        ['another year of death than the ground counts', plate => { plate.evidence.died = 1920 }, clause('b', 'the year of death that is quoted for Cora Example is not the year that the ground counts \\(1920\\)')],
+        ['nobody under evidence.last', plate => { delete plate.evidence.last }, clause('b', 'the record does not say who died last of those who drew the plate \\("evidence.last"\\)')],
+        ['a second maker in the credit\'s line with no quoted year of death', plate => { plate.artist = 'Cora Example and W. Sample' }, NO_DEATH_OF('W. Sample')],
+        ['a second maker whose year of death was read on the plate', plate => { plate.artist = 'Cora Example and W. Sample'; plate.read.died.push({ who: 'W. Sample', died: 1900, on: 'plate', words: 'W. Sample, d. 1900' }) }, NO_DEATH_OF('W. Sample')],
+        ['a credit\'s line that ends "and others"', plate => { plate.artist = 'Cora Example and others' }, DRAWN_BY_NOBODY],
+        ['a credit that names nobody', plate => { plate.artist = 'artist not named' }, DRAWN_BY_NOBODY],
+        ['no artist', plate => { delete plate.artist }, DRAWN_BY_NOBODY],
+        // (c)
+        ['the maker\'s own year of death one year too late', plate => { died(plate, { died: 1926, words: 'Example, Cora, 1868-1926, ill' }); plate.evidence.died = 1926 }, TOO_LATE],
+        ['one year too late under read.died, of the author', plate => { plate.read.died.push({ who: 'Ben Example', died: 1926, field: 'creator', words: 'Example, Ben, 1840-1926' }) }, TOO_LATE],
+        ['one year too late under pageSays.people', plate => { plate.pageSays.people.push(['Ben Example', 1926]) }, TOO_LATE],
+        ['one year too late in a span of the makers\' field', plate => { plate.pageSays.creator = 'Example, Ben, 1840-1926 | Example, Cora, 1868-1921, ill' }, TOO_LATE],
+        ['one year too late after "d." in the makers\' field', plate => { plate.pageSays.creator = ['Example, Ben, d. 1926', 'Example, Cora, 1868-1921, ill'] }, TOO_LATE],
+        ['one year too late in a span of the makers\' own line', plate => { plate.pageSays.artist = 'Example, Ben, 1840–1926' }, TOO_LATE],
+        ['one year too late under evidence.died', plate => { plate.evidence.died = 1926 }, /\(b\) [^]*\n[^]*\(c\) the record keeps a year of death later than 1925 \(1926\)$/],
+        ['one year too late under evidence.painter', plate => { plate.evidence.painter = { who: 'Ben Example', died: 1926 } }, TOO_LATE],
+        ['one year too late under evidence.others', plate => { plate.evidence.others = [{ who: 'W. Sample', what: 'put the plate on stone', died: 1926 }] }, TOO_LATE],
+        // (d)
+        ['no quoted year of the work', plate => { delete plate.read.date }, NO_YEAR_OF('1907, 1912')],
+        ['a year of the work that no field of the record holds', plate => { plate.date = '1907–1913' }, NO_YEAR_OF('1913')],
+        ['the years of the work from the text of the scan alone', plate => { plate.read.date = [{ in: 'https://archive.org/stream/abook/abook_djvu.txt', words: 'LONDON 1907-1912' }] }, NO_YEAR_OF('1907, 1912')],
+        ['the years of the work read on the plate alone', plate => { plate.read.date = [{ on: 'plate', words: 'Published 1907-1912.' }] }, NO_YEAR_OF('1907, 1912')],
+        ['no year of the work in the credit', plate => { plate.date = 'year not known' }, clause('d', 'the credit shows no year of the work')],
+        ['a latest year of 1929', plate => { plate.date = '1907–1929'; plate.read.date = [{ field: 'volume', words: 'v. 1 (1907-1929)' }] }, clause('d', 'the latest year of the work \\(1929\\) is not before 1929')],
+        ['a later year on the plate', plate => { plate.read.date.push({ on: 'plate', words: 'Published 1913.' }) },
+            clause('d', 'the plate itself bears a later year \\(1913\\) than the latest year of the work that the record of its scanned volume gives \\(1912\\)')],
+        // (e)
+        ['a copyright notice in the record of the book', plate => { plate.pageSays.rights = 'notice'; plate.pageSays.copyrightNotice = { field: 'description', words: 'Copyright 1912 by Cora Example', year: 1912 } },
+            clause('e', 'the record of the book holds a copyright notice: a notice is taken beside us-before-1929 alone')],
+        ['a copyright notice beside "none"', plate => { plate.pageSays.copyrightNotice = { field: 'description', words: 'Copyright 1912 by Cora Example', year: 1912 } },
+            clause('e', 'the record of the book holds a copyright notice: a notice is taken beside us-before-1929 alone')],
+        ['words that forbid the use under pageSays.alsoOnRights', plate => { plate.pageSays.alsoOnRights = [{ field: 'rights', words: 'All rights reserved' }] }, FORBIDDEN],
+        ['words that forbid the use under read.rights', plate => { plate.read.rights = [{ field: 'rights', words: 'All rights reserved' }] }, FORBIDDEN],
+        ['words that forbid the use under read.licence', plate => { plate.read.licence = [{ field: 'licenseurl', words: 'All rights reserved' }] }, FORBIDDEN],
+    ])
+        assert.match(byItsMaker(change), said, what)
+    assert.match(byItsMaker(plate => { delete plate.read.died; delete plate.read.date }), /\(b\) [^]*\n[^]*\(d\) /, 'the same leaf with neither year quoted misses two clauses, and each is named')
+    // The clause on the years of the work alone, as the loop of the pack's numbers asks it.
+    assert.deepEqual(artistWithoutRightsProblems('planted', NO_RIGHTS_BY_ITS_MAKER, 'd'), [])
+    const onlyYears = change => { const plate = structuredClone(NO_RIGHTS_BY_ITS_MAKER); change(plate); return artistWithoutRightsProblems('planted', plate, 'd').join('\n') }
+    assert.equal(onlyYears(plate => { delete plate.read.died }), '', 'the clause on the years of the work alone, with no quoted year of death')
+    assert.match(onlyYears(plate => { delete plate.read.date }), NO_YEAR_OF('1907, 1912'))
+    // And the planted leaf of the two years, whose painter died in 1941, is refused on this ground.
+    assert.match(onGround('artist'), /^planted: artist beside a record of a book that states no rights: \(c\) the record keeps a year of death later than 1925 \(1941\)$/)
 })
 
 // "No Known Copyright Issues" in the record of a book is what a library says of its scan: that it knows of no issue.
@@ -19732,8 +19901,13 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         assert.ok(notes.includes(`the ${plates[id].bird}'s (card ${id})`), `CLAUDE.md does not name card ${id}, whose source states no rights`)
         // ONE more case (answered on 17 December 2026): the ground of a painter who died by 1955, where the record quotes
         // both years of that ground (noRightsYearGroundProblems, above).
+        // And ONE more (decided on 23 December 2026): the ground of makers who died more than 100 years ago, where the
+        // record quotes the years of death of those who drew the plate and the years of the work, each from a field of
+        // the record of the plate's own scanned volume (artistWithoutRightsProblems, above).
         assert.deepEqual(noRightsYearGroundProblems(id, plates[id]), [])
-        assert.deepEqual(noRightsYearProblems(id, plates[id]), [])
+        // The year of the ground, by the ground: a record on the ground "artist" has no year of a ground that rests on
+        // a year, and the years of its work are held by clause (d) of that case; every other record as before.
+        assert.deepEqual(plates[id].ground === 'artist' ? artistWithoutRightsProblems(id, plates[id], 'd') : noRightsYearProblems(id, plates[id]), [])
     }
     {
         // The one more case, tried on the planted leaf: taken with both years quoted, and refused in the words of before
@@ -19747,6 +19921,13 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         assert.match(onIt(plate => { delete plate.read.date }), NO_YEAR_GROUND)
         assert.match(onIt(plate => { plate.pageSays.rights = 'notice' }), NO_YEAR_GROUND)
         for (const ground of ['artist', 'before-1870', 'old-publication']) assert.match(onIt(plate => { plate.ground = ground }), NO_YEAR_GROUND, ground)
+        // The case of 23 December 2026, on its own planted leaf (each of its clauses is tried once, beside its function):
+        // the leaf is taken on the ground "artist", and refused in the words of before with a year of death that was
+        // read on the plate and not in the record of its scanned volume.
+        const byItsMaker = change => { const plate = structuredClone(NO_RIGHTS_BY_ITS_MAKER); change(plate); return noRightsYearGroundProblems('planted', plate, PLANTED_ADDRESSES).join('\n') }
+        assert.equal(byItsMaker(() => {}), '', 'the leaf of the case of 23 December 2026')
+        assert.deepEqual(artistWithoutRightsProblems('planted', NO_RIGHTS_BY_ITS_MAKER, 'd'), [])
+        assert.match(byItsMaker(plate => { plate.read.died = [{ who: 'Cora Example', died: 1921, on: 'plate', words: 'C. Example, d. 1921' }] }), NO_YEAR_GROUND, 'the leaf of that case with a year of death read on the plate')
     }
     {
         // And the rule can fail, on a record of the test's own: a leaf of a volume whose record gives the year of the

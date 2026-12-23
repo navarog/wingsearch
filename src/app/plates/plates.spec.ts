@@ -3673,16 +3673,24 @@ describe('historical plates', () => {
         expect(credits[id].year === 'year not known').withContext(id).toBe(kinds.includes('year-not-known'))
       }
       // Nothing stated about rights, or a notice alone, is said only of a plate that stands on
-      // years that were read; a notice only beside a year of publication in the United States,
-      // where a copyright of a year before 1929 has run out.
-      const onYears = ['artist', 'us-before-1929', 'printed-by-1849']
+      // a year of its own that was read; a notice only beside a year of publication in the United
+      // States, where a copyright of a year before 1929 has run out.
+      const onYears = ['us-before-1929', 'printed-by-1849']
       // ONE more case (answered on 17 December 2026): the ground of a painter who died by 1955, where the
       // source states no rights at all, never beside a notice, and the credit says who died and when, in
       // 1955 or earlier. That the record quotes both years of that ground is held where the records are
       // read (test/plates.test.mjs).
       const twoYears = (credit: PlateCredit) => credit.ground === 'died-by-1955' && credit.rights === 'none'
         && !!credit.last && credit.died !== undefined && credit.died <= 1955
-      const offItsGround = (credit: PlateCredit) => !!credit.rights && !onYears.includes(credit.ground) && !twoYears(credit)
+      // And ONE more (decided on 23 December 2026): the ground of makers who died more than 100 years
+      // ago, where the source states no rights at all, never beside a notice, and the credit says who
+      // died and when, in 1925 or earlier. Until then that ground was one of the list above and was
+      // asked nothing. That the record quotes those years from the record of the plate's own scanned
+      // volume is held where the records are read (test/plates.test.mjs).
+      const byItsMaker = (credit: PlateCredit) => credit.ground === 'artist' && credit.rights === 'none'
+        && !!credit.last && credit.died !== undefined && credit.died <= 1925
+      const offItsGround = (credit: PlateCredit) => !!credit.rights && !onYears.includes(credit.ground)
+        && !twoYears(credit) && !byItsMaker(credit)
       expect(Object.values(credits).filter(offItsGround)).toEqual([])
       // The case, tried on planted credits: taken with the two years' ground, and refused beside a
       // notice, without the one who died, with a year of death after 1955 and on a ground of the source's word.
@@ -3701,6 +3709,18 @@ describe('historical plates', () => {
       expect(offItsGround({ ...planted, died: 1956 })).withContext('a year of death after 1955').toBeTrue()
       for (const ground of ['before-1870', 'old-publication', 'made-by-1849'])
         expect(offItsGround({ ...planted, ground: ground as PlateCredit['ground'] })).withContext(ground).toBeTrue()
+      // The case of 23 December 2026, tried on planted credits: taken on the ground of makers who died
+      // more than 100 years ago, and refused beside a notice, without the one who died, without the
+      // year, with 1926, and with the painter of the two years' credit, who died in 1941.
+      const drawn: PlateCredit = { ...planted, ground: 'artist', year: '1907–1912', died: 1921 }
+      expect(offItsGround(drawn)).toBeFalse()
+      expect(offItsGround({ ...drawn, died: 1925 })).withContext('1925').toBeFalse()
+      expect(offItsGround({ ...drawn, rights: 'notice', noticeYear: 1912 })).withContext('artist beside a notice').toBeTrue()
+      expect(offItsGround({ ...drawn, last: undefined })).withContext('artist without the one who died').toBeTrue()
+      expect(offItsGround({ ...drawn, died: undefined })).withContext('artist without the year of death').toBeTrue()
+      expect(offItsGround({ ...drawn, died: 1926 })).withContext('artist with 1926').toBeTrue()
+      expect(offItsGround({ ...planted, ground: 'artist' })).withContext('artist with 1941').toBeTrue()
+      expect(offItsGround({ ...unnamed, ground: 'artist' })).withContext('artist with nobody').toBeTrue()
       const noted = Object.values(credits).filter(credit => credit.rights === 'notice' || credit.noticeYear)
       expect(noted.length).toBeGreaterThan(0)
       expect(noted.filter(credit => credit.rights !== 'notice' || credit.ground !== 'us-before-1929' || !(credit.noticeYear < 1929)))

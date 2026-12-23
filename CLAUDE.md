@@ -2412,6 +2412,9 @@ the folder's README names every such file that came into the pack later with an 
 a credit says what the record of a book holds about rights exactly where that record gives no statement of them,
 a plate of a book whose record states no rights stands on the ground of a painter who died by 1955 only where its record quotes both years of that ground from fetched pages,
 which it tries on a planted leaf,
+and on the ground of makers who died more than 100 years ago only where its record quotes the years of death of those who drew the plate and the years of the work from fields of the record of the plate's own scanned volume,
+which it tries on a planted leaf of its own,
+clause by clause,
 a plate whose book's record says only that no copyright issue is known stands on years that were read,
 a name that a plate's book gives its bird and that was first given to another bird is in the credit and is quoted where it is given and where another text says whose it was,
 a plate that is held back has a reason and no picture,
@@ -20111,6 +20114,18 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     1940,
     from a page of Wikimedia Commons.
     A year quoted from another text carries no such plate, and neither does one that somebody typed; `test/plates.test.mjs` holds each such plate to that.
+    ONE more case (decided on 23 December 2026):
+    a leaf of a book whose record at the Internet Archive states no rights may stand on the ground `artist` where its record quotes,
+    each from a field of the record of the plate's own scanned volume,
+    the year of death of everyone the credit names as having drawn the plate,
+    which like every other year of death that the record keeps is more than 100 years ago,
+    and the years of the work,
+    which lie before 1929;
+    and in no other case.
+    Both bounds are the pack's own: the case asks that both years are quoted, adds no ground and takes no bound away, and no word of the import changed.
+    The test of the pack's numbers (`test/plates.test.mjs`) holds the case and tries it on a planted leaf.
+    The test of what a credit says of rights asks the same case.
+    No plate of the pack stands so.
     No plate of the pack has the third today:
     the 0 records with such a painter are held back,
     since no record names such a painter any more (the ones that did came into the pack on the ground `died-by-1955`),
@@ -20876,6 +20891,22 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   in the pack since 18 December 2026:
   its painter's year of death is quoted from a page of Wikimedia Commons,
   and the year of its book from the date field of the record of the book.
+  **Beside a book whose record states no rights,
+  the ground `artist` asks that the years of death of those who drew the plate and the years of the work are quoted from the record of the plate's own scanned volume.**
+  ONE more case (decided on 23 December 2026):
+  a leaf of a book whose record at the Internet Archive states no rights may stand on the ground `artist` where its record quotes,
+  each from a field of the record of the plate's own scanned volume,
+  the year of death of everyone the credit names as having drawn the plate,
+  which like every other year of death that the record keeps is more than 100 years ago,
+  and the years of the work,
+  which lie before 1929;
+  and in no other case.
+  Both bounds are the pack's own: the case asks that both years are quoted, adds no ground and takes no bound away, and no word of the import changed.
+  The test of the pack's numbers (`test/plates.test.mjs`) holds the case and tries it on a planted leaf.
+  The test of what a credit says of rights asks the same case.
+  Until that day the test of what a credit says of rights took the ground `artist` beside such a record with no quote asked, and the test of the pack's numbers refused it; the two say one thing since.
+  The list's spec (`src/app/plates/plates.spec.ts`) has the same case, for a credit that says who died and when, in 1925 or earlier, and tries it on planted credits.
+  No plate of the pack stands so.
   **The ground of a drawing or a painting.**
   The eighth ground,
   `made-by-1849`,
