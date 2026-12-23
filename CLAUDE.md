@@ -11867,7 +11867,7 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     The plate is at its widest, 400px, in a window of about 432 to 859px (a large phone, a phone held sideways, a small tablet), and there it is two thirds more.
     The card's own picture, on the page and in the list, is the card component's and is drawn as before.
   - **A screen with more device pixels than CSS pixels is given a larger picture**,
-    where the plate has one (585 of the 720; see "The larger picture" under "The historical plates"):
+    where the plate has one (586 of the 721; see "The larger picture" under "The historical plates"):
     `assets/cards/birds-plates/large/<id>.webp`,
     the bird's box alone,
     with up to twice the pixels a phone 390px wide draws of the bird.
@@ -19885,15 +19885,15 @@ What keeps them out of the site, and in a local build:
 ### The historical plates
 
 The asset pack `plates`: "Historical plates", the last option of the public site's "Bird display" select, and what a visitor who has chosen nothing is shown (see "The display a visitor starts with").
-720 public-domain plates from old bird books (680 birds, 40 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
+721 public-domain plates from old bird books (681 birds, 40 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
 18.9 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
-a plate for 720 of the 747 bird and hummingbird cards (96.4%).
-585 of the 720 plates have a larger picture for a card's page as well,
+a plate for 721 of the 747 bird and hummingbird cards (96.5%).
+586 of the 721 plates have a larger picture for a card's page as well,
 in `assets/cards/birds-plates/large/<id>.webp`,
-41.3 MB,
+41.4 MB,
 which no list names and only that page asks for ("The larger picture" below).
-565 are files of Wikimedia Commons and 155 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
+565 are files of Wikimedia Commons and 156 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 52 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
 Another 2 plates have a record and are held back ("A plate can be held back" below).
 With the plates as the display, a bird that has a plate is painted with it in the list and on its card, and every other card keeps its silhouette.
@@ -19959,10 +19959,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `test/plates.test.mjs` fails on a translation that loses one.
   The other packs' texts are as they were, and the note is headed by the chosen pack's name.
 - **The credit is under the plate on the bird's page.**
-  `assets/data/plates.json` (279 kB, 28 kB gzipped) is not in the bundle.
+  `assets/data/plates.json` (280 kB, 28 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
-  artist · work · year (50 of the 720 show no work,
+  artist · work · year (50 of the 721 show no work,
   all of them files of Wikimedia Commons:
   one is shown only where the record quotes a fetched page for the title,
   and the pack makes no title out of a page's citation of a book or a journal,
@@ -20001,7 +20001,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and `test/plate-style.test.mjs` to the ones about the edited plates.
   - **Where the scan comes from.**
     Where the page of a scan names the library,
-    museum or other holder the scan comes from (`scan` in `plates.json`, 439 of the 720),
+    museum or other holder the scan comes from (`scan` in `plates.json`, 440 of the 721),
     the line reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons";
     where it names nobody,
     "Source: Wikimedia Commons".
@@ -20062,7 +20062,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     so the site has no sentence,
     no string and no type for it,
     and the credit of such a record is to the letter what it is without the note.
-    The records of four plates carry the note (`poster-not-named` in `records.json`, 4 of the 720), each with `not-said`.
+    The records of four plates carry the note (`poster-not-named` in `records.json`, 4 of the 721), each with `not-said`.
     They are Major Mitchell's Cockatoo's (card 309) and the Red-Winged Parrot's (card 333),
     whose pages name one account in their Author field under "Version on Flickr",
     and the Forest Owlet's (card 388) and the Squirrel Cuckoo's (card 686),
@@ -20128,7 +20128,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     (`last` and `died` beside a ground that rests on a year:
     the plate is in the public domain because it was published in the United States before 1929,
     and the credit does not leave out that its painter died less than 100 years ago).
-    Ten plates of the pack have the first:
+    Eleven plates of the pack have the first:
     the Orange-Breasted Bunting's (card 656),
     from the *Magasin de Zoologie*,
     the Ash-Throated Flycatcher's (card 16),
@@ -20147,13 +20147,15 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     from *Bird-Lore*,
     the Rufescent Tiger-Heron's (card 669),
     from the *Planches enluminées d'histoire naturelle*,
-    and the Thekla's Lark's (card 233),
-    from *The Birds of Tunisia*;
+    the Thekla's Lark's (card 233),
+    from *The Birds of Tunisia*,
+    and the Mediterranean Shearwater's (card 517),
+    from *A Monograph of the Petrels*;
     the record of each at the Internet Archive has no field that speaks of rights.
     Such a plate is allowed where the year of its ground was read and quoted,
     in one of two ways (the second answered on 13 December 2026):
     on the plate itself,
-    as the first of the ten prints its year,
+    as the first of the eleven prints its year,
     1841,
     and the fifth its own,
     1789;
@@ -20188,6 +20190,13 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     its record also quotes its painter's year of death,
     1940,
     from a page of Wikimedia Commons.
+    The eleventh stands on the ground `artist`,
+    by the one more case of 23 December 2026 that follows:
+    its record quotes its maker's year of death,
+    1912,
+    and the years of its work,
+    1907–1910,
+    each from a field of the record of its own scanned volume.
     A year quoted from another text carries no such plate, and neither does one that somebody typed; `test/plates.test.mjs` holds each such plate to that.
     ONE more case (decided on 23 December 2026):
     a leaf of a book whose record at the Internet Archive states no rights may stand on the ground `artist` where its record quotes,
@@ -20200,7 +20209,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     Both bounds are the pack's own: the case asks that both years are quoted, adds no ground and takes no bound away, and no word of the import changed.
     The test of the pack's numbers (`test/plates.test.mjs`) holds the case and tries it on a planted leaf.
     The test of what a credit says of rights asks the same case.
-    No plate of the pack stands so.
+    The Mediterranean Shearwater's plate (card 517) is the first that stands so, in the pack since 23 December 2026.
     No plate of the pack has the third today:
     the 0 records with such a painter are held back,
     since no record names such a painter any more (the ones that did came into the pack on the ground `died-by-1955`),
@@ -20653,7 +20662,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   an illustrator,
   in its structured data.
   The plate itself prints "Keulemans lith" and names nobody else as having drawn it, so the credit names John Gerrard Keulemans.
-  54 of the birds the review left out have a record after all,
+  55 of the birds the review left out have a record after all,
   of another scan or another plate,
   from a book at the Internet Archive or,
   for the Black Vulture (card 32),
@@ -20981,7 +20990,14 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The test of what a credit says of rights asks the same case.
   Until that day the test of what a credit says of rights took the ground `artist` beside such a record with no quote asked, and the test of the pack's numbers refused it; the two say one thing since.
   The list's spec (`src/app/plates/plates.spec.ts`) has the same case, for a credit that says who died and when, in 1925 or earlier, and tries it on planted credits.
-  No plate of the pack stands so.
+  The Mediterranean Shearwater's plate (card 517) is the first that stands so,
+  in the pack since 23 December 2026:
+  its maker's year of death,
+  1912,
+  is quoted from the creators' field of the record of the volume,
+  and the years of its work,
+  1907–1910,
+  from that record's field for the volume and from its description.
   **The ground of a drawing or a painting.**
   The eighth ground,
   `made-by-1849`,
@@ -21221,7 +21237,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   from a file that has at most 355 pixels for it,
   on a screen with two or three device pixels to a CSS pixel.
   So a plate can have a second file, `src/assets/cards/birds-plates/large/<id>.webp`, which the page's plate draws on such a screen (see "A bird's page") and nothing else ever asks for.
-  585 of the 720 plates have a larger picture: 585 from the scan's own pixels and none enlarged by an upscaler.
+  586 of the 721 plates have a larger picture: 586 from the scan's own pixels and none enlarged by an upscaler.
   135 keep the card's picture:
   8 whose scans have hardly more of the bird than the card's picture,
   and of which an enlarged picture did not pass what is below,
@@ -21230,7 +21246,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the folder's README,
   "The larger pictures that were looked at after their plates came in on the answer of 12 December 2026: cards 151, 174 and 220").
   The other 6 came into the pack after the larger pictures were made and have none yet (cards 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-  Together they are 41.3 MB, 71 kB a plate and 220 kB at the most.
+  Together they are 41.4 MB, 71 kB a plate and 220 kB at the most.
   - **It is the bird's box alone**,
     without the card-shaped canvas:
     the cutter's cut-out,
@@ -21266,9 +21282,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     `plate_style.py check` makes every one again byte for byte, and with `--green` it measures the picture's colours and its opacity at its own size against the scan's.
     The import holds the file to its entry and refuses an upscaler's name on it; it reads no scan, so it cannot tell whether the pinned picture is the edit's.
     `cut-plate.py --check` cuts no such picture and fails on an entry that pins the cutter's own cut-out.
-    230 of the 350 plates that were edited after the cut have the larger picture of their edit.
+    231 of the 351 plates that were edited after the cut have the larger picture of their edit.
     17 have a scan that gives none worth its file.
-    **Each of the other 333 was looked at before it came in**,
+    **Each of the other 334 was looked at before it came in**,
     because a larger picture shows a fault of a mask's edge two to three times as large as the card does:
     as a phone with three device pixels draws it,
     on white and on a dark ground,
@@ -21967,7 +21983,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the leaf with the list of plates of the book that the Bat Falcon's plate is from,
   and the record and the text of a scan of the book that the Common Pauraque's file is a page of,
   and the record of the book that the Clark's Grebe's plate is from and two texts of the scan of that book),
-  and the last fifteen on the 17th (the leaf of the Bronzed Cowbird's plate,
+  and the last eighteen on the 17th (the leaf of the Bronzed Cowbird's plate,
   the record of the book that the Bronzed Cowbird's plate is from and the text of the scan of the book that the Bronzed Cowbird's plate is from,
   the leaf of the Clark's Grebe's plate,
   and the leaf of the Eastern Meadowlark's plate,
@@ -21978,13 +21994,16 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the leaf of the Rufescent Tiger-Heron's plate,
   and the record of the volume that the Mountain Chickadee's page names,
   and the text of the scan of the volume that the Grey Teal's plate is from,
-  and the record of the volume that the Great Potoo's plate is from),
+  and the record of the volume that the Great Potoo's plate is from,
+  and the leaf of the Mediterranean Shearwater's plate,
+  the record of the volume that the Mediterranean Shearwater's plate is from and the text of the scan of that volume),
   and `scripts/plates/fetched.tsv` lists every file with its address,
   the time,
   its size and its SHA-256,
   the pages of people and books a record quotes and the pages of Wikispecies included,
   and the pages that a note on a name that one other page ties quotes:
   two pages of categories of Wikimedia Commons (card 705) and the pages of four other files there (cards 676, 126, 170 and 622).
+  It also lists the one article of the English Wikipedia that a note on a name which the plate's own book takes wider quotes (card 517), fetched on 17 December 2026.
   A record names its two rows and quotes, under `read`, the page's words for the artist, the work, the date, each year of death, where the scan comes from, and the licence and whom it asks to be named.
   What no fetched page states is not shown:
   no work,
@@ -25101,6 +25120,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   which no speaker has read,
   and every other language shows it in English.
   No plate came in with the kind itself.
+  The Mediterranean Shearwater's plate (card 517) carries the note since 23 December 2026, which came into the pack with it.
   **Kinds of note that were answered on 17 December 2026 for a file of Wikimedia Commons whose own account in its volume was read** say what a visitor has to be told of such a plate beside what its page gives.
   `name-tie-account`:
   what the plate's own account says of the lettered name,
@@ -25913,6 +25933,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   which no speaker has read,
   and every other language shows them in English.
   No plate came in with the kind itself.
+  The Mediterranean Shearwater's plate (card 517) carries the note since 23 December 2026, which came into the pack with it.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,
