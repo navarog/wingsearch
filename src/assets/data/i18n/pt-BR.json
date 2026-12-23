@@ -15736,6 +15736,12 @@
     },
     "the bird's name in this language, from {name}": {
       "Translated": null
+    },
+    "The plate's own book names this bird {name} and takes that name wider than this card's bird is taken today: Wikipedia, which volunteers write, says that {split} has since been separated from this card's species. Which of the two the painted bird is was read nowhere.": {
+      "Translated": "O pr\u00f3prio livro da prancha chama esta ave de {name} e usa esse nome em sentido mais amplo do que a ave desta carta tem hoje: a Wikip\u00e9dia, escrita por volunt\u00e1rios, diz que {split} foi desde ent\u00e3o separada da esp\u00e9cie desta carta. Em nenhum lugar se leu qual das duas \u00e9 a ave pintada."
+    },
+    "The plate's own book names this bird {name} and takes that name wider than this card's bird is taken today: Wikipedia, which volunteers write, says that {split} has since been separated from this card's species. Which of the two the painted bird is was read nowhere. The book says that {drawn}.": {
+      "Translated": "O pr\u00f3prio livro da prancha chama esta ave de {name} e usa esse nome em sentido mais amplo do que a ave desta carta tem hoje: a Wikip\u00e9dia, escrita por volunt\u00e1rios, diz que {split} foi desde ent\u00e3o separada da esp\u00e9cie desta carta. Em nenhum lugar se leu qual das duas \u00e9 a ave pintada. O livro diz: {drawn}."
     }
   },
   "parameters": {

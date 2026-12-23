@@ -97,6 +97,7 @@ import {
   NOTE_NAME_TIE_SPECIES_FILE,
   NOTE_ENGLISH_NAME_LETTERED,
   NOTE_YEAR_BY_LIBRARY_RECORD,
+  NOTE_NAME_THEN_WIDER, NOTE_NAME_THEN_WIDER_DRAWN,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -3037,6 +3038,51 @@ describe('historical plates', () => {
           expect(groundFacts(noted(byLibrary), said)).toEqual([told])
         })
       })
+      // The kind for a name that the plate's own book takes wider than the card's bird is taken today
+      // (decided on 23 December 2026).
+      describe('a name that the plate\'s own book takes wider than the card\'s bird is taken today', () => {
+        const wider: PlateNote = { kind: 'name-then-wider', name: 'Puffinus yelkouanus', split: 'the Balearic shearwater' }
+        const figure: PlateNote = {
+          kind: 'name-then-wider', name: 'Puffinus yelkouanus', split: 'the Balearic shearwater',
+          drawn: 'the front bird is drawn from a specimen got at Torbay, in Devonshire, in August 1875',
+        }
+        const told = 'The plate\'s own book names this bird Puffinus yelkouanus and takes that name wider than this card\'s bird is '
+          + 'taken today: Wikipedia, which volunteers write, says that the Balearic shearwater has since been separated from this '
+          + 'card\'s species. Which of the two the painted bird is was read nowhere.'
+        const more = ' The book says that the front bird is drawn from a specimen got at Torbay, in Devonshire, in August 1875.'
+
+        it('says which name the book gives, what has since been separated, and that which of the two it is was read nowhere', () => {
+          expect(groundFacts(noted(wider), english)).toEqual([told])
+          expect(NOTE_NAME_THEN_WIDER.match(/\{\w+\}/g)).toEqual(['{name}', '{split}'])
+          // It never says which of the two the painted bird is.
+          expect(NOTE_NAME_THEN_WIDER).not.toMatch(/the painted bird is (the|a|this)|shows the|is this card's bird/i)
+          expect(NOTE_NAME_THEN_WIDER).toMatch(/Which of the two the painted bird is was read nowhere\.$/)
+        })
+
+        it('has one sentence more where the record gives what the book says of its figure, and no other word changes', () => {
+          expect(groundFacts(noted(figure), english)).toEqual([told + more])
+          expect(NOTE_NAME_THEN_WIDER_DRAWN).toBe(NOTE_NAME_THEN_WIDER + ' The book says that {drawn}.')
+          expect(NOTE_NAME_THEN_WIDER_DRAWN.match(/\{\w+\}/g)).toEqual(['{name}', '{split}', '{drawn}'])
+        })
+
+        it('is said in a language\'s own words where the language has them, with each thing in its place', () => {
+          const german = 'Das Buch nennt den Vogel {name}; abgetrennt wurde seither {split}.'
+          const longer = 'Abgetrennt wurde seither {split}; das Buch nennt den Vogel {name} und sagt: {drawn}.'
+          const said = (words: string) => words === NOTE_NAME_THEN_WIDER ? german : words === NOTE_NAME_THEN_WIDER_DRAWN ? longer : words
+          expect(groundFacts(noted(wider), said))
+            .toEqual(['Das Buch nennt den Vogel Puffinus yelkouanus; abgetrennt wurde seither the Balearic shearwater.'])
+          expect(groundFacts(noted(figure), said)).toEqual(['Abgetrennt wurde seither the Balearic shearwater; das Buch nennt den Vogel '
+            + 'Puffinus yelkouanus und sagt: the front bird is drawn from a specimen got at Torbay, in Devonshire, in August 1875.'])
+        })
+
+        it('is the English sentence where a translation has lost one of its places', () => {
+          const lost = 'Das Buch nennt den Vogel {name}.'
+          const lostFigure = 'Das Buch nennt den Vogel {name}; abgetrennt wurde seither {split}.'
+          const said = (words: string) => words === NOTE_NAME_THEN_WIDER ? lost : words === NOTE_NAME_THEN_WIDER_DRAWN ? lostFigure : words
+          expect(groundFacts(noted(wider), said)).toEqual([told])
+          expect(groundFacts(noted(figure), said)).toEqual([told + more])
+        })
+      })
       // The kind for a year that the page of the scan does not give (answered on 17 December 2026).
       describe('a year that the page of the scan does not give', () => {
         const byCategory: PlateNote = { kind: 'year-by-the-works-category' }
@@ -3665,7 +3711,7 @@ describe('historical plates', () => {
           'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told', 'name-tie-account',
           'source-scan-licence', 'second-line-not-read', 'second-figure-not-named', 'sex-sign-not-quoted', 'file-put-back',
           'lettering-not-quoted', 'figure-by-page-note', 'sex-and-age-not-said', 'name-tie-species-file', 'english-name-lettered',
-          'year-by-library-record']
+          'year-by-library-record', 'name-then-wider']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

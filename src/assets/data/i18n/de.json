@@ -14866,6 +14866,12 @@
     },
     "the bird's name in this language, from {name}": {
       "Translated": null
+    },
+    "The plate's own book names this bird {name} and takes that name wider than this card's bird is taken today: Wikipedia, which volunteers write, says that {split} has since been separated from this card's species. Which of the two the painted bird is was read nowhere.": {
+      "Translated": "Das Buch, aus dem die Tafel stammt, nennt diesen Vogel {name} und fasst diesen Namen weiter, als der Vogel dieser Karte heute gefasst wird: Wikipedia, von Freiwilligen geschrieben, sagt, dass {split} inzwischen von der Art dieser Karte abgetrennt wurde. Welcher der beiden der gemalte Vogel ist, war nirgends zu lesen."
+    },
+    "The plate's own book names this bird {name} and takes that name wider than this card's bird is taken today: Wikipedia, which volunteers write, says that {split} has since been separated from this card's species. Which of the two the painted bird is was read nowhere. The book says that {drawn}.": {
+      "Translated": "Das Buch, aus dem die Tafel stammt, nennt diesen Vogel {name} und fasst diesen Namen weiter, als der Vogel dieser Karte heute gefasst wird: Wikipedia, von Freiwilligen geschrieben, sagt, dass {split} inzwischen von der Art dieser Karte abgetrennt wurde. Welcher der beiden der gemalte Vogel ist, war nirgends zu lesen. Das Buch sagt: {drawn}."
     }
   },
   "parameters": {

@@ -3266,6 +3266,17 @@ rests on a year which the library's record gives and the plate's own page gives 
 the credit says so (`year-by-library-record`). The note gives no ground: the import took such a
 record's ground before the note was there, and holds it by the ground's own rules. **The import
 asks for the note**: such a record is refused without it, but where its plate is held back.
+*A name that the plate's own book takes wider than the card's bird is taken today* (decided on
+23 December 2026). A leaf of a book that letters a name which its own book also ties to the
+card's scientific name: the record's note `name-tie-book` says that, and stays as it is. The
+book uses that name for more birds than the card's species holds today: an article of the
+English Wikipedia says that a form has since been separated from the card's species, and
+nothing that was read says which of today's species the painted bird is. The credit says so in
+plain words, and, where the book says it, what the book says its figure is drawn from; no word
+of it states which of today's species the painted bird is (`name-then-wider`). The kind ties no
+name. **The import asks for the note of no record**: nothing in a record tells that a book
+takes a name wider, so the kind is allowed where the papers of a plate bring it, and is never
+asked for.
 *A year that the page of the scan does not give* (answered on 17 December 2026). A file whose
 page has an empty date field and stands in a category for files whose date is missing. The year
 in the credit is the book's: the page of the book's category at Wikimedia Commons gives it as
@@ -3471,6 +3482,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `name-tie-species-file` | a file of Wikimedia Commons whose plate letters another name than its card's and whose page gives the card's scientific name nowhere: the page files the plate under one category of a bird, of the species that the site's own species file (`scripts/species/overrides.json`) takes for the card | the lettered name and the title, each as the plate spells it (`name`, `title`), with two readings of each (`readings`, `titleReadings`), each held by both readings and quoted by the record as read on the plate; two `quotes` of the file's own page, its `Description` and its one `category` of a bird; the three values of the card's line of the species file (`species`: `card`, `code`, `reason`), letter for letter as the tree's file has them under the key of the card's scientific name. The import reads that line from the tree itself: the quoted category is the species' own, its words the scientific name of the species that the line takes for the card (the one name its reason gives in the words "so <a species' English name> (<its scientific name>)") and, beside that name, at most what stands in round brackets after it; and a category of the page that the record quotes under `read.name` is that one, letter for letter, once | the title and the name the plate letters, as one (`lettered`), the species under which the page files the plate (`filed`) and what the species file says of the card's scientific name, in its own words (`says`): "The plate letters this bird {lettered}. The page of this plate files it under {filed}, which the site's own species file takes for this card's bird. Against that tie: this card's scientific name stands nowhere on that page; of that name the species file says “{says}”; and one category alone ties the lettered name to that species, a category of a wiki that volunteers write." |
 | `english-name-lettered` | a file of Wikimedia Commons whose plate letters the card's own English name, alike and for certain in two readings, and beside it another Latin name of which one word was read with a doubt, on a page that names no bird, in no field and in no category; no page that was read gives the card's scientific name for the plate | the English name as the plate letters it (`name`), which is the card's English name letter for letter, the case of its letters aside, and the whole of one line that the record quotes as read on the plate, with two readings of it (`readings`), each the name itself and without a mark of a doubt; the other Latin name (`latin`), the whole of one line that the record quotes as read on the plate and no name of the card, with two readings of it (`latinReadings`), alike, and the one word of it that was read with a doubt (`doubted`). The note quotes no page. The record's `read.name` has no entry of the file's own page, and no entry of a fetched page that gives the card's scientific name but for the page Wikispecies has for that name. `printedName`, where the record has it, is the other Latin name, and the credit leaves it out | the English name and the other Latin name (`name`, `latin`): "The plate letters this card's English name, {name}, and that name is what ties the plate to this card. Beside it the plate letters another Latin name, {latin}, of which one word was read with a doubt. The page of this plate gives it no name of a bird: its fields, its tags and its categories hold neither this card's English name nor its scientific name, and a tag that is a word for birds or one word of this card's English name names no one bird by itself. No page that was read gives this card's scientific name for the plate." |
 | `year-by-library-record` | a record whose ground rests on its year, where the library's record of the volume that the plate's page names gives that year plain, the title page of that volume prints no year and the plate's own page gives the year with a mark of doubt (a question mark after the year, square brackets round it, or both): the ground of such a record rests on a year which the library's record gives and the plate's own page gives in doubt, and the credit says so. The import asks for the note: such a record is refused without it, but where its plate is held back | the record's own two entries under `read.date`, each letter for letter (`quotes`): the words of the date field of the plate's own page, which hold the record's year with a mark of doubt, and the words of the library's record, by its address, which hold the year and no mark of doubt; and what each of two readers made of the title page of the volume (`readings`), each of which says that no year, or no figure, stands in the print and neither of which holds a year: four figures that begin 15 to 20, also with one space between the second and the third, or a Roman number, in capitals or in small letters, that begins as such a year begins (MD or MM and one or more of C, L, X, V and I, or MCM and none or more of them), with or without a point or white space between two of its letters. Not seen: A year in words is not read: a title page can print one in any language. A reading that says in its own words that a year stands in the print, without spelling it, is not refused for that: the refusal reads a year, and not what a reading says of one, and the words in which a reading says that no year is printed are held as before (`NO_YEAR_IN_PRINT`). Two readings in the same words are taken: two readers who copy the same lines of a title page write the same words, so the import cannot tell two readings from one that was written twice, and that each was made apart rests on the papers of the change that made them. No code ties the item whose record the note quotes to the volume which the plate's page names: the note's sentence says "the volume that this plate's page names", and what ties the two is told in the papers of the change that brought the card. | the page's words for the year, read from the quote of its date field (`doubted`): "The year in the credit is from the library's record of the volume that this plate's page names, and the plate's public-domain ground rests on it. The title page of that volume prints no year, and this plate's page gives the year with a mark of doubt, as {doubted}. The library's record does not say whether its year is that of this volume or of the whole work." |
+| `name-then-wider` | a leaf of a book: it letters a name that its own book also ties to the card's scientific name, the book uses that name for more birds than the card's species holds today, and nothing that was read says which of today's species the painted bird is. The note stands beside the record's `name-tie-book`, which ties the name; it ties no name itself, and the import asks for it of no record | the lettered name (`name`) and the plate's lettering of it as each of two readers read it (`readings`), both as the record's note `name-tie-book` has them; `quotes`, each with what it gives (`gives`): one or more of a text of the scan of the plate's own book whose words say where the book has the bird (`range`); ONE of an article of the English Wikipedia, the article of the card's scientific name or of its English name, whose words say that a form has been separated from the card's species (`split`); and, where the book says it, the book's words on what its figure is drawn from, with the book's own correction of them where it prints one (`figure`); the separated species in the article's words (`split`: letter for letter a piece of that one quote, and never a name of the card); what the book says of its figure, in plain words (`drawn`: it names no person and no bird, and every word of it that begins with a capital and every figure in it stands in the quotes on the figure), which stands exactly where the words on the figure are quoted; and `form`: `short` where the credit leaves the sentence on the figure out. The article is a row of an article in the fetch table, and the book's text a row of a book | "The plate's own book names this bird … and takes that name wider than this card's bird is taken today: Wikipedia, which volunteers write, says that … has since been separated from this card's species. Which of the two the painted bird is was read nowhere." Where the record gives what the book says of its figure, and is not in its short form, one sentence more: "The book says that …." |
 | `poster-not-named` | **of the record alone**: its own page names, beside the artist, an account or a collection through which this version of the picture came, and the page does not say that the account is an institution's, so the credit does not name it | the words under which the page names it, each with its field (`quotes`), as the page prints them up to the name: one of the phrases that `check-fetched.py` types (`POSTER_WORDS`), with at most a colon after it; and why the credit does not name it (`why`: `not-said`, or `a-person` where the page gives the account as a person's); never the name; never beside `scan.by` | nothing: the note is in the record and in no credit, and the credit is to the letter what it is without the note |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
@@ -5339,6 +5351,79 @@ year, and says that the date is the one its page gives. `two-years-on-page` is f
 gives two different years, on a ground that does not rest on the year. No plate came in with
 the kind itself, and the rule is shown on a file of the pack, changed.
 The Great Potoo's plate (card 631) carries the note since 20 December 2026, which came into the pack with it.
+### A name that the plate's own book takes wider than the card's bird is taken today
+
+**`name-then-wider`** (decided on 23 December 2026) is for a leaf of a book whose print letters
+a name that its own book also ties to the card's scientific name, where the book uses that name
+for more birds than the card's species holds today, and where nothing that was read says which
+of today's species the painted bird is. The record's note `name-tie-book` says that the book
+ties the name, and stays as it is: this note stands beside it. The kinds nearest to it each say
+something else. `name-tie-book` ties the name and says nothing of how wide the book takes it;
+`another-bird` is for a page that says that the plate shows another bird, which no page says
+here; `race-not-told` is for the card of a race or for a lettered name of a race;
+`name-tie-older` is for an older name that the file's own page gives; and `which-figure` is for
+a sheet of more than one kind.
+
+```json
+"notes": [{ "kind": "name-then-wider", "name": "<the lettered name, as the note name-tie-book has it>",
+            "readings": ["<the first reader's reading, as that note has it>", "<the second reader's>"],
+            "split": "<the separated species, in the article's words>",
+            "drawn": "<what the book says its figure is drawn from, in plain words>",
+            "quotes": [{ "in": "<the address of a text of the scan of the plate's own book>", "gives": "range", "words": "<its words on where it has the bird>" },
+                       { "in": "https://en.wikipedia.org/wiki/<the card's scientific name>", "field": "<the heading the words stand under>", "gives": "split", "words": "<its words on the form that has been separated>" },
+                       { "in": "<the same text of the book>", "gives": "figure", "words": "<the book's words on what its figure is drawn from>" }] }]
+```
+
+**What the note rests on.** `name` and `readings` are those of the record's note
+`name-tie-book`, letter for letter. Each quote says what it gives (`gives`). One or more are of
+a text of the scan of the plate's own book, the item that the record's `scan.page` is a leaf of,
+and say where the book has the bird (`range`). ONE is of an article of the English Wikipedia,
+the article of the card's scientific name or of its English name, and its words say that a form
+has been separated from the card's species (`split`); `split` is the name of the separated
+species in the article's words, letter for letter a piece of that quote, and never a name of
+the card. Where the book says what its figure is drawn from, the note quotes the book's words on
+it, with the book's own correction of those words where it prints one (`figure`), and gives
+them in plain words (`drawn`): every word of `drawn` that begins with a capital, and every
+figure in it, stands in the quotes on the figure, and it holds no name of a person, no name of
+the card, not the lettered name and not the name of the separated species. `drawn` stands
+exactly where the words on the figure are quoted. **The short form**: with `"form": "short"` the
+credit leaves the sentence on the figure out, and `drawn` and the quotes stay in the record;
+it is for a credit that does not fit the room a page holds for one.
+
+**The article is quoted as Wikipedia's own words.** Wikipedia's plain words may be quoted as
+Wikipedia's, also where the article gives another page as their source in a footnote; words
+that stand in an article as a quotation of another's words are that other's, and are not quoted
+by this note. The import reads no page: whoever writes the record holds the quote against the
+fetched article. The article is a row of an article in the fetch table (`article`), which the
+test of that table takes only where a note of this kind quotes it, and the English Wikipedia is
+in the table for nothing else.
+
+**That the book takes the name wider is a reading**, of the book's words on where it has the
+bird beside the article's words: no quoted page says it in so many words, and the article's
+words say that a form has been separated, not when, and not that the book's name held it. The
+credit's sentence says: "The plate's own book names this bird … and takes that name wider than
+this card's bird is taken today: Wikipedia, which volunteers write, says that … has since been
+separated from this card's species. Which of the two the painted bird is was read nowhere."
+Where the record gives `drawn` and is not in its short form, one sentence more: "The book says
+that …." It never says which of today's species the painted bird is.
+
+The import refuses the note on a record that has no note `name-tie-book`, or whose `name` and
+`readings` are not that note's; with no quote of the book's text on where it has the bird, or
+one whose address is not a text of the item that the record's `scan.page` is a leaf of; with no
+quote of an article of the English Wikipedia, with more than one, with a quote of another page,
+or with the article of another species; with a `split` that is no piece of the article's
+quoted words, or that is the card's own English or scientific name; with `drawn` without a
+quote of the book's words on the figure, or such a quote without `drawn`; with a `drawn` that
+holds a word with a capital or a figure which those quotes do not hold, the name of a person,
+the card's English or scientific name, the lettered name or the words of `split`; with the
+short form on a note that has no `drawn`; with anything else typed into it; and twice in a
+record. **The import asks for the note of no record**: nothing in a record tells that a book
+takes a name wider, so the kind is allowed where the papers of a plate bring it and is never
+asked for. **The kind ties no name**: it stands in no list of the import of the kinds that tie
+a name to the card's bird, and the tie of the record is its `name-tie-book`. The two sentences
+are rows of the translators' sheets; `strings.json` brings a translation of each for eight
+languages, which no speaker has read. No plate came in with the kind itself, and the rule is
+shown on the made-up leaf.
 ### A year that the page of the scan does not give
 
 **`year-by-the-works-category`** (answered on 17 December 2026) is for a file of Wikimedia
@@ -11635,6 +11720,12 @@ was removed, the sentence about such plates that follows the first paragraph of 
 credits, and the list's last paragraph, which was reworded.
 "Upscaled for Wingsearch", the line an enlarged picture's credit gains, has no translation in any
 language either: it is a row of every workbook, for a translator to fill.
+The two sentences of the note on a name that the plate's own book takes wider than the card's
+bird is taken today (`name-then-wider`) came with a translation for eight of the nine languages:
+German, Danish, Spanish, French, Dutch, Polish, Portuguese and Ukrainian. A language model wrote
+them and no speaker has read them. Japanese has none: the font of the Japanese texts holds the
+characters of those texts and no others, and a translation with a character more needs the font
+made again from its package. Every other language shows the two sentences in English.
 The names of artists, works, libraries and sources are not strings: they are printed as the record
 has them, in every language.
 

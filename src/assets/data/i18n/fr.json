@@ -15241,6 +15241,12 @@
     },
     "the bird's name in this language, from {name}": {
       "Translated": null
+    },
+    "The plate's own book names this bird {name} and takes that name wider than this card's bird is taken today: Wikipedia, which volunteers write, says that {split} has since been separated from this card's species. Which of the two the painted bird is was read nowhere.": {
+      "Translated": "Le livre dont vient la planche nomme cet oiseau {name} et donne \u00e0 ce nom un sens plus large que celui qu'a aujourd'hui l'oiseau de cette carte : Wikip\u00e9dia, r\u00e9dig\u00e9e par des b\u00e9n\u00e9voles, dit que {split} a depuis \u00e9t\u00e9 s\u00e9par\u00e9 de l'esp\u00e8ce de cette carte. Lequel des deux est l'oiseau peint n'a \u00e9t\u00e9 lu nulle part."
+    },
+    "The plate's own book names this bird {name} and takes that name wider than this card's bird is taken today: Wikipedia, which volunteers write, says that {split} has since been separated from this card's species. Which of the two the painted bird is was read nowhere. The book says that {drawn}.": {
+      "Translated": "Le livre dont vient la planche nomme cet oiseau {name} et donne \u00e0 ce nom un sens plus large que celui qu'a aujourd'hui l'oiseau de cette carte : Wikip\u00e9dia, r\u00e9dig\u00e9e par des b\u00e9n\u00e9voles, dit que {split} a depuis \u00e9t\u00e9 s\u00e9par\u00e9 de l'esp\u00e8ce de cette carte. Lequel des deux est l'oiseau peint n'a \u00e9t\u00e9 lu nulle part. Le livre dit : {drawn}."
     }
   },
   "parameters": {

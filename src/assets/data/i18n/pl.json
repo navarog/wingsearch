@@ -15392,6 +15392,12 @@
     },
     "the bird's name in this language, from {name}": {
       "Translated": null
+    },
+    "The plate's own book names this bird {name} and takes that name wider than this card's bird is taken today: Wikipedia, which volunteers write, says that {split} has since been separated from this card's species. Which of the two the painted bird is was read nowhere.": {
+      "Translated": "Ksi\u0105\u017cka, z kt\u00f3rej pochodzi tablica, nazywa tego ptaka {name} i rozumie t\u0119 nazw\u0119 szerzej, ni\u017c dzi\u015b rozumie si\u0119 ptaka z tej karty: Wikipedia, pisana przez wolontariuszy, podaje, \u017ce {split} zosta\u0142 od tamtego czasu oddzielony od gatunku z tej karty. Nigdzie nie znaleziono informacji, kt\u00f3rym z tych dw\u00f3ch jest namalowany ptak."
+    },
+    "The plate's own book names this bird {name} and takes that name wider than this card's bird is taken today: Wikipedia, which volunteers write, says that {split} has since been separated from this card's species. Which of the two the painted bird is was read nowhere. The book says that {drawn}.": {
+      "Translated": "Ksi\u0105\u017cka, z kt\u00f3rej pochodzi tablica, nazywa tego ptaka {name} i rozumie t\u0119 nazw\u0119 szerzej, ni\u017c dzi\u015b rozumie si\u0119 ptaka z tej karty: Wikipedia, pisana przez wolontariuszy, podaje, \u017ce {split} zosta\u0142 od tamtego czasu oddzielony od gatunku z tej karty. Nigdzie nie znaleziono informacji, kt\u00f3rym z tych dw\u00f3ch jest namalowany ptak. Ksi\u0105\u017cka podaje: {drawn}."
     }
   },
   "parameters": {
