@@ -15847,6 +15847,15 @@
     "the bird's name in this language, from {name}": {
       "Translated": "fuglens navn p\u00e5 dette sprog, fra {name}",
       "m": true
+    },
+    "The plate's own book names this bird {name} and takes that name wider than this card's bird is taken today: Wikipedia, which volunteers write, says that {split} has since been separated from this card's species. Which of the two the painted bird is was read nowhere.": {
+      "Translated": "Tavlens egen bog kalder denne fugl {name} og bruger det navn bredere, end fuglen p\u00e5 dette kort opfattes i dag: Wikipedia, som skrives af frivillige, siger, at {split} siden er blevet udskilt fra dette korts art. Hvilken af de to den malede fugl er, st\u00e5r ingen steder."
+    },
+    "The plate's own book names this bird {name} and takes that name wider than this card's bird is taken today: Wikipedia, which volunteers write, says that {split} has since been separated from this card's species. Which of the two the painted bird is was read nowhere. The book says that {drawn}.": {
+      "Translated": "Tavlens egen bog kalder denne fugl {name} og bruger det navn bredere, end fuglen p\u00e5 dette kort opfattes i dag: Wikipedia, som skrives af frivillige, siger, at {split} siden er blevet udskilt fra dette korts art. Hvilken af de to den malede fugl er, st\u00e5r ingen steder. Bogen siger: {drawn}."
+    },
+    "The book says that its plates are coloured by hand and that their colouring was entrusted to {group}. It names none of them, does not say who of them coloured this plate, and none is lettered on it.": {
+      "Translated": "Bogen siger, at dens tavler er h\u00e5ndkolorerede, og at koloreringen blev betroet {group}. Den n\u00e6vner ingen af dem ved navn, siger ikke, hvem af dem der kolorerede denne tavle, og ingen af dem er angivet p\u00e5 den."
     }
   },
   "parameters": {

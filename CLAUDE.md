@@ -2375,7 +2375,8 @@ marked so,
 once,
 the picture on which a note read a line is such a row,
 and the hand review's line of that card does not say of a picture that it is none,
-and the page of a category of Wikimedia Commons or of a file there that is no plate's own is a row only where a note on a name that one other page ties quotes it),
+and the page of a category of Wikimedia Commons or of a file there that is no plate's own is a row only where a note on a name that one other page ties quotes it,
+and an article of the English Wikipedia is a row only where a note on a name that the plate's own book takes wider quotes it),
 a page that a note of a record quotes is read by that note,
 what a credit shows is in the words its record quotes,
 a record whose year is not known and that carries the note for it quotes nothing for its date,
@@ -2412,6 +2413,9 @@ the folder's README names every such file that came into the pack later with an 
 a credit says what the record of a book holds about rights exactly where that record gives no statement of them,
 a plate of a book whose record states no rights stands on the ground of a painter who died by 1955 only where its record quotes both years of that ground from fetched pages,
 which it tries on a planted leaf,
+and on the ground of makers who died more than 100 years ago only where its record quotes the years of death of those who drew the plate and the years of the work from fields of the record of the plate's own scanned volume,
+which it tries on a planted leaf of its own,
+clause by clause,
 a plate whose book's record says only that no copyright issue is known stands on years that were read,
 a name that a plate's book gives its bird and that was first given to another bird is in the credit and is quoted where it is given and where another text says whose it was,
 a plate that is held back has a reason and no picture,
@@ -4505,6 +4509,34 @@ with one reading,
 with words of another page or a field of the record of the book,
 with nothing quoted,
 and twice in a record.
+It runs the import on the kind for those who coloured a book's plates where the book names them only together,
+on the made-up leaf of a book:
+which passes with the book's own words for those people in its credit and with the credit the leaf has without the note otherwise,
+also where the book says that its plates are coloured by hand in the other spelling and the other order of the words,
+where it says both in one sentence,
+where a title page's line in capitals says by whom the plates are,
+and with two readings in the same words,
+and is refused with a quote of another page,
+with a quote of the text of another item or of a field of the record of the book,
+without quoted words that say that the plates are coloured by hand,
+with a `group` changed by one letter,
+with the other apostrophe,
+with no `group`,
+with a `group` that stands only in quoted words that do not speak of colouring,
+with quoted words that hold `group` and do not say that the colouring was entrusted,
+with a quote on colouring that speaks of this plate,
+of a plate by its number or of the card's bird,
+with a quote with "coloured by" and a name,
+with a title or without,
+with a reading with a name,
+with one reading,
+beside the note for a colourist who is not told,
+beside each of the three kinds for lettering of the print,
+with a sentence that says who of them coloured this plate,
+with a name of one of them in a field of its own,
+with nothing quoted,
+twice in a record,
+and on a file of Wikimedia Commons.
 It runs the import on the kind for what the plate's own account says of a name that a list ties,
 on a file of the pack whose record has a note for the tie by the list of Wikispecies,
 with a made-up account:
@@ -4945,6 +4977,52 @@ a year in words,
 words that say that a year stands in the print without spelling it,
 two readings in the same words,
 and the record of another item than the volume which the plate's page names.
+It runs the import on the kind for a name that the plate's own book takes wider than the card's bird is taken today,
+on the made-up leaf of a book,
+whose record is made to carry a note that ties its lettered name by a text of its own book:
+which passes with the lettered name,
+the separated species and what the book says of its figure in its credit,
+in its long form,
+and without the sentence on the figure in its short form,
+with the quotes on the figure kept in the record and without them,
+also with the article of the card's English name and with one quote on the figure,
+and with the credit it has with its tie alone otherwise,
+and is refused on a record that has no note `name-tie-book`,
+with another name or other readings than that note's,
+with no quote of the book's text on where it has the bird,
+with a quote of the text of another item or of a field of the record of the book,
+with the article as what gives where the book has the bird,
+with a quote that does not say what it gives,
+with no quote of an article of the English Wikipedia,
+with two,
+with the book's text as what gives the separated form,
+with a page of another wiki or a person's page,
+with the article of another species,
+with words of the article that do not say that a form has been separated,
+with no `split`,
+with a `split` that is no piece of the article's words,
+with the card's English or scientific name as the separated species,
+with `drawn` without a quote of the book's words on the figure and such a quote without `drawn`,
+with a word with a capital or a figure in `drawn` that the quotes on the figure do not hold,
+with the name of a person or a person's title in it,
+with the card's English or scientific name,
+the lettered name or the separated species in it,
+with the short form on a note that has no `drawn`,
+with another form,
+with a sentence that says which of the two the painted bird is,
+with nothing quoted,
+with a quote read on the plate,
+twice in a record,
+and on a file of Wikimedia Commons.
+It holds the kind to standing in none of the import's lists of the kinds that tie a name, and the kind's second wording to being the first with one sentence more.
+It holds an article of the English Wikipedia to being a row of the fetch table only where a note of this kind quotes it,
+and tries that on a made-up row:
+an article that nothing reads,
+an article as the page of another file or as a book's row,
+a page of another wiki as an article,
+an article with a card,
+an article that a note of another kind or a record's own quote names,
+and the text of the plate's own book as a row of another kind.
 It holds a record that quotes the year of its credit from the name of a category of its page alone to a note on a year (see "The historical plates"),
 over the pack's records and on records of its own,
 and runs the import on such a record of the pack:
@@ -11789,7 +11867,7 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     The plate is at its widest, 400px, in a window of about 432 to 859px (a large phone, a phone held sideways, a small tablet), and there it is two thirds more.
     The card's own picture, on the page and in the list, is the card component's and is drawn as before.
   - **A screen with more device pixels than CSS pixels is given a larger picture**,
-    where the plate has one (585 of the 720; see "The larger picture" under "The historical plates"):
+    where the plate has one (586 of the 721; see "The larger picture" under "The historical plates"):
     `assets/cards/birds-plates/large/<id>.webp`,
     the bird's box alone,
     with up to twice the pixels a phone 390px wide draws of the bird.
@@ -19807,15 +19885,15 @@ What keeps them out of the site, and in a local build:
 ### The historical plates
 
 The asset pack `plates`: "Historical plates", the last option of the public site's "Bird display" select, and what a visitor who has chosen nothing is shown (see "The display a visitor starts with").
-720 public-domain plates from old bird books (680 birds, 40 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
+721 public-domain plates from old bird books (681 birds, 40 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
 18.9 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
-a plate for 720 of the 747 bird and hummingbird cards (96.4%).
-585 of the 720 plates have a larger picture for a card's page as well,
+a plate for 721 of the 747 bird and hummingbird cards (96.5%).
+586 of the 721 plates have a larger picture for a card's page as well,
 in `assets/cards/birds-plates/large/<id>.webp`,
-41.3 MB,
+41.4 MB,
 which no list names and only that page asks for ("The larger picture" below).
-565 are files of Wikimedia Commons and 155 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
+565 are files of Wikimedia Commons and 156 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 52 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
 Another 2 plates have a record and are held back ("A plate can be held back" below).
 With the plates as the display, a bird that has a plate is painted with it in the list and on its card, and every other card keeps its silhouette.
@@ -19881,10 +19959,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `test/plates.test.mjs` fails on a translation that loses one.
   The other packs' texts are as they were, and the note is headed by the chosen pack's name.
 - **The credit is under the plate on the bird's page.**
-  `assets/data/plates.json` (279 kB, 28 kB gzipped) is not in the bundle.
+  `assets/data/plates.json` (280 kB, 29 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
-  artist · work · year (50 of the 720 show no work,
+  artist · work · year (50 of the 721 show no work,
   all of them files of Wikimedia Commons:
   one is shown only where the record quotes a fetched page for the title,
   and the pack makes no title out of a page's citation of a book or a journal,
@@ -19923,7 +20001,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and `test/plate-style.test.mjs` to the ones about the edited plates.
   - **Where the scan comes from.**
     Where the page of a scan names the library,
-    museum or other holder the scan comes from (`scan` in `plates.json`, 439 of the 720),
+    museum or other holder the scan comes from (`scan` in `plates.json`, 440 of the 721),
     the line reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons";
     where it names nobody,
     "Source: Wikimedia Commons".
@@ -19984,7 +20062,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     so the site has no sentence,
     no string and no type for it,
     and the credit of such a record is to the letter what it is without the note.
-    The records of four plates carry the note (`poster-not-named` in `records.json`, 4 of the 720), each with `not-said`.
+    The records of four plates carry the note (`poster-not-named` in `records.json`, 4 of the 721), each with `not-said`.
     They are Major Mitchell's Cockatoo's (card 309) and the Red-Winged Parrot's (card 333),
     whose pages name one account in their Author field under "Version on Flickr",
     and the Forest Owlet's (card 388) and the Squirrel Cuckoo's (card 686),
@@ -20050,7 +20128,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     (`last` and `died` beside a ground that rests on a year:
     the plate is in the public domain because it was published in the United States before 1929,
     and the credit does not leave out that its painter died less than 100 years ago).
-    Ten plates of the pack have the first:
+    Eleven plates of the pack have the first:
     the Orange-Breasted Bunting's (card 656),
     from the *Magasin de Zoologie*,
     the Ash-Throated Flycatcher's (card 16),
@@ -20069,13 +20147,15 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     from *Bird-Lore*,
     the Rufescent Tiger-Heron's (card 669),
     from the *Planches enluminées d'histoire naturelle*,
-    and the Thekla's Lark's (card 233),
-    from *The Birds of Tunisia*;
+    the Thekla's Lark's (card 233),
+    from *The Birds of Tunisia*,
+    and the Mediterranean Shearwater's (card 517),
+    from *A Monograph of the Petrels*;
     the record of each at the Internet Archive has no field that speaks of rights.
     Such a plate is allowed where the year of its ground was read and quoted,
     in one of two ways (the second answered on 13 December 2026):
     on the plate itself,
-    as the first of the ten prints its year,
+    as the first of the eleven prints its year,
     1841,
     and the fifth its own,
     1789;
@@ -20110,7 +20190,26 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     its record also quotes its painter's year of death,
     1940,
     from a page of Wikimedia Commons.
+    The eleventh stands on the ground `artist`,
+    by the one more case of 23 December 2026 that follows:
+    its record quotes its maker's year of death,
+    1912,
+    and the years of its work,
+    1907–1910,
+    each from a field of the record of its own scanned volume.
     A year quoted from another text carries no such plate, and neither does one that somebody typed; `test/plates.test.mjs` holds each such plate to that.
+    ONE more case (decided on 23 December 2026):
+    a leaf of a book whose record at the Internet Archive states no rights may stand on the ground `artist` where its record quotes,
+    each from a field of the record of the plate's own scanned volume,
+    the year of death of everyone the credit names as having drawn the plate,
+    which like every other year of death that the record keeps is more than 100 years ago,
+    and the years of the work,
+    which lie before 1929;
+    and in no other case.
+    Both bounds are the pack's own: the case asks that both years are quoted, adds no ground and takes no bound away, and no word of the import changed.
+    The test of the pack's numbers (`test/plates.test.mjs`) holds the case and tries it on a planted leaf.
+    The test of what a credit says of rights asks the same case.
+    The Mediterranean Shearwater's plate (card 517) is the first that stands so, in the pack since 23 December 2026.
     No plate of the pack has the third today:
     the 0 records with such a painter are held back,
     since no record names such a painter any more (the ones that did came into the pack on the ground `died-by-1955`),
@@ -20563,7 +20662,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   an illustrator,
   in its structured data.
   The plate itself prints "Keulemans lith" and names nobody else as having drawn it, so the credit names John Gerrard Keulemans.
-  54 of the birds the review left out have a record after all,
+  55 of the birds the review left out have a record after all,
   of another scan or another plate,
   from a book at the Internet Archive or,
   for the Black Vulture (card 32),
@@ -20876,6 +20975,29 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   in the pack since 18 December 2026:
   its painter's year of death is quoted from a page of Wikimedia Commons,
   and the year of its book from the date field of the record of the book.
+  **Beside a book whose record states no rights,
+  the ground `artist` asks that the years of death of those who drew the plate and the years of the work are quoted from the record of the plate's own scanned volume.**
+  ONE more case (decided on 23 December 2026):
+  a leaf of a book whose record at the Internet Archive states no rights may stand on the ground `artist` where its record quotes,
+  each from a field of the record of the plate's own scanned volume,
+  the year of death of everyone the credit names as having drawn the plate,
+  which like every other year of death that the record keeps is more than 100 years ago,
+  and the years of the work,
+  which lie before 1929;
+  and in no other case.
+  Both bounds are the pack's own: the case asks that both years are quoted, adds no ground and takes no bound away, and no word of the import changed.
+  The test of the pack's numbers (`test/plates.test.mjs`) holds the case and tries it on a planted leaf.
+  The test of what a credit says of rights asks the same case.
+  Until that day the test of what a credit says of rights took the ground `artist` beside such a record with no quote asked, and the test of the pack's numbers refused it; the two say one thing since.
+  The list's spec (`src/app/plates/plates.spec.ts`) has the same case, for a credit that says who died and when, in 1925 or earlier, and tries it on planted credits.
+  The Mediterranean Shearwater's plate (card 517) is the first that stands so,
+  in the pack since 23 December 2026:
+  its maker's year of death,
+  1912,
+  is quoted from the creators' field of the record of the volume,
+  and the years of its work,
+  1907–1910,
+  from that record's field for the volume and from its description.
   **The ground of a drawing or a painting.**
   The eighth ground,
   `made-by-1849`,
@@ -21115,7 +21237,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   from a file that has at most 355 pixels for it,
   on a screen with two or three device pixels to a CSS pixel.
   So a plate can have a second file, `src/assets/cards/birds-plates/large/<id>.webp`, which the page's plate draws on such a screen (see "A bird's page") and nothing else ever asks for.
-  585 of the 720 plates have a larger picture: 585 from the scan's own pixels and none enlarged by an upscaler.
+  586 of the 721 plates have a larger picture: 586 from the scan's own pixels and none enlarged by an upscaler.
   135 keep the card's picture:
   8 whose scans have hardly more of the bird than the card's picture,
   and of which an enlarged picture did not pass what is below,
@@ -21124,7 +21246,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the folder's README,
   "The larger pictures that were looked at after their plates came in on the answer of 12 December 2026: cards 151, 174 and 220").
   The other 6 came into the pack after the larger pictures were made and have none yet (cards 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-  Together they are 41.3 MB, 71 kB a plate and 220 kB at the most.
+  Together they are 41.4 MB, 71 kB a plate and 220 kB at the most.
   - **It is the bird's box alone**,
     without the card-shaped canvas:
     the cutter's cut-out,
@@ -21160,9 +21282,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     `plate_style.py check` makes every one again byte for byte, and with `--green` it measures the picture's colours and its opacity at its own size against the scan's.
     The import holds the file to its entry and refuses an upscaler's name on it; it reads no scan, so it cannot tell whether the pinned picture is the edit's.
     `cut-plate.py --check` cuts no such picture and fails on an entry that pins the cutter's own cut-out.
-    230 of the 350 plates that were edited after the cut have the larger picture of their edit.
+    231 of the 351 plates that were edited after the cut have the larger picture of their edit.
     17 have a scan that gives none worth its file.
-    **Each of the other 333 was looked at before it came in**,
+    **Each of the other 334 was looked at before it came in**,
     because a larger picture shows a fault of a mask's edge two to three times as large as the card does:
     as a phone with three device pixels draws it,
     on white and on a dark ground,
@@ -21861,7 +21983,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the leaf with the list of plates of the book that the Bat Falcon's plate is from,
   and the record and the text of a scan of the book that the Common Pauraque's file is a page of,
   and the record of the book that the Clark's Grebe's plate is from and two texts of the scan of that book),
-  and the last fifteen on the 17th (the leaf of the Bronzed Cowbird's plate,
+  and the last eighteen on the 17th (the leaf of the Bronzed Cowbird's plate,
   the record of the book that the Bronzed Cowbird's plate is from and the text of the scan of the book that the Bronzed Cowbird's plate is from,
   the leaf of the Clark's Grebe's plate,
   and the leaf of the Eastern Meadowlark's plate,
@@ -21872,13 +21994,16 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the leaf of the Rufescent Tiger-Heron's plate,
   and the record of the volume that the Mountain Chickadee's page names,
   and the text of the scan of the volume that the Grey Teal's plate is from,
-  and the record of the volume that the Great Potoo's plate is from),
+  and the record of the volume that the Great Potoo's plate is from,
+  and the leaf of the Mediterranean Shearwater's plate,
+  the record of the volume that the Mediterranean Shearwater's plate is from and the text of the scan of that volume),
   and `scripts/plates/fetched.tsv` lists every file with its address,
   the time,
   its size and its SHA-256,
   the pages of people and books a record quotes and the pages of Wikispecies included,
   and the pages that a note on a name that one other page ties quotes:
   two pages of categories of Wikimedia Commons (card 705) and the pages of four other files there (cards 676, 126, 170 and 622).
+  It also lists the one article of the English Wikipedia that a note on a name which the plate's own book takes wider quotes (card 517), fetched on 17 December 2026.
   A record names its two rows and quotes, under `read`, the page's words for the artist, the work, the date, each year of death, where the scan comes from, and the licence and whom it asks to be named.
   What no fetched page states is not shown:
   no work,
@@ -24936,6 +25061,66 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_COLOURIST_NOT_TOLD` in `plates.service.ts`).
   No plate came in with the kind itself.
   The Thekla's Lark's plate (card 233) carries the note since 18 December 2026, which came into the pack with it.
+  **One kind that was answered on 23 December 2026 is for those who coloured a book's plates, where the book names them only together.**
+  `colourists-not-named`:
+  the text of the plate's own book says that its plates are coloured by hand and says to whom their colouring was entrusted;
+  it names those people only together,
+  gives none of them a name of their own,
+  and does not say who of them coloured this plate;
+  nobody who coloured is lettered on the plate;
+  the kind for a colourist who is not told (`colourist-not-told`) is for a book that names two who coloured its plates,
+  each by a name of their own,
+  and takes no such words;
+  the note has that kind's form with one more key:
+  what each of two readers found lettered on the scan beside the picture,
+  in plain words and with no name (`readings`),
+  words of one kind of place,
+  a text of the scan of the plate's own book (`quotes`):
+  words that say that the plates are coloured by hand,
+  and words that say to whom the colouring was entrusted;
+  and the book's own words for those people (`group`),
+  letter for letter a piece of quoted words that speak of colouring and say that it was entrusted,
+  with the text's own marks kept;
+  the credit is given the book's words for those people,
+  as the record has them,
+  and its sentence says that the book says that its plates are coloured by hand and that their colouring was entrusted to those people,
+  that it names none of them,
+  does not say who of them coloured this plate,
+  and that none is lettered on it.
+  It gives none of them a name, and never says who of them coloured this plate.
+  **The note gives the record no ground and takes none away**:
+  people of whom the book says together that they coloured its plates,
+  without a name of their own and without a word on this plate,
+  are no makers the record counts,
+  no year of anybody's death is asked for them,
+  and the record's ground is held by its own rules,
+  as without the note.
+  The import refuses the note on a file of Wikimedia Commons,
+  with a quote of another page than a text of the plate's own book,
+  without quoted words that say that the plates are coloured by hand ("hand-coloured" or "coloured by hand", in either spelling and in any case),
+  with a `group` that does not stand letter for letter in quoted words that speak of colouring,
+  where those words do not say that the colouring was entrusted,
+  where quoted words on the colouring speak of one plate or name the card's bird,
+  which is the book saying who coloured this very plate,
+  where quoted words on the colouring name who coloured by "by" and a name of their own after their word of colouring,
+  with a reading that names somebody,
+  with one reading,
+  beside the note for a colourist who is not told,
+  beside a note on what the print letters of who put it on stone or coloured it,
+  and with a name or a sentence typed into it.
+  **The "by" of such a name is read as a sentence prints it,
+  in small letters**:
+  a title page's line in capitals that says by whom the plates are,
+  which is the one who drew them,
+  names nobody who coloured.
+  **Whether the book's words give one of those people a name of her own is for whoever writes the record**:
+  the import holds `group` to the quoted words and cannot tell a name in them from the name of somebody else.
+  Its sentence is a row of the translators' sheets (`NOTE_COLOURISTS_NOT_NAMED` in `plates.service.ts`);
+  `strings.json` brings a translation of it for eight languages (German, Danish, Spanish, French, Dutch, Polish, Brazilian Portuguese and Ukrainian),
+  which no speaker has read,
+  and every other language shows it in English.
+  No plate came in with the kind itself.
+  The Mediterranean Shearwater's plate (card 517) carries the note since 23 December 2026, which came into the pack with it.
   **Kinds of note that were answered on 17 December 2026 for a file of Wikimedia Commons whose own account in its volume was read** say what a visitor has to be told of such a plate beside what its page gives.
   `name-tie-account`:
   what the plate's own account says of the lettered name,
@@ -25671,6 +25856,84 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_YEAR_BY_LIBRARY_RECORD` in `plates.service.ts`).
   No plate came in with the kind itself.
   The Great Potoo's plate (card 631) carries the note since 20 December 2026, which came into the pack with it.
+  **One kind that was decided on 23 December 2026 is for a name that the plate's own book takes wider than the card's bird is taken today.**
+  `name-then-wider`:
+  the print of a leaf of a book letters a name that its own book also ties to the card's scientific name,
+  which the record's note `name-tie-book` says and which stays as it is;
+  the book uses that name for more birds than the card's species holds today,
+  and nothing that was read says which of today's species the painted bird is;
+  the kinds nearest to it each say something else:
+  `name-tie-book` ties the name and says nothing of how wide the book takes it,
+  `another-bird` is for a page that says that the plate shows another bird,
+  `race-not-told` is for the card of a race or a lettered name of a race,
+  `name-tie-older` is for an older name that the file's own page gives,
+  and `which-figure` is for a sheet of more than one kind;
+  the note has the lettered name (`name`) and the plate's lettering of it as each of two readers read it (`readings`),
+  both as the record's note `name-tie-book` has them,
+  and quotes that each say what they give (`gives`):
+  one or more of a text of the scan of the plate's own book whose words say where the book has the bird (`range`),
+  ONE of an article of the English Wikipedia,
+  the article of the card's scientific name or of its English name,
+  whose words say that a form has been separated from the card's species (`split`),
+  and,
+  where the book says it,
+  the book's words on what its figure is drawn from,
+  with the book's own correction of them where it prints one (`figure`);
+  it has the separated species in the article's words (`split`),
+  letter for letter a piece of that one quote,
+  and,
+  exactly where the words on the figure are quoted,
+  what the book says of its figure in plain words (`drawn`);
+  the credit is given the lettered name,
+  the separated species and,
+  where the note has it and is not in its short form (`"form": "short"`),
+  what the book says of its figure,
+  and its sentence says that the plate's own book names the bird by the lettered name and takes that name wider than this card's bird is taken today,
+  that Wikipedia,
+  which volunteers write,
+  says that the named species has since been separated from this card's species,
+  and that which of the two the painted bird is was read nowhere;
+  with what the book says of its figure the sentence has one sentence more,
+  "The book says that …".
+  It never says which of today's species the painted bird is.
+  **That the book takes the name wider is a reading**,
+  of the book's words on where it has the bird beside the article's words:
+  no quoted page says it in so many words,
+  and the article's words say that a form has been separated,
+  not when,
+  and not that the book's name held it.
+  **The article is quoted as Wikipedia's own plain words**,
+  also where the article gives another page as their source in a footnote;
+  words that stand in an article as a quotation of another's words are that other's and are not quoted by this note,
+  and whoever writes the record holds the quote against the fetched article,
+  because the import reads no page.
+  The import refuses the note on a record that has no note `name-tie-book`,
+  or whose `name` and `readings` are not that note's,
+  with no quote of the book's text on where it has the bird,
+  or one whose address is not a text of the item that the record's `scan.page` is a leaf of,
+  with no quote of an article of the English Wikipedia,
+  with more than one,
+  with a quote of another page or the article of another species,
+  with a `split` that is no piece of the article's quoted words or that is a name of the card,
+  with `drawn` without a quote of the book's words on the figure or such a quote without `drawn`,
+  with a `drawn` that holds a word with a capital or a figure which the quotes on the figure do not hold,
+  the name of a person,
+  a name of the card,
+  the lettered name or the words of `split`,
+  with the short form on a note that has no `drawn`,
+  with anything else typed into it,
+  and twice in a record.
+  **The import asks for the note of no record**: nothing in a record tells that a book takes a name wider, so the kind is allowed where the papers of a plate bring it and is never asked for.
+  **The kind ties no name**: it stands in no list of the import of the kinds that tie a name to the card's bird, and the tie of the record is its `name-tie-book`.
+  **The article is a row of an article in the fetch table** (`article`),
+  which `test/plates.test.mjs` takes only where a note of this kind quotes it,
+  and the English Wikipedia is in the table for nothing else.
+  Its two sentences are rows of the translators' sheets (`NOTE_NAME_THEN_WIDER` and `NOTE_NAME_THEN_WIDER_DRAWN` in `plates.service.ts`);
+  `strings.json` brings a translation of each for eight languages (German, Danish, Spanish, French, Dutch, Polish, Brazilian Portuguese and Ukrainian),
+  which no speaker has read,
+  and every other language shows them in English.
+  No plate came in with the kind itself.
+  The Mediterranean Shearwater's plate (card 517) carries the note since 23 December 2026, which came into the pack with it.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,
@@ -26329,6 +26592,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   which was reworded then.
   "Upscaled for Wingsearch" is a row of the sheets like the others and is translated in no workbook yet.
   So is "The plate shows the female.", the sentence of a plate that shows the female alone on a sheet that letters no word for her.
+  The two sentences of the note on a name that the plate's own book takes wider than the card's bird is taken today came with a translation for eight of those nine languages, all but Japanese.
+  So did the sentence of the note on those who coloured a book's plates where the book names them only together.
+  A language model wrote them, and no speaker has read them.
+  Japanese has none, because the font of the Japanese texts is cut to the characters of those texts, and a translation with a character more needs the font made again from its package.
   Names of artists, works, libraries, sources and licences are not translated.
   **A sentence that is reworded gets a new key, never a new meaning under the old one**, and the old key has to leave the workbooks.
   One that `master`'s workbooks never had leaves by taking them as `master` has them and running the script again,

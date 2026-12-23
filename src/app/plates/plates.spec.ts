@@ -97,6 +97,8 @@ import {
   NOTE_NAME_TIE_SPECIES_FILE,
   NOTE_ENGLISH_NAME_LETTERED,
   NOTE_YEAR_BY_LIBRARY_RECORD,
+  NOTE_NAME_THEN_WIDER, NOTE_NAME_THEN_WIDER_DRAWN,
+  NOTE_COLOURISTS_NOT_NAMED,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -3037,6 +3039,80 @@ describe('historical plates', () => {
           expect(groundFacts(noted(byLibrary), said)).toEqual([told])
         })
       })
+      // The kind for a name that the plate's own book takes wider than the card's bird is taken today
+      // (decided on 23 December 2026).
+      describe('a name that the plate\'s own book takes wider than the card\'s bird is taken today', () => {
+        const wider: PlateNote = { kind: 'name-then-wider', name: 'Puffinus yelkouanus', split: 'the Balearic shearwater' }
+        const figure: PlateNote = {
+          kind: 'name-then-wider', name: 'Puffinus yelkouanus', split: 'the Balearic shearwater',
+          drawn: 'the front bird is drawn from a specimen got at Torbay, in Devonshire, in August 1875',
+        }
+        const told = 'The plate\'s own book names this bird Puffinus yelkouanus and takes that name wider than this card\'s bird is '
+          + 'taken today: Wikipedia, which volunteers write, says that the Balearic shearwater has since been separated from this '
+          + 'card\'s species. Which of the two the painted bird is was read nowhere.'
+        const more = ' The book says that the front bird is drawn from a specimen got at Torbay, in Devonshire, in August 1875.'
+
+        it('says which name the book gives, what has since been separated, and that which of the two it is was read nowhere', () => {
+          expect(groundFacts(noted(wider), english)).toEqual([told])
+          expect(NOTE_NAME_THEN_WIDER.match(/\{\w+\}/g)).toEqual(['{name}', '{split}'])
+          // It never says which of the two the painted bird is.
+          expect(NOTE_NAME_THEN_WIDER).not.toMatch(/the painted bird is (the|a|this)|shows the|is this card's bird/i)
+          expect(NOTE_NAME_THEN_WIDER).toMatch(/Which of the two the painted bird is was read nowhere\.$/)
+        })
+
+        it('has one sentence more where the record gives what the book says of its figure, and no other word changes', () => {
+          expect(groundFacts(noted(figure), english)).toEqual([told + more])
+          expect(NOTE_NAME_THEN_WIDER_DRAWN).toBe(NOTE_NAME_THEN_WIDER + ' The book says that {drawn}.')
+          expect(NOTE_NAME_THEN_WIDER_DRAWN.match(/\{\w+\}/g)).toEqual(['{name}', '{split}', '{drawn}'])
+        })
+
+        it('is said in a language\'s own words where the language has them, with each thing in its place', () => {
+          const german = 'Das Buch nennt den Vogel {name}; abgetrennt wurde seither {split}.'
+          const longer = 'Abgetrennt wurde seither {split}; das Buch nennt den Vogel {name} und sagt: {drawn}.'
+          const said = (words: string) => words === NOTE_NAME_THEN_WIDER ? german : words === NOTE_NAME_THEN_WIDER_DRAWN ? longer : words
+          expect(groundFacts(noted(wider), said))
+            .toEqual(['Das Buch nennt den Vogel Puffinus yelkouanus; abgetrennt wurde seither the Balearic shearwater.'])
+          expect(groundFacts(noted(figure), said)).toEqual(['Abgetrennt wurde seither the Balearic shearwater; das Buch nennt den Vogel '
+            + 'Puffinus yelkouanus und sagt: the front bird is drawn from a specimen got at Torbay, in Devonshire, in August 1875.'])
+        })
+
+        it('is the English sentence where a translation has lost one of its places', () => {
+          const lost = 'Das Buch nennt den Vogel {name}.'
+          const lostFigure = 'Das Buch nennt den Vogel {name}; abgetrennt wurde seither {split}.'
+          const said = (words: string) => words === NOTE_NAME_THEN_WIDER ? lost : words === NOTE_NAME_THEN_WIDER_DRAWN ? lostFigure : words
+          expect(groundFacts(noted(wider), said)).toEqual([told])
+          expect(groundFacts(noted(figure), said)).toEqual([told + more])
+        })
+      })
+      // The kind for those who coloured a book's plates, where the book names them only together
+      // (answered on 23 December 2026).
+      describe('those who coloured the plates, where the book names them only together', () => {
+        const together: PlateNote = { kind: 'colourists-not-named', group: 'Dr. Sharpe’s talented daughters' }
+        const told = 'The book says that its plates are coloured by hand and that their colouring was entrusted to Dr. Sharpe’s '
+          + 'talented daughters. It names none of them, does not say who of them coloured this plate, and none is lettered on it.'
+
+        it('says what the book says of the colouring, in the book\'s own words for those people, and names none of them', () => {
+          expect(groundFacts(noted(together), english)).toEqual([told])
+          expect(NOTE_COLOURISTS_NOT_NAMED.match(/\{\w+\}/g)).toEqual(['{group}'])
+          // It never says who of them coloured this plate, and has no place for a name of one of them.
+          expect(NOTE_COLOURISTS_NOT_NAMED).not.toMatch(/was coloured by|\{name\}|\{colourist\}/i)
+          expect(NOTE_COLOURISTS_NOT_NAMED).toMatch(/does not say who of them coloured this plate, and none is lettered on it\.$/)
+        })
+
+        it('is said in a language\'s own words where the language has them, with the book\'s words in their place', () => {
+          const german = 'Das Buch sagt, dass seine Tafeln von Hand koloriert sind; die Kolorierung wurde {group} anvertraut.'
+          const said = (words: string) => words === NOTE_COLOURISTS_NOT_NAMED ? german : words
+          expect(groundFacts(noted(together), said))
+            .toEqual(['Das Buch sagt, dass seine Tafeln von Hand koloriert sind; die Kolorierung wurde Dr. Sharpe’s talented daughters '
+              + 'anvertraut.'])
+        })
+
+        it('is the English sentence where a translation has lost the place of the book\'s words', () => {
+          const german = 'Das Buch sagt, dass seine Tafeln von Hand koloriert sind.'
+          const said = (words: string) => words === NOTE_COLOURISTS_NOT_NAMED ? german : words
+          expect(groundFacts(noted(together), said)).toEqual([told])
+        })
+      })
       // The kind for a year that the page of the scan does not give (answered on 17 December 2026).
       describe('a year that the page of the scan does not give', () => {
         const byCategory: PlateNote = { kind: 'year-by-the-works-category' }
@@ -3665,7 +3741,7 @@ describe('historical plates', () => {
           'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told', 'name-tie-account',
           'source-scan-licence', 'second-line-not-read', 'second-figure-not-named', 'sex-sign-not-quoted', 'file-put-back',
           'lettering-not-quoted', 'figure-by-page-note', 'sex-and-age-not-said', 'name-tie-species-file', 'english-name-lettered',
-          'year-by-library-record']
+          'year-by-library-record', 'name-then-wider', 'colourists-not-named']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)
@@ -3673,16 +3749,24 @@ describe('historical plates', () => {
         expect(credits[id].year === 'year not known').withContext(id).toBe(kinds.includes('year-not-known'))
       }
       // Nothing stated about rights, or a notice alone, is said only of a plate that stands on
-      // years that were read; a notice only beside a year of publication in the United States,
-      // where a copyright of a year before 1929 has run out.
-      const onYears = ['artist', 'us-before-1929', 'printed-by-1849']
+      // a year of its own that was read; a notice only beside a year of publication in the United
+      // States, where a copyright of a year before 1929 has run out.
+      const onYears = ['us-before-1929', 'printed-by-1849']
       // ONE more case (answered on 17 December 2026): the ground of a painter who died by 1955, where the
       // source states no rights at all, never beside a notice, and the credit says who died and when, in
       // 1955 or earlier. That the record quotes both years of that ground is held where the records are
       // read (test/plates.test.mjs).
       const twoYears = (credit: PlateCredit) => credit.ground === 'died-by-1955' && credit.rights === 'none'
         && !!credit.last && credit.died !== undefined && credit.died <= 1955
-      const offItsGround = (credit: PlateCredit) => !!credit.rights && !onYears.includes(credit.ground) && !twoYears(credit)
+      // And ONE more (decided on 23 December 2026): the ground of makers who died more than 100 years
+      // ago, where the source states no rights at all, never beside a notice, and the credit says who
+      // died and when, in 1925 or earlier. Until then that ground was one of the list above and was
+      // asked nothing. That the record quotes those years from the record of the plate's own scanned
+      // volume is held where the records are read (test/plates.test.mjs).
+      const byItsMaker = (credit: PlateCredit) => credit.ground === 'artist' && credit.rights === 'none'
+        && !!credit.last && credit.died !== undefined && credit.died <= 1925
+      const offItsGround = (credit: PlateCredit) => !!credit.rights && !onYears.includes(credit.ground)
+        && !twoYears(credit) && !byItsMaker(credit)
       expect(Object.values(credits).filter(offItsGround)).toEqual([])
       // The case, tried on planted credits: taken with the two years' ground, and refused beside a
       // notice, without the one who died, with a year of death after 1955 and on a ground of the source's word.
@@ -3701,6 +3785,18 @@ describe('historical plates', () => {
       expect(offItsGround({ ...planted, died: 1956 })).withContext('a year of death after 1955').toBeTrue()
       for (const ground of ['before-1870', 'old-publication', 'made-by-1849'])
         expect(offItsGround({ ...planted, ground: ground as PlateCredit['ground'] })).withContext(ground).toBeTrue()
+      // The case of 23 December 2026, tried on planted credits: taken on the ground of makers who died
+      // more than 100 years ago, and refused beside a notice, without the one who died, without the
+      // year, with 1926, and with the painter of the two years' credit, who died in 1941.
+      const drawn: PlateCredit = { ...planted, ground: 'artist', year: '1907–1912', died: 1921 }
+      expect(offItsGround(drawn)).toBeFalse()
+      expect(offItsGround({ ...drawn, died: 1925 })).withContext('1925').toBeFalse()
+      expect(offItsGround({ ...drawn, rights: 'notice', noticeYear: 1912 })).withContext('artist beside a notice').toBeTrue()
+      expect(offItsGround({ ...drawn, last: undefined })).withContext('artist without the one who died').toBeTrue()
+      expect(offItsGround({ ...drawn, died: undefined })).withContext('artist without the year of death').toBeTrue()
+      expect(offItsGround({ ...drawn, died: 1926 })).withContext('artist with 1926').toBeTrue()
+      expect(offItsGround({ ...planted, ground: 'artist' })).withContext('artist with 1941').toBeTrue()
+      expect(offItsGround({ ...unnamed, ground: 'artist' })).withContext('artist with nobody').toBeTrue()
       const noted = Object.values(credits).filter(credit => credit.rights === 'notice' || credit.noticeYear)
       expect(noted.length).toBeGreaterThan(0)
       expect(noted.filter(credit => credit.rights !== 'notice' || credit.ground !== 'us-before-1929' || !(credit.noticeYear < 1929)))
