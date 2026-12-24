@@ -18,8 +18,9 @@
 //    content, hidden files included, and the shards download it into the folder the tests serve.
 //    They build nothing themselves, and nothing points the tests at another folder (E2E_SITE).
 // 5. A failed shard's report is uploaded under a name of its own.
-// 6. The deploy needs the job that uploads the Pages artifact and the job that holds the bird
-//    pages to their record. Its `if` names no status function (GitHub runs a job after a job it
+// 6. The deploy needs the job that uploads the Pages artifact, the job that runs the data checks
+//    (`npm run test:data`, a job of their own beside the build job) and the job that holds the
+//    bird pages to their record. Its `if` names no status function (GitHub runs a job after a job it
 //    needs has failed when its `if` says `always()` or `!cancelled()`, whatever `needs` says),
 //    and one of the conditions it joins with `&&` is `github.event_name != 'pull_request'`, so
 //    it cannot be true on a pull request.
@@ -44,8 +45,8 @@
 //
 // That Playwright puts each test into exactly one shard cannot be checked here: listing the tests
 // needs a build (playwright.config.ts refuses to start without one, and every-card.spec.ts makes
-// its tests from the build's card data), and these checks run before the build. e2e/README.md has
-// the command.
+// its tests from the build's card data), and these checks run in a job that builds nothing.
+// e2e/README.md has the command.
 //
 // The workflow follows a fixed layout (two-space indents, jobs under `jobs:`, steps as `- ` items
 // six spaces in), so a small line reader is enough, as in ci-workflow.test.mjs. A key of a job or
@@ -164,6 +165,8 @@ const ALL_BUT_A_PUSH = "github.event_name != 'push'"
 const NO_PULL_REQUEST = "github.event_name != 'pull_request'"
 // The file of the bird pages' check, which a job of its own runs (ci-bird-pages.test.mjs).
 const RECORD = 'test/bird-side.test.mjs'
+// The command of the data checks, which a job of their own runs (ci-bird-pages.test.mjs).
+const DATA = 'npm run test:data'
 
 /** What is wrong with the workflow as far as the shards go; an empty list when nothing is. */
 function problems(text) {
@@ -226,11 +229,12 @@ function problems(text) {
 
   // 6. The deploy.
   const publishers = Object.keys(jobs).filter(other => jobs[other].steps.some(step => uses(step, 'actions/upload-pages-artifact')))
+  const checkers = Object.keys(jobs).filter(other => jobs[other].steps.some(step => commands(step).includes(DATA)))
   const recorders = Object.keys(jobs).filter(other => jobs[other].steps.some(step => commands(step).includes(RECORD)))
   const deploys = Object.keys(jobs).filter(other => jobs[other].steps.some(step => uses(step, 'actions/deploy-pages')))
   if (!deploys.length) found.push('no job deploys with actions/deploy-pages: if the site is published another way, this check has to follow it')
   for (const deploy of deploys) {
-    for (const needed of new Set([...publishers, ...recorders]))
+    for (const needed of new Set([...publishers, ...checkers, ...recorders]))
       if (!jobs[deploy].needs.includes(needed)) found.push(`"${deploy}" must need "${needed}"`)
     const condition = jobs[deploy].if.replace(/^\$\{\{\s*|\s*\}\}$/g, '')
     if (STATUS_FUNCTION.test(condition))
@@ -288,9 +292,10 @@ const MORE_JOBS = `
 
 test('the line reader finds the jobs, what they need and their steps', () => {
   // Only the three jobs the check is about are read here, so a job added beside them changes nothing.
+  // The shards need the build job alone, and the deploy that job, the data checks and the bird pages.
   for (const text of [workflow, workflow + MORE_JOBS]) {
     const jobs = jobsOf(text)
-    for (const [name, needs] of [['build', []], ['browser-tests', ['build']], ['deploy', ['build', 'bird-pages']]]) {
+    for (const [name, needs] of [['build', []], ['browser-tests', ['build']], ['deploy', ['build', 'data-checks', 'bird-pages']]]) {
       assert.deepEqual(jobs[name]?.needs, needs, `what "${name}" needs`)
       assert.ok(jobs[name].steps.length > 0, `${name}: no steps found`)
     }
@@ -464,13 +469,13 @@ test('the check on the shards finds what it is there for', () => {
   one(/^on:\n(?: .*\n)+/m, 'on: [push, pull_request]\n', /"pull_request" must stand under "on:"/)
   assert.deepEqual(changed(event, '$1\n    # Every pull request, whatever it changes.\n'), [])
 
-  // The deploy waits for the build that is published and for the bird pages' check, and for no
-  // job that can be skipped. The shards are skipped on a push, and a job that needs a skipped
-  // job is skipped with it: a deploy that needed them, itself or through another job, would
-  // never run.
-  const needs = 'needs: [build, bird-pages]'
-  one(needs, 'needs: [build, bird-pages, browser-tests]', /^"deploy" must not wait for "browser-tests"/)
-  one(needs, 'needs:\n      - build\n      - bird-pages\n      - browser-tests', /^"deploy" must not wait for "browser-tests"/)
+  // The deploy waits for the build that is published, for the data checks and for the bird pages'
+  // check, and for no job that can be skipped. The shards are skipped on a push, and a job that
+  // needs a skipped job is skipped with it: a deploy that needed them, itself or through another
+  // job, would never run.
+  const needs = 'needs: [build, data-checks, bird-pages]'
+  one(needs, 'needs: [build, data-checks, bird-pages, browser-tests]', /^"deploy" must not wait for "browser-tests"/)
+  one(needs, 'needs:\n      - build\n      - data-checks\n      - bird-pages\n      - browser-tests', /^"deploy" must not wait for "browser-tests"/)
   // A job of one step that waits for another, with a condition of its own or without.
   const gate = (needed, condition = '') => `\n  gate:\n    needs: ${needed}\n${condition}    runs-on: ubuntu-latest\n    timeout-minutes: 5\n    steps:\n      - run: echo passed\n`
   const alone = (text, pattern) => {
@@ -478,11 +483,12 @@ test('the check on the shards finds what it is there for', () => {
     assert.equal(found.length, 1, found.join('\n'))
     assert.match(found[0], pattern)
   }
-  alone(workflow.replace(needs, 'needs: [build, bird-pages, gate]') + gate('browser-tests'), /^"deploy" must not wait for "browser-tests"/)
+  alone(workflow.replace(needs, 'needs: [build, data-checks, bird-pages, gate]') + gate('browser-tests'), /^"deploy" must not wait for "browser-tests"/)
   // A job beside the deploy may wait for the shards: only the deploy must not.
   assert.deepEqual(problems(workflow + gate('browser-tests')), [])
   // A condition on a job the deploy needs: where that job is skipped, so is the deploy.
   one(/^( {2}bird-pages:\n)/m, "$1    if: github.event_name != 'pull_request'\n", /^"deploy" must not wait for "bird-pages"/)
+  one(/^( {2}data-checks:\n)/m, "$1    if: github.event_name != 'pull_request'\n", /^"deploy" must not wait for "data-checks"/)
   // The same before the shards: where that job is skipped, the shards are skipped with it and are
   // green. On the build job, which both wait for, it is one finding that names both.
   alone(workflow.replace(/^ {4}needs: build\n/m, '    needs: [build, gate]\n') + gate('build', "    if: github.event_name == 'workflow_dispatch'\n"),
@@ -492,12 +498,15 @@ test('the check on the shards finds what it is there for', () => {
   one(/^( {2}build:\n)/m, "$1    if : github.event_name == 'push'\n", /^"browser-tests" and "deploy" must not wait for "build"/)
   one(/^( {2}bird-pages:\n)/m, '$1    "if": github.event_name != \'pull_request\'\n', /^"deploy" must not wait for "bird-pages"/)
   assert.deepEqual(problems(workflow.replace(/^ {4}needs: build\n/m, '    needs: [build, gate]\n') + gate('build')), [])
-  // Without the build job a site that was not checked is published, and without the bird pages'
-  // job a page that does not hold to its record.
-  one(needs, 'needs: [bird-pages]', /"deploy" must need "build"/)
-  one(needs, 'needs: build', /"deploy" must need "bird-pages"/)
-  one(needs, 'needs:\n      - build', /"deploy" must need "bird-pages"/)
-  assert.deepEqual(changed(needs, 'needs:\n      - build\n      - bird-pages'), [])
+  // Without the build job a site that was not checked is published, without the job of the data
+  // checks a site with a red data check, and without the bird pages' job a page that does not
+  // hold to its record. With the build job alone, written as one name, the two others are missing.
+  one(needs, 'needs: [data-checks, bird-pages]', /"deploy" must need "build"/)
+  one(needs, 'needs: [build, bird-pages]', /"deploy" must need "data-checks"/)
+  one(needs, 'needs: [build, data-checks]', /"deploy" must need "bird-pages"/)
+  one(needs, 'needs:\n      - build\n      - data-checks', /"deploy" must need "bird-pages"/)
+  assert.deepEqual(changed(needs, 'needs: build'), ['"deploy" must need "data-checks"', '"deploy" must need "bird-pages"'])
+  assert.deepEqual(changed(needs, 'needs:\n      - build\n      - data-checks\n      - bird-pages'), [])
   // The deploy that runs after a job it needs has failed: `needs` decides the order, and the
   // `if` decides whether a failure before it stops it.
   const condition = /^( {2}deploy:\n(?: .*\n)*? {4}if: )(.*)$/m

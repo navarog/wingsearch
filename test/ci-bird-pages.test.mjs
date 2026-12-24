@@ -4,7 +4,7 @@
 // tests. They read every page of the part, so they take longer with every bird that gets one, and
 // the build job is the one the browser tests wait for.
 //
-// The build job's data step still runs that file with all the others, and tells it with a variable,
+// The step of the data checks still runs that file with all the others, and tells it with a variable,
 // BIRD_SIDE_RECORD, to leave its Python tests to the other job. A variable that switches tests off
 // fails quietly: set in one place too many, the tests run nowhere and every job is green. This holds
 // the workflow and the test file, read as text, to running those tests once a run, in a job the
@@ -12,9 +12,9 @@
 //
 // 1. One job runs the file by itself, in a step whose whole command is
 //    `node --test test/bird-side.test.mjs`.
-// 2. The variable is set in one place of the workflow, on the build job's step that runs
-//    `npm run test:data`, to the one value the test file knows. So it is not set for the job of
-//    point 1, on its step, on the job or for the whole workflow.
+// 2. The variable is set in one place of the workflow, on the step that runs `npm run test:data`
+//    (the step of the job of point 7), to the one value the test file knows. So it is not set for
+//    the job of point 1, on its step, on the job or for the whole workflow.
 // 3. That job is red when a test is, and has run its tests when it is green: no
 //    `continue-on-error` and no `if` on the job or on the step.
 // 4. The deploy needs that job. (That the deploy's own `if` cannot let it run after a job it needs
@@ -25,6 +25,13 @@
 //    CLAUDE.md says "the job's limit of N minutes" in one place, with the workflow's number. A run
 //    that reaches the limit is cancelled, and the job takes longer with every bird: the limit is a
 //    number that was reckoned, and what the guide says of it has to be true of the workflow.
+// 7. The data checks have a job of their own as well, `data-checks`, beside the build job: one job
+//    runs `npm run test:data`, that one, in one step whose whole command it is. They were a step
+//    of the build job until December 2026 and most of its time, and the browser tests need that
+//    job, and not this one. Like the job of point 1 it is red when a check is and has run its checks when it is
+//    green (no `continue-on-error` and no `if` on the job or on the step), it has
+//    `timeout-minutes` on the job itself, and the deploy needs it: a site with a red data check
+//    is not published.
 //
 // The workflow follows a fixed layout (two-space indents, jobs under `jobs:`, steps as `- ` items
 // six spaces in), so a small line reader is enough, as in ci-workflow.test.mjs.
@@ -38,6 +45,8 @@ const COMMAND = `node --test ${TESTS}`
 const VARIABLE = 'BIRD_SIDE_RECORD'
 const VALUE = 'in-its-own-job'
 const DATA = 'npm run test:data'
+// The job of the data checks, which runs that command.
+const CHECKS = 'data-checks'
 const GUIDE = 'CLAUDE.md'
 // The limit of the job that runs the file, in minutes. A new limit is changed in three places: the
 // workflow's job, the guide's sentence ("the job's limit of N minutes") and here.
@@ -107,7 +116,7 @@ function problems(text) {
   if (runs.length !== 1 || key(runs[0], 'run') !== COMMAND)
     found.push(`"${name}" must run the file once, as "${COMMAND}" and nothing else on that line`)
 
-  // 2. The variable: on the build job's data step, with the value the file knows, and nowhere else.
+  // 2. The variable: on the step of the data checks, with the value the file knows, and nowhere else.
   const above = text.split(/^jobs:\s*$/m)[0].split('\n').filter(line => !/^\s*#/.test(line)).join('\n')
   if (sets(above)) found.push(`${VARIABLE} must not be set for the whole workflow: "${name}" would skip the tests it is there to run`)
   if (sets(job.own) || job.steps.some(sets))
@@ -123,7 +132,7 @@ function problems(text) {
     const [builder, step] = data[0]
     const where = `a step of "${builder}" (${key(step, 'name') ?? key(step, 'run')})`
     if (!new RegExp(`^ {8}env:\\n {10}${VARIABLE}: ${VALUE}$`, 'm').test(step))
-      found.push(`the step that runs "${DATA}" must set ${VARIABLE} to ${VALUE}: without it the build job runs the tests of "${name}" a second time, and with another value too`)
+      found.push(`the step that runs "${DATA}" must set ${VARIABLE} to ${VALUE}: without it "${builder}" runs the tests of "${name}" a second time, and with another value too`)
     if (setting.some(place => place !== where))
       found.push(`${VARIABLE} must be set on the step that runs "${DATA}" and nowhere else, and here it is also set on ${setting.filter(place => place !== where).join(' and ')}`)
   }
@@ -292,4 +301,92 @@ test('the check on the job’s limit finds what it is there for', () => {
   // No fault: the sentence broken where the guide's lines may be broken, and a comment behind the number.
   assert.deepEqual(limitProblems(workflow, changed(guide, /(the job's limit) (of) (\d+) (minutes)/, '$1\n$2\n$3\n$4')), [])
   assert.deepEqual(limitProblems(changed(workflow, number, `$1${LIMIT}  # minutes`), guide), [])
+})
+
+/** What is wrong with the job of the data checks; an empty list when nothing is. */
+function checksProblems(text) {
+  const jobs = jobsOf(text)
+  // 7a. One job runs the data checks, and it is the job that is named for them: not the build job.
+  const running = Object.keys(jobs).filter(job => jobs[job].steps.some(step => commands(step).includes(DATA)))
+  if (running.join() !== CHECKS)
+    return [`one job runs "${DATA}", and it is "${CHECKS}", a job of its own beside the build job, which the browser tests wait for: here it is ${running.length ? running.join(' and ') : 'none'}`]
+  const job = jobs[CHECKS]
+  const found = []
+  const runs = job.steps.filter(step => commands(step).includes(DATA))
+  if (runs.length !== 1 || key(runs[0], 'run') !== DATA)
+    found.push(`"${CHECKS}" must run the data checks once, as "${DATA}" and nothing else on that line`)
+
+  // 7b. A red job is red, and a green one has run its checks.
+  if (!stopsOnError(job.continueOnError)) found.push(`"${CHECKS}" must not have "continue-on-error": a failed data check would count as passed, on a pull request and before the deploy`)
+  if (job.if !== undefined) found.push(`"${CHECKS}" must not have an "if": where it does not run, the data checks run nowhere`)
+  for (const step of runs) {
+    if (!stopsOnError(key(step, 'continue-on-error'))) found.push('the step that runs the data checks must not have "continue-on-error": a failed check would be green')
+    if (key(step, 'if')) found.push('the step that runs the data checks must not have an "if": a job whose checks are skipped is green and has run nothing')
+  }
+
+  // 7c. The limit is the job's own.
+  if (job.limit === undefined)
+    found.push(`"${CHECKS}" must have "timeout-minutes" on the job itself: without one a run that hangs is cancelled only after GitHub's six hours`)
+
+  // 7d. The deploy.
+  const deploys = Object.keys(jobs).filter(other => jobs[other].steps.some(step => (key(step, 'uses') || '').startsWith('actions/deploy-pages@')))
+  if (!deploys.length) found.push('no job deploys with actions/deploy-pages: if the site is published another way, this check has to follow it')
+  for (const deploy of deploys)
+    if (!jobs[deploy].needs.includes(CHECKS)) found.push(`"${deploy}" must need "${CHECKS}": without it a site with a red data check is published`)
+  return found
+}
+
+test('the data checks run once a run, in a job of their own beside the build job, which is red when they are, has a limit and is needed by the deploy', () => {
+  assert.deepEqual(checksProblems(workflow), [])
+  // The build job, by its name, has no step that runs them, and the browser tests, which need that
+  // job, do not need the job that has.
+  const jobs = jobsOf(workflow)
+  assert.deepEqual(jobs.build.steps.filter(step => commands(step).includes(DATA)), [], 'the build job runs the data checks')
+  assert.ok(jobs['browser-tests'].needs.includes('build') && !jobs['browser-tests'].needs.includes(CHECKS),
+    `the browser tests need the build job and not "${CHECKS}", and they need ${jobs['browser-tests'].needs.join(' and ')}`)
+})
+
+test('the check on the job of the data checks finds what it is there for', () => {
+  // Each change is made to the workflow as it is, and must be found, alone.
+  const one = (text, pattern) => {
+    assert.ok(text !== workflow, `nothing to change: ${pattern}`)
+    const found = checksProblems(text)
+    assert.equal(found.length, 1, `${pattern}:\n${found.join('\n')}`)
+    assert.match(found[0], pattern)
+  }
+  const under = (text, line) => text.replace('\n', `\n        ${line}\n`)
+  const step = workflow.match(/^ {6}- name: Data checks\n(?: {8,}.*\n)+/m)[0]
+  const lint = /^( {6}- name: Lint\n {8}run: npm run lint\n)/m
+  assert.match(step, new RegExp(`^ {8}run: ${DATA}$`, 'm'))
+
+  // The step gone; back in the build job, where it was until December 2026; in both jobs; the job
+  // under another name.
+  one(workflow.replace(step, ''), /here it is none$/)
+  one(workflow.replace(step, '').replace(lint, `$1\n${step}`), /here it is build$/)
+  one(workflow.replace(lint, `$1\n${step}`), /here it is build and data-checks$/)
+  one(workflow.replace(/^( {2})data-checks:$/m, '$1data:'), /here it is data$/)
+  // A command that cannot fail, the checks with something else on their line, and a second step of them.
+  one(workflow.replace(`run: ${DATA}\n`, `run: ${DATA} || true\n`), /must run the data checks once, as/)
+  one(workflow.replace(`run: ${DATA}\n`, `run: npm run lint && ${DATA}\n`), /must run the data checks once, as/)
+  one(workflow.replace(step, `${step}\n      - name: Once more\n        run: ${DATA}\n`), /must run the data checks once, as/)
+
+  // A red job that counts as passed, and a green one that has run nothing.
+  const own = /^( {2}data-checks:\n)/m
+  one(workflow.replace(own, '$1    continue-on-error: true\n'), /"data-checks" must not have "continue-on-error"/)
+  one(workflow.replace(own, "$1    if: github.event_name == 'pull_request'\n"), /"data-checks" must not have an "if"/)
+  one(workflow.replace(step, under(step, 'continue-on-error: true')), /the step that runs the data checks must not have "continue-on-error"/)
+  one(workflow.replace(step, under(step, "if: github.ref == 'refs/heads/master'")), /the step that runs the data checks must not have an "if"/)
+  assert.deepEqual(checksProblems(workflow.replace(step, under(step, 'continue-on-error: false'))), [])
+
+  // The limit taken off the job, and a limit on the job's step alone.
+  const without = workflow.replace(/^( {2}data-checks:\n(?: {4}.*\n)*?) {4}timeout-minutes: \d+\n/m, '$1')
+  one(without, /"data-checks" must have "timeout-minutes" on the job itself/)
+  one(without.replace(step, `${step}        timeout-minutes: 40\n`), /"data-checks" must have "timeout-minutes" on the job itself/)
+
+  // The deploy without the job: the build job and the bird pages' job alone, as it was while the
+  // data checks were a step of the build job.
+  const needs = workflow.match(/^ {2}deploy:\n(?: .*\n)*? {4}(needs: \[.*\])$/m)[1]
+  assert.match(needs, /\bdata-checks\b/)
+  one(workflow.replace(needs, needs.replace(/data-checks, |, data-checks/, '')), /"deploy" must need "data-checks"/)
+  one(workflow.replace('uses: actions/deploy-pages@v4', 'run: npx gh-pages -d dist/wingsearch'), /no job deploys with actions\/deploy-pages/)
 })
