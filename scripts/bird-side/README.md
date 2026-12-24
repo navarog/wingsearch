@@ -150,7 +150,7 @@ sheet (`part.css`) and the lands of the map (`map-base.svg`, one file for every 
 | the one test of `test_borders.py` that reads Natural Earth's layers | by hand: `NATURAL_EARTH_DIR=<folder>` with either of the two above | the layers (49 MB) |
 
 ```bash
-npm run test:data                                                    # what the workflow runs, in its build job and the parts of bird-pages
+npm run test:data                                                    # what the workflow runs, in its job data-checks and the parts of bird-pages
 BIRD_SIDE_SOURCES=<folder> NATURAL_EARTH_DIR=<folder> python3 -I scripts/bird-side/with-sources.py --scrub origin/master
 ```
 

@@ -7126,7 +7126,8 @@ A red shard does not stop the others, and uploads its report as `playwright-repo
 **The browser tests of a change are those of its pull request.**
 The job has `if: github.event_name != 'push'`,
 so a push to master skips it,
-and the deploy job needs the build job and the job `bird-pages` and no shard:
+and the deploy job needs the build job,
+the job `data-checks` and the job `bird-pages` and no shard:
 a red browser test is red in the checks of its pull request,
 and nothing runs it again after the merge,
 so a pull request that is merged with a red shard,
@@ -7366,7 +7367,7 @@ to the shards running on every pull request (the job has the one `if` that skips
 and no job with an `if` of its own stands before the shards),
 and to a red shard staying red:
 nothing in the workflow may let a shard pass without running its tests.
-It holds the deploy to waiting for the build job and the job `bird-pages`, and for no job that has an `if`, which the job of the shards has.
+It holds the deploy to waiting for the build job, the job `data-checks` and the job `bird-pages`, and for no job that has an `if`, which the job of the shards has.
 
 [pages-server.mjs](pages-server.mjs) is the server:
 files under `/wingsearch/` only,

@@ -39,9 +39,9 @@ const HERE = 'scripts/bird-side'
 const read = file => fs.readFileSync(new URL('../' + file, import.meta.url), 'utf8')
 const python = process.env.PYTHON || 'python3'
 const hasPython = spawnSync(python, ['--version']).status === 0
-// The workflow runs this file with every other data test in its build job, and by itself in the job
-// bird-pages, which starts beside the build. The tests that run Python are the slow ones (about half an hour
-// together on one machine on 15 Dec 2026, with 713 birds), and they are left to that job: the build job's step
+// The workflow runs this file with every other data test in its job data-checks, and by itself in the job
+// bird-pages, which starts beside it. The tests that run Python are the slow ones (about half an hour
+// together on one machine on 15 Dec 2026, with 713 birds), and they are left to that job: the step of data-checks
 // says so with this variable (test/ci-bird-pages.test.mjs holds the workflow to setting it there and nowhere else).
 const ELSEWHERE = process.env.BIRD_SIDE_RECORD === 'in-its-own-job'
 // On a machine without Python the tests are skipped and say so; in the workflow's job of their own they never are.

@@ -1211,7 +1211,7 @@ These specs deliberately **pin current behaviour, including where it is wrong**.
 Known-buggy behaviour is pinned with a comment naming the issue rather than corrected, so a fix is always a deliberate test change.
 Don't "fix" a failing spec by loosening the assertion — work out which side is wrong first.
 
-`test/*.test.mjs` holds checks that are not Karma specs and run under `node --test` (`npm run test:data`), as their own CI step.
+`test/*.test.mjs` holds checks that are not Karma specs and run under `node --test` (`npm run test:data`), in a CI job of their own.
 `test/extra-assets.test.mjs` is one because it has to list directories,
 which a spec in the browser cannot:
 it asserts that the packs' indexes (`extra-assets.json`,
@@ -5319,7 +5319,7 @@ on rings made up for the test,
 on the base's own rings,
 and on the edges the build's function finds with either.
 The five scripts are plain Python with no package to install and make no request; on a machine without `python3` their tests are skipped and say so, and in the workflow they are never skipped.
-In the workflow they run in a job of their own, `bird-pages`, and the build job's data step leaves them to it (see "Deployment").
+In the workflow they run in a job of their own, `bird-pages`, and the step of the data checks, in the job `data-checks`, leaves them to it (see "Deployment").
 It also holds the folders to holding no pinned source,
 the first layout's generator to being gone,
 the app's lists of the markup it lets in to the check's,
@@ -5342,7 +5342,7 @@ with planted texts,
 the folder of the built texts and the builder's writes to being none of the take-in's,
 the service worker's lists to naming no file of the texts,
 and the headings' list of faces to naming the site's second face after the part's own space.
-Those tests run no script of Python, so they run in the build job too.
+Those tests run no script of Python, so they run in the job `data-checks` too.
 `test/bird-side-sources.test.mjs` runs `scripts/bird-side/with-sources.py`,
 the checks that need the pinned sources,
 and is skipped without `BIRD_SIDE_SOURCES`:
@@ -8220,6 +8220,7 @@ A pull request then runs the browser smoke tests against that build in a job of 
 and gets the visual comparison against its base;
 a push to master runs neither,
 and a run that is started by hand has the browser tests and no comparison (below).
+The data checks (`npm run test:data`) are a job of their own as well, `data-checks`, which starts beside the build job on every run (below).
 The checks of the part about the bird that run Python are a job of their own as well, `bird-pages`, which starts beside the build job on every run, as four parts side by side (below).
 The browser tests run as shards,
 side by side:
@@ -8246,7 +8247,8 @@ no `if` on that step,
 and no job with an `if` of its own before the shards,
 which would be skipped and the shards with it).
 It holds the deploy to waiting for what a push runs:
-the deploy needs the job that uploads the Pages artifact and the job `bird-pages`,
+the deploy needs the job that uploads the Pages artifact,
+the job that runs the data checks and the job `bird-pages`,
 waits for no job that has an `if`,
 itself or through a job it needs,
 which keeps the shards out of what it needs,
@@ -8365,6 +8367,24 @@ after a pull request that adds such a test,
 and before the number of shards is changed.
 `test/slow-browser-tests.test.mjs` holds it to a log the test makes up.
 The shard that holds those files' tests gets shorter only when they do; the comment above the job has the numbers, what moves them and when to add shards.
+**The data checks run in a job of their own, `data-checks`, beside the build job.**
+They were a step of the build job until December 2026, and most of its time.
+On the six runs of 22 to 24 Dec 2026 that were read,
+that job took 15 min 35 s to 22 min 51 s,
+9 min 38 s to 14 min 46 s of it the data checks,
+and the shards of a pull request and the deploy waited for all of it.
+The job installs as the build job does and runs `npm run test:data` in the step that was the build job's, with the same variable (below).
+The shards need the build job alone, and start when it has passed.
+The deploy needs the build job, the job `data-checks` and the job `bird-pages`, so the site does not go out with a red data check.
+On a pull request the job is a check like the others.
+`test/ci-bird-pages.test.mjs` holds the workflow to that:
+one job runs `npm run test:data`,
+the job `data-checks`,
+in one step whose whole command it is,
+nothing lets that job pass red or skip its step,
+it has a limit of its own,
+and the deploy needs it.
+The comment above the workflow's jobs has each job's limit with the runs it was set against, and no run of the workflow has timed the two jobs apart.
 The checks of `test/bird-side.test.mjs` that run Python (the pages against their record,
 the faults planted for that check,
 the way in,
@@ -8377,13 +8397,13 @@ on one machine about 4 and a half minutes with 193 birds,
 11 and a half with 392 and 20 and a half with 568,
 which no run of the workflow has timed.
 They were part of the build job's data step until 8 Dec 2026, when that job, which every shard waits for, took 9 min 28 s with 193 birds.
-The build job's data step still runs the file with every other data test and sets `BIRD_SIDE_RECORD` to `in-its-own-job`,
+The step of the data checks still runs the file with every other data test and sets `BIRD_SIDE_RECORD` to `in-its-own-job`,
 at which the file skips those checks and says where they run;
 the job `bird-pages` runs the file by itself,
 as four parts side by side (below).
 `test/ci-bird-pages.test.mjs` holds the two to each other:
 one job runs the file by itself,
-the variable is set on the build job's data step and nowhere else,
+the variable is set on the step that runs the data checks and nowhere else,
 nothing lets that job pass red or skip its step,
 the deploy needs it,
 the file reads the variable in one line and gives the skip to exactly its tests that run a script,
@@ -8454,11 +8474,12 @@ With 747 birds one machine took 14 minutes over the file, run whole with no part
 **A push to master runs no browser test.**
 The job of the shards has `if: github.event_name != 'push'`,
 so a push skips it,
-and the `deploy` job needs the build job and the job `bird-pages` and no shard:
+and the `deploy` job needs the build job,
+the job `data-checks` and the job `bird-pages` and no shard:
 a job that needs a skipped job is skipped with it,
 so a deploy that needed the shards would never run.
-On master the `deploy` job runs as soon as those two jobs have passed,
-so **a push to master goes live some minutes later** (the build job and the four parts of the job `bird-pages`, whichever ends last, then the deploy):
+On master the `deploy` job runs as soon as those three jobs have passed,
+so **a push to master goes live some minutes later** (the build job, the job `data-checks` and the four parts of the job `bird-pages`, whichever ends last, then the deploy):
 nothing in the workflow waits for an approval.
 **The browser tests of a change are those of its pull request, and a pull request is merged when they are green, on a head that holds master.**
 Nothing after the merge runs a browser test: a pull request that is merged with a red shard, or before its shards have ended, is deployed all the same.
@@ -8479,7 +8500,7 @@ runs on master go one at a time,
 so the run of a push that lands meanwhile,
 and its deploy,
 wait for it (not tried).
-On another branch such a run builds, checks the bird pages and runs the shards, and deploys nothing.
+On another branch such a run builds, runs the data checks, checks the bird pages and runs the shards, and deploys nothing.
 Whether the repository refuses to merge a pull request whose head does not hold master is a repository setting the workflow cannot show (not checked).
 On the runs of 11 Dec 2026 that were read, a push still ran the shards and the deploy needed every one of them.
 The checks of a pull request took 21 min 38 s from the first job's start to the last shard's end,
@@ -8494,16 +8515,20 @@ and the deploy,
 which no run of the workflow had timed when it was reckoned.
 **The shards' times above are for jobs that run side by side.**
 Once the build job has passed,
-the run of a pull request has 145 jobs that want a machine at once,
+the run of a pull request has 146 jobs that want a machine at once,
 the 140 shards,
-the four parts of the job `bird-pages` and the visual comparison,
-where it had 142 while that job was one job,
+the four parts of the job `bird-pages`,
+the job `data-checks` and the visual comparison,
+where it had 145 while the data checks were a step of the build job,
+142 while the job `bird-pages` was one job as well,
 40 with thirty-eight shards and 20 with nineteen;
-a run that is started by hand has 144,
-the shards and the four parts of the job `bird-pages`;
-and a push to master has four,
-the parts of the job `bird-pages`,
-where it had one while that job was one job and 141 while it ran the shards.
+a run that is started by hand has 145,
+the shards,
+the four parts of the job `bird-pages` and the job `data-checks`;
+and a push to master has five,
+the parts of the job `bird-pages` and the job `data-checks`,
+where it had four while the data checks were a step of the build job,
+one while the job `bird-pages` was one job as well and 141 while it ran the shards.
 On those two runs of 11 Dec 2026, of 143 jobs each, at most 40 jobs were at work at once: shards wait for a machine, and the last of them ends that much later.
 By the reckoned times above and a minute's set-up a shard,
 with twenty machines at once the last of a hundred and forty shards would end about 31 minutes after the build job and the last of thirty-eight about 34;
@@ -12610,7 +12635,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
 - **Which checks run where.**
   In the workflow,
   in the job `bird-pages`,
-  which runs `test/bird-side.test.mjs` by itself (the build job's `npm run test:data` leaves them to it; see "Deployment"):
+  which runs `test/bird-side.test.mjs` by itself (the `npm run test:data` of the job `data-checks` leaves them to it; see "Deployment"):
   `check.py`,
   with the build's own tests of the map's rule,
   of every page's map and of the base's borders,
