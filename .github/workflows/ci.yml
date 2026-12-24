@@ -21,16 +21,16 @@ concurrency:
 #                  limit is 20
 #   data-checks    9m 38s to 14m 46s for the checks on the seven runs of those days that were
 #                  read, as a step of the build job. Here the checkout and the install come
-#                  before them, which took less than 2m 13s of that job. The limit is 40
+#                  before them, which took less than 2m 13s of that job. The limit is 40,
+#                  and no run has timed this job yet
 #   bird-pages     four parts side by side, which no run has timed yet (see the job)
 #   browser-tests  11 to 18m expected for the slowest shard (see the job)
 #   visual-diff    4m 7s on 3 Dec 2026
 #   deploy         54s on 3 Dec 2026
 #
-# The data checks were a step of the build job until December 2026. That job took up to
-# 22m 51s with them on those runs, 14m 46s of it the data checks, against a limit of 40,
-# which was 20 until a pull request's run of 21 Dec 2026 was cancelled at it. No run has
-# timed the two jobs apart yet.
+# The data checks were a step of the build job until December 2026, when that job took up
+# to 22m 51s with them on those runs, 14m 46s of it the data checks, against a limit of 40,
+# which was 20 until a pull request's run of 21 Dec 2026 was cancelled at it.
 #
 # The browser tests were a step of the build job until 4 Dec 2026. That step took 7m 4s and,
 # one pull request later, 10m 41s of the job's 14m 30s; with the tests of the next (#153) the

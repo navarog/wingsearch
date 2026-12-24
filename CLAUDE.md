@@ -8369,7 +8369,7 @@ and before the number of shards is changed.
 The shard that holds those files' tests gets shorter only when they do; the comment above the job has the numbers, what moves them and when to add shards.
 **The data checks run in a job of their own, `data-checks`, beside the build job.**
 They were a step of the build job until December 2026, and most of its time.
-On the six runs of 22 to 24 Dec 2026 that were read,
+On the six runs of 22 to 24 Dec 2026 that were read and had ended,
 that job took 15 min 35 s to 22 min 51 s,
 9 min 38 s to 14 min 46 s of it the data checks,
 and the shards of a pull request and the deploy waited for all of it.
@@ -8384,7 +8384,7 @@ in one step whose whole command it is,
 nothing lets that job pass red or skip its step,
 it has a limit of its own,
 and the deploy needs it.
-The comment above the workflow's jobs has each job's limit with the runs it was set against, and no run of the workflow has timed the two jobs apart.
+The comment above the workflow's jobs has the limits of the build job and of this job, with the runs they were set against, and no run of the workflow has timed the two jobs apart.
 The checks of `test/bird-side.test.mjs` that run Python (the pages against their record,
 the faults planted for that check,
 the way in,
@@ -21251,7 +21251,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   It needs Node and nothing else.
   Which pixels are drawn is read from the file's own bytes by `scripts/plates/webp-alpha.mjs`,
   a reader of the alpha of a WebP file (the container, and the lossless image that the alpha is stored as),
-  because the repository has no library that reads a WebP and the data tests run before a browser is installed.
+  because the repository has no library that reads a WebP and the data tests run in a job that installs no browser.
   `test/plate-boxes.test.mjs` reads every picture with it, and `e2e/plate-frame.spec.ts` asks a browser for the same boxes on every build, so a picture the reader reads wrongly fails there.
   The import itself is unchanged and knows nothing of the boxes.
   No picture is written, redrawn or changed: the box is measured, nothing else.

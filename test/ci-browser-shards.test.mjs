@@ -45,8 +45,8 @@
 //
 // That Playwright puts each test into exactly one shard cannot be checked here: listing the tests
 // needs a build (playwright.config.ts refuses to start without one, and every-card.spec.ts makes
-// its tests from the build's card data), and these checks run before the build. e2e/README.md has
-// the command.
+// its tests from the build's card data), and these checks run in a job that builds nothing.
+// e2e/README.md has the command.
 //
 // The workflow follows a fixed layout (two-space indents, jobs under `jobs:`, steps as `- ` items
 // six spaces in), so a small line reader is enough, as in ci-workflow.test.mjs. A key of a job or
