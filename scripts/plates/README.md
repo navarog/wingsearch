@@ -28,7 +28,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 ## What the pack holds
 
 <!-- numbers -->
-The pack holds 721 plates: 681 birds and 40 hummingbirds; 565 are files of Wikimedia Commons and 156 are leaves of books at the Internet Archive. The scans of 52 of them are under a licence that asks for credit, 48 under CC BY 2.0 and 4 under a ShareAlike licence, and their credits name it. 7 picture files of the pack are offered under a ShareAlike licence. 15 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 2 more have a record and are held back: 2 held to be looked at again. 440 credits name who the scan comes from. The records of 4 more plates say, in a note of the record alone, that their page names a poster whom the credit does not name.
+The pack holds 722 plates: 682 birds and 40 hummingbirds; 566 are files of Wikimedia Commons and 156 are leaves of books at the Internet Archive. The scans of 53 of them are under a licence that asks for credit, 49 under CC BY 2.0 and 4 under a ShareAlike licence, and their credits name it. 7 picture files of the pack are offered under a ShareAlike licence. 15 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 2 more have a record and are held back: 2 held to be looked at again. 441 credits name who the scan comes from. The records of 4 more plates say, in a note of the record alone, that their page names a poster whom the credit does not name.
 <!-- /numbers -->
 `import-plates.py --check` prints the count, and `test/plates.test.mjs` fails when this paragraph
 no longer agrees with the records.
@@ -389,7 +389,7 @@ The ground says what must be true. The record says where that was read.
 
 | `ground` | what must be true | plates | what the record has to hold |
 |---|---|---|---|
-| `artist` | those who drew the plate died more than 100 years ago, and so did everyone else the record has a year of death for | 531 | `evidence.last` and `evidence.died`: who died last of those the credit names as having drawn the plate, and the year, 1925 or earlier, which the credit's line about the ground prints (below). `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death, for everyone the credit names and everyone else the source names as an artist |
+| `artist` | those who drew the plate died more than 100 years ago, and so did everyone else the record has a year of death for | 532 | `evidence.last` and `evidence.died`: who died last of those the credit names as having drawn the plate, and the year, 1925 or earlier, which the credit's line about the ground prints (below). `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death, for everyone the credit names and everyone else the source names as an artist |
 | `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | 25 | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `us-before-1929` | the plate was published in the United States before 1929 | 58 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first). ONE more case (answered on 15 December 2026): a file of Wikimedia Commons whose page says of rights only that no copyright restrictions are known, with the note `no-known-restrictions`, which quotes the year and the place from the record of the volume the file's page names (below) |
 | `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 63 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
@@ -930,6 +930,7 @@ claims none ("A plate that rests on its licence alone and whose year is not know
 The fifty-first and the fifty-second are of the first kind again, scans that the Biodiversity Heritage Library posted under CC BY 2.0
 of plates whose records have a ground of their own beside the licence: the Brazilian Teal's (card 617), on the ground `died-by-1955`,
 and the Great Potoo's (card 631), on the ground `old-publication`, whose plate was held back until 20 December 2026.
+The fifty-third is of the first kind too, a scan that the Biodiversity Heritage Library posted under CC BY 2.0 of a plate whose record has a ground of its own beside the licence: the Lesser Prairie-Chicken's (card 587), on the ground `artist`.
 
 **Whom the licence asks to be named.** For a library's scan it is the library, in the page's own
 words for where the file comes from. For a person's own picture (`"of": "picture"`) it is whom the
@@ -1177,7 +1178,7 @@ public domain or under CC0 first, then one under CC BY, and one under a ShareAli
 where none of those fits the bird. The import sees one record per card and cannot look, so a
 record under a ShareAlike licence has to say what was looked at: `licence.freer`, one line on
 which freer pictures of the bird were looked at and why none was taken. The import refuses a
-ShareAlike record without it, and nothing reads the line but a person. For the 48 under CC BY 2.0
+ShareAlike record without it, and nothing reads the line but a person. For the 49 under CC BY 2.0
 the records hold no other scan of the same plate; nobody searched Wikimedia Commons for one.
 **A picture that a model made stays out whatever its licence**, and so does a host that refused
 a request: neither is something a record can show, and both are for whoever brings a picture in.
@@ -1350,7 +1351,7 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   sky, which the survey's cutter kept with the bird: the American Oystercatcher (card 9), the
   Common Kingfisher (84), the House Sparrow (152), the Common Cuckoo (81), the Snowy Owl (224),
   the Wrybill (357) and the Malleefowl (310) are seven of at least 22 that were counted before
-  any plate was edited. 202 plates of that kind have had their scene taken away since (the
+  any plate was edited. 203 plates of that kind have had their scene taken away since (the
   first were the American White Pelican, card 12, which was kept whole as a rectangle with its
   border, the Anhinga, 14, and the American Bittern, 4: "The edit", below; and fifty-five more,
   which the table of "The plates that were edited" names, and says "background removed" for each:
@@ -1648,6 +1649,9 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   and one more file of Wikimedia Commons, whose picture was made by
   12 December 2026 ("The print of 1832 that became Major Mitchell's Cockatoo's plate on 20 December 2026: card 309", below), a row of that table too:
   Major Mitchell's Cockatoo (309), which had no painted scene either;
+  and one more file of Wikimedia Commons, whose picture was made by
+  24 December 2026 ("A pen drawing whose pale bird the plain cut took for paper, in the pack since 24 December 2026: card 587", below), a row of that table too:
+  the Lesser Prairie-Chicken (587), an uncoloured pen drawing, which had a drawn ground with grass and no painted scene;
   and the Carolina Wren (63), a file of the first import whose plate gave way to a better scan of the same plate that was edited after the cut ("The cards whose plate gave way to a better picture", below), a row of that table too, which had no painted scene either and is counted for its credit's words: loose strokes of the plate's printed caption were cleared inside two small rectangles;
   and the Painted Bunting (183), a file of the first import whose plate gave way to a better scan of the same plate that was edited after the cut ("The cards whose plate gave way to a better picture", below), a row of that table too, which had no painted scene either and is counted for its credit's words: two loose bits of a drawn thread and remnants of the plate's printed figure numbers were cleared inside five small rectangles;
   and Bell's Vireo (26), a file of the first import whose plate gave way to a better scan of the same plate that was edited after the cut ("The cards whose plate gave way to a better picture", below), a row of that table too, which had no painted scene either and is counted for its credit's words: the same operation brought back the pale underside of the bird that the cut had taken for paper;
@@ -1839,13 +1843,13 @@ softened", in that order. It reads no mask and no scan. A plate under a licence 
 credit may be edited like any other since 9 December 2026 ("A licence that asks for credit",
 above): the site then says what was done in the licence's own line, "Adapted (cut to the card,
 background removed, edges softened) from …", and draws no separate line "Edited for Wingsearch".
-Seventeen licensed plates of the pack are edited, the White-Tipped Dove's (card 706), the Andean
+Eighteen licensed plates of the pack are edited, the White-Tipped Dove's (card 706), the Andean
 Cock-of-the-Rock's (card 603), the Blue-Grey Tanager's (card 612), the Many-Colored
 Fruit-Dove's (card 312), the Plumbeous Redstart's (card 414), the Grassland Sparrow's (card
 628), the Keel-Billed Toucan's (card 640), the Eastern Whipbird's (card 285), the Scarlet
 Ibis's (card 674), the Cocoi Heron's (card 620), the Great Argus's (card 458), the Greater
 Racket-Tailed Drongo's (card 460), the Willow Tit's (card 445), the Great Curassow's (card 629), the Sharp-Tailed Grouse's
-(card 495), the Brazilian Teal's (card 617) and the Great Potoo's (card 631). What changes a colour
+(card 495), the Brazilian Teal's (card 617), the Great Potoo's (card 631) and the Lesser Prairie-Chicken's (card 587). What changes a colour
 (`levels`) is refused for a licensed plate as for every other.
 
 ```bash
@@ -2209,6 +2213,7 @@ masks:
 | Tomtit (543) | the sheet holds two birds of two kinds on two limbs of one branch, and the plain cut of the tomtit's part kept the other bird's crown and a twig in its lower left corner, both cut straight by the window, cut the tip of the lowest claw at the window's foot and took white of the tail feathers for paper: the plate is cut again with room under the claw, the other bird's crown and the twig that crosses the limb are taken away by the bird's and the limb's own masks, the limb's left end, where it ran on to the other bird, fades out near the tomtit, and the white of the tail feathers that stand open to the paper is solid by the bird's own mask; inside the hook of one claw of the right foot a speck of the sheet's paper stays (about 5 by 7 pixels of the card's picture) | recut, background removed |
 | Yellow Warbler (707) | the plain cut kept the print's paper in seven closed gaps of the plant and an engraved figure number under the upper bird, lost the upper bird's pale rump with the paper, and ended the stem on which both birds perch in a straight cut above the printed caption, short of the stem's drawn end: the plate is cut again with a smaller hole size, which opens the gaps, the bird's own mask stands over its rump and, with the mask of the stem between its feet, over its pale legs and the pale patch beside the stem, the figure number is cleared, and the stem's cut end fades | recut, background removed, edges softened |
 | Mediterranean Shearwater (517) | the plain cut took the white throats, breasts and belly of the two birds for paper, so that the ground showed through both, and kept ragged patches of the pale rocks painted behind them, with a piece of a small printed fraction and a faint drawn monogram at its lower rim: both birds and the rock and the bank they stand on are kept by their own masks, so that the white parts show as the scan has them, the painted rocks, the sea and the sky's tint are taken away, and the ground's lower edge and its lower left end fade to nothing, so that neither the fraction nor the monogram is in the picture | background removed, edges softened |
+| Lesser Prairie-Chicken (587) | the plain cut took the bird's pale parts for paper, so that the head was gone and the body broke into strokes and specks over a speckled rest of the drawn ground and grass: the plate is cut again in the same box with a lower threshold, by which the cutter itself keeps the bird's pale plumage, its bill, its legs and its feet solid; on the face, the throat and the pale patch on the side of the neck, where the pen drawing is too open and too faint for the cutter, the bird's own mask stands in ten stepped regions that hold only pixels of the mask; the drawn ground and the grass are taken away outside the bird's mask, so that the gap between the legs and the gap between the two tufts of the neck are clear and nothing is kept under the feet but a small wedge of the front foot's cast shadow, which lies inside the bird's mask under its heel and reads as the sole | recut, background removed |
 | Brazilian Teal (617) | the cut had kept the whole painted vignette, water, far shore, grass and bank, and with it the plate's second bird, which swims at the left: the drake that stands on the bank is kept by its own mask, the scene and the swimming bird are gone, and under the feet a soft patch of the painted bank is left that runs out to nothing on every side | background removed, edges softened |
 | Major Mitchell's Cockatoo (309) | the plain cut lost the bird's white and palest parts with the paper, and their drawing with them (the white ends of the crest's plumes, the forehead and crown, the middle of the breast and belly, the pale wing feathers and the tail): the bird's own mask and the mask of its branch with the leaves stand in the cut's place with a soft edge, the paper between the leaves and the belly and between the upper leaves stays clear, the signature and the sketch strokes under the branch are left out, and the branch's lower end, which the mask cuts where the print lets it run out, fades at the bottom; the third long plume of the crest, whose tip the drawing leaves open, ends level where the mask closes it (7 pixels of the card, faint on white), and hairline tips of the plumes of 1 to 2 pixels of the card lie outside the mask | background removed, edges softened |
 | Cedar Waxwing (67) | a better scan of the same plate, twice as wide ("The cards whose plate gave way to a better picture", below); its plain cut kept the page's paper in the closed gaps between the cedar's twiglets, among them a buff patch beside the main stem of the upper sprig: the plate is cut again with a smaller number of the cutter's for closed gaps, so that the largest of those gaps are opened and their paper is cut away, while nothing that is drawn is taken away and neither bird is touched | recut |
@@ -2498,18 +2503,18 @@ has, and the plate looked soft beside the text. So a plate can have a second fil
 `src/assets/cards/birds-plates/large/<id>.webp`, which only a card's page asks for, and only on a
 screen with one and a half device pixels to a CSS pixel or more.
 
-586 of the 721 plates have a larger picture: 586 from the scan's own pixels and none
+587 of the 722 plates have a larger picture: 587 from the scan's own pixels and none
 enlarged by an upscaler. 135 keep the card's picture: 8 because the scan has hardly more of the
 bird than the card's picture shows, and an enlarged picture of it did not pass the checks below,
 and 120 that were edited after the cut and have no larger picture of their edit
-(231 of the 351 plates that were edited after the cut have the larger picture of their edit: "An
+(232 of the 352 plates that were edited after the cut have the larger picture of their edit: "An
 edited plate has the larger picture of its edit", below).
 One had a larger picture that was taken out of the pack again when it was looked at (card 174: "The
 larger pictures that were looked at after their plates came in on the answer of 12 December 2026:
 cards 151, 174 and 220", below).
 The other 6 came into the pack after the larger pictures were made and have none yet (cards
 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-Together the larger pictures are 41.4 MB (the card's pictures are 18.9 MB); the mean is 71 kB and
+Together the larger pictures are 41.4 MB (the card's pictures are 19.0 MB); the mean is 71 kB and
 the largest 220 kB. A visitor is sent one only on the page of its bird.
 
 **What the file is.** The bird's box alone: the cut-out `cut-plate.py` makes for the card, from the
@@ -2551,9 +2556,9 @@ the card off.) Its size is the pack's
 rule, as for every plate (`PAGE_BOX`, a scale of 1 at the most, `WORTH`), and its quality is
 `quality()`'s. The record pins it under `large`, beside the `edit` and not in it.
 
-Of the 351 plates that were edited, 17 have a scan that gives no larger picture worth its file (cards
+Of the 352 plates that were edited, 17 have a scan that gives no larger picture worth its file (cards
 157, 219, 254, 310, 321, 448, 480, 492, 496, 523, 562, 574, 617, 668, 684, 706 and 2007), and they keep the card's picture. A larger picture shows a
-fault of a mask's edge two to three times as large as the card does, so **each of the other 334 was
+fault of a mask's edge two to three times as large as the card does, so **each of the other 335 was
 looked at before it came into the pack**, by a reader who had not made it (a fresh run of a language
 model that was given the pictures and the questions and nothing else): the larger picture as a phone
 with three device pixels to a CSS pixel draws it, on the frame's white and on a dark ground, beside
@@ -2591,8 +2596,8 @@ wider (`WORTH`, 1.25) than the bird is in the card's picture.
 weighed and stay as they are; the bound is 45 MB since 17 December 2026 (answered on that day), and the
 test fails above that. Written at quality 80, as the card's pictures are,
 the 456 larger pictures that the scans' own pixels gave when this was weighed are 50.6 MB (twenty-two
-plates came later, one hundred and twenty-three were edited and lost theirs, two hundred and thirty-one edited plates
-have the larger picture of their edit, and the pack has 586). Two ways lead under 40, fewer pixels or
+plates came later, one hundred and twenty-three were edited and lost theirs, two hundred and thirty-two edited plates
+have the larger picture of their edit, and the pack has 587). Two ways lead under 40, fewer pixels or
 a lower quality, and at about the same bytes the lower quality is closer to the scan on a phone's
 screen. That was measured on the 23 plates whose scan has at least one and a half times the box:
 each file was drawn at the size a phone 390 wide draws it, at two and at three device pixels to a
@@ -2622,7 +2627,7 @@ colour than the card's picture is.
 45 and 70 is the pair that was taken, because it leaves room for later plates and for pictures an
 upscaler enlarges (below; sixteen such pictures, which the pack had for a time, added 1.1 MB);
 the pairs under 40 MB differ by little. With the twenty-two plates that came later, without the cutter's
-pictures of the one hundred and twenty-three that were edited after the cut, and with the two hundred and thirty-one larger
+pictures of the one hundred and twenty-three that were edited after the cut, and with the two hundred and thirty-two larger
 pictures of edited plates, the pack's larger pictures are 41.4 MB. At these qualities no picture of the 456 is
 farther from the scan in brightness than the card's picture is, and the 27 that are farther in
 colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
@@ -8741,6 +8746,9 @@ the Brazilian Teal's (card 617).
 One more file of Wikimedia Commons had its picture made by 12 December 2026, went through an edit
 after the cut and is told below ("The print of 1832 that became Major Mitchell's Cockatoo's plate on 20 December 2026: card 309"):
 the Major Mitchell's Cockatoo's (card 309), which took the place of the card's file of the first import.
+One more file of Wikimedia Commons had its picture made by 24 December 2026, went through an edit
+after the cut and is told below ("A pen drawing whose pale bird the plain cut took for paper, in the pack since 24 December 2026: card 587"):
+the Lesser Prairie-Chicken's (card 587).
 Two files of the twenty that came first have an edit too and were not cut later:
 the Roadside Hawk's (card 667) came into the pack with its plain cut, of 5 December, and its edit
 came after, a fade where the plate's ruled frame cut the trunk and the branches ("The edit", above),
@@ -11282,6 +11290,24 @@ One plate came into the pack on 23 December 2026: the Mediterranean Shearwater's
 **The colouring.** The title page says that the plates are hand-coloured, and the preface says that the colouring of the plates has been entrusted to "Dr. Sharpe’s talented daughters". The book names them only so, together: it gives none of them a name of her own and does not say who of them coloured this plate, and nobody who coloured is lettered on it. The record's note (`colourists-not-named`) says what the book says, and the plate's ground counts the one who drew the plate alone: who those people were and when they died was not read, and the record asks no year for them. The text of the scan was searched for every word that begins with colo, tint, paint or illum, and the preface's sentence is its one passage on who coloured the plates. The preface also says that most of the remaining plates were drawn and coloured under its writer's supervision: that says under whom, not who, and is no quote of the note.
 
 **The picture.** The plate lies on its side on the leaf, and the record's cut turns it a quarter. The plain cut took the white throats, breasts and belly of the two birds for paper, so that the ground showed through both, and kept ragged patches of the pale rocks painted behind them, with a piece of a small printed fraction and a faint drawn monogram at its lower rim. The edit keeps both birds and the rock and the bank they stand on by their own masks, so that the white parts show as the scan has them, and takes the painted rocks, the sea and the sky's tint away; the ground's lower edge and its lower left end fade to nothing, so that neither the fraction nor the monogram is in the picture; the credit adds "background removed, edges softened". The larger picture is the edit's, of the scan's own pixels.
+
+### A pen drawing whose pale bird the plain cut took for paper, in the pack since 24 December 2026: card 587
+
+**The plate.** The Lesser Prairie-Chicken's plate (card 587) is a pen drawing, uncoloured, on toned paper: plate 25 of Daniel Giraud Elliot's *The Gallinaceous Game Birds of North America* (1897), lettered "25. Lesser Prairie Hen." under the picture. It is a file of Wikimedia Commons that came there from the Biodiversity Heritage Library's pictures at Flickr and that the search by the bird's name found ("The plates found by the bird's name", above). The pack had no plate and no record of the card, and the card left the list of the birds for which no free painted plate was found when its plate came.
+
+**The name.** The print letters the plate's number and the bird's English name of that day, "25. Lesser Prairie Hen.", as both readings of the scan gave the line. The file's page gives the card's scientific name, *Tympanuchus pallidicinctus*, twice: it files the plate under "Tympanuchus pallidicinctus (illustrations)", and one of the tags that came with the picture from Flickr is "taxonomy:binomial Tympanuchus pallidicinctus". The record quotes both, and the lettering as read on the plate; it carries no note.
+
+**The maker and the ground.** The page's Author field names "Elliot, Daniel Giraud", who wrote the book. The drawing is signed in its lower right corner, two words in a thin pen script. Two readings of the scan, made apart, give the first word as "Edwin", one of them with a doubt on its capital, and the second as a word that begins with S and ends "ard", each with a doubt on a letter between; the record quotes only the letters that neither doubts, "dwin". The name in full, Edwin Sheppard, is quoted from the page of the book's category at Wikimedia Commons, which is filed under the category of that name, and the year of his death, 1904, from the page of that category: both pages are rows of the fetch table. The credit names Edwin Sheppard, and the plate stands on the ground of an artist who died more than 100 years ago (`artist`).
+
+**The licence.** The page states CC BY 2.0 for the scan in its licensing section, the review of its upload confirms that licence, and the page names the Biodiversity Heritage Library as where the file comes from. So the credit names that library and that licence ("A licence that asks for credit", above), and the licence's line says what this site did: "cut to the card, recut, background removed". The page states the public domain beside the licence, for the original; the record keeps that as what the page says (`pageSays`) and rests on its own ground.
+
+**The file's data.** The page shows no table of the file's embedded data, and its file history lists one version, the upload: nothing there names a program or a change of the picture, and the record says nothing of either.
+
+**The picture.** The plain cut took the bird's pale parts for paper: the head was gone, and the body broke into strokes and specks over a speckled rest of the drawn ground and grass. The edit cuts the plate again in the same box with a lower threshold (10 for the cutter's 38), by which the cutter itself keeps the pale plumage, the bill, the legs and the feet solid. On the face, the throat and the pale patch on the side of the neck the pen drawing is too open and too faint for the cutter, and there the bird's own mask stands in ten stepped regions that hold only pixels of the mask. The drawn ground and the grass are then taken away outside the bird's mask, and nothing of the ruled frame, the caption or the signature is in the picture; the credit adds "recut, background removed" (its row of the table of edited plates). The mask is the one that an earlier state of the edit was made with. That state let the bird stand by its mask alone and was not brought in: the tool's check of the rim read 0.352 on it, where 0.30 is the most the check allows.
+
+**The check of the rim reads green by three pixels.** On the picture that is in the pack every check of the tool is green, and the check of the rim (`halo`) reads 0.299 against 0.30: of 2,377 rim pixels 710 count against the plate, and 713 is the most that reads green. The threshold was picked among its neighbours partly by reckoning that check beforehand: with the ten regions the thresholds 13, 12, 11 and 10 reckon green and the thresholds 14, 9 and 8 red, each by a few pixels. All these forms of the edit have the same outline. What moves the number is how the inside of the bird was made solid: the bird's own rim has the paper's tone wherever the pen left it open, and the check does not tell that from a rim of the ground. Two looks by fresh eyes, made apart, each had the reading before it, found by its own reckoning how narrow it is, and saw no rim of the removed ground anywhere along the outline; on a dark ground the bird ends in a thin soft edge of its own cream, the same where grass stood as where bare paper stood. The check's number was not changed for the plate, and no check was left out.
+
+**What stays.** A small wedge of the front foot's cast shadow, about 16 by 4 pixels of the scan, lies inside the bird's mask under its heel and reads as the sole; nothing else is kept under the feet. The looks named four small things more and let them stand: the point of the rear foot's hind claw fades with the mask's soft edge; the outer line of the right foot's middle claw lies one to two pixels of the scan outside the mask; the tail's faint outer line is partly outside the mask at its tip; and six half-clear patches beside the ten regions show on a dark ground alone. The larger picture, 497 by 345, is the edit's, of the scan's own pixels at the scan's own size.
 
 ## The American Bittern's wider scan
 

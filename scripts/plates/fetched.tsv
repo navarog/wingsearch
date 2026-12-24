@@ -1496,3 +1496,7 @@ card_id	what	address	log_time_utc	bytes	sha256
 -	book	https://archive.org/metadata/monographofp119071910godm	2026-12-17T18:27:44Z	64977	b0190bee53aaef1311d46857e68a7e44ced167a2a263ea8e74e16e8601230e8a
 -	book	https://ia600108.us.archive.org/0/items/monographofp119071910godm/monographofp119071910godm_hocr_searchtext.txt.gz	2026-12-17T18:28:18Z	146892	a906e9db24fe04190c4b292c0b2316d16c97f8c43e4d2ab55975ae4949249017
 -	article	https://en.wikipedia.org/wiki/Puffinus_yelkouan	2026-12-17T19:05:42Z	166285	62cb394ff7535a35c2b0a444e0815bc4fc15160581d5c45839349132cc31ef71
+587	page	https://commons.wikimedia.org/wiki/File:The_gallinaceous_game_birds_of_North_America_(Pl._25)_(8119301674).jpg	2026-12-11T20:23:16Z	119344	4f5f0dc8d7dc687ebe332580d4e97c59782d68a9ca09362d48dc6435deb0955e
+587	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/The_gallinaceous_game_birds_of_North_America_%28Pl._25%29_%288119301674%29.jpg/960px-The_gallinaceous_game_birds_of_North_America_%28Pl._25%29_%288119301674%29.jpg	2026-12-04T17:06:14Z	160311	ec82d08c6a9668e708a9156c17b24eae1291e54d6b702df6436282f63f18cfe7
+-	book	https://commons.wikimedia.org/wiki/Category:The_gallinaceous_game_birds_of_North_America	2026-12-04T17:40:11Z	126743	3318ae05939337daca93386be5cabb88acbc24c01c0aa6dfd7c834a9f95f2b36
+-	person	https://commons.wikimedia.org/wiki/Category:Edwin_Sheppard	2026-12-04T19:26:15Z	73223	309c03bdfc2bce5aaac6e47fff15f6c50bedd780e5012d0a53a81bef99b3a55b
